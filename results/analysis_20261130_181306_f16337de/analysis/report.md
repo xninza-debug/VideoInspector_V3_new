@@ -1,0 +1,205 @@
+# VideoInspector V3 분석 보고서
+
+- 이벤트: 13595
+- 사이트: 12
+- 페이지/탭: 11
+- 프레임: 53
+- Player: 32
+- 미디어 후보 요청: 146
+- 실패 요청: 98
+- 수집 품질: GOOD
+- PlayerObserver hard errors: 0
+- Navigation-skip events: 35
+
+## 사이트
+
+- `av19t.com`
+- `cerdma.com`
+- `crt.livesex.com`
+- `go.marzaent.com`
+- `h.viiukuhe.com`
+- `ko.stripchat.com`
+- `lewdteen.com`
+- `mvking19.org`
+- `s.pemsrv.com`
+- `steproleplay.com`
+- `stripchat.com`
+- `tbyh5.com`
+
+## 미디어 요청 상위 후보
+
+- `MEDIA_DATA` `206` `https://steproleplay.com/content/preview/24520.mp4` — CONFIRMED / download=STRONG_DIRECT_CANDIDATE / player=player-34e8b82706d01c26
+- `MEDIA_DATA` `206` `https://steproleplay.com/content/preview/17109.mp4` — CONFIRMED / download=STRONG_DIRECT_CANDIDATE / player=player-34e8b82706d01c26
+- `MEDIA_DATA` `200` `https://z6v2p9a8.bkcdn.net/library/984100/0d5e95e2e4c3ea051ecc41709d6e37c753eb28a0.mp4` — CONFIRMED / download=STRONG_DIRECT_CANDIDATE / player=player-34e8b82706d01c26
+- `MEDIA_DATA` `206` `https://n2j9y0x0.bxcdn.net/library/934790/574c5cae6ef2fb7d1c57af2ed7df0c03bde2fc6d.mp4` — CONFIRMED / download=STRONG_DIRECT_CANDIDATE / player=player-34e8b82706d01c26
+- `MEDIA_DATA` `206` `https://z6v2p9a8.bkcdn.net/library/984100/0d5e95e2e4c3ea051ecc41709d6e37c753eb28a0.mp4` — CONFIRMED / download=STRONG_DIRECT_CANDIDATE / player=player-34e8b82706d01c26
+- `MEDIA_FILE` `206` `https://cdn.storagexhd.com/files/video/9967-0-300x250.medium.mp4` — PROBABLE / download=DIRECT_CANDIDATE / player=None
+- `MEDIA_FILE` `206` `https://cdn.storagexhd.com/files/video/9967-0-300x250.medium.mp4` — PROBABLE / download=DIRECT_CANDIDATE / player=None
+- `MEDIA_DATA` `200` `https://z6v2p9a8.bkcdn.net/library/984100/e41a6f72217389098548f3e6284d96056d377aff.mp4` — CONFIRMED / download=STRONG_DIRECT_CANDIDATE / player=player-9cc795a4e57d8912
+- `MEDIA_FILE` `206` `https://cdn.storagexhd.com/files/video/9967-0-300x250.medium.mp4` — PROBABLE / download=DIRECT_CANDIDATE / player=None
+- `MEDIA_FILE` `206` `https://n2j9y0x0.bxcdn.net/library/974714/1e0535aefcb801e7d1abb7ddb32b83fe4ceb2e5b.mp4` — PROBABLE / download=DIRECT_CANDIDATE / player=player-9cc795a4e57d8912
+- `MEDIA_DATA` `206` `https://z6v2p9a8.bkcdn.net/library/984100/e41a6f72217389098548f3e6284d96056d377aff.mp4` — CONFIRMED / download=STRONG_DIRECT_CANDIDATE / player=player-9cc795a4e57d8912
+- `MEDIA_FILE` `206` `https://cdn.storagexhd.com/files/video/9504-0-300x250.medium.mp4` — PROBABLE / download=DIRECT_CANDIDATE / player=player-201cb193717d47c2
+- `MEDIA_FILE` `206` `https://cdn.storagexhd.com/files/video/9504-0-300x250.medium.mp4` — PROBABLE / download=DIRECT_CANDIDATE / player=player-201cb193717d47c2
+- `MEDIA_DATA` `206` `https://cdn.storagexhd.com/files/video/9504-0-300x250.medium.mp4` — CONFIRMED / download=STRONG_DIRECT_CANDIDATE / player=player-201cb193717d47c2
+- `MEDIA_DATA` `200` `https://n2j9y0x0.bxcdn.net/library/974714/f432a26d4f6f015fd79bb5a96e820d73f828d7fd.mp4` — CONFIRMED / download=STRONG_DIRECT_CANDIDATE / player=player-5b5e1f5546998d9b
+- `MEDIA_FILE` `None` `https://cdn1.steproleplay.com/vid/69252f5f7e0e3.vid` — INFERRED / download=DIRECT_CANDIDATE / player=player-5b5e1f5546998d9b
+- `MEDIA_DATA` `206` `https://n2j9y0x0.bxcdn.net/library/974714/f432a26d4f6f015fd79bb5a96e820d73f828d7fd.mp4` — CONFIRMED / download=STRONG_DIRECT_CANDIDATE / player=player-5b5e1f5546998d9b
+- `MEDIA_DATA` `206` `https://galleryn12.vcmdiawe.com/f8d2e11bd6c43618af00d6f28c91232a1f/2cfdf58798531e472b91daf07f848ea2.mp4?pstool=300_943&psid=ul_exorondtt2` — CONFIRMED / download=STRONG_DIRECT_CANDIDATE / player=player-2a11a998086443e8
+- `MEDIA_FILE` `206` `https://cdn1.steproleplay.com/vid/69252f5f7e0e3.vid` — PROBABLE / download=STRONG_DIRECT_CANDIDATE / player=player-5b5e1f5546998d9b
+- `MEDIA_FILE` `206` `https://cdn1.steproleplay.com/vid/69252f5f7e0e3.vid` — PROBABLE / download=STRONG_DIRECT_CANDIDATE / player=player-5b5e1f5546998d9b
+- `MEDIA_DATA` `206` `https://steproleplay.com/content/preview/22433.mp4` — CONFIRMED / download=STRONG_DIRECT_CANDIDATE / player=player-9cc795a4e57d8912
+- `MEDIA_DATA` `200` `https://steproleplay.com/content/cover/2577p.jpg` — PROBABLE / download=STRONG_DIRECT_CANDIDATE / player=player-9cc795a4e57d8912
+- `MEDIA_DATA` `200` `https://steproleplay.com/content/cover/1472p.jpg` — PROBABLE / download=STRONG_DIRECT_CANDIDATE / player=player-9cc795a4e57d8912
+- `MEDIA_DATA` `206` `https://steproleplay.com/content/preview/5453.mp4` — CONFIRMED / download=STRONG_DIRECT_CANDIDATE / player=player-9cc795a4e57d8912
+- `MEDIA_DATA` `206` `https://steproleplay.com/content/preview/25287.mp4` — CONFIRMED / download=STRONG_DIRECT_CANDIDATE / player=player-9cc795a4e57d8912
+- `MEDIA_DATA` `206` `https://steproleplay.com/content/preview/22522.mp4` — CONFIRMED / download=STRONG_DIRECT_CANDIDATE / player=player-9cc795a4e57d8912
+- `MEDIA_DATA` `200` `https://z6v2p9a8.bkcdn.net/library/984100/762a4493395f57e8d27d6b3e72fbfac37fad29ce.mp4` — CONFIRMED / download=STRONG_DIRECT_CANDIDATE / player=player-9cc795a4e57d8912
+- `MEDIA_FILE` `206` `https://n2j9y0x0.bxcdn.net/library/934790/574c5cae6ef2fb7d1c57af2ed7df0c03bde2fc6d.mp4` — PROBABLE / download=DIRECT_CANDIDATE / player=player-9cc795a4e57d8912
+- `MEDIA_DATA` `206` `https://z6v2p9a8.bkcdn.net/library/984100/762a4493395f57e8d27d6b3e72fbfac37fad29ce.mp4` — CONFIRMED / download=STRONG_DIRECT_CANDIDATE / player=player-9cc795a4e57d8912
+- `MEDIA_DATA` `206` `https://cdn.storagexhd.com/files/video/8979-1-300x250.medium.mp4` — CONFIRMED / download=STRONG_DIRECT_CANDIDATE / player=player-1de701226f6971bc
+- `MEDIA_DATA` `206` `https://cdn.storagexhd.com/files/video/8979-1-300x250.medium.mp4` — CONFIRMED / download=STRONG_DIRECT_CANDIDATE / player=player-1de701226f6971bc
+- `MEDIA_DATA` `206` `https://cdn.storagexhd.com/files/video/8979-1-300x250.medium.mp4` — CONFIRMED / download=STRONG_DIRECT_CANDIDATE / player=player-1de701226f6971bc
+- `MEDIA_FILE` `None` `https://cdn1.steproleplay.com/vid/6afcaeac94f90.vid` — INFERRED / download=DIRECT_CANDIDATE / player=player-aedb1bf9be0b9cd2
+- `MEDIA_FILE` `206` `https://cdn1.steproleplay.com/vid/6afcaeac94f90.vid` — PROBABLE / download=STRONG_DIRECT_CANDIDATE / player=player-aedb1bf9be0b9cd2
+- `MEDIA_FILE` `206` `https://cdn1.steproleplay.com/vid/6afcaeac94f90.vid` — PROBABLE / download=STRONG_DIRECT_CANDIDATE / player=player-aedb1bf9be0b9cd2
+- `MEDIA_FILE` `206` `https://cdn1.steproleplay.com/vid/6afcaeac94f90.vid` — PROBABLE / download=STRONG_DIRECT_CANDIDATE / player=player-aedb1bf9be0b9cd2
+- `MEDIA_FILE` `206` `https://n2j9y0x0.bxcdn.net/library/934790/574c5cae6ef2fb7d1c57af2ed7df0c03bde2fc6d.mp4` — PROBABLE / download=DIRECT_CANDIDATE / player=player-7d3a3ca0e9c496dd
+- `MEDIA_DATA` `200` `https://z6v2p9a8.bkcdn.net/library/984100/e41a6f72217389098548f3e6284d96056d377aff.mp4` — CONFIRMED / download=STRONG_DIRECT_CANDIDATE / player=player-7d3a3ca0e9c496dd
+- `MEDIA_DATA` `206` `https://z6v2p9a8.bkcdn.net/library/984100/e41a6f72217389098548f3e6284d96056d377aff.mp4` — CONFIRMED / download=STRONG_DIRECT_CANDIDATE / player=player-7d3a3ca0e9c496dd
+- `MEDIA_FILE` `206` `https://cdn.storagexhd.com/files/video/9504-0-300x250.medium.mp4` — PROBABLE / download=DIRECT_CANDIDATE / player=player-6acc8ac70298f1fe
+- `MEDIA_FILE` `206` `https://cdn.storagexhd.com/files/video/9504-0-300x250.medium.mp4` — PROBABLE / download=DIRECT_CANDIDATE / player=player-6acc8ac70298f1fe
+- `MEDIA_DATA` `206` `https://cdn.storagexhd.com/files/video/9504-0-300x250.medium.mp4` — CONFIRMED / download=STRONG_DIRECT_CANDIDATE / player=player-6acc8ac70298f1fe
+- `MEDIA_DATA` `200` `https://lewdteen.com/content/cover/2437p.jpg` — PROBABLE / download=STRONG_DIRECT_CANDIDATE / player=player-7d3a3ca0e9c496dd
+- `MEDIA_DATA` `206` `https://lewdteen.com/content/preview/22893.mp4` — CONFIRMED / download=STRONG_DIRECT_CANDIDATE / player=player-7d3a3ca0e9c496dd
+- `MEDIA_DATA` `206` `https://lewdteen.com/content/preview/18041.mp4` — CONFIRMED / download=STRONG_DIRECT_CANDIDATE / player=player-7d3a3ca0e9c496dd
+- `MEDIA_DATA` `206` `https://lewdteen.com/content/preview/19101.mp4` — CONFIRMED / download=STRONG_DIRECT_CANDIDATE / player=player-7d3a3ca0e9c496dd
+- `MEDIA_DATA` `200` `https://z6v2p9a8.bkcdn.net/library/984100/762a4493395f57e8d27d6b3e72fbfac37fad29ce.mp4` — CONFIRMED / download=STRONG_DIRECT_CANDIDATE / player=player-9cc795a4e57d8912
+- `MEDIA_FILE` `206` `https://n2j9y0x0.bxcdn.net/library/974714/1e0535aefcb801e7d1abb7ddb32b83fe4ceb2e5b.mp4` — PROBABLE / download=DIRECT_CANDIDATE / player=player-9cc795a4e57d8912
+- `MEDIA_DATA` `206` `https://z6v2p9a8.bkcdn.net/library/984100/762a4493395f57e8d27d6b3e72fbfac37fad29ce.mp4` — CONFIRMED / download=STRONG_DIRECT_CANDIDATE / player=player-9cc795a4e57d8912
+- `MEDIA_DATA` `206` `https://cdn.storagexhd.com/files/video/9504-0-300x250.medium.mp4` — CONFIRMED / download=STRONG_DIRECT_CANDIDATE / player=player-994fc46df422366b
+- `MEDIA_DATA` `200` `https://z6v2p9a8.bkcdn.net/library/984100/dd11200ece9b1f776a3b48109b19889f4d9ca37f.mp4` — CONFIRMED / download=STRONG_DIRECT_CANDIDATE / player=player-49887673bf1b3558
+- `MEDIA_DATA` `206` `https://z6v2p9a8.bkcdn.net/library/984100/dd11200ece9b1f776a3b48109b19889f4d9ca37f.mp4` — CONFIRMED / download=STRONG_DIRECT_CANDIDATE / player=player-49887673bf1b3558
+- `MEDIA_FILE` `206` `https://cdn.storagexhd.com/files/video/8979-1-300x250.medium.mp4` — PROBABLE / download=DIRECT_CANDIDATE / player=player-27f801ccdcd5f1fd
+- `MEDIA_FILE` `206` `https://cdn.storagexhd.com/files/video/8979-1-300x250.medium.mp4` — PROBABLE / download=DIRECT_CANDIDATE / player=player-27f801ccdcd5f1fd
+- `MEDIA_DATA` `206` `https://galleryn0.vcmdiawe.com/f8d2e11bd6c43618af00d6f28c91232a1f/5cde142c7926aeaf0c2684693c86b6d7.mp4?psid=ul_exoronvbdtt2` — CONFIRMED / download=STRONG_DIRECT_CANDIDATE / player=player-49887673bf1b3558
+- `MEDIA_DATA` `206` `https://cdn.storagexhd.com/files/video/8979-1-300x250.medium.mp4` — CONFIRMED / download=STRONG_DIRECT_CANDIDATE / player=player-27f801ccdcd5f1fd
+- `MEDIA_DATA` `200` `https://assets.chapturist.com/assets/bootstrap.046ffe04e6108365.js` — PROBABLE / download=STRONG_DIRECT_CANDIDATE / player=player-9cc795a4e57d8912
+- `MEDIA_FILE` `None` `https://lewdteen.com/content/preview/4109.mp4` — INFERRED / download=DIRECT_CANDIDATE / player=player-9cc795a4e57d8912
+- `MEDIA_MANIFEST` `None` `https://cdn1.lewdteen.com/ts/ddbbf407617f33ad651aa3b259ea88e9/ts.m3u8` — INFERRED / download=MANIFEST_OBSERVED / player=player-b372807e5bafcaed
+- `MEDIA_FILE` `200` `https://n2j9y0x0.bxcdn.net/library/974714/1e0535aefcb801e7d1abb7ddb32b83fe4ceb2e5b.mp4` — PROBABLE / download=DIRECT_CANDIDATE / player=player-b372807e5bafcaed
+- `MEDIA_FILE` `206` `https://n2j9y0x0.bxcdn.net/library/974714/1e0535aefcb801e7d1abb7ddb32b83fe4ceb2e5b.mp4` — PROBABLE / download=DIRECT_CANDIDATE / player=player-b372807e5bafcaed
+- `MEDIA_MANIFEST` `200` `https://cdn1.lewdteen.com/ts/ddbbf407617f33ad651aa3b259ea88e9/ts.m3u8` — PROBABLE / download=MANIFEST_CANDIDATE / player=player-b372807e5bafcaed
+- `MEDIA_MANIFEST` `200` `https://cdn1.lewdteen.com/ts/ddbbf407617f33ad651aa3b259ea88e9/ts.m3u8` — PROBABLE / download=MANIFEST_CANDIDATE / player=player-b372807e5bafcaed
+- `MEDIA_DATA` `200` `https://cdn1.lewdteen.com/ts/ddbbf407617f33ad651aa3b259ea88e9/seg-1-v1-a1.ts` — CONFIRMED / download=STRONG_DIRECT_CANDIDATE / player=player-b372807e5bafcaed
+- `MEDIA_DATA` `200` `https://cdn1.lewdteen.com/ts/ddbbf407617f33ad651aa3b259ea88e9/seg-2-v1-a1.ts` — CONFIRMED / download=STRONG_DIRECT_CANDIDATE / player=player-b372807e5bafcaed
+- `MEDIA_DATA` `200` `https://cdn1.lewdteen.com/ts/ddbbf407617f33ad651aa3b259ea88e9/seg-3-v1-a1.ts` — CONFIRMED / download=STRONG_DIRECT_CANDIDATE / player=player-b372807e5bafcaed
+- `MEDIA_DATA` `200` `https://cdn1.lewdteen.com/ts/ddbbf407617f33ad651aa3b259ea88e9/seg-4-v1-a1.ts` — CONFIRMED / download=STRONG_DIRECT_CANDIDATE / player=player-b372807e5bafcaed
+- `MEDIA_DATA` `200` `https://cdn1.lewdteen.com/ts/ddbbf407617f33ad651aa3b259ea88e9/seg-5-v1-a1.ts` — CONFIRMED / download=STRONG_DIRECT_CANDIDATE / player=player-b372807e5bafcaed
+- `MEDIA_DATA` `200` `https://cdn1.lewdteen.com/ts/ddbbf407617f33ad651aa3b259ea88e9/seg-46-v1-a1.ts` — CONFIRMED / download=STRONG_DIRECT_CANDIDATE / player=player-b372807e5bafcaed
+- `MEDIA_DATA` `200` `https://cdn1.lewdteen.com/ts/ddbbf407617f33ad651aa3b259ea88e9/seg-47-v1-a1.ts` — CONFIRMED / download=STRONG_DIRECT_CANDIDATE / player=player-b372807e5bafcaed
+- `MEDIA_DATA` `200` `https://cdn1.lewdteen.com/ts/ddbbf407617f33ad651aa3b259ea88e9/seg-48-v1-a1.ts` — CONFIRMED / download=STRONG_DIRECT_CANDIDATE / player=player-b372807e5bafcaed
+- `MEDIA_DATA` `200` `https://cdn1.lewdteen.com/ts/ddbbf407617f33ad651aa3b259ea88e9/seg-49-v1-a1.ts` — CONFIRMED / download=STRONG_DIRECT_CANDIDATE / player=player-b372807e5bafcaed
+- `MEDIA_DATA` `200` `https://cdn1.lewdteen.com/ts/ddbbf407617f33ad651aa3b259ea88e9/seg-50-v1-a1.ts` — CONFIRMED / download=STRONG_DIRECT_CANDIDATE / player=player-b372807e5bafcaed
+- `MEDIA_DATA` `200` `https://cdn1.lewdteen.com/ts/ddbbf407617f33ad651aa3b259ea88e9/seg-51-v1-a1.ts` — CONFIRMED / download=STRONG_DIRECT_CANDIDATE / player=player-b372807e5bafcaed
+- `MEDIA_DATA` `200` `https://cdn1.lewdteen.com/ts/ddbbf407617f33ad651aa3b259ea88e9/seg-146-v1-a1.ts` — CONFIRMED / download=STRONG_DIRECT_CANDIDATE / player=player-b372807e5bafcaed
+- `MEDIA_DATA` `200` `https://cdn1.lewdteen.com/ts/ddbbf407617f33ad651aa3b259ea88e9/seg-147-v1-a1.ts` — CONFIRMED / download=STRONG_DIRECT_CANDIDATE / player=player-b372807e5bafcaed
+- `MEDIA_DATA` `200` `https://cdn1.lewdteen.com/ts/ddbbf407617f33ad651aa3b259ea88e9/seg-148-v1-a1.ts` — CONFIRMED / download=STRONG_DIRECT_CANDIDATE / player=player-b372807e5bafcaed
+- `MEDIA_DATA` `200` `https://cdn1.lewdteen.com/ts/ddbbf407617f33ad651aa3b259ea88e9/seg-149-v1-a1.ts` — CONFIRMED / download=STRONG_DIRECT_CANDIDATE / player=player-b372807e5bafcaed
+- `MEDIA_DATA` `200` `https://cdn1.lewdteen.com/ts/ddbbf407617f33ad651aa3b259ea88e9/seg-150-v1-a1.ts` — CONFIRMED / download=STRONG_DIRECT_CANDIDATE / player=player-b372807e5bafcaed
+- `MEDIA_DATA` `200` `https://cdn1.lewdteen.com/ts/ddbbf407617f33ad651aa3b259ea88e9/seg-151-v1-a1.ts` — CONFIRMED / download=STRONG_DIRECT_CANDIDATE / player=player-b372807e5bafcaed
+- `MEDIA_DATA` `200` `https://cdn1.lewdteen.com/ts/ddbbf407617f33ad651aa3b259ea88e9/seg-152-v1-a1.ts` — CONFIRMED / download=STRONG_DIRECT_CANDIDATE / player=player-b372807e5bafcaed
+- `MEDIA_DATA` `200` `https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_20-10@1.0/GongGothicMedium.woff` — PROBABLE / download=STRONG_DIRECT_CANDIDATE / player=player-49887673bf1b3558
+- `MEDIA_DATA` `200` `https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_five@.2.0/UhBeeDongKyung.woff` — PROBABLE / download=STRONG_DIRECT_CANDIDATE / player=player-49887673bf1b3558
+- `MEDIA_MANIFEST` `200` `https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NjAzMDIyNCwiZXhwIjoxNzk2MDMwNTI0LCJpZCI6NDA5MzIzLCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTEvMzAvMzA3Y2FhMWEtNDU2Mi00NWI5LTkyMGQtYmFmZTYxNmQzYjMxL2luZGV4Lm0zdTgiLCJpcCI6IjEyNi4zNC4yMDguMTg4IiwidWEiOiJDaHJvbWUoMTU5LjAuMC4wKSJ9.Q5CvxFVVRg3EvSL5SPhQ6vL44hT1ph3jc3aPxQNbVWI` — PROBABLE / download=MANIFEST_CANDIDATE / player=player-0898204381ecd03c
+- `MEDIA_DATA` `200` `https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_20-10@1.0/GongGothicMedium.woff` — PROBABLE / download=STRONG_DIRECT_CANDIDATE / player=player-49887673bf1b3558
+- `MEDIA_DATA` `200` `https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_five@.2.0/UhBeeDongKyung.woff` — PROBABLE / download=STRONG_DIRECT_CANDIDATE / player=player-49887673bf1b3558
+- `MEDIA_DATA` `200` `https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_20-10@1.0/GongGothicMedium.woff` — PROBABLE / download=STRONG_DIRECT_CANDIDATE / player=player-49887673bf1b3558
+- `MEDIA_DATA` `200` `https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_five@.2.0/UhBeeDongKyung.woff` — PROBABLE / download=STRONG_DIRECT_CANDIDATE / player=player-49887673bf1b3558
+- `MEDIA_MANIFEST` `200` `https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NjAzMDI4NSwiZXhwIjoxNzk2MDMwNTg1LCJpZCI6NDA5Mzc2LCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTEvMzAvZTYxNzQ2YmQtOWFmMS00MzlmLWIyYjItZDVlOWYwZDUxODI1L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNTkuMC4wLjApIn0.jp97Yp7iL_QJ_denE41dDATxFVM26pPBbQbBaPGgVe4` — PROBABLE / download=MANIFEST_CANDIDATE / player=player-1f21a0ea6e6c1ceb
+- `MEDIA_DATA` `200` `https://jp.tavireo.store/cast2/f9d053251c460628a4e7ef5a4267837d/poster.jpg?v=sogirl-origin-20260719` — PROBABLE / download=STRONG_DIRECT_CANDIDATE / player=player-49887673bf1b3558
+- `MEDIA_MANIFEST` `200` `https://k.vdnext.com/cast2/a80a98dd492bcbbe93e2b2507ef5cb52/v.html?tok=OAr2ZVEuGryd1Wfj0qpBWA&exp=1796030666` — PROBABLE / download=MANIFEST_CANDIDATE / player=player-ef3b569a37aa07c5
+- `MEDIA_DATA` `None` `blob:https://p.nnvivi.site/66e9f18f-8ebc-48ce-a294-2c750f93ca76` — INFERRED / download=WEAK_CANDIDATE / player=player-ef3b569a37aa07c5
+- `SCRIPT` `200` `blob:https://p.nnvivi.site/dc14ec64-7cc8-4029-bb48-3600111e7bf2` — PROBABLE / download=NOT_CANDIDATE / player=player-ef3b569a37aa07c5
+- `MEDIA_DATA` `200` `https://k.vdnext.com/cast2/a80a98dd492bcbbe93e2b2507ef5cb52/sprite_0.jpg` — PROBABLE / download=STRONG_DIRECT_CANDIDATE / player=player-ef3b569a37aa07c5
+- `MEDIA_DATA` `200` `https://k.vdnext.com/cast2/a80a98dd492bcbbe93e2b2507ef5cb52/sprite_1.jpg` — PROBABLE / download=STRONG_DIRECT_CANDIDATE / player=player-ef3b569a37aa07c5
+- `MEDIA_DATA` `200` `https://k.vdnext.com/cast2/a80a98dd492bcbbe93e2b2507ef5cb52/sprite_2.jpg` — PROBABLE / download=STRONG_DIRECT_CANDIDATE / player=player-ef3b569a37aa07c5
+- `MEDIA_DATA` `200` `https://k.vdnext.com/cast2/a80a98dd492bcbbe93e2b2507ef5cb52/sprite_2.jpg` — PROBABLE / download=STRONG_DIRECT_CANDIDATE / player=player-ef3b569a37aa07c5
+- `MEDIA_DATA` `206` `https://cdn.plyr.io/static/blank.mp4` — CONFIRMED / download=STRONG_DIRECT_CANDIDATE / player=player-ef3b569a37aa07c5
+- `MEDIA_MANIFEST` `200` `https://k.vdnext.com/cast/e7c977c0dff759c6745e6096021a84ca/v.html?tok=jfpvqmqul35Gyx7JmNXyeQ&exp=1796044807` — PROBABLE / download=MANIFEST_CANDIDATE / player=player-e01959973c5bc10b
+- `MEDIA_DATA` `None` `blob:https://p.nnvivi.site/af5c0228-3943-4bb0-bae7-c4bc8c7c123f` — INFERRED / download=WEAK_CANDIDATE / player=player-e01959973c5bc10b
+
+## Player
+
+- `player-34e8b82706d01c26` frame=frame-000001 src=`https://z6v2p9a8.bkcdn.net/library/984100/0d5e95e2e4c3ea051ecc41709d6e37c753eb28a0.mp4` duration=6.500998 currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-a1c144592676c3c3` frame=frame-000001 src=`https://n2j9y0x0.bxcdn.net/library/974714/1e0535aefcb801e7d1abb7ddb32b83fe4ceb2e5b.mp4` duration=29.466667 currentTime=29.466667 role=PREVIEW visibility=visible detected=[]
+- `player-24452e789fc6bdb4` frame=frame-000004 src=`https://cdn.storagexhd.com/files/video/8979-1-300x250.medium.mp4` duration=8.666667 currentTime=4.6525 role=PREVIEW visibility=visible detected=['Video.js']
+- `player-338a330c3d97b9a4` frame=frame-000001 src=`https://n2j9y0x0.bxcdn.net/library/934790/574c5cae6ef2fb7d1c57af2ed7df0c03bde2fc6d.mp4` duration=18.901 currentTime=5.668851 role=PREVIEW visibility=visible detected=[]
+- `player-9cc795a4e57d8912` frame=frame-000008 src=`https://z6v2p9a8.bkcdn.net/library/984100/762a4493395f57e8d27d6b3e72fbfac37fad29ce.mp4` duration=6.500998 currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-08eef1a4261a5845` frame=frame-000008 src=`https://n2j9y0x0.bxcdn.net/library/974714/1e0535aefcb801e7d1abb7ddb32b83fe4ceb2e5b.mp4` duration=29.466667 currentTime=29.466667 role=PREVIEW visibility=visible detected=[]
+- `player-201cb193717d47c2` frame=frame-000011 src=`https://cdn.storagexhd.com/files/video/9504-0-300x250.medium.mp4` duration=3.933333 currentTime=3.923 role=PREVIEW visibility=visible detected=['Video.js']
+- `player-5b5e1f5546998d9b` frame=frame-000015 src=`https://cdn1.steproleplay.com/vid/69252f5f7e0e3.vid` duration=2652.856009 currentTime=708.555054 role=MAIN_VIDEO_CANDIDATE visibility=visible detected=['DPlayer', 'Fluid Player']
+- `player-2a11a998086443e8` frame=frame-000014 src=`https://galleryn12.vcmdiawe.com/f8d2e11bd6c43618af00d6f28c91232a1f/2cfdf58798531e472b91daf07f848ea2.mp4?pstool=300_943&psid=ul_exorondtt2` duration=None currentTime=0 role=MAIN_VIDEO_CANDIDATE visibility=visible detected=[]
+- `player-a01620beb9dad58a` frame=frame-000008 src=`https://n2j9y0x0.bxcdn.net/library/934790/574c5cae6ef2fb7d1c57af2ed7df0c03bde2fc6d.mp4` duration=18.901 currentTime=18.901 role=PREVIEW visibility=visible detected=[]
+- `player-1de701226f6971bc` frame=frame-000019 src=`https://cdn.storagexhd.com/files/video/8979-1-300x250.medium.mp4` duration=8.666667 currentTime=6.92 role=PREVIEW visibility=visible detected=['Video.js']
+- `player-aedb1bf9be0b9cd2` frame=frame-000022 src=`https://cdn1.steproleplay.com/vid/6afcaeac94f90.vid` duration=3542.997007 currentTime=2578.049174 role=MAIN_VIDEO_CANDIDATE visibility=visible detected=['DPlayer', 'Fluid Player']
+- `player-7d3a3ca0e9c496dd` frame=frame-000008 src=`https://n2j9y0x0.bxcdn.net/library/934790/574c5cae6ef2fb7d1c57af2ed7df0c03bde2fc6d.mp4` duration=18.901 currentTime=9.281727 role=PREVIEW visibility=visible detected=[]
+- `player-6acc8ac70298f1fe` frame=frame-000026 src=`https://cdn.storagexhd.com/files/video/9504-0-300x250.medium.mp4` duration=3.933333 currentTime=3.7081 role=PREVIEW visibility=visible detected=['Video.js']
+- `player-70f6f01c43b8c268` frame=frame-000008 src=`https://n2j9y0x0.bxcdn.net/library/974714/1e0535aefcb801e7d1abb7ddb32b83fe4ceb2e5b.mp4` duration=29.466667 currentTime=1.621111 role=PREVIEW visibility=visible detected=[]
+- `player-994fc46df422366b` frame=frame-000029 src=`https://cdn.storagexhd.com/files/video/9504-0-300x250.medium.mp4` duration=3.933333 currentTime=1.3443 role=PREVIEW visibility=visible detected=['Video.js']
+- `player-49887673bf1b3558` frame=frame-000030 src=`https://z6v2p9a8.bkcdn.net/library/984100/dd11200ece9b1f776a3b48109b19889f4d9ca37f.mp4` duration=6.500998 currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-1557e664f51c0289` frame=frame-000030 src=`https://galleryn0.vcmdiawe.com/f8d2e11bd6c43618af00d6f28c91232a1f/5cde142c7926aeaf0c2684693c86b6d7.mp4?psid=ul_exoronvbdtt2` duration=20.032 currentTime=20.032 role=PREVIEW visibility=visible detected=[]
+- `player-27f801ccdcd5f1fd` frame=frame-000033 src=`https://cdn.storagexhd.com/files/video/8979-1-300x250.medium.mp4` duration=8.666667 currentTime=6.3008 role=PREVIEW visibility=visible detected=['Video.js']
+- `player-b372807e5bafcaed` frame=frame-000037 src=`blob:https://lewdteen.com/5652c8ea-9a28-4f7e-a3b6-36915e0a93c9` duration=2124.068 currentTime=1475.501347 role=MAIN_VIDEO_CANDIDATE visibility=visible detected=['DPlayer', 'Fluid Player', 'Hls.js']
+- `player-0898204381ecd03c` frame=frame-000039 src=`blob:https://player-v2.pongping.top/e8faa104-d699-485b-b8ec-8013c20c1c6c` duration=6537.764566000117 currentTime=3837.542731 role=MAIN_VIDEO_CANDIDATE visibility=visible detected=['DPlayer', 'Hls.js']
+- `player-1f21a0ea6e6c1ceb` frame=frame-000044 src=`blob:https://player-v2.pongping.top/c879bf11-09ce-4509-95bf-25e4ac22b5a4` duration=8809.300667000052 currentTime=5977.832934 role=MAIN_VIDEO_CANDIDATE visibility=visible detected=['DPlayer', 'Hls.js']
+- `player-6f4fefda967f0a40` frame=frame-000030 src=`https://k.vdnext.com/cast2/25bdd24e3ebb94e504ad97f1d00ee315/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-ef3b569a37aa07c5` frame=frame-000045 src=`blob:https://p.nnvivi.site/66e9f18f-8ebc-48ce-a294-2c750f93ca76` duration=728.1 currentTime=622.390167 role=MAIN_VIDEO_CANDIDATE visibility=visible detected=['Hls.js', 'Plyr']
+- `player-e01959973c5bc10b` frame=frame-000046 src=`blob:https://p.nnvivi.site/af5c0228-3943-4bb0-bae7-c4bc8c7c123f` duration=545.92 currentTime=498.898068 role=MAIN_VIDEO_CANDIDATE visibility=visible detected=['Hls.js', 'Plyr']
+- `player-5b72b24e918bc1dc` frame=frame-000047 src=`blob:https://p.nnvivi.site/2baa4868-7cb0-4b08-a3a0-8d8b49bb7030` duration=466.833333 currentTime=436.093036 role=MAIN_VIDEO_CANDIDATE visibility=visible detected=['Hls.js', 'Plyr']
+- `player-a240a141e8dc1cea` frame=frame-000048 src=`https://k.vdnext.com/cast2/6771099f93e5f9224896c967dc301eec/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-58419e79bcb1edd6` frame=frame-000049 src=`blob:https://p.nnvivi.site/b7d6cd97-1045-485a-b225-177cb8ac81f8` duration=946.0914419999993 currentTime=621.994536 role=MAIN_VIDEO_CANDIDATE visibility=visible detected=['Hls.js', 'Plyr']
+- `player-877abc0186e4239e` frame=frame-000050 src=`https://k.vdnext.com/cast2/b1cf5631f265984fa085c132eecd3fa5/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-a541d0c7b7bafa04` frame=frame-000051 src=`blob:https://p.nnvivi.site/6535d2bc-e52d-4610-af1b-e14fb17c55cc` duration=889.044688999986 currentTime=763.14663 role=MAIN_VIDEO_CANDIDATE visibility=visible detected=['Hls.js', 'Plyr']
+- `player-34f975bce4ffa650` frame=frame-000052 src=`https://k.vdnext.com/cast2/f9ff48c66bcca9f1030fb47e600ac493/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-cd814ad92ddf1cca` frame=frame-000053 src=`blob:https://p.nnvivi.site/2fa2d093-b0a0-4974-84a8-7e6b46cf8e23` duration=2013.6900180000046 currentTime=1710.776842 role=MAIN_VIDEO_CANDIDATE visibility=visible detected=['Hls.js', 'Plyr']
+
+## 팝업/새 페이지 관계
+
+- `page-00001` → `page-00002` `` (CONFIRMED)
+- `page-00001` → `page-00002` `` (CONFIRMED)
+- `page-00002` → `page-00003` `` (CONFIRMED)
+- `page-00002` → `page-00003` `` (CONFIRMED)
+- `page-00002` → `page-00004` `` (CONFIRMED)
+- `page-00002` → `page-00004` `` (CONFIRMED)
+- `page-00002` → `page-00005` `` (CONFIRMED)
+- `page-00002` → `page-00005` `` (CONFIRMED)
+- `page-00002` → `page-00006` `https://lewdteen.com/videos/bdbs1u/ellie-eilish-47kg-shy-skinny-18-year-old-newcomer-porn-video/` (CONFIRMED)
+- `page-00002` → `page-00006` `https://lewdteen.com/videos/bdbs1u/ellie-eilish-47kg-shy-skinny-18-year-old-newcomer-porn-video/` (CONFIRMED)
+- `page-00006` → `page-00007` `` (CONFIRMED)
+- `page-00006` → `page-00007` `` (CONFIRMED)
+- `page-00006` → `page-00008` `` (CONFIRMED)
+- `page-00006` → `page-00008` `` (CONFIRMED)
+- `page-00006` → `page-00009` `https://av19t.com/korea/5` (CONFIRMED)
+- `page-00006` → `page-00009` `https://av19t.com/korea/5` (CONFIRMED)
+- `page-00006` → `page-00010` `https://av19t.com/korea/10516` (CONFIRMED)
+- `page-00006` → `page-00010` `https://av19t.com/korea/10516` (CONFIRMED)
+- `page-00006` → `page-00011` `https://av19t.com/korea/632` (CONFIRMED)
+- `page-00006` → `page-00011` `https://av19t.com/korea/632` (CONFIRMED)
+
+## 패턴
+
+- 반복 URL: 200
+- 연속 번호 후보: 500
+- MIME 종류: 26
+
+## 수집 감사
+
+- request=2468 response=2414
+- request without response=54
+- response without request=0
+- request states={'FINISHED': 2341, 'FAILED': 98, 'RESPONSE_RECEIVED_NO_FINISH_EVENT': 6, 'NO_RESPONSE_OR_TERMINAL_EVENT': 23}
+- sequence gaps=0
+- parse errors=0
+- PlayerObserver hard errors=0
+- navigation skips=35

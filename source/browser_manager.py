@@ -1,6 +1,7 @@
 import threading
 import time
 from typing import Any, Dict, List
+
 from playwright.sync_api import Browser, Playwright, TimeoutError as PlaywrightTimeoutError
 
 
@@ -25,6 +26,7 @@ class BrowserManager:
         self._frame_ids = {}
         self._page_counter = 0
         self._frame_counter = 0
+        self._late_callbacks_ignored = 0
 
     @property
     def cdp_url(self):
@@ -109,6 +111,8 @@ class BrowserManager:
         return data
 
     def _attach_page(self, page, initial=False):
+        if self._closed:
+            return
         key = id(page)
         with self._lock:
             if key in self._attached_pages:
@@ -149,6 +153,9 @@ class BrowserManager:
             )
 
     def _on_page(self, page):
+        if self._closed:
+            self._late_callbacks_ignored += 1
+            return
         self._attach_page(page, initial=False)
         payload = self._page_context(page)
         self.timeline.emit("PAGE_CREATED", payload)
@@ -163,7 +170,15 @@ class BrowserManager:
                 },
             )
 
+    def _ignore_if_closed(self):
+        if self._closed:
+            self._late_callbacks_ignored += 1
+            return True
+        return False
+
     def _on_request(self, request):
+        if self._ignore_if_closed():
+            return
         self._request_counter += 1
         request_id = f"req-{self._request_counter:08d}"
         self._request_ids[self._request_key(request)] = request_id
@@ -205,7 +220,6 @@ class BrowserManager:
             data["post_data_present"] = request.post_data is not None
         except Exception:
             data["post_data_present"] = None
-
         try:
             redirected_from = request.redirected_from
             if redirected_from:
@@ -217,16 +231,16 @@ class BrowserManager:
                 )
         except Exception:
             pass
-
         self.guard.emit_repetition_aware("NETWORK_REQUEST", data)
 
     def _on_response(self, response):
+        if self._ignore_if_closed():
+            return
         request = None
         try:
             request = response.request
         except Exception:
             pass
-
         request_id = self._request_ids.get(self._request_key(request)) if request else None
         data = {
             "request_id": request_id,
@@ -270,10 +284,11 @@ class BrowserManager:
             )
         except Exception as exc:
             data["header_error"] = f"{type(exc).__name__}: {exc}"
-
         self.guard.emit_repetition_aware("NETWORK_RESPONSE", data)
 
     def _on_request_failed(self, request):
+        if self._ignore_if_closed():
+            return
         request_id = self._request_ids.get(self._request_key(request))
         started = self._request_started.get(request_id)
         data = {
@@ -296,6 +311,8 @@ class BrowserManager:
             self._request_started.pop(request_id, None)
 
     def _on_request_finished(self, request):
+        if self._ignore_if_closed():
+            return
         request_id = self._request_ids.get(self._request_key(request))
         started = self._request_started.get(request_id)
         data = {
@@ -317,35 +334,51 @@ class BrowserManager:
             self._request_started.pop(request_id, None)
 
     def _on_frame_navigated(self, frame):
+        if self._ignore_if_closed():
+            return
         data = self._frame_context(frame)
         data["navigation_url"] = self._safe_attr(frame, "url")
         self.timeline.emit("FRAME_NAVIGATED", data)
 
     def _on_frame_attached(self, frame):
+        if self._ignore_if_closed():
+            return
         self.timeline.emit("FRAME_ATTACHED", self._frame_context(frame))
 
     def _on_frame_detached(self, frame):
+        if self._ignore_if_closed():
+            return
         self.timeline.emit("FRAME_DETACHED", self._frame_context(frame))
 
     def _on_page_close(self, page):
+        if self._ignore_if_closed():
+            return
         self.timeline.emit("PAGE_CLOSED", self._page_context(page))
 
     def _on_page_domcontentloaded(self, page):
+        if self._ignore_if_closed():
+            return
         self.timeline.emit("PAGE_DOMCONTENTLOADED", self._page_context(page))
 
     def _on_page_load(self, page):
+        if self._ignore_if_closed():
+            return
         self.timeline.emit("PAGE_LOAD", self._page_context(page))
 
     def _on_page_popup(self, popup):
+        if self._ignore_if_closed():
+            return
         self.timeline.emit("PAGE_POPUP_EVENT", self._page_context(popup))
 
     def list_pages(self) -> List[Dict[str, Any]]:
-        if not self.context:
+        if not self.context or self._closed:
             return []
         return [self._page_context(p) for p in list(self.context.pages)]
 
     def pages(self):
-        return list(self.context.pages) if self.context else []
+        if not self.context or self._closed:
+            return []
+        return list(self.context.pages)
 
     def pump_events(self, timeout_ms=100):
         if self._closed or not self.context:
@@ -367,21 +400,27 @@ class BrowserManager:
                 except PlaywrightTimeoutError:
                     pass
         except Exception as exc:
-            self.timeline.emit(
-                "EVENT_PUMP_WARNING",
-                {"error_type": type(exc).__name__, "error": str(exc)},
-                severity="DEBUG",
-            )
+            if not self._closed:
+                self.timeline.emit(
+                    "EVENT_PUMP_WARNING",
+                    {"error_type": type(exc).__name__, "error": str(exc)},
+                    severity="DEBUG",
+                )
 
     def close(self):
         if self._closed:
             return
+        # Set this first. Playwright may already have queued callbacks that execute
+        # after remove_listener() and even while playwright.stop() is unwinding.
+        # Every callback therefore checks _closed before touching Playwright objects.
         self._closed = True
+
         if self.context and self._context_handlers_installed:
             try:
                 self.context.remove_listener("page", self._on_page)
             except Exception:
                 pass
+
         handlers = {
             "request": self._on_request,
             "response": self._on_response,
@@ -401,6 +440,7 @@ class BrowserManager:
                     page.remove_listener(event_name, handler)
                 except Exception:
                     pass
+
         self.timeline.emit(
             "BROWSER_DETACH",
             {
@@ -408,6 +448,7 @@ class BrowserManager:
                 "pages_seen": len(self._page_ids),
                 "frames_seen": len(self._frame_ids),
                 "requests_seen": self._request_counter,
+                "shutdown_callback_guard_enabled": True,
             },
         )
 

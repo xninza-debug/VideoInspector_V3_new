@@ -1,0 +1,43 @@
+G:\VideoInspector_V3>python main.py
+================================================================
+          VideoInspector V3
+ Browser Observation & Collection Audit
+================================================================
+
+CDP endpoint 확인: http://127.0.0.1:9222
+브라우저: Chrome/159.0.8154.33
+
+현재 Chrome Beta 대상:
+  [1] Remi Raw Rub A Dub Dub E1181 Porn Video | steproleplay.com |
+
+연결 및 관찰을 시작했습니다.
+Chrome Beta에서는 자유롭게:
+ - 봇 체크
+ - 클릭
+ - 새 창/탭
+ - 영상 재생/정지/seek
+ - 새로고침
+ - 다른 사이트 이동
+을 수행할 수 있습니다.
+
+V3 콘솔에서 Enter를 누르면 현재 세션을 종료합니다.
+
+[1/6] 세션 종료 요청을 기록했습니다.
+
+---------------- 종료 처리 시작 ----------------
+[2/6] PlayerObserver 종료 완료.
+[3/6] Chrome Beta 브라우저는 종료하지 않고 V3 리스너만 분리합니다.
+[3/6] 브라우저/탭 처리 및 V3 리스너 분리 완료.
+[4/6] Collector 종료 처리 완료.
+[5/6] 이벤트 flush, manifest.json 및 summary.json 저장 완료.
+Playwright 연결 종료 완료.
+[6/6] 수집 결과 오프라인 분석 및 보고서 생성 중...
+[6/6] 분석 완료: G:\VideoInspector_V3\results\analysis_20261130_181306_f16337de\analysis
+       HTML 보고서: G:\VideoInspector_V3\results\analysis_20261130_181306_f16337de\analysis\report.html
+       Markdown 보고서: G:\VideoInspector_V3\results\analysis_20261130_181306_f16337de\analysis\report.md
+       이벤트=13595 / 사이트=12 / Player=32 / 미디어 후보=146
+-----------------------------------------------
+분석 종료: 정상
+결과 폴더: G:\VideoInspector_V3\results\analysis_20261130_181306_f16337de
+
+G:\VideoInspector_V3>
