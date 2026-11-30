@@ -2,6 +2,11 @@ import hashlib
 import json
 import time
 
+try:
+    from playwright.sync_api import Error as PlaywrightError
+except Exception:
+    PlaywrightError = Exception
+
 
 class PlayerObserver:
     """Poll every attached page/frame for media, player signatures and tab visibility."""
@@ -79,50 +84,106 @@ class PlayerObserver:
         if now < self._next_poll:
             return
         self._next_poll = now + self.interval
+
         for page in self.manager.pages():
             try:
                 if page.is_closed():
                     continue
                 frames = list(page.frames)
             except Exception as exc:
-                self.timeline.emit("PLAYER_PAGE_ENUMERATION_ERROR", {"error_type": type(exc).__name__, "error": str(exc)}, severity="DEBUG")
+                self.timeline.emit(
+                    "PLAYER_PAGE_ENUMERATION_ERROR",
+                    {"error_type": type(exc).__name__, "error": str(exc)},
+                    severity="DEBUG",
+                )
                 continue
+
             page_id = self.manager._page_id(page)
             for frame in frames:
                 try:
+                    if page.is_closed():
+                        continue
+
+                    # A frame can be detached/navigated between enumeration and
+                    # evaluate(). Treat this as a transient observation miss,
+                    # not as a collector failure.
                     result = frame.evaluate(self.SCRIPT)
                     if not result:
                         continue
+
                     frame_id = self.manager._frame_id(frame)
                     frame_url = result.get("url") or self._safe_frame_url(frame)
                     page_url = self._safe_page_url(page)
                     visibility = result.get("visibility_state")
                     focus = result.get("has_focus")
+
                     if visibility is not None and self._page_visibility.get(page_id) != visibility:
                         initial = page_id not in self._page_visibility
-                        self.timeline.emit("PAGE_VISIBILITY_OBSERVED" if initial else "PAGE_VISIBILITY_CHANGED", {"page_id": page_id, "page_url": page_url, "visibility_state": visibility, "is_hidden": visibility == "hidden", "initial": initial})
+                        self.timeline.emit(
+                            "PAGE_VISIBILITY_OBSERVED" if initial else "PAGE_VISIBILITY_CHANGED",
+                            {
+                                "page_id": page_id,
+                                "page_url": page_url,
+                                "visibility_state": visibility,
+                                "is_hidden": visibility == "hidden",
+                                "initial": initial,
+                            },
+                        )
                         self._page_visibility[page_id] = visibility
+
                     if focus is not None and self._page_focus.get(page_id) != focus:
                         initial = page_id not in self._page_focus
-                        self.timeline.emit("PAGE_FOCUS_OBSERVED" if initial else "PAGE_FOCUS_CHANGED", {"page_id": page_id, "page_url": page_url, "has_focus": focus, "initial": initial})
+                        self.timeline.emit(
+                            "PAGE_FOCUS_OBSERVED" if initial else "PAGE_FOCUS_CHANGED",
+                            {
+                                "page_id": page_id,
+                                "page_url": page_url,
+                                "has_focus": focus,
+                                "initial": initial,
+                            },
+                        )
                         self._page_focus[page_id] = focus
 
-                    wrappers = result.get("wrappers", [])
-                    globals_found = result.get("detected_globals", [])
-                    scripts = result.get("player_scripts", [])
-                    inferred = sorted(set(globals_found + [w.get("name") for w in wrappers if w.get("name")] + self._players_from_scripts(scripts)))
+                    wrappers = result.get("wrappers") or []
+                    globals_found = result.get("detected_globals") or []
+                    scripts = result.get("player_scripts") or []
+                    wrapper_names = [w.get("name") for w in wrappers if w.get("name")]
+                    script_players = self._players_from_scripts(scripts)
+
+                    # FIX: _players_from_scripts() returns a set. Never concatenate
+                    # list + set. Normalize all player evidence to one set.
+                    inferred = sorted(
+                        set(globals_found)
+                        .union(wrapper_names)
+                        .union(script_players)
+                    )
+
                     payload = {
-                        "page_id": page_id, "frame_id": frame_id, "page_url": page_url, "frame_url": frame_url,
-                        "parent_frame_id": self._safe_parent_id(frame), "parent_frame_url": self._safe_parent_url(frame),
-                        "is_main_frame": self._is_main(frame), "title": result.get("title"),
-                        "ready_state": result.get("ready_state"), "visibility_state": visibility,
-                        "has_focus": focus, "observable": bool(result.get("media") or wrappers or globals_found or scripts),
-                        "media_elements": result.get("media", []), "player_wrappers": wrappers,
-                        "detected_player_globals": globals_found, "detected_players": inferred,
-                        "player_scripts": scripts, "iframes": result.get("iframes", [])
+                        "page_id": page_id,
+                        "frame_id": frame_id,
+                        "page_url": page_url,
+                        "frame_url": frame_url,
+                        "parent_frame_id": self._safe_parent_id(frame),
+                        "parent_frame_url": self._safe_parent_url(frame),
+                        "is_main_frame": self._is_main(frame),
+                        "title": result.get("title"),
+                        "ready_state": result.get("ready_state"),
+                        "visibility_state": visibility,
+                        "has_focus": focus,
+                        "observable": bool(result.get("media") or wrappers or globals_found or scripts),
+                        "media_elements": result.get("media", []),
+                        "player_wrappers": wrappers,
+                        "detected_player_globals": globals_found,
+                        "detected_players": inferred,
+                        "player_scripts": scripts,
+                        "iframes": result.get("iframes", []),
                     }
-                    fingerprint = hashlib.sha1(json.dumps(payload, sort_keys=True, ensure_ascii=False, default=str).encode()).hexdigest()
+
+                    fingerprint = hashlib.sha1(
+                        json.dumps(payload, sort_keys=True, ensure_ascii=False, default=str).encode()
+                    ).hexdigest()
                     key = f"{page_id}:{frame_id}"
+
                     if self._last_observations.get(key) != fingerprint:
                         self.timeline.emit("PLAYER_OBSERVATION", payload)
                         self._last_observations[key] = fingerprint
@@ -130,22 +191,41 @@ class PlayerObserver:
                     for media_index, media in enumerate(payload["media_elements"]):
                         player_id = self._player_id(page_id, frame_id, media)
                         state = {
-                            "player_id": player_id, "media_index": media_index, "tag": media.get("tag"),
-                            "id": media.get("id"), "src": media.get("src"), "poster": media.get("poster"),
-                            "currentTime": media.get("currentTime"), "duration": media.get("duration"),
-                            "paused": media.get("paused"), "ended": media.get("ended"), "seeking": media.get("seeking"),
-                            "readyState": media.get("readyState"), "networkState": media.get("networkState"),
-                            "buffered": media.get("buffered"), "seekable": media.get("seekable"),
-                            "playbackRate": media.get("playbackRate"), "videoWidth": media.get("videoWidth"),
-                            "videoHeight": media.get("videoHeight"), "volume": media.get("volume"),
-                            "muted": media.get("muted"), "media_role": media.get("media_role"),
-                            "rect": media.get("rect"), "ancestors": media.get("ancestors"),
-                            "page_id": page_id, "frame_id": frame_id, "page_url": page_url, "frame_url": frame_url,
-                            "visibility_state": visibility, "has_focus": focus,
-                            "detected_players": inferred, "detected_player_globals": globals_found,
-                            "player_wrappers": wrappers, "player_scripts": scripts
+                            "player_id": player_id,
+                            "media_index": media_index,
+                            "tag": media.get("tag"),
+                            "id": media.get("id"),
+                            "src": media.get("src"),
+                            "poster": media.get("poster"),
+                            "currentTime": media.get("currentTime"),
+                            "duration": media.get("duration"),
+                            "paused": media.get("paused"),
+                            "ended": media.get("ended"),
+                            "seeking": media.get("seeking"),
+                            "readyState": media.get("readyState"),
+                            "networkState": media.get("networkState"),
+                            "buffered": media.get("buffered"),
+                            "seekable": media.get("seekable"),
+                            "playbackRate": media.get("playbackRate"),
+                            "videoWidth": media.get("videoWidth"),
+                            "videoHeight": media.get("videoHeight"),
+                            "volume": media.get("volume"),
+                            "muted": media.get("muted"),
+                            "media_role": media.get("media_role"),
+                            "rect": media.get("rect"),
+                            "ancestors": media.get("ancestors"),
+                            "page_id": page_id,
+                            "frame_id": frame_id,
+                            "page_url": page_url,
+                            "frame_url": frame_url,
+                            "visibility_state": visibility,
+                            "has_focus": focus,
+                            "detected_players": inferred,
                         }
-                        state_fp = hashlib.sha1(json.dumps(state, sort_keys=True, ensure_ascii=False, default=str).encode()).hexdigest()
+                        state_fp = hashlib.sha1(
+                            json.dumps(state, sort_keys=True, ensure_ascii=False, default=str).encode()
+                        ).hexdigest()
+
                         if self._last_states.get(player_id) != state_fp:
                             if media.get("ended"):
                                 event_type = "PLAYER_ENDED"
@@ -157,17 +237,69 @@ class PlayerObserver:
                                 event_type = "PLAYER_STATE"
                             self.timeline.emit(event_type, state)
                             self._last_states[player_id] = state_fp
+
                     if not payload["media_elements"] and not payload["observable"]:
-                        self.timeline.emit("PLAYER_STATE", {"page_id": page_id, "frame_id": frame_id, "page_url": page_url, "frame_url": frame_url, "observable": False, "visibility_state": visibility, "has_focus": focus, "reason": "no native media element or recognized player signature in this frame"}, severity="DEBUG")
+                        self.timeline.emit(
+                            "PLAYER_STATE",
+                            {
+                                "page_id": page_id,
+                                "frame_id": frame_id,
+                                "page_url": page_url,
+                                "frame_url": frame_url,
+                                "observable": False,
+                                "visibility_state": visibility,
+                                "has_focus": focus,
+                                "reason": "no native media element or recognized player signature in this frame",
+                            },
+                            severity="DEBUG",
+                        )
+
                 except Exception as exc:
-                    self.timeline.emit("PLAYER_FRAME_UNAVAILABLE", {"page_id": page_id, "page_url": self._safe_page_url(page), "frame_id": self.manager._frame_id(frame), "frame_url": self._safe_frame_url(frame), "error_type": type(exc).__name__, "error": str(exc)}, severity="DEBUG")
+                    # Navigation/detachment can destroy a frame's execution
+                    # context between frame enumeration and evaluate(). This is
+                    # expected transient behavior during navigation and should
+                    # not be treated as a hard player failure.
+                    error_text = str(exc)
+                    transient = (
+                        "Execution context was destroyed" in error_text
+                        or "most likely because of a navigation" in error_text
+                        or "Frame was detached" in error_text
+                        or "Target page, context or browser has been closed" in error_text
+                    )
+                    event_type = "PLAYER_FRAME_NAVIGATION_SKIPPED" if transient else "PLAYER_FRAME_UNAVAILABLE"
+                    severity = "DEBUG" if transient else "WARNING"
+                    self.timeline.emit(
+                        event_type,
+                        {
+                            "page_id": page_id,
+                            "page_url": self._safe_page_url(page),
+                            "frame_id": self.manager._frame_id(frame),
+                            "frame_url": self._safe_frame_url(frame),
+                            "error_type": type(exc).__name__,
+                            "error": error_text,
+                            "transient_navigation": transient,
+                        },
+                        severity=severity,
+                    )
 
     @staticmethod
     def _players_from_scripts(scripts):
         found = set()
         for src in scripts:
             low = str(src).lower()
-            for hint, name in (("dplayer", "DPlayer"), ("hls", "Hls.js"), ("video.js", "Video.js"), ("jwplayer", "JW Player"), ("plyr", "Plyr"), ("artplayer", "ArtPlayer"), ("shaka", "Shaka Player"), ("clappr", "Clappr"), ("flowplayer", "Flowplayer"), ("mediaelement", "MediaElement.js"), ("fluidplayer", "Fluid Player")):
+            for hint, name in (
+                ("dplayer", "DPlayer"),
+                ("hls", "Hls.js"),
+                ("video.js", "Video.js"),
+                ("jwplayer", "JW Player"),
+                ("plyr", "Plyr"),
+                ("artplayer", "ArtPlayer"),
+                ("shaka", "Shaka Player"),
+                ("clappr", "Clappr"),
+                ("flowplayer", "Flowplayer"),
+                ("mediaelement", "MediaElement.js"),
+                ("fluidplayer", "Fluid Player"),
+            ):
                 if hint in low:
                     found.add(name)
         return found
@@ -182,28 +314,36 @@ class PlayerObserver:
 
     @staticmethod
     def _safe_page_url(page):
-        try: return page.url
-        except Exception: return None
+        try:
+            return page.url
+        except Exception:
+            return None
 
     @staticmethod
     def _safe_frame_url(frame):
-        try: return frame.url
-        except Exception: return None
+        try:
+            return frame.url
+        except Exception:
+            return None
 
     @staticmethod
     def _safe_parent_url(frame):
         try:
             parent = frame.parent_frame
             return parent.url if parent else None
-        except Exception: return None
+        except Exception:
+            return None
 
     def _safe_parent_id(self, frame):
         try:
             parent = frame.parent_frame
             return self.manager._frame_id(parent) if parent else None
-        except Exception: return None
+        except Exception:
+            return None
 
     @staticmethod
     def _is_main(frame):
-        try: return frame.parent_frame is None
-        except Exception: return None
+        try:
+            return frame.parent_frame is None
+        except Exception:
+            return None
