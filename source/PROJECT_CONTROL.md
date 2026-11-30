@@ -1,0 +1,79 @@
+# VideoInspector V3 - PROJECT CONTROL
+
+## Current goal
+Browser observation and collection audit tool. It does not assume a video URL, extension, filename, MIME type, or player architecture in advance.
+
+## Operating model
+1. Close all Chrome Beta processes.
+2. Run `start_chrome_beta.bat`.
+3. Browse manually and complete login/bot checks.
+4. Run `python main.py` once for the analysis session.
+5. V3 attaches to the existing Chrome Beta through CDP.
+6. V3 observes all attached tabs/pages, new tabs/windows, frames, navigation, network, and native media/player state.
+7. Press Enter in V3 to stop the session.
+8. V3 closes/finalizes raw evidence and automatically runs the offline analyzer.
+
+## Multi-site / multi-tab rule
+A single `main.py` run is one session. Moving between sites, opening new tabs/windows, popup/popunder pages, or navigating iframes does not require restarting V3. Every observable page/frame remains part of the same session and is related with stable IDs where possible.
+
+## Raw event rule — non-negotiable
+- Every observed request/response/event is preserved in the raw JSONL stream.
+- Repeated requests are never dropped, sampled, replaced, or aggregated.
+- Chunking is a storage mechanism only; it never changes event content or sequence.
+- Pattern/burst information is recorded as additional events, not as a replacement for raw events.
+- Offline classification and aggregation happen only after collection.
+
+## Relationship rule
+The collector records stable session/page/frame/request/player identifiers where available, plus opener, parent-frame, navigation, redirect, referrer/header, and timing evidence. Relationships are labeled by the analyzer as `CONFIRMED`, `PROBABLE`, `INFERRED`, or `UNKNOWN`. Weak evidence must never be presented as certainty.
+
+## Player/media rule
+Do not treat a URL extension as proof of media type. Analysis combines URL/path, MIME, status, headers, range information, request timing, repeated patterns, player/frame relationships, and native media state. Blob URLs are recorded as blob references and are not assumed to be the real network media source.
+
+## Shutdown rule
+V3 must never close the user's Chrome Beta. Shutdown must be visible in the console: stop requested, player stopped, browser listeners detached, collectors saved, event log flushed, Playwright connection stopped, offline analysis/report generated, and final completion/error status reported.
+
+## Results
+Each session is written under `results/analysis_YYYYMMDD_HHMMSS_<id>/`.
+
+Typical structure:
+```text
+session/
+  session_manifest.json
+  events_0001.jsonl ...
+  events_manifest.json
+  summary.json
+  sites/<safe-domain>/events.jsonl
+  analysis/
+    summary.json
+    media_analysis.json
+    patterns.json
+    player_analysis.json
+    relationships.json
+    popup_analysis.json
+    frame_analysis.json
+    collection_audit.json
+    timeline.json
+    report.md
+    report.html
+```
+
+The session-level JSONL is the authoritative raw evidence. Per-site event files are convenience copies for navigation/analysis.
+
+## Manual offline analysis
+```bat
+python analyze_results.py results\analysis_YYYYMMDD_HHMMSS_<id>
+```
+
+## Important
+`results/`, `__pycache__/`, and the local Chrome profile are runtime/generated data and are not required in the source distribution ZIP.
+
+
+## V3 improvement scope in this build
+- Player identification combines native media, known DOM wrappers, script URLs and global signatures.
+- Media-role classification is a hint only; `UNKNOWN` and `MAIN_VIDEO_CANDIDATE` remain intentionally conservative.
+- Foreground/background evidence is collected from `document.visibilityState` and `document.hasFocus()` for every attached page.
+- Network request states are correlated by request ID across request, response, finish and failure events.
+- Offline media classification combines response MIME, resource type, range metadata, URL patterns and extensions.
+- Shutdown reports collector completion and final flush/save status.
+
+Security header/cookie masking is intentionally not changed in this build per the current task scope.

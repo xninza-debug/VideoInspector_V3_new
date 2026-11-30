@@ -1,0 +1,209 @@
+import hashlib
+import json
+import time
+
+
+class PlayerObserver:
+    """Poll every attached page/frame for media, player signatures and tab visibility."""
+
+    SCRIPT = r"""
+() => {
+  const safe=(fn,fallback=null)=>{try{return fn();}catch(_){return fallback;}};
+  const rectOf=el=>safe(()=>{const r=el.getBoundingClientRect();return {x:Math.round(r.x),y:Math.round(r.y),width:Math.round(r.width),height:Math.round(r.height)};},null);
+  const playerRules = [
+    ['DPlayer', '.dplayer, [class*="dplayer"]'],
+    ['Video.js', '.video-js, [class*="videojs"]'],
+    ['JW Player', '.jwplayer, [id*="jwplayer"]'],
+    ['Plyr', '.plyr, [class*="plyr"]'],
+    ['ArtPlayer', '.artplayer-app, [class*="artplayer"]'],
+    ['Shaka Player', '.shaka-video-container, [class*="shaka"]'],
+    ['Clappr', '.clappr, [class*="clappr"]'],
+    ['Flowplayer', '.flowplayer, [class*="flowplayer"]'],
+    ['MediaElement.js', '.mejs__container, [class*="mejs"]'],
+    ['Fluid Player', '.fluid_video_wrapper, [class*="fluid_video"], [class*="fluid-player"]'],
+    ['Panda Player', '[class*="panda-player"]'],
+    ['Tencent Player', '[class*="txp_player"]']
+  ];
+  const media=Array.from(document.querySelectorAll('video, audio')).map((el,index)=>{
+    const buffered=safe(()=>Array.from({length:el.buffered.length},(_,i)=>[el.buffered.start(i),el.buffered.end(i)]),[]);
+    const seekable=safe(()=>Array.from({length:el.seekable.length},(_,i)=>[el.seekable.start(i),el.seekable.end(i)]),[]);
+    const rect=rectOf(el);
+    const ancestors=safe(()=>{let n=el, out=[]; for(let i=0;n&&i<5;i++,n=n.parentElement){out.push({tag:n.tagName?.toLowerCase(),id:n.id||null,class_name:typeof n.className==='string'?n.className.slice(0,300):null});} return out;},[]);
+    const context=ancestors.map(x=>(x.id||'')+' '+(x.class_name||'')).join(' ').toLowerCase();
+    const adContext=/(^|[\s_-])(ad|ads|advert|advertisement|banner|sponsor|preroll|vast)([\s_-]|$)|doubleclick|googlesyndication|exoclick/.test(context);
+    const previewContext=/preview|thumbnail|thumb|teaser/.test(context);
+    const small=!!(rect && rect.width>0 && rect.height>0 && (rect.width<=400 || rect.height<=260));
+    let role='UNKNOWN';
+    if(adContext) role='AD_VIDEO';
+    else if(previewContext || (small && (el.duration===0 || (Number.isFinite(el.duration)&&el.duration<=60)))) role='PREVIEW';
+    else if(rect && rect.width>=500 && rect.height>=280) role='MAIN_VIDEO_CANDIDATE';
+    return {index,tag:el.tagName.toLowerCase(),id:el.id||null,class_name:typeof el.className==='string'?el.className:null,currentTime:Number.isFinite(el.currentTime)?el.currentTime:null,duration:Number.isFinite(el.duration)?el.duration:null,paused:!!el.paused,ended:!!el.ended,seeking:!!el.seeking,readyState:el.readyState,networkState:el.networkState,src:el.currentSrc||el.src||null,poster:el.poster||null,error:el.error?{code:el.error.code,message:el.error.message||null}:null,buffered,seekable,playbackRate:safe(()=>el.playbackRate,null),defaultPlaybackRate:safe(()=>el.defaultPlaybackRate,null),videoWidth:safe(()=>el.videoWidth,null),videoHeight:safe(()=>el.videoHeight,null),volume:safe(()=>el.volume,null),muted:!!el.muted,autoplay:!!el.autoplay,controls:!!el.controls,crossOrigin:safe(()=>el.crossOrigin,null),rect,ancestors,media_role:role};
+  });
+  const wrappers=[];
+  for(const [name,selector] of playerRules){
+    const nodes=safe(()=>Array.from(document.querySelectorAll(selector)).slice(0,50),[]);
+    for(const node of nodes){
+      const rect=rectOf(node);
+      wrappers.push({name,selector,id:node.id||null,class_name:typeof node.className==='string'?node.className.slice(0,500):null,visible:!!(rect&&rect.width>0&&rect.height>0),width:rect?rect.width:null,height:rect?rect.height:null});
+    }
+  }
+  const globals=[];
+  const checks=[['DPlayer',()=>typeof window.DPlayer!=='undefined'],['Hls.js',()=>typeof window.Hls!=='undefined'],['Video.js',()=>typeof window.videojs!=='undefined'],['JW Player',()=>typeof window.jwplayer!=='undefined'],['Plyr',()=>typeof window.Plyr!=='undefined'],['ArtPlayer',()=>typeof window.Artplayer!=='undefined'],['Shaka Player',()=>!!(window.shaka&&window.shaka.Player)],['Clappr',()=>typeof window.Clappr!=='undefined'],['Flowplayer',()=>typeof window.flowplayer!=='undefined'],['MediaElement.js',()=>typeof window.MediaElementPlayer!=='undefined'],['Fluid Player',()=>typeof window.fluidPlayer!=='undefined']];
+  for(const [name,check] of checks) if(safe(check,false)) globals.push(name);
+  const scripts=safe(()=>Array.from(document.scripts).map(s=>s.src).filter(Boolean),[]);
+  const playerScripts=scripts.filter(src=>/dplayer|hls(?:\.min)?\.js|video\.js|jwplayer|plyr|artplayer|shaka|clappr|flowplayer|mediaelement|fluidplayer/i.test(src));
+  const iframes=safe(()=>Array.from(document.querySelectorAll('iframe')).map((el,index)=>({index,src:el.src||null,title:el.title||null,id:el.id||null,name:el.name||null,width:el.width||null,height:el.height||null,rect:rectOf(el)})),[]);
+  return {url:location.href,title:document.title,ready_state:document.readyState,visibility_state:document.visibilityState,has_focus:safe(()=>document.hasFocus(),null),media,wrappers,detected_globals:globals,player_scripts:playerScripts.slice(0,100),iframes};
+}
+"""
+
+    def __init__(self, manager, timeline, config):
+        self.manager = manager
+        self.timeline = timeline
+        self.interval = max(0.25, float(config.get("poll_player_state_seconds", 1.0)))
+        self._running = False
+        self._next_poll = 0.0
+        self._last_observations = {}
+        self._last_states = {}
+        self._page_visibility = {}
+        self._page_focus = {}
+
+    def start(self):
+        self._running = True
+        self._next_poll = 0.0
+
+    def poll(self):
+        if not self._running:
+            return
+        now = time.monotonic()
+        if now < self._next_poll:
+            return
+        self._next_poll = now + self.interval
+        for page in self.manager.pages():
+            try:
+                if page.is_closed():
+                    continue
+                frames = list(page.frames)
+            except Exception as exc:
+                self.timeline.emit("PLAYER_PAGE_ENUMERATION_ERROR", {"error_type": type(exc).__name__, "error": str(exc)}, severity="DEBUG")
+                continue
+            page_id = self.manager._page_id(page)
+            for frame in frames:
+                try:
+                    result = frame.evaluate(self.SCRIPT)
+                    if not result:
+                        continue
+                    frame_id = self.manager._frame_id(frame)
+                    frame_url = result.get("url") or self._safe_frame_url(frame)
+                    page_url = self._safe_page_url(page)
+                    visibility = result.get("visibility_state")
+                    focus = result.get("has_focus")
+                    if visibility is not None and self._page_visibility.get(page_id) != visibility:
+                        initial = page_id not in self._page_visibility
+                        self.timeline.emit("PAGE_VISIBILITY_OBSERVED" if initial else "PAGE_VISIBILITY_CHANGED", {"page_id": page_id, "page_url": page_url, "visibility_state": visibility, "is_hidden": visibility == "hidden", "initial": initial})
+                        self._page_visibility[page_id] = visibility
+                    if focus is not None and self._page_focus.get(page_id) != focus:
+                        initial = page_id not in self._page_focus
+                        self.timeline.emit("PAGE_FOCUS_OBSERVED" if initial else "PAGE_FOCUS_CHANGED", {"page_id": page_id, "page_url": page_url, "has_focus": focus, "initial": initial})
+                        self._page_focus[page_id] = focus
+
+                    wrappers = result.get("wrappers", [])
+                    globals_found = result.get("detected_globals", [])
+                    scripts = result.get("player_scripts", [])
+                    inferred = sorted(set(globals_found + [w.get("name") for w in wrappers if w.get("name")] + self._players_from_scripts(scripts)))
+                    payload = {
+                        "page_id": page_id, "frame_id": frame_id, "page_url": page_url, "frame_url": frame_url,
+                        "parent_frame_id": self._safe_parent_id(frame), "parent_frame_url": self._safe_parent_url(frame),
+                        "is_main_frame": self._is_main(frame), "title": result.get("title"),
+                        "ready_state": result.get("ready_state"), "visibility_state": visibility,
+                        "has_focus": focus, "observable": bool(result.get("media") or wrappers or globals_found or scripts),
+                        "media_elements": result.get("media", []), "player_wrappers": wrappers,
+                        "detected_player_globals": globals_found, "detected_players": inferred,
+                        "player_scripts": scripts, "iframes": result.get("iframes", [])
+                    }
+                    fingerprint = hashlib.sha1(json.dumps(payload, sort_keys=True, ensure_ascii=False, default=str).encode()).hexdigest()
+                    key = f"{page_id}:{frame_id}"
+                    if self._last_observations.get(key) != fingerprint:
+                        self.timeline.emit("PLAYER_OBSERVATION", payload)
+                        self._last_observations[key] = fingerprint
+
+                    for media_index, media in enumerate(payload["media_elements"]):
+                        player_id = self._player_id(page_id, frame_id, media)
+                        state = {
+                            "player_id": player_id, "media_index": media_index, "tag": media.get("tag"),
+                            "id": media.get("id"), "src": media.get("src"), "poster": media.get("poster"),
+                            "currentTime": media.get("currentTime"), "duration": media.get("duration"),
+                            "paused": media.get("paused"), "ended": media.get("ended"), "seeking": media.get("seeking"),
+                            "readyState": media.get("readyState"), "networkState": media.get("networkState"),
+                            "buffered": media.get("buffered"), "seekable": media.get("seekable"),
+                            "playbackRate": media.get("playbackRate"), "videoWidth": media.get("videoWidth"),
+                            "videoHeight": media.get("videoHeight"), "volume": media.get("volume"),
+                            "muted": media.get("muted"), "media_role": media.get("media_role"),
+                            "rect": media.get("rect"), "ancestors": media.get("ancestors"),
+                            "page_id": page_id, "frame_id": frame_id, "page_url": page_url, "frame_url": frame_url,
+                            "visibility_state": visibility, "has_focus": focus,
+                            "detected_players": inferred, "detected_player_globals": globals_found,
+                            "player_wrappers": wrappers, "player_scripts": scripts
+                        }
+                        state_fp = hashlib.sha1(json.dumps(state, sort_keys=True, ensure_ascii=False, default=str).encode()).hexdigest()
+                        if self._last_states.get(player_id) != state_fp:
+                            if media.get("ended"):
+                                event_type = "PLAYER_ENDED"
+                            elif media.get("seeking"):
+                                event_type = "PLAYER_SEEKING"
+                            elif not media.get("paused"):
+                                event_type = "PLAYER_PLAYING"
+                            else:
+                                event_type = "PLAYER_STATE"
+                            self.timeline.emit(event_type, state)
+                            self._last_states[player_id] = state_fp
+                    if not payload["media_elements"] and not payload["observable"]:
+                        self.timeline.emit("PLAYER_STATE", {"page_id": page_id, "frame_id": frame_id, "page_url": page_url, "frame_url": frame_url, "observable": False, "visibility_state": visibility, "has_focus": focus, "reason": "no native media element or recognized player signature in this frame"}, severity="DEBUG")
+                except Exception as exc:
+                    self.timeline.emit("PLAYER_FRAME_UNAVAILABLE", {"page_id": page_id, "page_url": self._safe_page_url(page), "frame_id": self.manager._frame_id(frame), "frame_url": self._safe_frame_url(frame), "error_type": type(exc).__name__, "error": str(exc)}, severity="DEBUG")
+
+    @staticmethod
+    def _players_from_scripts(scripts):
+        found = set()
+        for src in scripts:
+            low = str(src).lower()
+            for hint, name in (("dplayer", "DPlayer"), ("hls", "Hls.js"), ("video.js", "Video.js"), ("jwplayer", "JW Player"), ("plyr", "Plyr"), ("artplayer", "ArtPlayer"), ("shaka", "Shaka Player"), ("clappr", "Clappr"), ("flowplayer", "Flowplayer"), ("mediaelement", "MediaElement.js"), ("fluidplayer", "Fluid Player")):
+                if hint in low:
+                    found.add(name)
+        return found
+
+    @staticmethod
+    def _player_id(page_id, frame_id, media):
+        basis = f"{page_id}|{frame_id}|{media.get('tag')}|{media.get('id')}|{media.get('class_name')}"
+        return "player-" + hashlib.sha1(basis.encode("utf-8", "replace")).hexdigest()[:16]
+
+    def stop(self):
+        self._running = False
+
+    @staticmethod
+    def _safe_page_url(page):
+        try: return page.url
+        except Exception: return None
+
+    @staticmethod
+    def _safe_frame_url(frame):
+        try: return frame.url
+        except Exception: return None
+
+    @staticmethod
+    def _safe_parent_url(frame):
+        try:
+            parent = frame.parent_frame
+            return parent.url if parent else None
+        except Exception: return None
+
+    def _safe_parent_id(self, frame):
+        try:
+            parent = frame.parent_frame
+            return self.manager._frame_id(parent) if parent else None
+        except Exception: return None
+
+    @staticmethod
+    def _is_main(frame):
+        try: return frame.parent_frame is None
+        except Exception: return None

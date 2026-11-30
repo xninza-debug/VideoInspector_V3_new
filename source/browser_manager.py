@@ -1,0 +1,507 @@
+import threading
+import time
+from typing import Any, Dict, List
+from playwright.sync_api import Browser, Playwright, TimeoutError as PlaywrightTimeoutError
+
+
+class BrowserManager:
+    """Attach-only CDP manager. Observes every attached page/frame and never closes Chrome."""
+
+    def __init__(self, cdp_config, timeline, guard):
+        self.host = cdp_config["host"]
+        self.port = int(cdp_config["port"])
+        self.timeline = timeline
+        self.guard = guard
+        self.browser: Browser | None = None
+        self.context = None
+        self._closed = False
+        self._lock = threading.RLock()
+        self._attached_pages = {}
+        self._context_handlers_installed = False
+        self._request_ids = {}
+        self._request_counter = 0
+        self._request_started = {}
+        self._page_ids = {}
+        self._frame_ids = {}
+        self._page_counter = 0
+        self._frame_counter = 0
+
+    @property
+    def cdp_url(self):
+        return f"http://{self.host}:{self.port}"
+
+    def connect(self, pw: Playwright):
+        self.browser = pw.chromium.connect_over_cdp(self.cdp_url)
+        contexts = self.browser.contexts
+        if not contexts:
+            raise RuntimeError("CDP에 연결되었지만 BrowserContext가 없습니다.")
+        self.context = contexts[0]
+        self._wire_context(self.context)
+        self.timeline.emit(
+            "BROWSER_CONNECTED",
+            {"cdp_url": self.cdp_url, "contexts": len(contexts)},
+        )
+        return self.browser
+
+    def _wire_context(self, context):
+        context.on("page", self._on_page)
+        self._context_handlers_installed = True
+        for page in list(context.pages):
+            self._attach_page(page, initial=True)
+
+    def _page_id(self, page):
+        key = id(page)
+        with self._lock:
+            if key not in self._page_ids:
+                self._page_counter += 1
+                self._page_ids[key] = f"page-{self._page_counter:05d}"
+        return self._page_ids[key]
+
+    def _frame_id(self, frame):
+        key = id(frame)
+        with self._lock:
+            if key not in self._frame_ids:
+                self._frame_counter += 1
+                self._frame_ids[key] = f"frame-{self._frame_counter:06d}"
+        return self._frame_ids[key]
+
+    def _page_context(self, page):
+        page_id = self._page_id(page)
+        opener_id = None
+        opener_url = None
+        try:
+            opener = page.opener()
+            if opener:
+                opener_id = self._page_id(opener)
+                opener_url = self._safe_page_url(opener)
+        except Exception:
+            pass
+        return {
+            "page_id": page_id,
+            "page_url": self._safe_page_url(page),
+            "title": self._safe_title(page),
+            "opener_page_id": opener_id,
+            "opener_url": opener_url,
+        }
+
+    def _frame_context(self, frame):
+        page = None
+        try:
+            page = frame.page
+        except Exception:
+            pass
+        data = {
+            "frame_id": self._frame_id(frame),
+            "frame_url": self._safe_attr(frame, "url"),
+            "is_main_frame": self._safe_frame_is_main(frame),
+            "parent_frame_id": None,
+            "parent_frame_url": self._safe_parent_frame_url(frame),
+        }
+        if page is not None:
+            data["page_id"] = self._page_id(page)
+            data["page_url"] = self._safe_page_url(page)
+        try:
+            parent = frame.parent_frame
+            if parent:
+                data["parent_frame_id"] = self._frame_id(parent)
+        except Exception:
+            pass
+        return data
+
+    def _attach_page(self, page, initial=False):
+        key = id(page)
+        with self._lock:
+            if key in self._attached_pages:
+                return
+            self._attached_pages[key] = page
+        handlers = {
+            "request": self._on_request,
+            "response": self._on_response,
+            "requestfailed": self._on_request_failed,
+            "requestfinished": self._on_request_finished,
+            "framenavigated": self._on_frame_navigated,
+            "frameattached": self._on_frame_attached,
+            "framedetached": self._on_frame_detached,
+            "close": self._on_page_close,
+            "domcontentloaded": self._on_page_domcontentloaded,
+            "load": self._on_page_load,
+            "popup": self._on_page_popup,
+        }
+        try:
+            for event_name, handler in handlers.items():
+                page.on(event_name, handler)
+            payload = self._page_context(page)
+            payload["initial"] = initial
+            self.timeline.emit("PAGE_ATTACHED", payload)
+            for frame in list(page.frames):
+                self._frame_id(frame)
+                if not initial or frame != page.main_frame:
+                    self.timeline.emit("FRAME_SEEN", self._frame_context(frame))
+        except Exception as exc:
+            self.timeline.emit(
+                "PAGE_ATTACH_ERROR",
+                {
+                    **self._page_context(page),
+                    "error_type": type(exc).__name__,
+                    "error": str(exc),
+                },
+                severity="WARNING",
+            )
+
+    def _on_page(self, page):
+        self._attach_page(page, initial=False)
+        payload = self._page_context(page)
+        self.timeline.emit("PAGE_CREATED", payload)
+        if payload.get("opener_page_id"):
+            self.timeline.emit(
+                "PAGE_OPENED_FROM_PAGE",
+                {
+                    "child_page_id": payload["page_id"],
+                    "opener_page_id": payload["opener_page_id"],
+                    "opener_url": payload["opener_url"],
+                    "child_url": payload["page_url"],
+                },
+            )
+
+    def _on_request(self, request):
+        self._request_counter += 1
+        request_id = f"req-{self._request_counter:08d}"
+        self._request_ids[self._request_key(request)] = request_id
+        self._request_started[request_id] = time.monotonic()
+
+        headers = None
+        header_error = None
+        try:
+            headers = request.all_headers()
+        except Exception as exc:
+            header_error = f"{type(exc).__name__}: {exc}"
+
+        frame = None
+        page = None
+        try:
+            frame = request.frame
+            page = frame.page if frame else None
+        except Exception:
+            pass
+
+        data = {
+            "request_id": request_id,
+            "url": self._safe_attr(request, "url"),
+            "method": self._safe_attr(request, "method"),
+            "resource_type": self._safe_attr(request, "resource_type"),
+            "is_navigation_request": self._safe_call(request, "is_navigation_request"),
+            "headers": headers,
+            "header_error": header_error,
+            "request_class_hint": self._request_class_hint(
+                self._safe_attr(request, "url"), headers
+            ),
+            "request_started_monotonic": self._request_started.get(request_id),
+        }
+        if page:
+            data.update(self._page_context(page))
+        if frame:
+            data.update(self._frame_context(frame))
+        try:
+            data["post_data_present"] = request.post_data is not None
+        except Exception:
+            data["post_data_present"] = None
+
+        try:
+            redirected_from = request.redirected_from
+            if redirected_from:
+                data["redirected_from_request_id"] = self._request_ids.get(
+                    self._request_key(redirected_from)
+                )
+                data["redirected_from_url"] = self._safe_attr(
+                    redirected_from, "url"
+                )
+        except Exception:
+            pass
+
+        self.guard.emit_repetition_aware("NETWORK_REQUEST", data)
+
+    def _on_response(self, response):
+        request = None
+        try:
+            request = response.request
+        except Exception:
+            pass
+
+        request_id = self._request_ids.get(self._request_key(request)) if request else None
+        data = {
+            "request_id": request_id,
+            "url": self._safe_attr(response, "url"),
+            "status": self._safe_attr(response, "status"),
+            "status_text": self._safe_attr(response, "status_text"),
+            "ok": self._safe_attr(response, "ok"),
+            "headers": None,
+            "content_type": None,
+            "header_error": None,
+            "request_url": self._safe_attr(request, "url") if request else None,
+            "request_class_hint": self._request_class_hint(
+                self._safe_attr(request, "url") if request else None, None
+            ),
+            "response_class_hint": None,
+            "response_received_monotonic": time.monotonic(),
+        }
+        if request:
+            try:
+                frame = request.frame
+                if frame:
+                    data.update(self._frame_context(frame))
+            except Exception:
+                pass
+        try:
+            if request:
+                data["method"] = self._safe_attr(request, "method")
+                data["resource_type"] = self._safe_attr(request, "resource_type")
+        except Exception:
+            pass
+        try:
+            data["headers"] = response.all_headers()
+            headers = data["headers"] or {}
+            data["content_type"] = headers.get("content-type")
+            data["content_length"] = headers.get("content-length")
+            data["content_range"] = headers.get("content-range")
+            data["accept_ranges"] = headers.get("accept-ranges")
+            data["content_encoding"] = headers.get("content-encoding")
+            data["response_class_hint"] = self._response_class_hint(
+                data["content_type"]
+            )
+        except Exception as exc:
+            data["header_error"] = f"{type(exc).__name__}: {exc}"
+
+        self.guard.emit_repetition_aware("NETWORK_RESPONSE", data)
+
+    def _on_request_failed(self, request):
+        request_id = self._request_ids.get(self._request_key(request))
+        started = self._request_started.get(request_id)
+        data = {
+            "request_id": request_id,
+            "url": self._safe_attr(request, "url"),
+            "method": self._safe_attr(request, "method"),
+            "frame_url": self._safe_frame_url(request),
+            "failure": self._safe_call(request, "failure"),
+            "duration_ms": round((time.monotonic() - started) * 1000, 2) if started else None,
+            "completion_state": "FAILED",
+        }
+        try:
+            frame = request.frame
+            if frame:
+                data.update(self._frame_context(frame))
+        except Exception:
+            pass
+        self.timeline.emit("NETWORK_REQUEST_FAILED", data, severity="WARNING")
+        if request_id:
+            self._request_started.pop(request_id, None)
+
+    def _on_request_finished(self, request):
+        request_id = self._request_ids.get(self._request_key(request))
+        started = self._request_started.get(request_id)
+        data = {
+            "request_id": request_id,
+            "url": self._safe_attr(request, "url"),
+            "method": self._safe_attr(request, "method"),
+            "frame_url": self._safe_frame_url(request),
+            "duration_ms": round((time.monotonic() - started) * 1000, 2) if started else None,
+            "completion_state": "FINISHED",
+        }
+        try:
+            frame = request.frame
+            if frame:
+                data.update(self._frame_context(frame))
+        except Exception:
+            pass
+        self.timeline.emit("NETWORK_REQUEST_FINISHED", data)
+        if request_id:
+            self._request_started.pop(request_id, None)
+
+    def _on_frame_navigated(self, frame):
+        data = self._frame_context(frame)
+        data["navigation_url"] = self._safe_attr(frame, "url")
+        self.timeline.emit("FRAME_NAVIGATED", data)
+
+    def _on_frame_attached(self, frame):
+        self.timeline.emit("FRAME_ATTACHED", self._frame_context(frame))
+
+    def _on_frame_detached(self, frame):
+        self.timeline.emit("FRAME_DETACHED", self._frame_context(frame))
+
+    def _on_page_close(self, page):
+        self.timeline.emit("PAGE_CLOSED", self._page_context(page))
+
+    def _on_page_domcontentloaded(self, page):
+        self.timeline.emit("PAGE_DOMCONTENTLOADED", self._page_context(page))
+
+    def _on_page_load(self, page):
+        self.timeline.emit("PAGE_LOAD", self._page_context(page))
+
+    def _on_page_popup(self, popup):
+        self.timeline.emit("PAGE_POPUP_EVENT", self._page_context(popup))
+
+    def list_pages(self) -> List[Dict[str, Any]]:
+        if not self.context:
+            return []
+        return [self._page_context(p) for p in list(self.context.pages)]
+
+    def pages(self):
+        return list(self.context.pages) if self.context else []
+
+    def pump_events(self, timeout_ms=100):
+        if self._closed or not self.context:
+            return
+        try:
+            live = None
+            for page in list(self.context.pages):
+                try:
+                    if not page.is_closed():
+                        live = page
+                        break
+                except Exception:
+                    pass
+            if live is not None:
+                live.wait_for_timeout(timeout_ms)
+            else:
+                try:
+                    self.context.wait_for_event("page", timeout=timeout_ms)
+                except PlaywrightTimeoutError:
+                    pass
+        except Exception as exc:
+            self.timeline.emit(
+                "EVENT_PUMP_WARNING",
+                {"error_type": type(exc).__name__, "error": str(exc)},
+                severity="DEBUG",
+            )
+
+    def close(self):
+        if self._closed:
+            return
+        self._closed = True
+        if self.context and self._context_handlers_installed:
+            try:
+                self.context.remove_listener("page", self._on_page)
+            except Exception:
+                pass
+        handlers = {
+            "request": self._on_request,
+            "response": self._on_response,
+            "requestfailed": self._on_request_failed,
+            "requestfinished": self._on_request_finished,
+            "framenavigated": self._on_frame_navigated,
+            "frameattached": self._on_frame_attached,
+            "framedetached": self._on_frame_detached,
+            "close": self._on_page_close,
+            "domcontentloaded": self._on_page_domcontentloaded,
+            "load": self._on_page_load,
+            "popup": self._on_page_popup,
+        }
+        for page in list(self._attached_pages.values()):
+            for event_name, handler in handlers.items():
+                try:
+                    page.remove_listener(event_name, handler)
+                except Exception:
+                    pass
+        self.timeline.emit(
+            "BROWSER_DETACH",
+            {
+                "reason": "VideoInspector stopped; listeners removed; Chrome Beta left running",
+                "pages_seen": len(self._page_ids),
+                "frames_seen": len(self._frame_ids),
+                "requests_seen": self._request_counter,
+            },
+        )
+
+    @staticmethod
+    def _request_key(request):
+        try:
+            impl = request._impl_obj
+            return getattr(impl, "_guid", None) or id(request)
+        except Exception:
+            return id(request)
+
+    @staticmethod
+    def _response_class_hint(content_type):
+        mime = (content_type or "").lower().split(";", 1)[0].strip()
+        if "mpegurl" in mime or "m3u" in mime:
+            return "PLAYLIST_RESPONSE"
+        if mime in ("video/mp2t", "video/mp4", "audio/aac", "audio/mp4"):
+            return "MEDIA_DATA_RESPONSE"
+        if mime.startswith("video/") or mime.startswith("audio/"):
+            return "MEDIA_TYPE_RESPONSE"
+        if mime in ("application/octet-stream", "binary/octet-stream"):
+            return "BINARY_RESPONSE_UNCLASSIFIED"
+        if mime.startswith("image/"):
+            return "IMAGE_RESPONSE"
+        return "NON_MEDIA_OR_UNKNOWN_RESPONSE"
+
+    @staticmethod
+    def _request_class_hint(url, headers):
+        text = (url or "").lower()
+        if any(t in text for t in (".m3u8", "mpegurl", "playlist")):
+            return "PLAYLIST_CANDIDATE"
+        if any(t in text for t in ("/key/", ".key", "key.bin")):
+            return "KEY_CANDIDATE"
+        if any(
+            t in text
+            for t in (
+                ".ts", ".m4s", ".mp4", ".aac", ".m4a",
+                ".cmfv", ".cmfa", ".mpd", ".webm", ".m4v"
+            )
+        ):
+            return "MEDIA_SEGMENT_OR_FILE_CANDIDATE"
+        if headers and "application/vnd.apple.mpegurl" in str(
+            headers.get("accept", "")
+        ).lower():
+            return "PLAYLIST_ACCEPT_CANDIDATE"
+        return "UNCLASSIFIED_REQUEST"
+
+    @staticmethod
+    def _safe_attr(obj, name):
+        try:
+            return getattr(obj, name)
+        except Exception:
+            return None
+
+    @staticmethod
+    def _safe_call(obj, name):
+        try:
+            return getattr(obj, name)()
+        except Exception:
+            return None
+
+    @staticmethod
+    def _safe_page_url(page):
+        try:
+            return page.url
+        except Exception:
+            return None
+
+    @staticmethod
+    def _safe_title(page):
+        try:
+            return page.title()
+        except Exception:
+            return None
+
+    @staticmethod
+    def _safe_frame_url(request):
+        try:
+            frame = request.frame
+            return frame.url if frame else None
+        except Exception:
+            return None
+
+    @staticmethod
+    def _safe_frame_is_main(frame):
+        try:
+            return frame.parent_frame is None
+        except Exception:
+            return None
+
+    @staticmethod
+    def _safe_parent_frame_url(frame):
+        try:
+            parent = frame.parent_frame
+            return parent.url if parent else None
+        except Exception:
+            return None
