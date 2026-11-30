@@ -1,0 +1,283 @@
+G:\VideoInspector_V3>python main.py
+================================================================
+          VideoInspector V3
+ Browser Observation & Collection Audit
+================================================================
+
+CDP endpoint 확인: http://127.0.0.1:9222
+브라우저: Chrome/159.0.8154.33
+
+현재 Chrome Beta 대상:
+  [1] Remi Raw Rub A Dub Dub E1181 Porn Video | steproleplay.com |
+
+연결 및 관찰을 시작했습니다.
+Chrome Beta에서는 자유롭게:
+ - 봇 체크
+ - 클릭
+ - 새 창/탭
+ - 영상 재생/정지/seek
+ - 새로고침
+ - 다른 사이트 이동
+을 수행할 수 있습니다.
+
+V3 콘솔에서 Enter를 누르면 현재 세션을 종료합니다.
+
+[1/6] 세션 종료 요청을 기록했습니다.
+
+---------------- 종료 처리 시작 ----------------
+[2/6] PlayerObserver 종료 완료.
+[3/6] Chrome Beta 브라우저는 종료하지 않고 V3 리스너만 분리합니다.
+[3/6] 브라우저/탭 처리 및 V3 리스너 분리 완료.
+[4/6] Collector 종료 처리 완료.
+[5/6] 이벤트 flush, manifest.json 및 summary.json 저장 완료.
+Exception in callback SyncBase._sync.<locals>.<lambda>() at C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_sync_base.py:111
+handle: <Handle SyncBase._sync.<locals>.<lambda>() at C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_sync_base.py:111>
+Traceback (most recent call last):
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_sync_base.py", line 111, in <lambda>
+    task.add_done_callback(lambda _: g_self.switch())
+                                     ~~~~~~~~~~~~~^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 476, in _listener_with_error_handler_attached
+    potential_future = listener(params)
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_browser_context.py", line 188, in <lambda>
+    lambda params: self._on_request(
+                   ~~~~~~~~~~~~~~~~^
+        from_channel(params["request"]),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        from_nullable_channel(params.get("page")),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ),
+    ^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_browser_context.py", line 705, in _on_request
+    page.emit(Page.Events.Request, request)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyee\base.py", line 220, in emit
+    handled = self._call_handlers(event, args, kwargs)
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyee\base.py", line 196, in _call_handlers
+    self._emit_run(f, args, kwargs)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyee\asyncio.py", line 79, in _emit_run
+    coro: Any = f(*args, **kwargs)
+                ~^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_impl_to_api_mapping.py", line 139, in wrapper_func
+    return handler(
+        *list(map(lambda a: self.from_maybe_impl(a), args))[:arg_count]
+    )
+  File "G:\VideoInspector_V3\browser_manager.py", line 175, in _on_request
+    headers = request.all_headers()
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\sync_api\_generated.py", line 400, in all_headers
+    return mapping.from_maybe_impl(self._sync(self._impl_obj.all_headers()))
+                                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_network.py", line 300, in all_headers
+    return (await self._actual_headers()).headers()
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_network.py", line 314, in _actual_headers
+    headers = await self._channel.send(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+        "rawRequestHeaders", None, is_internal=True
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 561, in wrap_api_call
+    return await cb()
+           ^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 123, in _inner_send
+    done, _ = await asyncio.wait(
+              ^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\asyncio\tasks.py", line 451, in wait
+    return await _wait(fs, timeout, return_when, loop)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\asyncio\tasks.py", line 537, in _wait
+    await waiter
+asyncio.exceptions.CancelledError
+Exception in callback SyncBase._sync.<locals>.<lambda>() at C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_sync_base.py:111
+handle: <Handle SyncBase._sync.<locals>.<lambda>() at C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_sync_base.py:111>
+Traceback (most recent call last):
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_sync_base.py", line 111, in <lambda>
+    task.add_done_callback(lambda _: g_self.switch())
+                                     ~~~~~~~~~~~~~^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 476, in _listener_with_error_handler_attached
+    potential_future = listener(params)
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_browser_context.py", line 188, in <lambda>
+    lambda params: self._on_request(
+                   ~~~~~~~~~~~~~~~~^
+        from_channel(params["request"]),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        from_nullable_channel(params.get("page")),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ),
+    ^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_browser_context.py", line 705, in _on_request
+    page.emit(Page.Events.Request, request)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyee\base.py", line 220, in emit
+    handled = self._call_handlers(event, args, kwargs)
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyee\base.py", line 196, in _call_handlers
+    self._emit_run(f, args, kwargs)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyee\asyncio.py", line 79, in _emit_run
+    coro: Any = f(*args, **kwargs)
+                ~^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_impl_to_api_mapping.py", line 139, in wrapper_func
+    return handler(
+        *list(map(lambda a: self.from_maybe_impl(a), args))[:arg_count]
+    )
+  File "G:\VideoInspector_V3\browser_manager.py", line 175, in _on_request
+    headers = request.all_headers()
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\sync_api\_generated.py", line 400, in all_headers
+    return mapping.from_maybe_impl(self._sync(self._impl_obj.all_headers()))
+                                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_network.py", line 300, in all_headers
+    return (await self._actual_headers()).headers()
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_network.py", line 314, in _actual_headers
+    headers = await self._channel.send(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+        "rawRequestHeaders", None, is_internal=True
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 561, in wrap_api_call
+    return await cb()
+           ^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 123, in _inner_send
+    done, _ = await asyncio.wait(
+              ^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\asyncio\tasks.py", line 451, in wait
+    return await _wait(fs, timeout, return_when, loop)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\asyncio\tasks.py", line 537, in _wait
+    await waiter
+asyncio.exceptions.CancelledError
+Exception in callback SyncBase._sync.<locals>.<lambda>() at C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_sync_base.py:111
+handle: <Handle SyncBase._sync.<locals>.<lambda>() at C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_sync_base.py:111>
+Traceback (most recent call last):
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_sync_base.py", line 111, in <lambda>
+    task.add_done_callback(lambda _: g_self.switch())
+                                     ~~~~~~~~~~~~~^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 476, in _listener_with_error_handler_attached
+    potential_future = listener(params)
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_browser_context.py", line 188, in <lambda>
+    lambda params: self._on_request(
+                   ~~~~~~~~~~~~~~~~^
+        from_channel(params["request"]),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        from_nullable_channel(params.get("page")),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ),
+    ^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_browser_context.py", line 705, in _on_request
+    page.emit(Page.Events.Request, request)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyee\base.py", line 220, in emit
+    handled = self._call_handlers(event, args, kwargs)
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyee\base.py", line 196, in _call_handlers
+    self._emit_run(f, args, kwargs)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyee\asyncio.py", line 79, in _emit_run
+    coro: Any = f(*args, **kwargs)
+                ~^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_impl_to_api_mapping.py", line 139, in wrapper_func
+    return handler(
+        *list(map(lambda a: self.from_maybe_impl(a), args))[:arg_count]
+    )
+  File "G:\VideoInspector_V3\browser_manager.py", line 175, in _on_request
+    headers = request.all_headers()
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\sync_api\_generated.py", line 400, in all_headers
+    return mapping.from_maybe_impl(self._sync(self._impl_obj.all_headers()))
+                                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_network.py", line 300, in all_headers
+    return (await self._actual_headers()).headers()
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_network.py", line 314, in _actual_headers
+    headers = await self._channel.send(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+        "rawRequestHeaders", None, is_internal=True
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 561, in wrap_api_call
+    return await cb()
+           ^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 123, in _inner_send
+    done, _ = await asyncio.wait(
+              ^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\asyncio\tasks.py", line 451, in wait
+    return await _wait(fs, timeout, return_when, loop)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\asyncio\tasks.py", line 537, in _wait
+    await waiter
+asyncio.exceptions.CancelledError
+Playwright 연결 종료 완료.
+[6/6] 수집 결과 오프라인 분석 및 보고서 생성 중...
+Future exception was never retrieved
+future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed')>
+playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
+Future exception was never retrieved
+future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed')>
+playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
+Future exception was never retrieved
+future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed')>
+playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
+[6/6] 분석 완료: G:\VideoInspector_V3\results\analysis_20261130_165636_826946d8\analysis
+       HTML 보고서: G:\VideoInspector_V3\results\analysis_20261130_165636_826946d8\analysis\report.html
+       Markdown 보고서: G:\VideoInspector_V3\results\analysis_20261130_165636_826946d8\analysis\report.md
+       이벤트=12674 / 사이트=5 / Player=29 / 미디어 후보=154
+-----------------------------------------------
+분석 종료: 정상
+결과 폴더: G:\VideoInspector_V3\results\analysis_20261130_165636_826946d8
+
+G:\VideoInspector_V3>
