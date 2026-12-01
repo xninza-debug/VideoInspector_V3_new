@@ -128,3 +128,14 @@ Run the added regression test:
 ```bat
 python tests\analysis_classification_test.py
 ```
+
+## V12 update — event-time page/resource context
+
+V12 adds context that is useful for later media-to-page identification without changing raw collection:
+- Network events retain `page_title` alongside `page_url` when the page is observable at event time.
+- Resource inventory records `file_name`, derived from the URL path or `Content-Disposition` when available.
+- Media candidates record `resource_file_name` and `site_relation.page_title`, `page_url`, `page_site`, and `media_source_host`.
+- The HTML/Markdown reports display the resource filename and the page title next to the related media candidate.
+- Filename/title fields are evidence/context only; missing values remain `UNKNOWN` and are never guessed.
+
+This does not merge unrelated resources merely because they share a filename or title. The existing page/frame/time/player correlation rules remain authoritative.

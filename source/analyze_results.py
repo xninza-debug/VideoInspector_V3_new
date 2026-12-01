@@ -6,7 +6,7 @@ from collections import Counter, defaultdict
 from datetime import datetime
 from html import escape
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import urlsplit, unquote
 
 MEDIA_EXT = {
     ".mp4", ".m4v", ".webm", ".mkv", ".mov", ".avi",
@@ -53,6 +53,29 @@ def load_events(session_dir):
             errors.append({"file": fp.name, "error": str(exc)})
     events.sort(key=lambda e: e.get("sequence", 0))
     return events, errors, files
+
+
+def url_file_name(url):
+    try:
+        path = urlsplit(str(url or "")).path
+        name = unquote(Path(path).name)
+        return name or None
+    except Exception:
+        return None
+
+
+def content_disposition_file_name(headers):
+    if not isinstance(headers, dict):
+        return None
+    value = headers.get("content-disposition") or headers.get("Content-Disposition")
+    if not value:
+        return None
+    m = re.search(r"filename\*?=(?:UTF-8''|\")?([^;\"]+)", str(value), re.I)
+    return unquote(m.group(1).strip().strip('\"')) if m else None
+
+
+def resource_file_name(url, headers=None):
+    return content_disposition_file_name(headers) or url_file_name(url)
 
 
 def url_host(url):
@@ -425,6 +448,8 @@ def analyze(session_dir):
         resource_inventory.append({
             "request_id": rid,
             "url": rd.get("url"),
+            "file_name": resource_file_name(rd.get("url"), resp_data.get("headers")),
+            "page_title": rd.get("page_title") or rd.get("title") or page_info.get("title"),
             "page_id": rd.get("page_id"),
             "frame_id": rd.get("frame_id"),
             "page_site": url_host(observed_page_url) if observed_page_url else None,
@@ -446,6 +471,8 @@ def analyze(session_dir):
                 "resource_type": rd.get("resource_type"),
                 "page_id": rd.get("page_id"),
                 "frame_id": rd.get("frame_id"),
+                "page_title": rd.get("page_title") or rd.get("title") or page_info.get("title"),
+                "resource_file_name": resource_file_name(rd.get("url"), resp_data.get("headers")),
                 "timestamp": req_event.get("timestamp"),
                 "category": cat,
                 "signals": signals,
@@ -490,6 +517,8 @@ def analyze(session_dir):
         resource_inventory.append({
             "request_id": rid or f"response-only-{resp_event.get('sequence', response_index)}",
             "url": response_url,
+            "file_name": resource_file_name(response_url, resp_data.get("headers")),
+            "page_title": resp_data.get("page_title") or resp_data.get("title"),
             "page_id": resp_data.get("page_id"),
             "frame_id": resp_data.get("frame_id"),
             "page_site": None,
@@ -513,6 +542,8 @@ def analyze(session_dir):
             "resource_type": resp_data.get("resource_type"),
             "page_id": resp_data.get("page_id"),
             "frame_id": resp_data.get("frame_id"),
+            "page_title": resp_data.get("page_title") or resp_data.get("title"),
+            "resource_file_name": resource_file_name(response_url, resp_data.get("headers")),
             "timestamp": resp_event.get("timestamp"),
             "category": cat,
             "signals": signals + ["response-without-correlated-request"],
@@ -687,14 +718,17 @@ def analyze(session_dir):
         ), None)
         if not page_url:
             page_url = page_info.get("page_url")
+        page_title = item.get("page_title") or page_info.get("title")
         item["site_relation"] = {
             "page_url": page_url,
+            "page_title": page_title,
             "page_site": url_host(page_url) if page_url else None,
             "media_source_host": url_host(item.get("url") or ""),
             "page_id": item.get("page_id"),
             "frame_id": item.get("frame_id"),
-            "relation_note": "page_site is the site where the player/page was observed; media_source_host is the host serving this candidate",
+            "relation_note": "page_site is the site where the player/page was observed; page_title is the title observed at/near the event; media_source_host is the host serving this candidate",
         }
+        item["resource_file_name"] = item.get("resource_file_name") or resource_file_name(item.get("url"), (item.get("response") or {}).get("headers"))
 
         relation = item.get("player_relation") or {}
         linked_player = player_state_by_id.get(relation.get("player_id"), {})
@@ -1062,6 +1096,7 @@ def make_report(summary, media, patterns, players, rels, popups, frames, audit):
         lines.append(
             f"- `{x.get('category')}` `{x.get('status', (x.get('response') or {}).get('status'))}` "
             f"`{x.get('url')}` — {x.get('confidence')} / "
+            f"file_name={x.get('resource_file_name') or 'UNKNOWN'} / page_title={site.get('page_title') or 'UNKNOWN'} / "
             f"page_site={site.get('page_site')} / source_host={site.get('media_source_host')} / "
             f"player_context_duration={playback.get('player_context_duration_display') or 'UNKNOWN'} / "
             f"ad_review={ad_review.get('status')} / download={dl.get('status')} / player="
@@ -1168,7 +1203,7 @@ navigation skips: {audit['player_frame_navigation_skipped_events']}
 <ul>{''.join('<li>'+escape(s)+'</li>' for s in summary['sites']) or '<li>없음</li>'}</ul>
 <h2>미디어 후보</h2>
 <table>
-<tr><th>분류</th><th>신뢰도</th><th>연계 사이트 / 송출 호스트</th><th>미디어 URL</th><th>영상 길이 / 광고 검토</th><th>Player 관계</th><th>응답</th><th>다운로드성</th><th>Resolved IP</th></tr>
+<tr><th>분류</th><th>신뢰도</th><th>연계 사이트 / 페이지 제목 / 송출 호스트</th><th>파일명 / 미디어 URL</th><th>영상 길이 / 광고 검토</th><th>Player 관계</th><th>응답</th><th>다운로드성</th><th>Resolved IP</th></tr>
 {''.join(rows)}
 </table>
 <h2>Player</h2><pre>{pre(players)}</pre>

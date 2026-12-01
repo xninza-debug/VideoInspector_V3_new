@@ -82,6 +82,7 @@ class BrowserManager:
             "page_id": page_id,
             "page_url": self._safe_page_url(page),
             "title": self._safe_title(page),
+            "page_title": self._safe_title(page),
             "opener_page_id": opener_id,
             "opener_url": opener_url,
         }
@@ -102,6 +103,7 @@ class BrowserManager:
         if page is not None:
             data["page_id"] = self._page_id(page)
             data["page_url"] = self._safe_page_url(page)
+            data["page_title"] = self._safe_title(page)
         try:
             parent = frame.parent_frame
             if parent:

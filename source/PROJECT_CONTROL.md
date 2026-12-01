@@ -107,3 +107,12 @@ Security header/cookie masking is intentionally not changed in this build per th
 - Raw event JSONL remains lossless and authoritative. No resource is filtered from collection.
 - `download_test.py` is unchanged; downloader work remains deferred.
 - V11 tests: compile, smoke, shutdown callback, analysis coverage, and analysis classification.
+
+
+## V12 event-context linkage
+- Added event-time `page_title` to page/frame context where the browser page is available.
+- Added resource `file_name` extraction from URL path and response `Content-Disposition`.
+- Media candidates now expose `resource_file_name` and the observed page title/URL/site in `site_relation`.
+- Reports show filename and page title for easier human identification before any future download logic.
+- Filename/title are contextual evidence only; they do not independently establish a media relationship.
+- `download_test.py` remains unchanged.

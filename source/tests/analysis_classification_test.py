@@ -62,12 +62,18 @@ def main():
             events.append(ev(seq, "NETWORK_REQUEST", {
                 "request_id": rid, "url": url, "method": "GET", "resource_type": "media",
                 "page_id": "page-1", "frame_id": "frame-1",
+                "page_url": "https://watch.example/movie",
+                "page_title": "Example Movie - Watch",
+                "headers": {"content-disposition": 'inline; filename="movie-final.mp4"'} if url.endswith(".mp4") else {},
             }, f"2026-12-01T10:00:0{i}+00:00"))
             seq += 1
             events.append(ev(seq, "NETWORK_RESPONSE", {
                 "request_id": rid, "url": url, "status": 200,
                 "content_type": mime, "content_length": str(size),
                 "page_id": "page-1", "frame_id": "frame-1",
+                "page_url": "https://watch.example/movie",
+                "page_title": "Example Movie - Watch",
+                "headers": {"content-disposition": 'inline; filename="movie-final.mp4"'} if url.endswith(".mp4") else {},
             }, f"2026-12-01T10:00:0{i}+00:00"))
             seq += 1
         (session / "events_0001.jsonl").write_text(
@@ -80,6 +86,9 @@ def main():
         mp4 = by_url["https://cdn.example/video/movie.mp4"]
         assert mp4["playback"]["player_context_duration_seconds"] == 240
         assert "duration_seconds" not in mp4["playback"]
+        assert mp4["resource_file_name"] == "movie-final.mp4"
+        assert mp4["site_relation"]["page_title"] == "Example Movie - Watch"
+        assert mp4["site_relation"]["page_url"] == "https://watch.example/movie"
         assert mp4["ad_review"]["possible_ad"] is True  # media payload <2 MB review only
         assert "https://cdn.example/seg/seg-001.ts" in by_url
         assert by_url["https://cdn.example/seg/seg-001.ts"]["ad_review"]["possible_ad"] is False

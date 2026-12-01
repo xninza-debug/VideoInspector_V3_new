@@ -1,0 +1,2461 @@
+{
+  "count": 16,
+  "items": [
+    {
+      "request_id": "req-00000166",
+      "url": "https://k.vdnext.com/cast2/d4bedfc8131182e5fb2b5c58dd1b8c75/v.html?tok=u-K5HAZGrctqnQnBWkpRlg&exp=1796115334",
+      "method": "GET",
+      "resource_type": "xhr",
+      "page_id": "page-00001",
+      "frame_id": "frame-000002",
+      "page_title": "직구 영상 003",
+      "resource_file_name": "v.html",
+      "timestamp": "2026-12-01T08:50:37.473549+00:00",
+      "category": "MEDIA_MANIFEST",
+      "signals": [
+        "manifest-mime",
+        "PLAYLIST_RESPONSE"
+      ],
+      "extension": ".html",
+      "content_type": "application/vnd.apple.mpegurl",
+      "status": 200,
+      "request_headers": {
+        ":authority": "k.vdnext.com",
+        ":method": "GET",
+        ":path": "/cast2/d4bedfc8131182e5fb2b5c58dd1b8c75/v.html?tok=u-K5HAZGrctqnQnBWkpRlg&exp=1796115334",
+        ":scheme": "https",
+        "accept": "*/*",
+        "accept-encoding": "gzip, deflate, br, zstd",
+        "accept-language": "ko-KR,ko;q=0.9,en-US;q=0.8,en;q=0.7",
+        "origin": "https://p.nnvivi.site",
+        "priority": "u=1, i",
+        "referer": "https://p.nnvivi.site/player.php?k=5f85a51d45488496ea5ed6ac89035fa3",
+        "sec-ch-ua": "\"Google Chrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "sec-fetch-dest": "empty",
+        "sec-fetch-mode": "cors",
+        "sec-fetch-site": "cross-site",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+      },
+      "confidence": "PROBABLE",
+      "downloadability": {
+        "candidate": true,
+        "method": "hls_or_dash_manifest",
+        "score": 0.65,
+        "confidence": "PROBABLE",
+        "status": "MANIFEST_CANDIDATE",
+        "reasons": [
+          "MEDIA_MANIFEST",
+          "successful_http_status"
+        ]
+      },
+      "server_network": {
+        "hostname": "k.vdnext.com",
+        "resolved_ips": [
+          "104.21.6.165",
+          "172.67.135.8"
+        ],
+        "geo_country": null,
+        "geo_country_confidence": "UNKNOWN",
+        "asn": null,
+        "network": null,
+        "origin_country": null,
+        "note": "IP/ASN/country are not inferred from hostname alone. A resolved IP may belong to a CDN, proxy, Anycast edge, or reverse proxy rather than the origin server."
+      },
+      "response": {
+        "status": 200,
+        "content_type": "application/vnd.apple.mpegurl",
+        "content_length": null,
+        "content_range": null,
+        "headers": {
+          "access-control-allow-headers": "*",
+          "access-control-allow-methods": "GET, HEAD, OPTIONS",
+          "access-control-allow-origin": "*",
+          "access-control-expose-headers": "Server,range,Content-Length,Content-Range",
+          "alt-svc": "h3=\":443\"; ma=86400",
+          "cache-control": "max-age=8640000",
+          "cf-cache-status": "DYNAMIC",
+          "cf-ray": "a630d8613f5c0930-HKG",
+          "content-encoding": "gzip",
+          "content-type": "application/vnd.apple.mpegurl",
+          "date": "Tue, 01 Dec 2026 08:50:36 GMT",
+          "expires": "Thu, 11 Mar 2027 08:50:36 GMT",
+          "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+          "priority": "u=1,i",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=LsyF6OecVPqIs3fRbW%2FNf%2BqmPoaB9L61CwfFOo8npkPn8MTuaNr%2F3V1j5uron3IKgw3d7blJpymVowYwsEjNDT8glc0tDDYrnZHSNAKUwyLTd8c8Tk%2Fc7BmTEyq4g48%3D\"}]}",
+          "server": "cloudflare",
+          "server-timing": "cfExtPri",
+          "vary": "Accept-Encoding"
+        },
+        "content_encoding": "gzip"
+      },
+      "redirected_from_request_id": null,
+      "player_relation": {
+        "player_id": "player-fa53800feae8f39a",
+        "confidence": "CONFIRMED",
+        "score": 1.0,
+        "basis": [
+          "page_id_match",
+          "frame_id_match",
+          "temporal_proximity"
+        ]
+      },
+      "site_relation": {
+        "page_url": "https://av19t.com/",
+        "page_title": "직구 영상 003",
+        "page_site": "av19t.com",
+        "media_source_host": "k.vdnext.com",
+        "page_id": "page-00001",
+        "frame_id": "frame-000002",
+        "relation_note": "page_site is the site where the player/page was observed; page_title is the title observed at/near the event; media_source_host is the host serving this candidate"
+      },
+      "playback": {
+        "player_id": "player-fa53800feae8f39a",
+        "player_context_duration_seconds": 322.8,
+        "player_context_duration_display": "5:22",
+        "duration_meaning": "duration of the linked player element; NOT the duration of this individual network file/segment",
+        "duration_source": "native_media_element",
+        "duration_note": "player duration may be unavailable for segmented, live, DRM, or non-native players"
+      },
+      "ad_review": {
+        "status": "NOT_FLAGGED_BY_MEDIA_SIZE_OR_PLAYER_DURATION",
+        "possible_ad": false,
+        "reasons": [],
+        "file_size_bytes": null,
+        "small_file_threshold_bytes": 2000000,
+        "player_context_duration_seconds": 322.8,
+        "short_duration_threshold_seconds": 60,
+        "applied_only_to_media_payload": true,
+        "warning": "Heuristic only: short legitimate videos and small media payloads/segments can be real content. No observed resource is discarded."
+      }
+    },
+    {
+      "request_id": "req-00000172",
+      "url": "blob:https://p.nnvivi.site/ad41f82a-71d9-4d31-a3d8-35ba8302db1b",
+      "method": "GET",
+      "resource_type": "media",
+      "page_id": "page-00001",
+      "frame_id": "frame-000002",
+      "page_title": "직구 영상 003",
+      "resource_file_name": "ad41f82a-71d9-4d31-a3d8-35ba8302db1b",
+      "timestamp": "2026-12-01T08:50:37.490554+00:00",
+      "category": "MEDIA_DATA",
+      "signals": [
+        "blob-url",
+        "browser-media-resource",
+        "UNCLASSIFIED_REQUEST"
+      ],
+      "extension": "",
+      "content_type": "",
+      "status": null,
+      "request_headers": {
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+        "range": "bytes=0-",
+        "referer": "https://p.nnvivi.site/player.php?k=5f85a51d45488496ea5ed6ac89035fa3"
+      },
+      "confidence": "INFERRED",
+      "downloadability": {
+        "candidate": true,
+        "method": "direct_media_candidate",
+        "score": 0.55,
+        "confidence": "INFERRED",
+        "status": "WEAK_CANDIDATE",
+        "reasons": [
+          "MEDIA_DATA",
+          "browser_media_resource"
+        ]
+      },
+      "server_network": {
+        "hostname": null,
+        "resolved_ips": [],
+        "geo_country": null,
+        "geo_country_confidence": "UNKNOWN",
+        "asn": null,
+        "network": null,
+        "origin_country": null,
+        "note": "IP/ASN/country are not inferred from hostname alone. A resolved IP may belong to a CDN, proxy, Anycast edge, or reverse proxy rather than the origin server."
+      },
+      "redirected_from_request_id": null,
+      "player_relation": {
+        "player_id": "player-fa53800feae8f39a",
+        "confidence": "CONFIRMED",
+        "score": 1.0,
+        "basis": [
+          "page_id_match",
+          "frame_id_match",
+          "temporal_proximity"
+        ]
+      },
+      "site_relation": {
+        "page_url": "https://av19t.com/",
+        "page_title": "직구 영상 003",
+        "page_site": "av19t.com",
+        "media_source_host": "",
+        "page_id": "page-00001",
+        "frame_id": "frame-000002",
+        "relation_note": "page_site is the site where the player/page was observed; page_title is the title observed at/near the event; media_source_host is the host serving this candidate"
+      },
+      "playback": {
+        "player_id": "player-fa53800feae8f39a",
+        "player_context_duration_seconds": 322.8,
+        "player_context_duration_display": "5:22",
+        "duration_meaning": "duration of the linked player element; NOT the duration of this individual network file/segment",
+        "duration_source": "native_media_element",
+        "duration_note": "player duration may be unavailable for segmented, live, DRM, or non-native players"
+      },
+      "ad_review": {
+        "status": "NOT_FLAGGED_BY_MEDIA_SIZE_OR_PLAYER_DURATION",
+        "possible_ad": false,
+        "reasons": [],
+        "file_size_bytes": null,
+        "small_file_threshold_bytes": 2000000,
+        "player_context_duration_seconds": 322.8,
+        "short_duration_threshold_seconds": 60,
+        "applied_only_to_media_payload": true,
+        "warning": "Heuristic only: short legitimate videos and small media payloads/segments can be real content. No observed resource is discarded."
+      }
+    },
+    {
+      "request_id": "req-00000176",
+      "url": "blob:https://p.nnvivi.site/e1c1c5c5-813c-4623-86e8-80fff1896b81",
+      "method": "GET",
+      "resource_type": "script",
+      "page_id": "page-00001",
+      "frame_id": "frame-000002",
+      "page_title": "직구 영상 003",
+      "resource_file_name": "e1c1c5c5-813c-4623-86e8-80fff1896b81",
+      "timestamp": "2026-12-01T08:50:37.683108+00:00",
+      "category": "SCRIPT",
+      "signals": [
+        "blob-url",
+        "large-response",
+        "NON_MEDIA_OR_UNKNOWN_RESPONSE"
+      ],
+      "extension": "",
+      "content_type": "text/javascript",
+      "status": 200,
+      "request_headers": {
+        "accept": "*/*"
+      },
+      "confidence": "PROBABLE",
+      "downloadability": {
+        "candidate": false,
+        "method": "not_media",
+        "score": 0.0,
+        "status": "NOT_CANDIDATE",
+        "reasons": []
+      },
+      "server_network": {
+        "hostname": null,
+        "resolved_ips": [],
+        "geo_country": null,
+        "geo_country_confidence": "UNKNOWN",
+        "asn": null,
+        "network": null,
+        "origin_country": null,
+        "note": "IP/ASN/country are not inferred from hostname alone. A resolved IP may belong to a CDN, proxy, Anycast edge, or reverse proxy rather than the origin server."
+      },
+      "response": {
+        "status": 200,
+        "content_type": "text/javascript",
+        "content_length": "414002",
+        "content_range": null,
+        "headers": {
+          "content-type": "text/javascript",
+          "content-length": "414002"
+        },
+        "content_encoding": null
+      },
+      "redirected_from_request_id": null,
+      "player_relation": {
+        "player_id": "player-fa53800feae8f39a",
+        "confidence": "CONFIRMED",
+        "score": 1.0,
+        "basis": [
+          "page_id_match",
+          "frame_id_match",
+          "temporal_proximity"
+        ]
+      },
+      "site_relation": {
+        "page_url": "https://av19t.com/",
+        "page_title": "직구 영상 003",
+        "page_site": "av19t.com",
+        "media_source_host": "",
+        "page_id": "page-00001",
+        "frame_id": "frame-000002",
+        "relation_note": "page_site is the site where the player/page was observed; page_title is the title observed at/near the event; media_source_host is the host serving this candidate"
+      },
+      "playback": {
+        "player_id": "player-fa53800feae8f39a",
+        "player_context_duration_seconds": 322.8,
+        "player_context_duration_display": "5:22",
+        "duration_meaning": "duration of the linked player element; NOT the duration of this individual network file/segment",
+        "duration_source": "native_media_element",
+        "duration_note": "player duration may be unavailable for segmented, live, DRM, or non-native players"
+      },
+      "ad_review": {
+        "status": "NOT_FLAGGED_BY_MEDIA_SIZE_OR_PLAYER_DURATION",
+        "possible_ad": false,
+        "reasons": [],
+        "file_size_bytes": 414002,
+        "small_file_threshold_bytes": 2000000,
+        "player_context_duration_seconds": 322.8,
+        "short_duration_threshold_seconds": 60,
+        "applied_only_to_media_payload": true,
+        "warning": "Heuristic only: short legitimate videos and small media payloads/segments can be real content. No observed resource is discarded."
+      }
+    },
+    {
+      "request_id": "req-00000186",
+      "url": "https://cdn.plyr.io/static/blank.mp4",
+      "method": "GET",
+      "resource_type": "media",
+      "page_id": "page-00001",
+      "frame_id": "frame-000002",
+      "page_title": "Loading https://av19t.com/bbs/best.php",
+      "resource_file_name": "blank.mp4",
+      "timestamp": "2026-12-01T08:51:00.679321+00:00",
+      "category": "MEDIA_DATA",
+      "signals": [
+        "video-mime",
+        "media-extension",
+        "browser-media-resource",
+        "range-response",
+        "MEDIA_DATA_RESPONSE"
+      ],
+      "extension": ".mp4",
+      "content_type": "video/mp4",
+      "status": 206,
+      "request_headers": {
+        ":authority": "cdn.plyr.io",
+        ":method": "GET",
+        ":path": "/static/blank.mp4",
+        ":scheme": "https",
+        "accept": "*/*",
+        "accept-encoding": "identity",
+        "accept-language": "ko-KR,ko;q=0.9,en-US;q=0.8,en;q=0.7",
+        "priority": "i",
+        "range": "bytes=0-",
+        "referer": "https://p.nnvivi.site/player.php?k=5f85a51d45488496ea5ed6ac89035fa3",
+        "sec-ch-ua": "\"Google Chrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "sec-fetch-dest": "video",
+        "sec-fetch-mode": "no-cors",
+        "sec-fetch-site": "cross-site",
+        "sec-fetch-storage-access": "active",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+      },
+      "confidence": "CONFIRMED",
+      "downloadability": {
+        "candidate": true,
+        "method": "direct_media_candidate",
+        "score": 1.0,
+        "confidence": "CONFIRMED",
+        "status": "STRONG_DIRECT_CANDIDATE",
+        "reasons": [
+          "MEDIA_DATA",
+          "successful_http_status",
+          "media_mime",
+          "browser_media_resource",
+          "range_support_or_range_response",
+          "content_length"
+        ]
+      },
+      "server_network": {
+        "hostname": "cdn.plyr.io",
+        "resolved_ips": [
+          "104.26.13.19",
+          "104.26.12.19",
+          "172.67.69.227"
+        ],
+        "geo_country": null,
+        "geo_country_confidence": "UNKNOWN",
+        "asn": null,
+        "network": null,
+        "origin_country": null,
+        "note": "IP/ASN/country are not inferred from hostname alone. A resolved IP may belong to a CDN, proxy, Anycast edge, or reverse proxy rather than the origin server."
+      },
+      "response": {
+        "status": 206,
+        "content_type": "video/mp4",
+        "content_length": "1777",
+        "content_range": "bytes 0-1776/1777",
+        "headers": {
+          "content-length": "1777",
+          "content-range": "bytes 0-1776/1777",
+          "age": "2977104",
+          "cache-control": "public, max-age=31536000, s-maxage=31536000, immutable",
+          "cf-cache-status": "HIT",
+          "cf-ray": "a630d8f8b86b92af-NRT",
+          "content-type": "video/mp4",
+          "date": "Tue, 01 Dec 2026 08:51:00 GMT",
+          "etag": "\"08fc2557b6c938f1a251e59b016e90e2\"",
+          "last-modified": "Thu, 20 Apr 2023 10:33:44 GMT",
+          "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=z56hdsyN%2FDFALv7Rpj2fuzVRQ4c8VFe5t%2BXAH%2Buluv0MrV1nvAExTlQ7qrRoJTfkrG68oYRVK%2Fd%2B9%2Bv2cHQGOuQm1GjpE2FjuJNPtm9ljtSxEs9DeBRCSNU2DqVd\"}]}",
+          "server": "cloudflare"
+        },
+        "content_encoding": null
+      },
+      "redirected_from_request_id": null,
+      "player_relation": {
+        "player_id": "player-fa53800feae8f39a",
+        "confidence": "CONFIRMED",
+        "score": 1.0,
+        "basis": [
+          "page_id_match",
+          "frame_id_match",
+          "temporal_proximity"
+        ]
+      },
+      "site_relation": {
+        "page_url": "https://av19t.com/",
+        "page_title": "Loading https://av19t.com/bbs/best.php",
+        "page_site": "av19t.com",
+        "media_source_host": "cdn.plyr.io",
+        "page_id": "page-00001",
+        "frame_id": "frame-000002",
+        "relation_note": "page_site is the site where the player/page was observed; page_title is the title observed at/near the event; media_source_host is the host serving this candidate"
+      },
+      "playback": {
+        "player_id": "player-fa53800feae8f39a",
+        "player_context_duration_seconds": 322.8,
+        "player_context_duration_display": "5:22",
+        "duration_meaning": "duration of the linked player element; NOT the duration of this individual network file/segment",
+        "duration_source": "native_media_element",
+        "duration_note": "player duration may be unavailable for segmented, live, DRM, or non-native players"
+      },
+      "ad_review": {
+        "status": "REVIEW_AS_POSSIBLE_AD",
+        "possible_ad": true,
+        "reasons": [
+          "MEDIA_PAYLOAD_UNDER_2MB_REVIEW"
+        ],
+        "file_size_bytes": 1777,
+        "small_file_threshold_bytes": 2000000,
+        "player_context_duration_seconds": 322.8,
+        "short_duration_threshold_seconds": 60,
+        "applied_only_to_media_payload": true,
+        "warning": "Heuristic only: short legitimate videos and small media payloads/segments can be real content. No observed resource is discarded."
+      }
+    },
+    {
+      "request_id": "req-00000535",
+      "url": "https://k.vdnext.com/cast2/94c8e964f2f987347d61d99e9dabf8eb/v.html?tok=FvGhJtGWzEJPgrlie9qNCw&exp=1796115406",
+      "method": "GET",
+      "resource_type": "xhr",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003",
+      "page_title": "윤드로저 55호 공효진녀 1편",
+      "resource_file_name": "v.html",
+      "timestamp": "2026-12-01T08:51:47.622292+00:00",
+      "category": "MEDIA_MANIFEST",
+      "signals": [
+        "manifest-mime",
+        "PLAYLIST_RESPONSE"
+      ],
+      "extension": ".html",
+      "content_type": "application/vnd.apple.mpegurl",
+      "status": 200,
+      "request_headers": {
+        ":authority": "k.vdnext.com",
+        ":method": "GET",
+        ":path": "/cast2/94c8e964f2f987347d61d99e9dabf8eb/v.html?tok=FvGhJtGWzEJPgrlie9qNCw&exp=1796115406",
+        ":scheme": "https",
+        "accept": "*/*",
+        "accept-encoding": "gzip, deflate, br, zstd",
+        "accept-language": "ko-KR,ko;q=0.9,en-US;q=0.8,en;q=0.7",
+        "origin": "https://p.nnvivi.site",
+        "priority": "u=1, i",
+        "referer": "https://p.nnvivi.site/player.php?k=6c3c44f4b53e95eb3d8d2a6f0cc557e3",
+        "sec-ch-ua": "\"Google Chrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "sec-fetch-dest": "empty",
+        "sec-fetch-mode": "cors",
+        "sec-fetch-site": "cross-site",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+      },
+      "confidence": "PROBABLE",
+      "downloadability": {
+        "candidate": true,
+        "method": "hls_or_dash_manifest",
+        "score": 0.65,
+        "confidence": "PROBABLE",
+        "status": "MANIFEST_CANDIDATE",
+        "reasons": [
+          "MEDIA_MANIFEST",
+          "successful_http_status"
+        ]
+      },
+      "server_network": {
+        "hostname": "k.vdnext.com",
+        "resolved_ips": [
+          "104.21.6.165",
+          "172.67.135.8"
+        ],
+        "geo_country": null,
+        "geo_country_confidence": "UNKNOWN",
+        "asn": null,
+        "network": null,
+        "origin_country": null,
+        "note": "IP/ASN/country are not inferred from hostname alone. A resolved IP may belong to a CDN, proxy, Anycast edge, or reverse proxy rather than the origin server."
+      },
+      "response": {
+        "status": 200,
+        "content_type": "application/vnd.apple.mpegurl",
+        "content_length": null,
+        "content_range": null,
+        "headers": {
+          "access-control-allow-headers": "*",
+          "access-control-allow-methods": "GET, HEAD, OPTIONS",
+          "access-control-allow-origin": "*",
+          "access-control-expose-headers": "Server,range,Content-Length,Content-Range",
+          "alt-svc": "h3=\":443\"; ma=86400",
+          "cache-control": "max-age=8640000",
+          "cf-cache-status": "DYNAMIC",
+          "cf-ray": "a630da1a5eaf06e4-HKG",
+          "content-encoding": "gzip",
+          "content-type": "application/vnd.apple.mpegurl",
+          "date": "Tue, 01 Dec 2026 08:51:47 GMT",
+          "expires": "Thu, 11 Mar 2027 08:51:47 GMT",
+          "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+          "priority": "u=1,i",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=VfCqLoKZm7engTYZF0H9YbrfZ4OIO6OrpCQ43Iw%2FIE1QezKAHo1qWMTU0WbgJk3h5d2dRY0hh2C3T6doEvfe0tc7v%2BzLbEvkh6yTTFtOI7cW207GC3v6prMqPs5SBd0%3D\"}]}",
+          "server": "cloudflare",
+          "server-timing": "cfExtPri",
+          "vary": "Accept-Encoding"
+        },
+        "content_encoding": "gzip"
+      },
+      "redirected_from_request_id": null,
+      "player_relation": {
+        "player_id": "player-6b19ceff1be4365e",
+        "confidence": "CONFIRMED",
+        "score": 1.0,
+        "basis": [
+          "page_id_match",
+          "frame_id_match",
+          "temporal_proximity"
+        ]
+      },
+      "site_relation": {
+        "page_url": "https://av19t.com/",
+        "page_title": "윤드로저 55호 공효진녀 1편",
+        "page_site": "av19t.com",
+        "media_source_host": "k.vdnext.com",
+        "page_id": "page-00001",
+        "frame_id": "frame-000003",
+        "relation_note": "page_site is the site where the player/page was observed; page_title is the title observed at/near the event; media_source_host is the host serving this candidate"
+      },
+      "playback": {
+        "player_id": "player-6b19ceff1be4365e",
+        "player_context_duration_seconds": 1616.1812329999689,
+        "player_context_duration_display": "26:56",
+        "duration_meaning": "duration of the linked player element; NOT the duration of this individual network file/segment",
+        "duration_source": "native_media_element",
+        "duration_note": "player duration may be unavailable for segmented, live, DRM, or non-native players"
+      },
+      "ad_review": {
+        "status": "NOT_FLAGGED_BY_MEDIA_SIZE_OR_PLAYER_DURATION",
+        "possible_ad": false,
+        "reasons": [],
+        "file_size_bytes": null,
+        "small_file_threshold_bytes": 2000000,
+        "player_context_duration_seconds": 1616.1812329999689,
+        "short_duration_threshold_seconds": 60,
+        "applied_only_to_media_payload": true,
+        "warning": "Heuristic only: short legitimate videos and small media payloads/segments can be real content. No observed resource is discarded."
+      }
+    },
+    {
+      "request_id": "req-00000541",
+      "url": "blob:https://p.nnvivi.site/8f3cb9e4-f6e6-417a-b151-0a3effc4e778",
+      "method": "GET",
+      "resource_type": "media",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003",
+      "page_title": "윤드로저 55호 공효진녀 1편",
+      "resource_file_name": "8f3cb9e4-f6e6-417a-b151-0a3effc4e778",
+      "timestamp": "2026-12-01T08:51:47.634753+00:00",
+      "category": "MEDIA_DATA",
+      "signals": [
+        "blob-url",
+        "browser-media-resource",
+        "UNCLASSIFIED_REQUEST"
+      ],
+      "extension": "",
+      "content_type": "",
+      "status": null,
+      "request_headers": {
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+        "range": "bytes=0-",
+        "referer": "https://p.nnvivi.site/player.php?k=6c3c44f4b53e95eb3d8d2a6f0cc557e3"
+      },
+      "confidence": "INFERRED",
+      "downloadability": {
+        "candidate": true,
+        "method": "direct_media_candidate",
+        "score": 0.55,
+        "confidence": "INFERRED",
+        "status": "WEAK_CANDIDATE",
+        "reasons": [
+          "MEDIA_DATA",
+          "browser_media_resource"
+        ]
+      },
+      "server_network": {
+        "hostname": null,
+        "resolved_ips": [],
+        "geo_country": null,
+        "geo_country_confidence": "UNKNOWN",
+        "asn": null,
+        "network": null,
+        "origin_country": null,
+        "note": "IP/ASN/country are not inferred from hostname alone. A resolved IP may belong to a CDN, proxy, Anycast edge, or reverse proxy rather than the origin server."
+      },
+      "redirected_from_request_id": null,
+      "player_relation": {
+        "player_id": "player-6b19ceff1be4365e",
+        "confidence": "CONFIRMED",
+        "score": 1.0,
+        "basis": [
+          "page_id_match",
+          "frame_id_match",
+          "temporal_proximity"
+        ]
+      },
+      "site_relation": {
+        "page_url": "https://av19t.com/",
+        "page_title": "윤드로저 55호 공효진녀 1편",
+        "page_site": "av19t.com",
+        "media_source_host": "",
+        "page_id": "page-00001",
+        "frame_id": "frame-000003",
+        "relation_note": "page_site is the site where the player/page was observed; page_title is the title observed at/near the event; media_source_host is the host serving this candidate"
+      },
+      "playback": {
+        "player_id": "player-6b19ceff1be4365e",
+        "player_context_duration_seconds": 1616.1812329999689,
+        "player_context_duration_display": "26:56",
+        "duration_meaning": "duration of the linked player element; NOT the duration of this individual network file/segment",
+        "duration_source": "native_media_element",
+        "duration_note": "player duration may be unavailable for segmented, live, DRM, or non-native players"
+      },
+      "ad_review": {
+        "status": "NOT_FLAGGED_BY_MEDIA_SIZE_OR_PLAYER_DURATION",
+        "possible_ad": false,
+        "reasons": [],
+        "file_size_bytes": null,
+        "small_file_threshold_bytes": 2000000,
+        "player_context_duration_seconds": 1616.1812329999689,
+        "short_duration_threshold_seconds": 60,
+        "applied_only_to_media_payload": true,
+        "warning": "Heuristic only: short legitimate videos and small media payloads/segments can be real content. No observed resource is discarded."
+      }
+    },
+    {
+      "request_id": "req-00000544",
+      "url": "blob:https://p.nnvivi.site/5e82f096-e0d2-44d9-923d-cd6f65e5d2b0",
+      "method": "GET",
+      "resource_type": "script",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003",
+      "page_title": "윤드로저 55호 공효진녀 1편",
+      "resource_file_name": "5e82f096-e0d2-44d9-923d-cd6f65e5d2b0",
+      "timestamp": "2026-12-01T08:51:48.030787+00:00",
+      "category": "SCRIPT",
+      "signals": [
+        "blob-url",
+        "large-response",
+        "NON_MEDIA_OR_UNKNOWN_RESPONSE"
+      ],
+      "extension": "",
+      "content_type": "text/javascript",
+      "status": 200,
+      "request_headers": {
+        "accept": "*/*"
+      },
+      "confidence": "PROBABLE",
+      "downloadability": {
+        "candidate": false,
+        "method": "not_media",
+        "score": 0.0,
+        "status": "NOT_CANDIDATE",
+        "reasons": []
+      },
+      "server_network": {
+        "hostname": null,
+        "resolved_ips": [],
+        "geo_country": null,
+        "geo_country_confidence": "UNKNOWN",
+        "asn": null,
+        "network": null,
+        "origin_country": null,
+        "note": "IP/ASN/country are not inferred from hostname alone. A resolved IP may belong to a CDN, proxy, Anycast edge, or reverse proxy rather than the origin server."
+      },
+      "response": {
+        "status": 200,
+        "content_type": "text/javascript",
+        "content_length": "414002",
+        "content_range": null,
+        "headers": {
+          "content-type": "text/javascript",
+          "content-length": "414002"
+        },
+        "content_encoding": null
+      },
+      "redirected_from_request_id": null,
+      "player_relation": {
+        "player_id": "player-6b19ceff1be4365e",
+        "confidence": "CONFIRMED",
+        "score": 1.0,
+        "basis": [
+          "page_id_match",
+          "frame_id_match",
+          "temporal_proximity"
+        ]
+      },
+      "site_relation": {
+        "page_url": "https://av19t.com/",
+        "page_title": "윤드로저 55호 공효진녀 1편",
+        "page_site": "av19t.com",
+        "media_source_host": "",
+        "page_id": "page-00001",
+        "frame_id": "frame-000003",
+        "relation_note": "page_site is the site where the player/page was observed; page_title is the title observed at/near the event; media_source_host is the host serving this candidate"
+      },
+      "playback": {
+        "player_id": "player-6b19ceff1be4365e",
+        "player_context_duration_seconds": 1616.1812329999689,
+        "player_context_duration_display": "26:56",
+        "duration_meaning": "duration of the linked player element; NOT the duration of this individual network file/segment",
+        "duration_source": "native_media_element",
+        "duration_note": "player duration may be unavailable for segmented, live, DRM, or non-native players"
+      },
+      "ad_review": {
+        "status": "NOT_FLAGGED_BY_MEDIA_SIZE_OR_PLAYER_DURATION",
+        "possible_ad": false,
+        "reasons": [],
+        "file_size_bytes": 414002,
+        "small_file_threshold_bytes": 2000000,
+        "player_context_duration_seconds": 1616.1812329999689,
+        "short_duration_threshold_seconds": 60,
+        "applied_only_to_media_payload": true,
+        "warning": "Heuristic only: short legitimate videos and small media payloads/segments can be real content. No observed resource is discarded."
+      }
+    },
+    {
+      "request_id": "req-00000616",
+      "url": "https://cdn.plyr.io/static/blank.mp4",
+      "method": "GET",
+      "resource_type": "media",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003",
+      "page_title": "Loading https://av19t.com/bbs/search.php?sfl=wr_subject%7C%7Cwr_content&sop=and&rows=24&onetable=&page=1&stx=%EC%9C%A4%EB%93%9C%EB%A1%9C%EC%A0%80",
+      "resource_file_name": "blank.mp4",
+      "timestamp": "2026-12-01T08:52:18.723742+00:00",
+      "category": "MEDIA_DATA",
+      "signals": [
+        "video-mime",
+        "media-extension",
+        "browser-media-resource",
+        "range-response",
+        "MEDIA_DATA_RESPONSE"
+      ],
+      "extension": ".mp4",
+      "content_type": "video/mp4",
+      "status": 206,
+      "request_headers": {
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "https://p.nnvivi.site/player.php?k=6c3c44f4b53e95eb3d8d2a6f0cc557e3",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Google Chrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\"",
+        "range": "bytes=0-",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "confidence": "CONFIRMED",
+      "downloadability": {
+        "candidate": true,
+        "method": "direct_media_candidate",
+        "score": 1.0,
+        "confidence": "CONFIRMED",
+        "status": "STRONG_DIRECT_CANDIDATE",
+        "reasons": [
+          "MEDIA_DATA",
+          "successful_http_status",
+          "media_mime",
+          "browser_media_resource",
+          "range_support_or_range_response",
+          "content_length"
+        ]
+      },
+      "server_network": {
+        "hostname": "cdn.plyr.io",
+        "resolved_ips": [
+          "104.26.13.19",
+          "104.26.12.19",
+          "172.67.69.227"
+        ],
+        "geo_country": null,
+        "geo_country_confidence": "UNKNOWN",
+        "asn": null,
+        "network": null,
+        "origin_country": null,
+        "note": "IP/ASN/country are not inferred from hostname alone. A resolved IP may belong to a CDN, proxy, Anycast edge, or reverse proxy rather than the origin server."
+      },
+      "response": {
+        "status": 206,
+        "content_type": "video/mp4",
+        "content_length": "1777",
+        "content_range": "bytes 0-1776/1777",
+        "headers": {
+          "cache-control": "public, max-age=31536000, s-maxage=31536000, immutable",
+          "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+          "cf-cache-status": "HIT",
+          "etag": "\"08fc2557b6c938f1a251e59b016e90e2\"",
+          "age": "2977104",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=z56hdsyN%2FDFALv7Rpj2fuzVRQ4c8VFe5t%2BXAH%2Buluv0MrV1nvAExTlQ7qrRoJTfkrG68oYRVK%2Fd%2B9%2Bv2cHQGOuQm1GjpE2FjuJNPtm9ljtSxEs9DeBRCSNU2DqVd\"}]}",
+          "content-range": "bytes 0-1776/1777",
+          "cf-ray": "a630d8f8b86b92af-NRT",
+          "content-length": "1777",
+          "date": "Tue, 01 Dec 2026 08:51:00 GMT",
+          "content-type": "video/mp4",
+          "last-modified": "Thu, 20 Apr 2023 10:33:44 GMT",
+          "server": "cloudflare"
+        },
+        "content_encoding": null
+      },
+      "redirected_from_request_id": null,
+      "player_relation": {
+        "player_id": "player-6b19ceff1be4365e",
+        "confidence": "CONFIRMED",
+        "score": 1.0,
+        "basis": [
+          "page_id_match",
+          "frame_id_match",
+          "temporal_proximity"
+        ]
+      },
+      "site_relation": {
+        "page_url": "https://av19t.com/",
+        "page_title": "Loading https://av19t.com/bbs/search.php?sfl=wr_subject%7C%7Cwr_content&sop=and&rows=24&onetable=&page=1&stx=%EC%9C%A4%EB%93%9C%EB%A1%9C%EC%A0%80",
+        "page_site": "av19t.com",
+        "media_source_host": "cdn.plyr.io",
+        "page_id": "page-00001",
+        "frame_id": "frame-000003",
+        "relation_note": "page_site is the site where the player/page was observed; page_title is the title observed at/near the event; media_source_host is the host serving this candidate"
+      },
+      "playback": {
+        "player_id": "player-6b19ceff1be4365e",
+        "player_context_duration_seconds": 1616.1812329999689,
+        "player_context_duration_display": "26:56",
+        "duration_meaning": "duration of the linked player element; NOT the duration of this individual network file/segment",
+        "duration_source": "native_media_element",
+        "duration_note": "player duration may be unavailable for segmented, live, DRM, or non-native players"
+      },
+      "ad_review": {
+        "status": "REVIEW_AS_POSSIBLE_AD",
+        "possible_ad": true,
+        "reasons": [
+          "MEDIA_PAYLOAD_UNDER_2MB_REVIEW"
+        ],
+        "file_size_bytes": 1777,
+        "small_file_threshold_bytes": 2000000,
+        "player_context_duration_seconds": 1616.1812329999689,
+        "short_duration_threshold_seconds": 60,
+        "applied_only_to_media_payload": true,
+        "warning": "Heuristic only: short legitimate videos and small media payloads/segments can be real content. No observed resource is discarded."
+      }
+    },
+    {
+      "request_id": "req-00000811",
+      "url": "https://k.vdnext.com/n6/make/efa0fd03b120ad30292b9d017ef85f3a/script.html?tok=Fn6eqxrtzd9a2poi7pxDAA&exp=1796129549",
+      "method": "GET",
+      "resource_type": "xhr",
+      "page_id": "page-00002",
+      "frame_id": "frame-000005",
+      "page_title": "윤드로저 야동 - 인천 국제고 선생님 20200712",
+      "resource_file_name": "script.html",
+      "timestamp": "2026-12-01T08:52:30.505197+00:00",
+      "category": "MEDIA_MANIFEST",
+      "signals": [
+        "manifest-mime",
+        "PLAYLIST_RESPONSE"
+      ],
+      "extension": ".html",
+      "content_type": "application/vnd.apple.mpegurl",
+      "status": 200,
+      "request_headers": {
+        ":authority": "k.vdnext.com",
+        ":method": "GET",
+        ":path": "/n6/make/efa0fd03b120ad30292b9d017ef85f3a/script.html?tok=Fn6eqxrtzd9a2poi7pxDAA&exp=1796129549",
+        ":scheme": "https",
+        "accept": "*/*",
+        "accept-encoding": "gzip, deflate, br, zstd",
+        "accept-language": "ko-KR,ko;q=0.9,en-US;q=0.8,en;q=0.7",
+        "origin": "https://p.nnvivi.site",
+        "priority": "u=1, i",
+        "referer": "https://p.nnvivi.site/",
+        "sec-ch-ua": "\"Google Chrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "sec-fetch-dest": "empty",
+        "sec-fetch-mode": "cors",
+        "sec-fetch-site": "cross-site",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+      },
+      "confidence": "PROBABLE",
+      "downloadability": {
+        "candidate": true,
+        "method": "hls_or_dash_manifest",
+        "score": 0.65,
+        "confidence": "PROBABLE",
+        "status": "MANIFEST_CANDIDATE",
+        "reasons": [
+          "MEDIA_MANIFEST",
+          "successful_http_status"
+        ]
+      },
+      "server_network": {
+        "hostname": "k.vdnext.com",
+        "resolved_ips": [
+          "104.21.6.165",
+          "172.67.135.8"
+        ],
+        "geo_country": null,
+        "geo_country_confidence": "UNKNOWN",
+        "asn": null,
+        "network": null,
+        "origin_country": null,
+        "note": "IP/ASN/country are not inferred from hostname alone. A resolved IP may belong to a CDN, proxy, Anycast edge, or reverse proxy rather than the origin server."
+      },
+      "response": {
+        "status": 200,
+        "content_type": "application/vnd.apple.mpegurl",
+        "content_length": null,
+        "content_range": null,
+        "headers": {
+          "access-control-allow-headers": "*",
+          "access-control-allow-methods": "GET, HEAD, OPTIONS",
+          "access-control-allow-origin": "*",
+          "access-control-expose-headers": "Server,range,Content-Length,Content-Range",
+          "alt-svc": "h3=\":443\"; ma=86400",
+          "cache-control": "max-age=8640000",
+          "cf-cache-status": "DYNAMIC",
+          "cf-ray": "a630db279f3906e4-HKG",
+          "content-encoding": "zstd",
+          "content-type": "application/vnd.apple.mpegurl",
+          "date": "Tue, 01 Dec 2026 08:52:30 GMT",
+          "expires": "Thu, 11 Mar 2027 08:52:30 GMT",
+          "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+          "priority": "u=1,i",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=RKGCh0VaGTZxTMzfXjFpEBzfYREndx8K2PXjPspLNQwhnP9mcZy2N7vwBu2gwx3mescysv%2FJ0qhaaVwLQY2Se2GD79AuZCbdMSHf%2F84tHeo2RwFdbfgn26RaL24vZOc%3D\"}]}",
+          "server": "cloudflare",
+          "server-timing": "cfExtPri"
+        },
+        "content_encoding": "zstd"
+      },
+      "redirected_from_request_id": null,
+      "player_relation": {
+        "player_id": "player-57777bc3d1210c01",
+        "confidence": "CONFIRMED",
+        "score": 1.0,
+        "basis": [
+          "page_id_match",
+          "frame_id_match",
+          "temporal_proximity"
+        ]
+      },
+      "site_relation": {
+        "page_url": "https://av19t.com/korea/5",
+        "page_title": "윤드로저 야동 - 인천 국제고 선생님 20200712",
+        "page_site": "av19t.com",
+        "media_source_host": "k.vdnext.com",
+        "page_id": "page-00002",
+        "frame_id": "frame-000005",
+        "relation_note": "page_site is the site where the player/page was observed; page_title is the title observed at/near the event; media_source_host is the host serving this candidate"
+      },
+      "playback": {
+        "player_id": "player-57777bc3d1210c01",
+        "player_context_duration_seconds": 946.0914419999993,
+        "player_context_duration_display": "15:46",
+        "duration_meaning": "duration of the linked player element; NOT the duration of this individual network file/segment",
+        "duration_source": "native_media_element",
+        "duration_note": "player duration may be unavailable for segmented, live, DRM, or non-native players"
+      },
+      "ad_review": {
+        "status": "NOT_FLAGGED_BY_MEDIA_SIZE_OR_PLAYER_DURATION",
+        "possible_ad": false,
+        "reasons": [],
+        "file_size_bytes": null,
+        "small_file_threshold_bytes": 2000000,
+        "player_context_duration_seconds": 946.0914419999993,
+        "short_duration_threshold_seconds": 60,
+        "applied_only_to_media_payload": true,
+        "warning": "Heuristic only: short legitimate videos and small media payloads/segments can be real content. No observed resource is discarded."
+      }
+    },
+    {
+      "request_id": "req-00000814",
+      "url": "blob:https://p.nnvivi.site/f53e34e9-c353-4934-8804-789d826937f5",
+      "method": "GET",
+      "resource_type": "media",
+      "page_id": "page-00002",
+      "frame_id": "frame-000005",
+      "page_title": "윤드로저 야동 - 인천 국제고 선생님 20200712",
+      "resource_file_name": "f53e34e9-c353-4934-8804-789d826937f5",
+      "timestamp": "2026-12-01T08:52:30.575768+00:00",
+      "category": "MEDIA_DATA",
+      "signals": [
+        "blob-url",
+        "browser-media-resource",
+        "UNCLASSIFIED_REQUEST"
+      ],
+      "extension": "",
+      "content_type": "",
+      "status": null,
+      "request_headers": {
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+        "range": "bytes=0-",
+        "referer": ""
+      },
+      "confidence": "INFERRED",
+      "downloadability": {
+        "candidate": true,
+        "method": "direct_media_candidate",
+        "score": 0.55,
+        "confidence": "INFERRED",
+        "status": "WEAK_CANDIDATE",
+        "reasons": [
+          "MEDIA_DATA",
+          "browser_media_resource"
+        ]
+      },
+      "server_network": {
+        "hostname": null,
+        "resolved_ips": [],
+        "geo_country": null,
+        "geo_country_confidence": "UNKNOWN",
+        "asn": null,
+        "network": null,
+        "origin_country": null,
+        "note": "IP/ASN/country are not inferred from hostname alone. A resolved IP may belong to a CDN, proxy, Anycast edge, or reverse proxy rather than the origin server."
+      },
+      "redirected_from_request_id": null,
+      "player_relation": {
+        "player_id": "player-57777bc3d1210c01",
+        "confidence": "CONFIRMED",
+        "score": 1.0,
+        "basis": [
+          "page_id_match",
+          "frame_id_match",
+          "temporal_proximity"
+        ]
+      },
+      "site_relation": {
+        "page_url": "https://av19t.com/korea/5",
+        "page_title": "윤드로저 야동 - 인천 국제고 선생님 20200712",
+        "page_site": "av19t.com",
+        "media_source_host": "",
+        "page_id": "page-00002",
+        "frame_id": "frame-000005",
+        "relation_note": "page_site is the site where the player/page was observed; page_title is the title observed at/near the event; media_source_host is the host serving this candidate"
+      },
+      "playback": {
+        "player_id": "player-57777bc3d1210c01",
+        "player_context_duration_seconds": 946.0914419999993,
+        "player_context_duration_display": "15:46",
+        "duration_meaning": "duration of the linked player element; NOT the duration of this individual network file/segment",
+        "duration_source": "native_media_element",
+        "duration_note": "player duration may be unavailable for segmented, live, DRM, or non-native players"
+      },
+      "ad_review": {
+        "status": "NOT_FLAGGED_BY_MEDIA_SIZE_OR_PLAYER_DURATION",
+        "possible_ad": false,
+        "reasons": [],
+        "file_size_bytes": null,
+        "small_file_threshold_bytes": 2000000,
+        "player_context_duration_seconds": 946.0914419999993,
+        "short_duration_threshold_seconds": 60,
+        "applied_only_to_media_payload": true,
+        "warning": "Heuristic only: short legitimate videos and small media payloads/segments can be real content. No observed resource is discarded."
+      }
+    },
+    {
+      "request_id": "req-00000816",
+      "url": "blob:https://p.nnvivi.site/86664e2b-e2ae-4e9c-a308-958af0cdbfed",
+      "method": "GET",
+      "resource_type": "script",
+      "page_id": "page-00002",
+      "frame_id": "frame-000005",
+      "page_title": "윤드로저 야동 - 인천 국제고 선생님 20200712",
+      "resource_file_name": "86664e2b-e2ae-4e9c-a308-958af0cdbfed",
+      "timestamp": "2026-12-01T08:52:31.137236+00:00",
+      "category": "SCRIPT",
+      "signals": [
+        "blob-url",
+        "large-response",
+        "NON_MEDIA_OR_UNKNOWN_RESPONSE"
+      ],
+      "extension": "",
+      "content_type": "text/javascript",
+      "status": 200,
+      "request_headers": {
+        "accept": "*/*"
+      },
+      "confidence": "PROBABLE",
+      "downloadability": {
+        "candidate": false,
+        "method": "not_media",
+        "score": 0.0,
+        "status": "NOT_CANDIDATE",
+        "reasons": []
+      },
+      "server_network": {
+        "hostname": null,
+        "resolved_ips": [],
+        "geo_country": null,
+        "geo_country_confidence": "UNKNOWN",
+        "asn": null,
+        "network": null,
+        "origin_country": null,
+        "note": "IP/ASN/country are not inferred from hostname alone. A resolved IP may belong to a CDN, proxy, Anycast edge, or reverse proxy rather than the origin server."
+      },
+      "response": {
+        "status": 200,
+        "content_type": "text/javascript",
+        "content_length": "552777",
+        "content_range": null,
+        "headers": {
+          "content-type": "text/javascript",
+          "content-length": "552777"
+        },
+        "content_encoding": null
+      },
+      "redirected_from_request_id": null,
+      "player_relation": {
+        "player_id": "player-57777bc3d1210c01",
+        "confidence": "CONFIRMED",
+        "score": 1.0,
+        "basis": [
+          "page_id_match",
+          "frame_id_match",
+          "temporal_proximity"
+        ]
+      },
+      "site_relation": {
+        "page_url": "https://av19t.com/korea/5",
+        "page_title": "윤드로저 야동 - 인천 국제고 선생님 20200712",
+        "page_site": "av19t.com",
+        "media_source_host": "",
+        "page_id": "page-00002",
+        "frame_id": "frame-000005",
+        "relation_note": "page_site is the site where the player/page was observed; page_title is the title observed at/near the event; media_source_host is the host serving this candidate"
+      },
+      "playback": {
+        "player_id": "player-57777bc3d1210c01",
+        "player_context_duration_seconds": 946.0914419999993,
+        "player_context_duration_display": "15:46",
+        "duration_meaning": "duration of the linked player element; NOT the duration of this individual network file/segment",
+        "duration_source": "native_media_element",
+        "duration_note": "player duration may be unavailable for segmented, live, DRM, or non-native players"
+      },
+      "ad_review": {
+        "status": "NOT_FLAGGED_BY_MEDIA_SIZE_OR_PLAYER_DURATION",
+        "possible_ad": false,
+        "reasons": [],
+        "file_size_bytes": 552777,
+        "small_file_threshold_bytes": 2000000,
+        "player_context_duration_seconds": 946.0914419999993,
+        "short_duration_threshold_seconds": 60,
+        "applied_only_to_media_payload": true,
+        "warning": "Heuristic only: short legitimate videos and small media payloads/segments can be real content. No observed resource is discarded."
+      }
+    },
+    {
+      "request_id": "req-00000964",
+      "url": "https://k.vdnext.com/n6/make/6327cf6f7def0e6e44f476d7c3a64254/script.html?tok=IM6Kd14fS_FNbrWxr7Bn7w&exp=1796129592",
+      "method": "GET",
+      "resource_type": "xhr",
+      "page_id": "page-00003",
+      "frame_id": "frame-000007",
+      "page_title": "한국야동 - 93년생 미녀 아내",
+      "resource_file_name": "script.html",
+      "timestamp": "2026-12-01T08:53:13.714025+00:00",
+      "category": "MEDIA_MANIFEST",
+      "signals": [
+        "manifest-mime",
+        "PLAYLIST_RESPONSE"
+      ],
+      "extension": ".html",
+      "content_type": "application/vnd.apple.mpegurl",
+      "status": 200,
+      "request_headers": {
+        ":authority": "k.vdnext.com",
+        ":method": "GET",
+        ":path": "/n6/make/6327cf6f7def0e6e44f476d7c3a64254/script.html?tok=IM6Kd14fS_FNbrWxr7Bn7w&exp=1796129592",
+        ":scheme": "https",
+        "accept": "*/*",
+        "accept-encoding": "gzip, deflate, br, zstd",
+        "accept-language": "ko-KR,ko;q=0.9,en-US;q=0.8,en;q=0.7",
+        "origin": "https://p.nnvivi.site",
+        "priority": "u=1, i",
+        "referer": "https://p.nnvivi.site/",
+        "sec-ch-ua": "\"Google Chrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "sec-fetch-dest": "empty",
+        "sec-fetch-mode": "cors",
+        "sec-fetch-site": "cross-site",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+      },
+      "confidence": "PROBABLE",
+      "downloadability": {
+        "candidate": true,
+        "method": "hls_or_dash_manifest",
+        "score": 0.65,
+        "confidence": "PROBABLE",
+        "status": "MANIFEST_CANDIDATE",
+        "reasons": [
+          "MEDIA_MANIFEST",
+          "successful_http_status"
+        ]
+      },
+      "server_network": {
+        "hostname": "k.vdnext.com",
+        "resolved_ips": [
+          "104.21.6.165",
+          "172.67.135.8"
+        ],
+        "geo_country": null,
+        "geo_country_confidence": "UNKNOWN",
+        "asn": null,
+        "network": null,
+        "origin_country": null,
+        "note": "IP/ASN/country are not inferred from hostname alone. A resolved IP may belong to a CDN, proxy, Anycast edge, or reverse proxy rather than the origin server."
+      },
+      "response": {
+        "status": 200,
+        "content_type": "application/vnd.apple.mpegurl",
+        "content_length": null,
+        "content_range": null,
+        "headers": {
+          "access-control-allow-headers": "*",
+          "access-control-allow-methods": "GET, HEAD, OPTIONS",
+          "access-control-allow-origin": "*",
+          "access-control-expose-headers": "Server,range,Content-Length,Content-Range",
+          "alt-svc": "h3=\":443\"; ma=86400",
+          "cache-control": "max-age=8640000",
+          "cf-cache-status": "DYNAMIC",
+          "cf-ray": "a630dc35a9cee2f0-HKG",
+          "content-encoding": "zstd",
+          "content-type": "application/vnd.apple.mpegurl",
+          "date": "Tue, 01 Dec 2026 08:53:13 GMT",
+          "expires": "Thu, 11 Mar 2027 08:53:13 GMT",
+          "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+          "priority": "u=1,i",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Si7GGaTaGimBiFjju%2F1kAe8GtCLd%2BPWi50sYn%2FhjxKVdNIJ4wYCCfhij4lp0NBkKD2j5yQRYorIMhLwgD3TebdyQmpfTXnF7v%2F2jzPOL7h1WGUu%2FAsWipZPJ%2B8XUJOI%3D\"}]}",
+          "server": "cloudflare",
+          "server-timing": "cfExtPri"
+        },
+        "content_encoding": "zstd"
+      },
+      "redirected_from_request_id": null,
+      "player_relation": {
+        "player_id": "player-99853ef913d42407",
+        "confidence": "CONFIRMED",
+        "score": 1.0,
+        "basis": [
+          "page_id_match",
+          "frame_id_match",
+          "temporal_proximity"
+        ]
+      },
+      "site_relation": {
+        "page_url": "https://av19t.com/korea/491",
+        "page_title": "한국야동 - 93년생 미녀 아내",
+        "page_site": "av19t.com",
+        "media_source_host": "k.vdnext.com",
+        "page_id": "page-00003",
+        "frame_id": "frame-000007",
+        "relation_note": "page_site is the site where the player/page was observed; page_title is the title observed at/near the event; media_source_host is the host serving this candidate"
+      },
+      "playback": {
+        "player_id": "player-99853ef913d42407",
+        "player_context_duration_seconds": 651.8845689999993,
+        "player_context_duration_display": "10:51",
+        "duration_meaning": "duration of the linked player element; NOT the duration of this individual network file/segment",
+        "duration_source": "native_media_element",
+        "duration_note": "player duration may be unavailable for segmented, live, DRM, or non-native players"
+      },
+      "ad_review": {
+        "status": "NOT_FLAGGED_BY_MEDIA_SIZE_OR_PLAYER_DURATION",
+        "possible_ad": false,
+        "reasons": [],
+        "file_size_bytes": null,
+        "small_file_threshold_bytes": 2000000,
+        "player_context_duration_seconds": 651.8845689999993,
+        "short_duration_threshold_seconds": 60,
+        "applied_only_to_media_payload": true,
+        "warning": "Heuristic only: short legitimate videos and small media payloads/segments can be real content. No observed resource is discarded."
+      }
+    },
+    {
+      "request_id": "req-00000967",
+      "url": "blob:https://p.nnvivi.site/135286ab-2bee-4229-9d25-d3ad050e5c7a",
+      "method": "GET",
+      "resource_type": "media",
+      "page_id": "page-00003",
+      "frame_id": "frame-000007",
+      "page_title": "한국야동 - 93년생 미녀 아내",
+      "resource_file_name": "135286ab-2bee-4229-9d25-d3ad050e5c7a",
+      "timestamp": "2026-12-01T08:53:14.139707+00:00",
+      "category": "MEDIA_DATA",
+      "signals": [
+        "blob-url",
+        "browser-media-resource",
+        "UNCLASSIFIED_REQUEST"
+      ],
+      "extension": "",
+      "content_type": "",
+      "status": null,
+      "request_headers": {
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+        "range": "bytes=0-",
+        "referer": ""
+      },
+      "confidence": "INFERRED",
+      "downloadability": {
+        "candidate": true,
+        "method": "direct_media_candidate",
+        "score": 0.55,
+        "confidence": "INFERRED",
+        "status": "WEAK_CANDIDATE",
+        "reasons": [
+          "MEDIA_DATA",
+          "browser_media_resource"
+        ]
+      },
+      "server_network": {
+        "hostname": null,
+        "resolved_ips": [],
+        "geo_country": null,
+        "geo_country_confidence": "UNKNOWN",
+        "asn": null,
+        "network": null,
+        "origin_country": null,
+        "note": "IP/ASN/country are not inferred from hostname alone. A resolved IP may belong to a CDN, proxy, Anycast edge, or reverse proxy rather than the origin server."
+      },
+      "redirected_from_request_id": null,
+      "player_relation": {
+        "player_id": "player-99853ef913d42407",
+        "confidence": "CONFIRMED",
+        "score": 1.0,
+        "basis": [
+          "page_id_match",
+          "frame_id_match",
+          "temporal_proximity"
+        ]
+      },
+      "site_relation": {
+        "page_url": "https://av19t.com/korea/491",
+        "page_title": "한국야동 - 93년생 미녀 아내",
+        "page_site": "av19t.com",
+        "media_source_host": "",
+        "page_id": "page-00003",
+        "frame_id": "frame-000007",
+        "relation_note": "page_site is the site where the player/page was observed; page_title is the title observed at/near the event; media_source_host is the host serving this candidate"
+      },
+      "playback": {
+        "player_id": "player-99853ef913d42407",
+        "player_context_duration_seconds": 651.8845689999993,
+        "player_context_duration_display": "10:51",
+        "duration_meaning": "duration of the linked player element; NOT the duration of this individual network file/segment",
+        "duration_source": "native_media_element",
+        "duration_note": "player duration may be unavailable for segmented, live, DRM, or non-native players"
+      },
+      "ad_review": {
+        "status": "NOT_FLAGGED_BY_MEDIA_SIZE_OR_PLAYER_DURATION",
+        "possible_ad": false,
+        "reasons": [],
+        "file_size_bytes": null,
+        "small_file_threshold_bytes": 2000000,
+        "player_context_duration_seconds": 651.8845689999993,
+        "short_duration_threshold_seconds": 60,
+        "applied_only_to_media_payload": true,
+        "warning": "Heuristic only: short legitimate videos and small media payloads/segments can be real content. No observed resource is discarded."
+      }
+    },
+    {
+      "request_id": "req-00000969",
+      "url": "blob:https://p.nnvivi.site/0fcfc33c-08f4-4312-8c9f-715ea19cf4e4",
+      "method": "GET",
+      "resource_type": "script",
+      "page_id": "page-00003",
+      "frame_id": "frame-000007",
+      "page_title": "한국야동 - 93년생 미녀 아내",
+      "resource_file_name": "0fcfc33c-08f4-4312-8c9f-715ea19cf4e4",
+      "timestamp": "2026-12-01T08:53:14.242346+00:00",
+      "category": "SCRIPT",
+      "signals": [
+        "blob-url",
+        "large-response",
+        "NON_MEDIA_OR_UNKNOWN_RESPONSE"
+      ],
+      "extension": "",
+      "content_type": "text/javascript",
+      "status": 200,
+      "request_headers": {
+        "accept": "*/*"
+      },
+      "confidence": "PROBABLE",
+      "downloadability": {
+        "candidate": false,
+        "method": "not_media",
+        "score": 0.0,
+        "status": "NOT_CANDIDATE",
+        "reasons": []
+      },
+      "server_network": {
+        "hostname": null,
+        "resolved_ips": [],
+        "geo_country": null,
+        "geo_country_confidence": "UNKNOWN",
+        "asn": null,
+        "network": null,
+        "origin_country": null,
+        "note": "IP/ASN/country are not inferred from hostname alone. A resolved IP may belong to a CDN, proxy, Anycast edge, or reverse proxy rather than the origin server."
+      },
+      "response": {
+        "status": 200,
+        "content_type": "text/javascript",
+        "content_length": "552777",
+        "content_range": null,
+        "headers": {
+          "content-type": "text/javascript",
+          "content-length": "552777"
+        },
+        "content_encoding": null
+      },
+      "redirected_from_request_id": null,
+      "player_relation": {
+        "player_id": "player-99853ef913d42407",
+        "confidence": "CONFIRMED",
+        "score": 1.0,
+        "basis": [
+          "page_id_match",
+          "frame_id_match",
+          "temporal_proximity"
+        ]
+      },
+      "site_relation": {
+        "page_url": "https://av19t.com/korea/491",
+        "page_title": "한국야동 - 93년생 미녀 아내",
+        "page_site": "av19t.com",
+        "media_source_host": "",
+        "page_id": "page-00003",
+        "frame_id": "frame-000007",
+        "relation_note": "page_site is the site where the player/page was observed; page_title is the title observed at/near the event; media_source_host is the host serving this candidate"
+      },
+      "playback": {
+        "player_id": "player-99853ef913d42407",
+        "player_context_duration_seconds": 651.8845689999993,
+        "player_context_duration_display": "10:51",
+        "duration_meaning": "duration of the linked player element; NOT the duration of this individual network file/segment",
+        "duration_source": "native_media_element",
+        "duration_note": "player duration may be unavailable for segmented, live, DRM, or non-native players"
+      },
+      "ad_review": {
+        "status": "NOT_FLAGGED_BY_MEDIA_SIZE_OR_PLAYER_DURATION",
+        "possible_ad": false,
+        "reasons": [],
+        "file_size_bytes": 552777,
+        "small_file_threshold_bytes": 2000000,
+        "player_context_duration_seconds": 651.8845689999993,
+        "short_duration_threshold_seconds": 60,
+        "applied_only_to_media_payload": true,
+        "warning": "Heuristic only: short legitimate videos and small media payloads/segments can be real content. No observed resource is discarded."
+      }
+    },
+    {
+      "request_id": "req-00001430",
+      "url": "https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NjExNTI1MCwiZXhwIjoxNzk2MTE1NTUwLCJpZCI6NDA5NDE1LCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTEvMzAvZDFiZDhlNzktMGUyYS00MzQ1LWI0MTMtODZiM2Y4YTg2ZGRiL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNTkuMC4wLjApIn0.0HiF1G1s6Wtt52ztF-ZD14EZPND4WqGvxMZP3_Lmloc",
+      "method": "GET",
+      "resource_type": "xhr",
+      "page_id": "page-00001",
+      "frame_id": "frame-000010",
+      "page_title": "그렘린 (2017) - 본편 - 무비킹",
+      "resource_file_name": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NjExNTI1MCwiZXhwIjoxNzk2MTE1NTUwLCJpZCI6NDA5NDE1LCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTEvMzAvZDFiZDhlNzktMGUyYS00MzQ1LWI0MTMtODZiM2Y4YTg2ZGRiL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNTkuMC4wLjApIn0.0HiF1G1s6Wtt52ztF-ZD14EZPND4WqGvxMZP3_Lmloc",
+      "timestamp": "2026-12-01T08:54:12.332734+00:00",
+      "category": "MEDIA_MANIFEST",
+      "signals": [
+        "manifest-mime",
+        "PLAYLIST_RESPONSE"
+      ],
+      "extension": ".0hif1g1s6wtt52ztf-zd14ezpnd4wqgvxmzp3_lmloc",
+      "content_type": "application/vnd.apple.mpegurl",
+      "status": 200,
+      "request_headers": {
+        ":authority": "player.pongping.top",
+        ":method": "GET",
+        ":path": "/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NjExNTI1MCwiZXhwIjoxNzk2MTE1NTUwLCJpZCI6NDA5NDE1LCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTEvMzAvZDFiZDhlNzktMGUyYS00MzQ1LWI0MTMtODZiM2Y4YTg2ZGRiL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNTkuMC4wLjApIn0.0HiF1G1s6Wtt52ztF-ZD14EZPND4WqGvxMZP3_Lmloc",
+        ":scheme": "https",
+        "accept": "*/*",
+        "accept-encoding": "gzip, deflate, br, zstd",
+        "accept-language": "ko-KR,ko;q=0.9,en-US;q=0.8,en;q=0.7",
+        "origin": "https://player-v2.pongping.top",
+        "priority": "u=1, i",
+        "referer": "https://player-v2.pongping.top/",
+        "sec-ch-ua": "\"Google Chrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "sec-fetch-dest": "empty",
+        "sec-fetch-mode": "cors",
+        "sec-fetch-site": "same-site",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+      },
+      "confidence": "PROBABLE",
+      "downloadability": {
+        "candidate": true,
+        "method": "hls_or_dash_manifest",
+        "score": 0.65,
+        "confidence": "PROBABLE",
+        "status": "MANIFEST_CANDIDATE",
+        "reasons": [
+          "MEDIA_MANIFEST",
+          "successful_http_status"
+        ]
+      },
+      "server_network": {
+        "hostname": "player.pongping.top",
+        "resolved_ips": [
+          "104.21.36.72",
+          "172.67.188.135"
+        ],
+        "geo_country": null,
+        "geo_country_confidence": "UNKNOWN",
+        "asn": null,
+        "network": null,
+        "origin_country": null,
+        "note": "IP/ASN/country are not inferred from hostname alone. A resolved IP may belong to a CDN, proxy, Anycast edge, or reverse proxy rather than the origin server."
+      },
+      "response": {
+        "status": 200,
+        "content_type": "application/vnd.apple.mpegurl",
+        "content_length": null,
+        "content_range": null,
+        "headers": {
+          "access-control-allow-headers": "Range, Origin, Referer, Authorization, Content-Type, Accept",
+          "access-control-allow-methods": "GET, POST, OPTIONS",
+          "access-control-allow-origin": "*",
+          "access-control-expose-headers": "Content-Length, Content-Range",
+          "alt-svc": "h3=\":443\"; ma=86400",
+          "cache-control": "no-cache, no-store, must-revalidate",
+          "cf-cache-status": "DYNAMIC",
+          "cf-ray": "a630dd9fae5c27f4-NRT",
+          "content-disposition": "inline",
+          "content-encoding": "zstd",
+          "content-type": "application/vnd.apple.mpegurl",
+          "date": "Tue, 01 Dec 2026 08:54:11 GMT",
+          "expires": "0",
+          "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+          "pragma": "no-cache",
+          "priority": "u=1,i",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=XTu4h9GLQ5GsniSPA%2B1Pgw0KmDj%2BXpqPbBORBy3n6lyUjZ2kKq2%2FlSlhChV6aeLPaxUT4IaVpaAfyc7yRLQ7gzlxKlkEwBr2MysIIG9Q%2F2OEpfzqIIcXX84E37QVx8Zrpn1FVxyM\"}]}",
+          "server": "cloudflare",
+          "server-timing": "cfExtPri",
+          "set-cookie": "csrf_cookie=221584ff4a3feb374644064d05915f3c; expires=Tue, 01 Dec 2026 10:54:11 GMT; Max-Age=7200; path=/; HttpOnly; SameSite=Strict\nsession=597qbkuj7ulp0agkae4q3edr2i3tmsak; expires=Tue, 01 Dec 2026 10:54:11 GMT; Max-Age=7200; path=/; HttpOnly; SameSite=Lax",
+          "strict-transport-security": "max-age=31536000"
+        },
+        "content_encoding": "zstd"
+      },
+      "redirected_from_request_id": null,
+      "player_relation": {
+        "player_id": "player-647e28b29a38285c",
+        "confidence": "CONFIRMED",
+        "score": 1.0,
+        "basis": [
+          "page_id_match",
+          "frame_id_match",
+          "temporal_proximity"
+        ]
+      },
+      "site_relation": {
+        "page_url": "https://av19t.com/",
+        "page_title": "그렘린 (2017) - 본편 - 무비킹",
+        "page_site": "av19t.com",
+        "media_source_host": "player.pongping.top",
+        "page_id": "page-00001",
+        "frame_id": "frame-000010",
+        "relation_note": "page_site is the site where the player/page was observed; page_title is the title observed at/near the event; media_source_host is the host serving this candidate"
+      },
+      "playback": {
+        "player_id": "player-647e28b29a38285c",
+        "player_context_duration_seconds": 5341.210965999976,
+        "player_context_duration_display": "89:01",
+        "duration_meaning": "duration of the linked player element; NOT the duration of this individual network file/segment",
+        "duration_source": "native_media_element",
+        "duration_note": "player duration may be unavailable for segmented, live, DRM, or non-native players"
+      },
+      "ad_review": {
+        "status": "NOT_FLAGGED_BY_MEDIA_SIZE_OR_PLAYER_DURATION",
+        "possible_ad": false,
+        "reasons": [],
+        "file_size_bytes": null,
+        "small_file_threshold_bytes": 2000000,
+        "player_context_duration_seconds": 5341.210965999976,
+        "short_duration_threshold_seconds": 60,
+        "applied_only_to_media_payload": true,
+        "warning": "Heuristic only: short legitimate videos and small media payloads/segments can be real content. No observed resource is discarded."
+      }
+    },
+    {
+      "request_id": "req-00001832",
+      "url": "https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NjExNTI4MywiZXhwIjoxNzk2MTE1NTgzLCJpZCI6NDA5MzIzLCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTEvMzAvMzA3Y2FhMWEtNDU2Mi00NWI5LTkyMGQtYmFmZTYxNmQzYjMxL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNTkuMC4wLjApIn0.PifJgFoKei-4PEv0dJSud0UGxI9TQ08oPA6oM0LeMu8",
+      "method": "GET",
+      "resource_type": "xhr",
+      "page_id": "page-00001",
+      "frame_id": "frame-000011",
+      "page_title": "100일의 거짓말 (2026) - 최종회 261129 - 무비킹",
+      "resource_file_name": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NjExNTI4MywiZXhwIjoxNzk2MTE1NTgzLCJpZCI6NDA5MzIzLCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTEvMzAvMzA3Y2FhMWEtNDU2Mi00NWI5LTkyMGQtYmFmZTYxNmQzYjMxL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNTkuMC4wLjApIn0.PifJgFoKei-4PEv0dJSud0UGxI9TQ08oPA6oM0LeMu8",
+      "timestamp": "2026-12-01T08:54:45.471686+00:00",
+      "category": "MEDIA_MANIFEST",
+      "signals": [
+        "manifest-mime",
+        "PLAYLIST_RESPONSE"
+      ],
+      "extension": ".pifjgfokei-4pev0djsud0ugxi9tq08opa6om0lemu8",
+      "content_type": "application/vnd.apple.mpegurl",
+      "status": 200,
+      "request_headers": {
+        ":authority": "player.pongping.top",
+        ":method": "GET",
+        ":path": "/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NjExNTI4MywiZXhwIjoxNzk2MTE1NTgzLCJpZCI6NDA5MzIzLCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTEvMzAvMzA3Y2FhMWEtNDU2Mi00NWI5LTkyMGQtYmFmZTYxNmQzYjMxL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNTkuMC4wLjApIn0.PifJgFoKei-4PEv0dJSud0UGxI9TQ08oPA6oM0LeMu8",
+        ":scheme": "https",
+        "accept": "*/*",
+        "accept-encoding": "gzip, deflate, br, zstd",
+        "accept-language": "ko-KR,ko;q=0.9,en-US;q=0.8,en;q=0.7",
+        "origin": "https://player-v2.pongping.top",
+        "priority": "u=1, i",
+        "referer": "https://player-v2.pongping.top/",
+        "sec-ch-ua": "\"Google Chrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "sec-fetch-dest": "empty",
+        "sec-fetch-mode": "cors",
+        "sec-fetch-site": "same-site",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+      },
+      "confidence": "PROBABLE",
+      "downloadability": {
+        "candidate": true,
+        "method": "hls_or_dash_manifest",
+        "score": 0.65,
+        "confidence": "PROBABLE",
+        "status": "MANIFEST_CANDIDATE",
+        "reasons": [
+          "MEDIA_MANIFEST",
+          "successful_http_status"
+        ]
+      },
+      "server_network": {
+        "hostname": "player.pongping.top",
+        "resolved_ips": [
+          "104.21.36.72",
+          "172.67.188.135"
+        ],
+        "geo_country": null,
+        "geo_country_confidence": "UNKNOWN",
+        "asn": null,
+        "network": null,
+        "origin_country": null,
+        "note": "IP/ASN/country are not inferred from hostname alone. A resolved IP may belong to a CDN, proxy, Anycast edge, or reverse proxy rather than the origin server."
+      },
+      "response": {
+        "status": 200,
+        "content_type": "application/vnd.apple.mpegurl",
+        "content_length": null,
+        "content_range": null,
+        "headers": {
+          "access-control-allow-headers": "Range, Origin, Referer, Authorization, Content-Type, Accept",
+          "access-control-allow-methods": "GET, POST, OPTIONS",
+          "access-control-allow-origin": "*",
+          "access-control-expose-headers": "Content-Length, Content-Range",
+          "alt-svc": "h3=\":443\"; ma=86400",
+          "cache-control": "no-cache, no-store, must-revalidate",
+          "cf-cache-status": "DYNAMIC",
+          "cf-ray": "a630de6d691f27f4-NRT",
+          "content-disposition": "inline",
+          "content-encoding": "zstd",
+          "content-type": "application/vnd.apple.mpegurl",
+          "date": "Tue, 01 Dec 2026 08:54:44 GMT",
+          "expires": "0",
+          "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+          "pragma": "no-cache",
+          "priority": "u=1,i",
+          "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=fkbtRmCDI1rXmiYCX7bNoIM9mDh4%2F%2FRRJp04qL6jTGxJPBmRW6LFNSTmRdYQE%2BlFoCV%2BlaF3o1MerIiv6y2wrNol3lejJAuhgEzMwFJC5WIFAZ9WHhdpffCVHmYQGi4LLs5qgZ%2BC\"}]}",
+          "server": "cloudflare",
+          "server-timing": "cfExtPri",
+          "set-cookie": "csrf_cookie=d2d1b97c77c4e3b165fc0452889a1288; expires=Tue, 01 Dec 2026 10:54:44 GMT; Max-Age=7200; path=/; HttpOnly; SameSite=Strict\nsession=ss65bco8g1i2jkv6nq2942cc9m4q7b79; expires=Tue, 01 Dec 2026 10:54:44 GMT; Max-Age=7200; path=/; HttpOnly; SameSite=Lax",
+          "strict-transport-security": "max-age=31536000"
+        },
+        "content_encoding": "zstd"
+      },
+      "redirected_from_request_id": null,
+      "player_relation": {
+        "player_id": "player-b3d2ea20f66c566f",
+        "confidence": "CONFIRMED",
+        "score": 1.0,
+        "basis": [
+          "page_id_match",
+          "frame_id_match",
+          "temporal_proximity"
+        ]
+      },
+      "site_relation": {
+        "page_url": "https://av19t.com/",
+        "page_title": "100일의 거짓말 (2026) - 최종회 261129 - 무비킹",
+        "page_site": "av19t.com",
+        "media_source_host": "player.pongping.top",
+        "page_id": "page-00001",
+        "frame_id": "frame-000011",
+        "relation_note": "page_site is the site where the player/page was observed; page_title is the title observed at/near the event; media_source_host is the host serving this candidate"
+      },
+      "playback": {
+        "player_id": "player-b3d2ea20f66c566f",
+        "player_context_duration_seconds": 6537.764566000117,
+        "player_context_duration_display": "108:57",
+        "duration_meaning": "duration of the linked player element; NOT the duration of this individual network file/segment",
+        "duration_source": "native_media_element",
+        "duration_note": "player duration may be unavailable for segmented, live, DRM, or non-native players"
+      },
+      "ad_review": {
+        "status": "NOT_FLAGGED_BY_MEDIA_SIZE_OR_PLAYER_DURATION",
+        "possible_ad": false,
+        "reasons": [],
+        "file_size_bytes": null,
+        "small_file_threshold_bytes": 2000000,
+        "player_context_duration_seconds": 6537.764566000117,
+        "short_duration_threshold_seconds": 60,
+        "applied_only_to_media_payload": true,
+        "warning": "Heuristic only: short legitimate videos and small media payloads/segments can be real content. No observed resource is discarded."
+      }
+    }
+  ],
+  "blob_urls": [
+    {
+      "request_id": "req-00000172",
+      "url": "blob:https://p.nnvivi.site/ad41f82a-71d9-4d31-a3d8-35ba8302db1b",
+      "method": "GET",
+      "resource_type": "media",
+      "page_id": "page-00001",
+      "frame_id": "frame-000002",
+      "page_title": "직구 영상 003",
+      "resource_file_name": "ad41f82a-71d9-4d31-a3d8-35ba8302db1b",
+      "timestamp": "2026-12-01T08:50:37.490554+00:00",
+      "category": "MEDIA_DATA",
+      "signals": [
+        "blob-url",
+        "browser-media-resource",
+        "UNCLASSIFIED_REQUEST"
+      ],
+      "extension": "",
+      "content_type": "",
+      "status": null,
+      "request_headers": {
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+        "range": "bytes=0-",
+        "referer": "https://p.nnvivi.site/player.php?k=5f85a51d45488496ea5ed6ac89035fa3"
+      },
+      "confidence": "INFERRED",
+      "downloadability": {
+        "candidate": true,
+        "method": "direct_media_candidate",
+        "score": 0.55,
+        "confidence": "INFERRED",
+        "status": "WEAK_CANDIDATE",
+        "reasons": [
+          "MEDIA_DATA",
+          "browser_media_resource"
+        ]
+      },
+      "server_network": {
+        "hostname": null,
+        "resolved_ips": [],
+        "geo_country": null,
+        "geo_country_confidence": "UNKNOWN",
+        "asn": null,
+        "network": null,
+        "origin_country": null,
+        "note": "IP/ASN/country are not inferred from hostname alone. A resolved IP may belong to a CDN, proxy, Anycast edge, or reverse proxy rather than the origin server."
+      },
+      "redirected_from_request_id": null,
+      "player_relation": {
+        "player_id": "player-fa53800feae8f39a",
+        "confidence": "CONFIRMED",
+        "score": 1.0,
+        "basis": [
+          "page_id_match",
+          "frame_id_match",
+          "temporal_proximity"
+        ]
+      },
+      "site_relation": {
+        "page_url": "https://av19t.com/",
+        "page_title": "직구 영상 003",
+        "page_site": "av19t.com",
+        "media_source_host": "",
+        "page_id": "page-00001",
+        "frame_id": "frame-000002",
+        "relation_note": "page_site is the site where the player/page was observed; page_title is the title observed at/near the event; media_source_host is the host serving this candidate"
+      },
+      "playback": {
+        "player_id": "player-fa53800feae8f39a",
+        "player_context_duration_seconds": 322.8,
+        "player_context_duration_display": "5:22",
+        "duration_meaning": "duration of the linked player element; NOT the duration of this individual network file/segment",
+        "duration_source": "native_media_element",
+        "duration_note": "player duration may be unavailable for segmented, live, DRM, or non-native players"
+      },
+      "ad_review": {
+        "status": "NOT_FLAGGED_BY_MEDIA_SIZE_OR_PLAYER_DURATION",
+        "possible_ad": false,
+        "reasons": [],
+        "file_size_bytes": null,
+        "small_file_threshold_bytes": 2000000,
+        "player_context_duration_seconds": 322.8,
+        "short_duration_threshold_seconds": 60,
+        "applied_only_to_media_payload": true,
+        "warning": "Heuristic only: short legitimate videos and small media payloads/segments can be real content. No observed resource is discarded."
+      }
+    },
+    {
+      "request_id": "req-00000176",
+      "url": "blob:https://p.nnvivi.site/e1c1c5c5-813c-4623-86e8-80fff1896b81",
+      "method": "GET",
+      "resource_type": "script",
+      "page_id": "page-00001",
+      "frame_id": "frame-000002",
+      "page_title": "직구 영상 003",
+      "resource_file_name": "e1c1c5c5-813c-4623-86e8-80fff1896b81",
+      "timestamp": "2026-12-01T08:50:37.683108+00:00",
+      "category": "SCRIPT",
+      "signals": [
+        "blob-url",
+        "large-response",
+        "NON_MEDIA_OR_UNKNOWN_RESPONSE"
+      ],
+      "extension": "",
+      "content_type": "text/javascript",
+      "status": 200,
+      "request_headers": {
+        "accept": "*/*"
+      },
+      "confidence": "PROBABLE",
+      "downloadability": {
+        "candidate": false,
+        "method": "not_media",
+        "score": 0.0,
+        "status": "NOT_CANDIDATE",
+        "reasons": []
+      },
+      "server_network": {
+        "hostname": null,
+        "resolved_ips": [],
+        "geo_country": null,
+        "geo_country_confidence": "UNKNOWN",
+        "asn": null,
+        "network": null,
+        "origin_country": null,
+        "note": "IP/ASN/country are not inferred from hostname alone. A resolved IP may belong to a CDN, proxy, Anycast edge, or reverse proxy rather than the origin server."
+      },
+      "response": {
+        "status": 200,
+        "content_type": "text/javascript",
+        "content_length": "414002",
+        "content_range": null,
+        "headers": {
+          "content-type": "text/javascript",
+          "content-length": "414002"
+        },
+        "content_encoding": null
+      },
+      "redirected_from_request_id": null,
+      "player_relation": {
+        "player_id": "player-fa53800feae8f39a",
+        "confidence": "CONFIRMED",
+        "score": 1.0,
+        "basis": [
+          "page_id_match",
+          "frame_id_match",
+          "temporal_proximity"
+        ]
+      },
+      "site_relation": {
+        "page_url": "https://av19t.com/",
+        "page_title": "직구 영상 003",
+        "page_site": "av19t.com",
+        "media_source_host": "",
+        "page_id": "page-00001",
+        "frame_id": "frame-000002",
+        "relation_note": "page_site is the site where the player/page was observed; page_title is the title observed at/near the event; media_source_host is the host serving this candidate"
+      },
+      "playback": {
+        "player_id": "player-fa53800feae8f39a",
+        "player_context_duration_seconds": 322.8,
+        "player_context_duration_display": "5:22",
+        "duration_meaning": "duration of the linked player element; NOT the duration of this individual network file/segment",
+        "duration_source": "native_media_element",
+        "duration_note": "player duration may be unavailable for segmented, live, DRM, or non-native players"
+      },
+      "ad_review": {
+        "status": "NOT_FLAGGED_BY_MEDIA_SIZE_OR_PLAYER_DURATION",
+        "possible_ad": false,
+        "reasons": [],
+        "file_size_bytes": 414002,
+        "small_file_threshold_bytes": 2000000,
+        "player_context_duration_seconds": 322.8,
+        "short_duration_threshold_seconds": 60,
+        "applied_only_to_media_payload": true,
+        "warning": "Heuristic only: short legitimate videos and small media payloads/segments can be real content. No observed resource is discarded."
+      }
+    },
+    {
+      "request_id": "req-00000541",
+      "url": "blob:https://p.nnvivi.site/8f3cb9e4-f6e6-417a-b151-0a3effc4e778",
+      "method": "GET",
+      "resource_type": "media",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003",
+      "page_title": "윤드로저 55호 공효진녀 1편",
+      "resource_file_name": "8f3cb9e4-f6e6-417a-b151-0a3effc4e778",
+      "timestamp": "2026-12-01T08:51:47.634753+00:00",
+      "category": "MEDIA_DATA",
+      "signals": [
+        "blob-url",
+        "browser-media-resource",
+        "UNCLASSIFIED_REQUEST"
+      ],
+      "extension": "",
+      "content_type": "",
+      "status": null,
+      "request_headers": {
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+        "range": "bytes=0-",
+        "referer": "https://p.nnvivi.site/player.php?k=6c3c44f4b53e95eb3d8d2a6f0cc557e3"
+      },
+      "confidence": "INFERRED",
+      "downloadability": {
+        "candidate": true,
+        "method": "direct_media_candidate",
+        "score": 0.55,
+        "confidence": "INFERRED",
+        "status": "WEAK_CANDIDATE",
+        "reasons": [
+          "MEDIA_DATA",
+          "browser_media_resource"
+        ]
+      },
+      "server_network": {
+        "hostname": null,
+        "resolved_ips": [],
+        "geo_country": null,
+        "geo_country_confidence": "UNKNOWN",
+        "asn": null,
+        "network": null,
+        "origin_country": null,
+        "note": "IP/ASN/country are not inferred from hostname alone. A resolved IP may belong to a CDN, proxy, Anycast edge, or reverse proxy rather than the origin server."
+      },
+      "redirected_from_request_id": null,
+      "player_relation": {
+        "player_id": "player-6b19ceff1be4365e",
+        "confidence": "CONFIRMED",
+        "score": 1.0,
+        "basis": [
+          "page_id_match",
+          "frame_id_match",
+          "temporal_proximity"
+        ]
+      },
+      "site_relation": {
+        "page_url": "https://av19t.com/",
+        "page_title": "윤드로저 55호 공효진녀 1편",
+        "page_site": "av19t.com",
+        "media_source_host": "",
+        "page_id": "page-00001",
+        "frame_id": "frame-000003",
+        "relation_note": "page_site is the site where the player/page was observed; page_title is the title observed at/near the event; media_source_host is the host serving this candidate"
+      },
+      "playback": {
+        "player_id": "player-6b19ceff1be4365e",
+        "player_context_duration_seconds": 1616.1812329999689,
+        "player_context_duration_display": "26:56",
+        "duration_meaning": "duration of the linked player element; NOT the duration of this individual network file/segment",
+        "duration_source": "native_media_element",
+        "duration_note": "player duration may be unavailable for segmented, live, DRM, or non-native players"
+      },
+      "ad_review": {
+        "status": "NOT_FLAGGED_BY_MEDIA_SIZE_OR_PLAYER_DURATION",
+        "possible_ad": false,
+        "reasons": [],
+        "file_size_bytes": null,
+        "small_file_threshold_bytes": 2000000,
+        "player_context_duration_seconds": 1616.1812329999689,
+        "short_duration_threshold_seconds": 60,
+        "applied_only_to_media_payload": true,
+        "warning": "Heuristic only: short legitimate videos and small media payloads/segments can be real content. No observed resource is discarded."
+      }
+    },
+    {
+      "request_id": "req-00000544",
+      "url": "blob:https://p.nnvivi.site/5e82f096-e0d2-44d9-923d-cd6f65e5d2b0",
+      "method": "GET",
+      "resource_type": "script",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003",
+      "page_title": "윤드로저 55호 공효진녀 1편",
+      "resource_file_name": "5e82f096-e0d2-44d9-923d-cd6f65e5d2b0",
+      "timestamp": "2026-12-01T08:51:48.030787+00:00",
+      "category": "SCRIPT",
+      "signals": [
+        "blob-url",
+        "large-response",
+        "NON_MEDIA_OR_UNKNOWN_RESPONSE"
+      ],
+      "extension": "",
+      "content_type": "text/javascript",
+      "status": 200,
+      "request_headers": {
+        "accept": "*/*"
+      },
+      "confidence": "PROBABLE",
+      "downloadability": {
+        "candidate": false,
+        "method": "not_media",
+        "score": 0.0,
+        "status": "NOT_CANDIDATE",
+        "reasons": []
+      },
+      "server_network": {
+        "hostname": null,
+        "resolved_ips": [],
+        "geo_country": null,
+        "geo_country_confidence": "UNKNOWN",
+        "asn": null,
+        "network": null,
+        "origin_country": null,
+        "note": "IP/ASN/country are not inferred from hostname alone. A resolved IP may belong to a CDN, proxy, Anycast edge, or reverse proxy rather than the origin server."
+      },
+      "response": {
+        "status": 200,
+        "content_type": "text/javascript",
+        "content_length": "414002",
+        "content_range": null,
+        "headers": {
+          "content-type": "text/javascript",
+          "content-length": "414002"
+        },
+        "content_encoding": null
+      },
+      "redirected_from_request_id": null,
+      "player_relation": {
+        "player_id": "player-6b19ceff1be4365e",
+        "confidence": "CONFIRMED",
+        "score": 1.0,
+        "basis": [
+          "page_id_match",
+          "frame_id_match",
+          "temporal_proximity"
+        ]
+      },
+      "site_relation": {
+        "page_url": "https://av19t.com/",
+        "page_title": "윤드로저 55호 공효진녀 1편",
+        "page_site": "av19t.com",
+        "media_source_host": "",
+        "page_id": "page-00001",
+        "frame_id": "frame-000003",
+        "relation_note": "page_site is the site where the player/page was observed; page_title is the title observed at/near the event; media_source_host is the host serving this candidate"
+      },
+      "playback": {
+        "player_id": "player-6b19ceff1be4365e",
+        "player_context_duration_seconds": 1616.1812329999689,
+        "player_context_duration_display": "26:56",
+        "duration_meaning": "duration of the linked player element; NOT the duration of this individual network file/segment",
+        "duration_source": "native_media_element",
+        "duration_note": "player duration may be unavailable for segmented, live, DRM, or non-native players"
+      },
+      "ad_review": {
+        "status": "NOT_FLAGGED_BY_MEDIA_SIZE_OR_PLAYER_DURATION",
+        "possible_ad": false,
+        "reasons": [],
+        "file_size_bytes": 414002,
+        "small_file_threshold_bytes": 2000000,
+        "player_context_duration_seconds": 1616.1812329999689,
+        "short_duration_threshold_seconds": 60,
+        "applied_only_to_media_payload": true,
+        "warning": "Heuristic only: short legitimate videos and small media payloads/segments can be real content. No observed resource is discarded."
+      }
+    },
+    {
+      "request_id": "req-00000814",
+      "url": "blob:https://p.nnvivi.site/f53e34e9-c353-4934-8804-789d826937f5",
+      "method": "GET",
+      "resource_type": "media",
+      "page_id": "page-00002",
+      "frame_id": "frame-000005",
+      "page_title": "윤드로저 야동 - 인천 국제고 선생님 20200712",
+      "resource_file_name": "f53e34e9-c353-4934-8804-789d826937f5",
+      "timestamp": "2026-12-01T08:52:30.575768+00:00",
+      "category": "MEDIA_DATA",
+      "signals": [
+        "blob-url",
+        "browser-media-resource",
+        "UNCLASSIFIED_REQUEST"
+      ],
+      "extension": "",
+      "content_type": "",
+      "status": null,
+      "request_headers": {
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+        "range": "bytes=0-",
+        "referer": ""
+      },
+      "confidence": "INFERRED",
+      "downloadability": {
+        "candidate": true,
+        "method": "direct_media_candidate",
+        "score": 0.55,
+        "confidence": "INFERRED",
+        "status": "WEAK_CANDIDATE",
+        "reasons": [
+          "MEDIA_DATA",
+          "browser_media_resource"
+        ]
+      },
+      "server_network": {
+        "hostname": null,
+        "resolved_ips": [],
+        "geo_country": null,
+        "geo_country_confidence": "UNKNOWN",
+        "asn": null,
+        "network": null,
+        "origin_country": null,
+        "note": "IP/ASN/country are not inferred from hostname alone. A resolved IP may belong to a CDN, proxy, Anycast edge, or reverse proxy rather than the origin server."
+      },
+      "redirected_from_request_id": null,
+      "player_relation": {
+        "player_id": "player-57777bc3d1210c01",
+        "confidence": "CONFIRMED",
+        "score": 1.0,
+        "basis": [
+          "page_id_match",
+          "frame_id_match",
+          "temporal_proximity"
+        ]
+      },
+      "site_relation": {
+        "page_url": "https://av19t.com/korea/5",
+        "page_title": "윤드로저 야동 - 인천 국제고 선생님 20200712",
+        "page_site": "av19t.com",
+        "media_source_host": "",
+        "page_id": "page-00002",
+        "frame_id": "frame-000005",
+        "relation_note": "page_site is the site where the player/page was observed; page_title is the title observed at/near the event; media_source_host is the host serving this candidate"
+      },
+      "playback": {
+        "player_id": "player-57777bc3d1210c01",
+        "player_context_duration_seconds": 946.0914419999993,
+        "player_context_duration_display": "15:46",
+        "duration_meaning": "duration of the linked player element; NOT the duration of this individual network file/segment",
+        "duration_source": "native_media_element",
+        "duration_note": "player duration may be unavailable for segmented, live, DRM, or non-native players"
+      },
+      "ad_review": {
+        "status": "NOT_FLAGGED_BY_MEDIA_SIZE_OR_PLAYER_DURATION",
+        "possible_ad": false,
+        "reasons": [],
+        "file_size_bytes": null,
+        "small_file_threshold_bytes": 2000000,
+        "player_context_duration_seconds": 946.0914419999993,
+        "short_duration_threshold_seconds": 60,
+        "applied_only_to_media_payload": true,
+        "warning": "Heuristic only: short legitimate videos and small media payloads/segments can be real content. No observed resource is discarded."
+      }
+    },
+    {
+      "request_id": "req-00000816",
+      "url": "blob:https://p.nnvivi.site/86664e2b-e2ae-4e9c-a308-958af0cdbfed",
+      "method": "GET",
+      "resource_type": "script",
+      "page_id": "page-00002",
+      "frame_id": "frame-000005",
+      "page_title": "윤드로저 야동 - 인천 국제고 선생님 20200712",
+      "resource_file_name": "86664e2b-e2ae-4e9c-a308-958af0cdbfed",
+      "timestamp": "2026-12-01T08:52:31.137236+00:00",
+      "category": "SCRIPT",
+      "signals": [
+        "blob-url",
+        "large-response",
+        "NON_MEDIA_OR_UNKNOWN_RESPONSE"
+      ],
+      "extension": "",
+      "content_type": "text/javascript",
+      "status": 200,
+      "request_headers": {
+        "accept": "*/*"
+      },
+      "confidence": "PROBABLE",
+      "downloadability": {
+        "candidate": false,
+        "method": "not_media",
+        "score": 0.0,
+        "status": "NOT_CANDIDATE",
+        "reasons": []
+      },
+      "server_network": {
+        "hostname": null,
+        "resolved_ips": [],
+        "geo_country": null,
+        "geo_country_confidence": "UNKNOWN",
+        "asn": null,
+        "network": null,
+        "origin_country": null,
+        "note": "IP/ASN/country are not inferred from hostname alone. A resolved IP may belong to a CDN, proxy, Anycast edge, or reverse proxy rather than the origin server."
+      },
+      "response": {
+        "status": 200,
+        "content_type": "text/javascript",
+        "content_length": "552777",
+        "content_range": null,
+        "headers": {
+          "content-type": "text/javascript",
+          "content-length": "552777"
+        },
+        "content_encoding": null
+      },
+      "redirected_from_request_id": null,
+      "player_relation": {
+        "player_id": "player-57777bc3d1210c01",
+        "confidence": "CONFIRMED",
+        "score": 1.0,
+        "basis": [
+          "page_id_match",
+          "frame_id_match",
+          "temporal_proximity"
+        ]
+      },
+      "site_relation": {
+        "page_url": "https://av19t.com/korea/5",
+        "page_title": "윤드로저 야동 - 인천 국제고 선생님 20200712",
+        "page_site": "av19t.com",
+        "media_source_host": "",
+        "page_id": "page-00002",
+        "frame_id": "frame-000005",
+        "relation_note": "page_site is the site where the player/page was observed; page_title is the title observed at/near the event; media_source_host is the host serving this candidate"
+      },
+      "playback": {
+        "player_id": "player-57777bc3d1210c01",
+        "player_context_duration_seconds": 946.0914419999993,
+        "player_context_duration_display": "15:46",
+        "duration_meaning": "duration of the linked player element; NOT the duration of this individual network file/segment",
+        "duration_source": "native_media_element",
+        "duration_note": "player duration may be unavailable for segmented, live, DRM, or non-native players"
+      },
+      "ad_review": {
+        "status": "NOT_FLAGGED_BY_MEDIA_SIZE_OR_PLAYER_DURATION",
+        "possible_ad": false,
+        "reasons": [],
+        "file_size_bytes": 552777,
+        "small_file_threshold_bytes": 2000000,
+        "player_context_duration_seconds": 946.0914419999993,
+        "short_duration_threshold_seconds": 60,
+        "applied_only_to_media_payload": true,
+        "warning": "Heuristic only: short legitimate videos and small media payloads/segments can be real content. No observed resource is discarded."
+      }
+    },
+    {
+      "request_id": "req-00000967",
+      "url": "blob:https://p.nnvivi.site/135286ab-2bee-4229-9d25-d3ad050e5c7a",
+      "method": "GET",
+      "resource_type": "media",
+      "page_id": "page-00003",
+      "frame_id": "frame-000007",
+      "page_title": "한국야동 - 93년생 미녀 아내",
+      "resource_file_name": "135286ab-2bee-4229-9d25-d3ad050e5c7a",
+      "timestamp": "2026-12-01T08:53:14.139707+00:00",
+      "category": "MEDIA_DATA",
+      "signals": [
+        "blob-url",
+        "browser-media-resource",
+        "UNCLASSIFIED_REQUEST"
+      ],
+      "extension": "",
+      "content_type": "",
+      "status": null,
+      "request_headers": {
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+        "range": "bytes=0-",
+        "referer": ""
+      },
+      "confidence": "INFERRED",
+      "downloadability": {
+        "candidate": true,
+        "method": "direct_media_candidate",
+        "score": 0.55,
+        "confidence": "INFERRED",
+        "status": "WEAK_CANDIDATE",
+        "reasons": [
+          "MEDIA_DATA",
+          "browser_media_resource"
+        ]
+      },
+      "server_network": {
+        "hostname": null,
+        "resolved_ips": [],
+        "geo_country": null,
+        "geo_country_confidence": "UNKNOWN",
+        "asn": null,
+        "network": null,
+        "origin_country": null,
+        "note": "IP/ASN/country are not inferred from hostname alone. A resolved IP may belong to a CDN, proxy, Anycast edge, or reverse proxy rather than the origin server."
+      },
+      "redirected_from_request_id": null,
+      "player_relation": {
+        "player_id": "player-99853ef913d42407",
+        "confidence": "CONFIRMED",
+        "score": 1.0,
+        "basis": [
+          "page_id_match",
+          "frame_id_match",
+          "temporal_proximity"
+        ]
+      },
+      "site_relation": {
+        "page_url": "https://av19t.com/korea/491",
+        "page_title": "한국야동 - 93년생 미녀 아내",
+        "page_site": "av19t.com",
+        "media_source_host": "",
+        "page_id": "page-00003",
+        "frame_id": "frame-000007",
+        "relation_note": "page_site is the site where the player/page was observed; page_title is the title observed at/near the event; media_source_host is the host serving this candidate"
+      },
+      "playback": {
+        "player_id": "player-99853ef913d42407",
+        "player_context_duration_seconds": 651.8845689999993,
+        "player_context_duration_display": "10:51",
+        "duration_meaning": "duration of the linked player element; NOT the duration of this individual network file/segment",
+        "duration_source": "native_media_element",
+        "duration_note": "player duration may be unavailable for segmented, live, DRM, or non-native players"
+      },
+      "ad_review": {
+        "status": "NOT_FLAGGED_BY_MEDIA_SIZE_OR_PLAYER_DURATION",
+        "possible_ad": false,
+        "reasons": [],
+        "file_size_bytes": null,
+        "small_file_threshold_bytes": 2000000,
+        "player_context_duration_seconds": 651.8845689999993,
+        "short_duration_threshold_seconds": 60,
+        "applied_only_to_media_payload": true,
+        "warning": "Heuristic only: short legitimate videos and small media payloads/segments can be real content. No observed resource is discarded."
+      }
+    },
+    {
+      "request_id": "req-00000969",
+      "url": "blob:https://p.nnvivi.site/0fcfc33c-08f4-4312-8c9f-715ea19cf4e4",
+      "method": "GET",
+      "resource_type": "script",
+      "page_id": "page-00003",
+      "frame_id": "frame-000007",
+      "page_title": "한국야동 - 93년생 미녀 아내",
+      "resource_file_name": "0fcfc33c-08f4-4312-8c9f-715ea19cf4e4",
+      "timestamp": "2026-12-01T08:53:14.242346+00:00",
+      "category": "SCRIPT",
+      "signals": [
+        "blob-url",
+        "large-response",
+        "NON_MEDIA_OR_UNKNOWN_RESPONSE"
+      ],
+      "extension": "",
+      "content_type": "text/javascript",
+      "status": 200,
+      "request_headers": {
+        "accept": "*/*"
+      },
+      "confidence": "PROBABLE",
+      "downloadability": {
+        "candidate": false,
+        "method": "not_media",
+        "score": 0.0,
+        "status": "NOT_CANDIDATE",
+        "reasons": []
+      },
+      "server_network": {
+        "hostname": null,
+        "resolved_ips": [],
+        "geo_country": null,
+        "geo_country_confidence": "UNKNOWN",
+        "asn": null,
+        "network": null,
+        "origin_country": null,
+        "note": "IP/ASN/country are not inferred from hostname alone. A resolved IP may belong to a CDN, proxy, Anycast edge, or reverse proxy rather than the origin server."
+      },
+      "response": {
+        "status": 200,
+        "content_type": "text/javascript",
+        "content_length": "552777",
+        "content_range": null,
+        "headers": {
+          "content-type": "text/javascript",
+          "content-length": "552777"
+        },
+        "content_encoding": null
+      },
+      "redirected_from_request_id": null,
+      "player_relation": {
+        "player_id": "player-99853ef913d42407",
+        "confidence": "CONFIRMED",
+        "score": 1.0,
+        "basis": [
+          "page_id_match",
+          "frame_id_match",
+          "temporal_proximity"
+        ]
+      },
+      "site_relation": {
+        "page_url": "https://av19t.com/korea/491",
+        "page_title": "한국야동 - 93년생 미녀 아내",
+        "page_site": "av19t.com",
+        "media_source_host": "",
+        "page_id": "page-00003",
+        "frame_id": "frame-000007",
+        "relation_note": "page_site is the site where the player/page was observed; page_title is the title observed at/near the event; media_source_host is the host serving this candidate"
+      },
+      "playback": {
+        "player_id": "player-99853ef913d42407",
+        "player_context_duration_seconds": 651.8845689999993,
+        "player_context_duration_display": "10:51",
+        "duration_meaning": "duration of the linked player element; NOT the duration of this individual network file/segment",
+        "duration_source": "native_media_element",
+        "duration_note": "player duration may be unavailable for segmented, live, DRM, or non-native players"
+      },
+      "ad_review": {
+        "status": "NOT_FLAGGED_BY_MEDIA_SIZE_OR_PLAYER_DURATION",
+        "possible_ad": false,
+        "reasons": [],
+        "file_size_bytes": 552777,
+        "small_file_threshold_bytes": 2000000,
+        "player_context_duration_seconds": 651.8845689999993,
+        "short_duration_threshold_seconds": 60,
+        "applied_only_to_media_payload": true,
+        "warning": "Heuristic only: short legitimate videos and small media payloads/segments can be real content. No observed resource is discarded."
+      }
+    }
+  ],
+  "downloadability_note": "Downloadability is an evidence score only. V3 does not download media in this build.",
+  "server_country_note": "Country is intentionally UNKNOWN unless an external GeoIP database/provider is explicitly configured. DNS IP resolution alone does not prove origin-server country."
+}
