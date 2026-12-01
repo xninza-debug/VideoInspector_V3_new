@@ -36,3 +36,10 @@ Validation
 - analysis_classification_test.py passed.
 
 No live target-site browser replay was performed during this code update. The next run on av19t.com and mvking19.org is still required to validate runtime collection and real player/resource relationships.
+
+
+## V13 update
+- Network events preserve explicit event-time page URL/title/site/frame context.
+- Historical media relations use the request/response event context instead of the later state of the same page ID.
+- Media reports display observed file size directly below the filename.
+- `download_test.py` is unchanged.

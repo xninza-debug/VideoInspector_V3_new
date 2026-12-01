@@ -218,6 +218,10 @@ class BrowserManager:
             data.update(self._page_context(page))
         if frame:
             data.update(self._frame_context(frame))
+        data["page_url_at_event"] = data.get("page_url")
+        data["page_title_at_event"] = data.get("page_title") or data.get("title")
+        data["page_site_at_event"] = self._safe_url_host(data.get("page_url_at_event"))
+        data["frame_url_at_event"] = data.get("frame_url")
         try:
             data["post_data_present"] = request.post_data is not None
         except Exception:
@@ -267,6 +271,10 @@ class BrowserManager:
                     data.update(self._frame_context(frame))
             except Exception:
                 pass
+        data["page_url_at_event"] = data.get("page_url")
+        data["page_title_at_event"] = data.get("page_title") or data.get("title")
+        data["page_site_at_event"] = self._safe_url_host(data.get("page_url_at_event"))
+        data["frame_url_at_event"] = data.get("frame_url")
         try:
             if request:
                 data["method"] = self._safe_attr(request, "method")
@@ -497,6 +505,14 @@ class BrowserManager:
         ).lower():
             return "PLAYLIST_ACCEPT_CANDIDATE"
         return "UNCLASSIFIED_REQUEST"
+
+    @staticmethod
+    def _safe_url_host(url):
+        try:
+            from urllib.parse import urlsplit
+            return (urlsplit(str(url or "")).hostname or "").lower() or None
+        except Exception:
+            return None
 
     @staticmethod
     def _safe_attr(obj, name):

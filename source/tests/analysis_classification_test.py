@@ -97,6 +97,42 @@ def main():
         assert inventory["category_counts"]["SUBTITLE"] == 1
         assert summary["resource_inventory_count"] == 3
 
+    # Historical page context must come from the event itself, not the final
+    # state of the same page_id after navigation.
+    with tempfile.TemporaryDirectory() as td:
+        session = Path(td) / "session"
+        session.mkdir()
+        events = [
+            ev(1, "NETWORK_REQUEST", {
+                "request_id": "nav-media-1", "url": "https://cdn.example/first.mp4",
+                "method": "GET", "resource_type": "media", "page_id": "page-1",
+                "frame_id": "frame-1", "page_url": "https://site-a.example/first",
+                "page_title": "First Page",
+            }),
+            ev(2, "NETWORK_RESPONSE", {
+                "request_id": "nav-media-1", "url": "https://cdn.example/first.mp4",
+                "status": 200, "content_type": "video/mp4", "content_length": "123456",
+                "page_id": "page-1", "frame_id": "frame-1",
+                "page_url": "https://site-a.example/first", "page_title": "First Page",
+                "headers": {},
+            }),
+            ev(3, "PAGE_LOAD", {
+                "page_id": "page-1", "page_url": "https://site-b.example/second",
+                "page_title": "Second Page",
+            }),
+        ]
+        (session / "events_0001.jsonl").write_text(
+            "\n".join(json.dumps(x) for x in events) + "\n", encoding="utf-8"
+        )
+        out, _ = analyze(session)
+        media = json.loads((out / "media_analysis.json").read_text(encoding="utf-8"))
+        item = media["items"][0]
+        assert item["site_relation"]["page_url"] == "https://site-a.example/first"
+        assert item["site_relation"]["page_title"] == "First Page"
+        assert item["site_relation"]["page_site"] == "site-a.example"
+        assert item["file_size_bytes"] == "123456"
+        assert item["file_size_display"] == "120.56 KB (123,456 bytes)"
+
     print("ANALYSIS CLASSIFICATION TEST OK")
 
 

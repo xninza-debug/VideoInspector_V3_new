@@ -116,3 +116,10 @@ Security header/cookie masking is intentionally not changed in this build per th
 - Reports show filename and page title for easier human identification before any future download logic.
 - Filename/title are contextual evidence only; they do not independently establish a media relationship.
 - `download_test.py` remains unchanged.
+
+
+## V13 update
+- Network events preserve explicit event-time page URL/title/site/frame context.
+- Historical media relations use the request/response event context instead of the later state of the same page ID.
+- Media reports display observed file size directly below the filename.
+- `download_test.py` is unchanged.

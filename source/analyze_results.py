@@ -78,6 +78,24 @@ def resource_file_name(url, headers=None):
     return content_disposition_file_name(headers) or url_file_name(url)
 
 
+def format_file_size(size_bytes):
+    try:
+        n = int(size_bytes)
+    except (TypeError, ValueError):
+        return "UNKNOWN"
+    if n < 0:
+        return "UNKNOWN"
+    units = ["B", "KB", "MB", "GB", "TB"]
+    value = float(n)
+    for unit in units:
+        if value < 1024 or unit == units[-1]:
+            if unit == "B":
+                return f"{n:,} B"
+            return f"{value:.2f} {unit} ({n:,} bytes)"
+        value /= 1024
+    return f"{n:,} bytes"
+
+
 def url_host(url):
     try:
         return (urlsplit(url).hostname or "").lower()
@@ -458,6 +476,7 @@ def analyze(session_dir):
             "category": cat,
             "content_type": ct,
             "content_length": resp_data.get("content_length"),
+            "file_size_display": format_file_size(resp_data.get("content_length")),
             "status": resp_data.get("status"),
             "signals": signals,
             "is_media_candidate": cat.startswith("MEDIA") or "blob-url" in signals,
@@ -471,8 +490,14 @@ def analyze(session_dir):
                 "resource_type": rd.get("resource_type"),
                 "page_id": rd.get("page_id"),
                 "frame_id": rd.get("frame_id"),
+                "page_url_at_event": rd.get("page_url"),
+                "page_title_at_event": rd.get("page_title") or rd.get("title"),
+                "page_site_at_event": url_host(rd.get("page_url")) if rd.get("page_url") else None,
+                "frame_url_at_event": rd.get("frame_url"),
                 "page_title": rd.get("page_title") or rd.get("title") or page_info.get("title"),
                 "resource_file_name": resource_file_name(rd.get("url"), resp_data.get("headers")),
+                "file_size_bytes": resp_data.get("content_length"),
+                "file_size_display": format_file_size(resp_data.get("content_length")),
                 "timestamp": req_event.get("timestamp"),
                 "category": cat,
                 "signals": signals,
@@ -527,6 +552,7 @@ def analyze(session_dir):
             "category": cat,
             "content_type": ct,
             "content_length": resp_data.get("content_length"),
+            "file_size_display": format_file_size(resp_data.get("content_length")),
             "status": resp_data.get("status"),
             "signals": signals,
             "is_media_candidate": cat.startswith("MEDIA") or "blob-url" in signals,
@@ -542,8 +568,14 @@ def analyze(session_dir):
             "resource_type": resp_data.get("resource_type"),
             "page_id": resp_data.get("page_id"),
             "frame_id": resp_data.get("frame_id"),
+            "page_url_at_event": resp_data.get("page_url"),
+            "page_title_at_event": resp_data.get("page_title") or resp_data.get("title"),
+            "page_site_at_event": url_host(resp_data.get("page_url")) if resp_data.get("page_url") else None,
+            "frame_url_at_event": resp_data.get("frame_url"),
             "page_title": resp_data.get("page_title") or resp_data.get("title"),
             "resource_file_name": resource_file_name(response_url, resp_data.get("headers")),
+            "file_size_bytes": resp_data.get("content_length"),
+            "file_size_display": format_file_size(resp_data.get("content_length")),
             "timestamp": resp_event.get("timestamp"),
             "category": cat,
             "signals": signals + ["response-without-correlated-request"],
@@ -706,27 +738,22 @@ def analyze(session_dir):
             }
 
         # Keep the page/site that initiated the media request separate from
-        # the CDN/media host that actually served the bytes.
+        # the CDN/media host that actually served the bytes. Use the request/response
+        # event's own page context; do not look up the page's later state.
         page_info = pages.get(item.get("page_id"), {})
-        # Prefer PLAYER_OBSERVATION/PLAYER_STATE page_url: the generic `url`
-        # field on a network event is the media request URL, not the page URL.
-        page_url = next((
-            (pe.get("data") or {}).get("page_url")
-            for pe in player_events
-            if item.get("page_id") and (pe.get("data") or {}).get("page_id") == item.get("page_id")
-            and (pe.get("data") or {}).get("page_url")
-        ), None)
-        if not page_url:
-            page_url = page_info.get("page_url")
-        page_title = item.get("page_title") or page_info.get("title")
+        page_url = item.get("page_url_at_event") or page_info.get("page_url")
+        page_title = item.get("page_title_at_event") or item.get("page_title") or page_info.get("title")
+        page_site = item.get("page_site_at_event") or (url_host(page_url) if page_url else None)
         item["site_relation"] = {
             "page_url": page_url,
             "page_title": page_title,
-            "page_site": url_host(page_url) if page_url else None,
+            "page_site": page_site,
             "media_source_host": url_host(item.get("url") or ""),
             "page_id": item.get("page_id"),
             "frame_id": item.get("frame_id"),
-            "relation_note": "page_site is the site where the player/page was observed; page_title is the title observed at/near the event; media_source_host is the host serving this candidate",
+            "frame_url": item.get("frame_url_at_event"),
+            "event_timestamp": item.get("timestamp"),
+            "relation_note": "page_url/page_title/page_site are taken from the network event context at event time when available; media_source_host is the host serving this candidate. Later navigation state is not used to rewrite historical events.",
         }
         item["resource_file_name"] = item.get("resource_file_name") or resource_file_name(item.get("url"), (item.get("response") or {}).get("headers"))
 
@@ -1096,7 +1123,7 @@ def make_report(summary, media, patterns, players, rels, popups, frames, audit):
         lines.append(
             f"- `{x.get('category')}` `{x.get('status', (x.get('response') or {}).get('status'))}` "
             f"`{x.get('url')}` — {x.get('confidence')} / "
-            f"file_name={x.get('resource_file_name') or 'UNKNOWN'} / page_title={site.get('page_title') or 'UNKNOWN'} / "
+            f"file_name={x.get('resource_file_name') or 'UNKNOWN'} / size={x.get('file_size_display') or 'UNKNOWN'} / page_title={site.get('page_title') or 'UNKNOWN'} / "
             f"page_site={site.get('page_site')} / source_host={site.get('media_source_host')} / "
             f"player_context_duration={playback.get('player_context_duration_display') or 'UNKNOWN'} / "
             f"ad_review={ad_review.get('status')} / download={dl.get('status')} / player="
@@ -1161,7 +1188,9 @@ def make_html(summary, media, patterns, players, rels, popups, frames, audit):
             f"<td>{escape(str(x.get('confidence')))}</td>"
             f"<td>{escape(str((x.get('site_relation') or {}).get('page_site')))}<br>"
             f"<small>source: {escape(str((x.get('site_relation') or {}).get('media_source_host')))}</small></td>"
-            f"<td><code>{escape(str(x.get('url')))}</code></td>"
+            f"<td><b>{escape(str(x.get('resource_file_name') or 'UNKNOWN'))}</b><br>"
+            f"<small>{escape(str(x.get('file_size_display') or 'UNKNOWN'))}</small><br>"
+            f"<code>{escape(str(x.get('url')))}</code></td>"
             f"<td>{escape(str((x.get('playback') or {}).get('player_context_duration_display')))}<br>"
             f"{escape(str((x.get('ad_review') or {}).get('status')))}</td>"
             f"<td>{escape(str((x.get('player_relation') or {}).get('player_id')))} / "

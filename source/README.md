@@ -139,3 +139,10 @@ V12 adds context that is useful for later media-to-page identification without c
 - Filename/title fields are evidence/context only; missing values remain `UNKNOWN` and are never guessed.
 
 This does not merge unrelated resources merely because they share a filename or title. The existing page/frame/time/player correlation rules remain authoritative.
+
+
+## V13 update
+- Network events preserve explicit event-time page URL/title/site/frame context.
+- Historical media relations use the request/response event context instead of the later state of the same page ID.
+- Media reports display observed file size directly below the filename.
+- `download_test.py` is unchanged.
