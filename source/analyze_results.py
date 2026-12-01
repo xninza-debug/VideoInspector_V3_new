@@ -20,7 +20,9 @@ DIRECT_FILE_EXT = {
     ".mp4", ".m4v", ".webm", ".mkv", ".mov", ".avi",
     ".aac", ".m4a", ".mp3", ".wav", ".flac", ".ogg", ".ogv", ".vid",
 }
-IMAGE_EXT = {".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg"}
+IMAGE_EXT = {".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg", ".avif", ".bmp", ".ico"}
+SUBTITLE_EXT = {".vtt", ".srt", ".ass", ".ssa", ".ttml", ".dfxp"}
+FONT_EXT = {".woff", ".woff2", ".ttf", ".otf", ".eot"}
 SCRIPT_EXT = {".js", ".mjs"}
 PLAYLIST_HINTS = (".m3u8", ".m3u", ".mpd", "playlist", "manifest", "master.m3u")
 AD_HINTS = (
@@ -69,11 +71,12 @@ def _path_and_ext(url):
 
 
 def classify_network(data):
-    """Evidence-first media classifier.
+    """Classify observed resources without discarding any raw network event.
 
-    Strong response evidence (MIME/resource type/range) takes precedence over
-    weak URL substring hints. Generic words such as 'chunk' or 'segment' are
-    intentionally NOT sufficient to classify JavaScript/images as media.
+    Explicit non-media MIME/extensions take precedence over generic browser
+    media/range hints. This prevents fonts, subtitles, images and stylesheets
+    from being promoted to video candidates merely because they were large or
+    requested by a media-related page.
     """
     url = str(data.get("url") or data.get("request_url") or "")
     low = url.lower()
@@ -86,61 +89,62 @@ def classify_network(data):
         signals.append("ad-hint")
     if low.startswith("blob:"):
         signals.append("blob-url")
-
     if ct.startswith("video/"):
         signals.append("video-mime")
     elif ct.startswith("audio/"):
         signals.append("audio-mime")
-
     if "mpegurl" in ct or "dash" in ct:
         signals.append("manifest-mime")
-
     if ext in MEDIA_EXT:
         signals.append("media-extension")
-
     if ext in PLAYLIST_EXT or any(x in path for x in PLAYLIST_HINTS):
         signals.append("playlist-path")
-
-    # Exact media segment extensions only. Do NOT use substring matches such
-    # as 'chunk' or 'segment' because those occur frequently in JS/image URLs.
     if ext in SEGMENT_EXT:
         signals.append("segment-extension")
-
     if resource == "media":
         signals.append("browser-media-resource")
-
     if data.get("content_range") or data.get("accept_ranges"):
         signals.append("range-response")
-
     try:
         if int(data.get("content_length") or 0) >= 262144:
             signals.append("large-response")
     except (TypeError, ValueError):
         pass
-
     hint = data.get("response_class_hint") or data.get("request_class_hint")
     if hint:
         signals.append(str(hint))
 
-    # Strongest categories first.
-    if "manifest-mime" in signals or ext in PLAYLIST_EXT:
+    # Explicit auxiliary-resource types always win over weak media hints.
+    if ct.startswith("image/") or ext in IMAGE_EXT or resource == "image":
+        category = "IMAGE"
+    elif resource == "font" or ext in FONT_EXT or ct.startswith("font/") or ct in {
+        "application/font-woff", "application/font-woff2", "application/x-font-ttf",
+        "application/x-font-opentype", "application/vnd.ms-fontobject",
+    }:
+        category = "FONT"
+    elif resource == "stylesheet" or ct.startswith("text/css") or ext == ".css":
+        category = "STYLE"
+    elif resource == "script" or ct in {"application/javascript", "text/javascript", "application/x-javascript"} or ext in SCRIPT_EXT:
+        category = "SCRIPT"
+    elif ext in SUBTITLE_EXT or ct in {
+        "text/vtt", "application/x-subrip", "application/ttml+xml",
+        "text/srt", "text/x-ssa", "application/vnd.apple.mpegurl.subtitle",
+    }:
+        category = "SUBTITLE"
+    elif ct.startswith("text/") and not ct.startswith(("text/vtt", "text/srt")):
+        category = "TEXT_RESOURCE"
+    elif ct in {"application/json", "text/json"} or "json" in ct or ext == ".json":
+        category = "API_OR_JSON"
+    elif "manifest-mime" in signals or ext in PLAYLIST_EXT:
         category = "MEDIA_MANIFEST"
-    elif "video-mime" in signals or "audio-mime" in signals:
-        category = "MEDIA_DATA"
     elif "segment-extension" in signals:
         category = "MEDIA_SEGMENT"
+    elif "video-mime" in signals or "audio-mime" in signals:
+        category = "MEDIA_DATA"
     elif ext in DIRECT_FILE_EXT:
         category = "MEDIA_FILE"
     elif resource == "media" or ("range-response" in signals and "large-response" in signals):
         category = "MEDIA_DATA"
-    elif ct.startswith("image/") or ext in IMAGE_EXT:
-        category = "IMAGE"
-    elif ct in {"application/javascript", "text/javascript"} or ext in SCRIPT_EXT:
-        category = "SCRIPT"
-    elif ct.startswith("text/css") or ext == ".css":
-        category = "STYLE"
-    elif "json" in ct or ext == ".json":
-        category = "API_OR_JSON"
     elif any(x in low for x in AD_HINTS):
         category = "ADVERTISEMENT_CANDIDATE"
     else:
@@ -307,6 +311,7 @@ def analyze(session_dir):
     nav = []
     timeline = []
     media_requests = []
+    resource_inventory = []
     blob_refs = []
     failures = []
     player_events = []
@@ -415,6 +420,23 @@ def analyze(session_dir):
                 merged[key] = resp_data.get(key)
 
         cat, signals, ext, ct = classify_network(merged)
+        page_info = pages.get(rd.get("page_id"), {})
+        observed_page_url = page_info.get("page_url")
+        resource_inventory.append({
+            "request_id": rid,
+            "url": rd.get("url"),
+            "page_id": rd.get("page_id"),
+            "frame_id": rd.get("frame_id"),
+            "page_site": url_host(observed_page_url) if observed_page_url else None,
+            "source_host": url_host(rd.get("url") or ""),
+            "resource_type": rd.get("resource_type"),
+            "category": cat,
+            "content_type": ct,
+            "content_length": resp_data.get("content_length"),
+            "status": resp_data.get("status"),
+            "signals": signals,
+            "is_media_candidate": cat.startswith("MEDIA") or "blob-url" in signals,
+        })
 
         if cat.startswith("MEDIA") or "blob-url" in signals:
             item = {
@@ -465,6 +487,22 @@ def analyze(session_dir):
         merged = dict(resp_data)
         merged["url"] = response_url
         cat, signals, ext, ct = classify_network(merged)
+        resource_inventory.append({
+            "request_id": rid or f"response-only-{resp_event.get('sequence', response_index)}",
+            "url": response_url,
+            "page_id": resp_data.get("page_id"),
+            "frame_id": resp_data.get("frame_id"),
+            "page_site": None,
+            "source_host": url_host(response_url),
+            "resource_type": resp_data.get("resource_type"),
+            "category": cat,
+            "content_type": ct,
+            "content_length": resp_data.get("content_length"),
+            "status": resp_data.get("status"),
+            "signals": signals,
+            "is_media_candidate": cat.startswith("MEDIA") or "blob-url" in signals,
+            "correlation_status": "RESPONSE_WITHOUT_REQUEST_ID",
+        })
         if not (cat.startswith("MEDIA") or "blob-url" in signals):
             continue
         synthetic_id = rid or f"response-only-{resp_event.get('sequence', response_index)}"
@@ -566,6 +604,7 @@ def analyze(session_dir):
 
         best = None
         best_score = 0.0
+        best_delta = None
         if item.get("timestamp"):
             try:
                 t0 = datetime.fromisoformat(
@@ -595,22 +634,29 @@ def analyze(session_dir):
                     dt = abs(t0 - tp)
                     if dt <= 2:
                         score += 0.30
+                        delta_for_player = dt
                     elif dt <= 10:
                         score += 0.15
+                        delta_for_player = dt
+                    else:
+                        delta_for_player = None
                 except Exception:
-                    pass
+                    delta_for_player = None
+            else:
+                delta_for_player = None
 
             if score > best_score and pd.get("player_id"):
                 best_score = score
                 best = pd
+                best_delta = delta_for_player
 
-        if best:
+        if best and best_score >= 0.60:
             relation_basis = []
             if item.get("page_id") and item.get("page_id") == best.get("page_id"):
                 relation_basis.append("page_id_match")
             if item.get("frame_id") and item.get("frame_id") == best.get("frame_id"):
                 relation_basis.append("frame_id_match")
-            if t0 is not None:
+            if best_delta is not None:
                 relation_basis.append("temporal_proximity")
             item["player_relation"] = {
                 "player_id": best.get("player_id"),
@@ -653,16 +699,17 @@ def analyze(session_dir):
         relation = item.get("player_relation") or {}
         linked_player = player_state_by_id.get(relation.get("player_id"), {})
         duration = linked_player.get("duration")
+        duration_valid = isinstance(duration, (int, float)) and 0 < duration < 10**7
+        media_role = str(linked_player.get("media_role") or "").upper()
         item["playback"] = {
             "player_id": relation.get("player_id"),
-            "duration_seconds": duration,
-            "duration_display": (
-                f"{int(duration)//60}:{int(duration)%60:02d}"
-                if isinstance(duration, (int, float)) and duration >= 0 and duration < 10**7
-                else None
+            "player_context_duration_seconds": duration if duration_valid else None,
+            "player_context_duration_display": (
+                f"{int(duration)//60}:{int(duration)%60:02d}" if duration_valid else None
             ),
-            "duration_source": "native_media_element" if duration is not None else None,
-            "duration_note": "duration may be unavailable for segmented, live, DRM, or non-native players",
+            "duration_meaning": "duration of the linked player element; NOT the duration of this individual network file/segment",
+            "duration_source": "native_media_element" if duration_valid else None,
+            "duration_note": "player duration may be unavailable for segmented, live, DRM, or non-native players",
         }
 
         response_info = item.get("response") or {}
@@ -670,22 +717,34 @@ def analyze(session_dir):
             size_bytes = int(response_info.get("content_length")) if response_info.get("content_length") is not None else None
         except (TypeError, ValueError):
             size_bytes = None
-        short_duration = isinstance(duration, (int, float)) and 0 < duration < 60
-        small_file = size_bytes is not None and 0 < size_bytes < 2_000_000
+        is_media_payload = item.get("category") in {"MEDIA_FILE", "MEDIA_DATA"} and (
+            str(item.get("content_type") or "").lower().startswith(("video/", "audio/"))
+            or "browser-media-resource" in item.get("signals", [])
+            or item.get("category") == "MEDIA_FILE"
+        )
+        # Do not flag ordinary HLS/DASH segments, manifests, subtitles, images,
+        # or preview players as ads based only on their small byte size/duration.
+        small_file = is_media_payload and size_bytes is not None and 0 < size_bytes < 2_000_000
+        linked_confidently = relation.get("confidence") in {"CONFIRMED", "PROBABLE"}
+        short_duration = (
+            is_media_payload and linked_confidently and duration_valid
+            and duration < 60 and media_role != "PREVIEW"
+        )
         review_reasons = []
         if small_file:
-            review_reasons.append("SMALL_FILE_UNDER_2MB")
+            review_reasons.append("MEDIA_PAYLOAD_UNDER_2MB_REVIEW")
         if short_duration:
-            review_reasons.append("PLAYER_DURATION_UNDER_60_SECONDS")
+            review_reasons.append("LINKED_PLAYER_UNDER_60_SECONDS_REVIEW")
         item["ad_review"] = {
-            "status": "REVIEW_AS_POSSIBLE_AD" if review_reasons else "NOT_FLAGGED_BY_SIZE_OR_DURATION",
+            "status": "REVIEW_AS_POSSIBLE_AD" if review_reasons else "NOT_FLAGGED_BY_MEDIA_SIZE_OR_PLAYER_DURATION",
             "possible_ad": bool(review_reasons),
             "reasons": review_reasons,
             "file_size_bytes": size_bytes,
             "small_file_threshold_bytes": 2_000_000,
-            "player_duration_seconds": duration,
+            "player_context_duration_seconds": duration if duration_valid else None,
             "short_duration_threshold_seconds": 60,
-            "warning": "Heuristic only: short or small media can be legitimate content. Nothing is discarded; all candidates remain in the analysis.",
+            "applied_only_to_media_payload": True,
+            "warning": "Heuristic only: short legitimate videos and small media payloads/segments can be real content. No observed resource is discarded.",
         }
 
     # Pattern analysis.
@@ -757,12 +816,21 @@ def analyze(session_dir):
         "frames": len(frames),
         "players": len(players),
         "media_request_candidates": len(media_requests),
+        "resource_inventory_count": len(resource_inventory),
+        "resource_inventory_category_counts": dict(Counter(x["category"] for x in resource_inventory)),
         "response_only_media_candidates": sum(1 for x in media_requests if x.get("correlation_status") == "RESPONSE_WITHOUT_REQUEST_ID"),
         "failed_requests": len(failures),
         "page_visibility_events": by_type.get("PAGE_VISIBILITY_CHANGED", 0)
         + by_type.get("PAGE_VISIBILITY_OBSERVED", 0),
         "page_focus_events": by_type.get("PAGE_FOCUS_CHANGED", 0)
         + by_type.get("PAGE_FOCUS_OBSERVED", 0),
+    }
+
+    resource_analysis = {
+        "count": len(resource_inventory),
+        "category_counts": dict(Counter(x["category"] for x in resource_inventory)),
+        "items": resource_inventory,
+        "note": "Inventory is an analysis index of observed request/response resources. Raw JSONL events remain the complete source of truth; no resources are discarded.",
     }
 
     media_analysis = {
@@ -918,6 +986,7 @@ def analyze(session_dir):
     outputs = {
         "summary.json": summary,
         "media_analysis.json": media_analysis,
+        "resource_inventory.json": resource_analysis,
         "patterns.json": patterns,
         "player_analysis.json": player_analysis,
         "relationships.json": relationships,
@@ -969,6 +1038,8 @@ def make_report(summary, media, patterns, players, rels, popups, frames, audit):
         f"- 페이지/탭: {summary['pages']}",
         f"- 프레임: {summary['frames']}",
         f"- Player: {summary['players']}",
+        f"- 관측 리소스 인벤토리: {summary.get('resource_inventory_count', 0)}",
+        f"- 리소스 유형: {summary.get('resource_inventory_category_counts', {})}",
         f"- 미디어 후보 요청: {summary['media_request_candidates']}",
         f"- 응답 단독 미디어 후보: {summary.get('response_only_media_candidates', 0)}",
         f"- 실패 요청: {summary['failed_requests']}",
@@ -992,7 +1063,7 @@ def make_report(summary, media, patterns, players, rels, popups, frames, audit):
             f"- `{x.get('category')}` `{x.get('status', (x.get('response') or {}).get('status'))}` "
             f"`{x.get('url')}` — {x.get('confidence')} / "
             f"page_site={site.get('page_site')} / source_host={site.get('media_source_host')} / "
-            f"duration={playback.get('duration_display') or 'UNKNOWN'} / "
+            f"player_context_duration={playback.get('player_context_duration_display') or 'UNKNOWN'} / "
             f"ad_review={ad_review.get('status')} / download={dl.get('status')} / player="
             f"{x.get('player_relation', {}).get('player_id') if x.get('player_relation') else None}"
         )
@@ -1056,7 +1127,7 @@ def make_html(summary, media, patterns, players, rels, popups, frames, audit):
             f"<td>{escape(str((x.get('site_relation') or {}).get('page_site')))}<br>"
             f"<small>source: {escape(str((x.get('site_relation') or {}).get('media_source_host')))}</small></td>"
             f"<td><code>{escape(str(x.get('url')))}</code></td>"
-            f"<td>{escape(str((x.get('playback') or {}).get('duration_display')))}<br>"
+            f"<td>{escape(str((x.get('playback') or {}).get('player_context_duration_display')))}<br>"
             f"{escape(str((x.get('ad_review') or {}).get('status')))}</td>"
             f"<td>{escape(str((x.get('player_relation') or {}).get('player_id')))} / "
             f"{escape(str((x.get('player_relation') or {}).get('confidence')))}</td>"

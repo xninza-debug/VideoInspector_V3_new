@@ -111,3 +111,20 @@ Each media candidate now records:
 - A non-destructive possible-ad review hint for files under 2 MB and/or linked player durations under 60 seconds.
 
 These size/duration rules are only review hints. They do not prove that a file is an advertisement. Small HLS/DASH segments and short legitimate videos are retained. **All candidates are collected and kept; no candidate is excluded based on size or duration.** Duration may be unknown for live, DRM, segment-only, or non-native player paths.
+
+## V11 update — complete resource inventory and safer classification
+
+V11 keeps raw event collection lossless and adds a separate classification index:
+- `analysis/resource_inventory.json` lists observed request/response resources, including non-media resources.
+- Categories distinguish media files/data, HLS/DASH manifests, media segments, images, subtitles, fonts, stylesheets, scripts, text, JSON/API and unknown resources.
+- Explicit auxiliary MIME types, extensions and browser resource types take precedence over generic range/size/media hints. This prevents ordinary fonts, subtitles, images and CSS from being promoted to video candidates.
+- Player duration is explicitly labelled `player_context_duration_*`. It describes the linked player element, not the duration of each network file or segment.
+- Weak player associations are not promoted to confident relations. Preview-role players are excluded from short-duration ad review.
+- Possible-ad review is limited to plausible media payloads; manifests, ordinary segments, subtitles, images, fonts and scripts are not flagged just because they are small.
+
+The inventory is an analysis index, not a replacement for raw logs. All observed raw JSONL events are preserved. These changes do not download or discard any resource.
+
+Run the added regression test:
+```bat
+python tests\analysis_classification_test.py
+```

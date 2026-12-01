@@ -29,6 +29,18 @@ def main():
     })
     assert cat == "IMAGE", (cat, signals)
 
+    # Auxiliary resources must not be promoted by generic media/range hints.
+    for url, mime, expected in [
+        ("https://cdn.example/font.woff2", "font/woff2", "FONT"),
+        ("https://cdn.example/subtitle.vtt", "text/vtt", "SUBTITLE"),
+        ("https://cdn.example/style.css", "text/css", "STYLE"),
+    ]:
+        cat, _, _, _ = classify_network({
+            "url": url, "content_type": mime, "resource_type": "media",
+            "content_length": "5000000", "content_range": "bytes 0-499/5000",
+        })
+        assert cat == expected, (url, cat, expected)
+
     # Strong MP4 evidence should be recognized as media.
     cat, signals, ext, ct = classify_network({
         "url": "https://cdn.example/video/abc",

@@ -46,6 +46,7 @@ session/
   analysis/
     summary.json
     media_analysis.json
+    resource_inventory.json
     patterns.json
     player_analysis.json
     relationships.json
@@ -95,3 +96,14 @@ Security header/cookie masking is intentionally not changed in this build per th
 - Under-2-MB files and linked players under 60 seconds receive a possible-ad review flag only.
 - No size/duration filter removes candidates; full collection remains the rule.
 - The 2 MB threshold is provisional and should be reassessed against real target-site results.
+
+## V11 analysis classification update
+- Added `analysis/resource_inventory.json`, indexing all observed network request resources and response-only resources, not just media candidates.
+- Resource categories separate media files/data, HLS/DASH manifests, media segments, images, subtitles, fonts, CSS, scripts, text, JSON/API and unknown resources.
+- Explicit auxiliary MIME/extensions/resource types take precedence over weak generic media/range/size evidence.
+- Player duration fields now explicitly mean linked-player context duration, never the duration of an individual network segment/file.
+- Player association requires stronger page/frame/time evidence; weak page-only or distant temporal matches remain unlinked.
+- Ad-review hints apply only to plausible media payloads. Ordinary segments and auxiliary resources are not treated as short ads solely because they are small.
+- Raw event JSONL remains lossless and authoritative. No resource is filtered from collection.
+- `download_test.py` is unchanged; downloader work remains deferred.
+- V11 tests: compile, smoke, shutdown callback, analysis coverage, and analysis classification.
