@@ -74,3 +74,40 @@ python -m pip install -r requirements.txt
 4. Open the target sites and complete any login or human verification manually.
 5. Run `python main.py`.
 6. Press Enter in the VideoInspector console to stop collection. Chrome Beta is left running.
+
+
+## V9 analysis-focused update (2026-12-01)
+
+This update does not change `download_test.py` or add download behavior.
+
+Analysis improvements:
+- Player/media scanning now traverses accessible **open Shadow DOM** roots as well as the ordinary document tree.
+- Native audio/video observations include child `<source>` entries, raw `src` attribute, `currentSrc`, `srcObject` presence/type, and Encrypted Media Extensions (`mediaKeys`) presence.
+- Synthetic player IDs include the media element index so sibling video/audio elements with identical tags/classes are not automatically collapsed into one ID.
+- Media-like response events without a matching request ID are retained as response-only candidates instead of being silently omitted.
+- Request/player relationship evidence lists only the page/frame/time signals that actually matched.
+- The analyzer no longer truncates the `media_analysis.json` candidate list at 5,000 entries.
+- Collection audit flags unresolved requests and unmatched responses. `GOOD` is explicitly limited to basic event-stream integrity and is not a claim that every media source was observable.
+
+Additional tests:
+```bat
+python tests\analysis_coverage_test.py
+```
+
+Known observability limits (not claimed as solved):
+- Closed Shadow DOM is not inspectable from page JavaScript.
+- Service-worker and dedicated/shared-worker network activity may not be fully represented by page-level Playwright events.
+- WebSocket frame payloads, WebRTC media, DRM-protected playback, native browser pipelines, and canvas/WebGL rendering need separate instrumentation and are not fully decoded by this build.
+- Player-family signatures are evidence, not proof of the actual playback implementation.
+- A `GOOD` collection audit does not prove a complete site analysis. Target-site validation is still required.
+
+
+## V10 update — site attribution, playback duration, possible-ad review
+
+Each media candidate now records:
+- `page_site`: the page/site where the media request and player were observed.
+- `media_source_host`: the host serving the candidate, which may be a CDN or a different domain.
+- Linked native-player duration, in seconds and `mm:ss`, when available.
+- A non-destructive possible-ad review hint for files under 2 MB and/or linked player durations under 60 seconds.
+
+These size/duration rules are only review hints. They do not prove that a file is an advertisement. Small HLS/DASH segments and short legitimate videos are retained. **All candidates are collected and kept; no candidate is excluded based on size or duration.** Duration may be unknown for live, DRM, segment-only, or non-native player paths.

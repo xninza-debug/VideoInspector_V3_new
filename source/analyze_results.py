@@ -450,6 +450,71 @@ def analyze(session_dir):
             if "blob-url" in signals:
                 blob_refs.append(item)
 
+    # Preserve media-like responses even when no matching request id exists.
+    known_response_ids = {rid for rid in requests.keys() if rid is not None}
+    for response_index, resp_event in enumerate(events):
+        if resp_event.get("event_type") != "NETWORK_RESPONSE":
+            continue
+        resp_data = resp_event.get("data") or {}
+        rid = resp_data.get("request_id")
+        if rid and rid in known_response_ids:
+            continue
+        response_url = resp_data.get("request_url") or resp_data.get("url")
+        if not response_url:
+            continue
+        merged = dict(resp_data)
+        merged["url"] = response_url
+        cat, signals, ext, ct = classify_network(merged)
+        if not (cat.startswith("MEDIA") or "blob-url" in signals):
+            continue
+        synthetic_id = rid or f"response-only-{resp_event.get('sequence', response_index)}"
+        media_requests.append({
+            "request_id": synthetic_id,
+            "url": response_url,
+            "method": resp_data.get("method"),
+            "resource_type": resp_data.get("resource_type"),
+            "page_id": resp_data.get("page_id"),
+            "frame_id": resp_data.get("frame_id"),
+            "timestamp": resp_event.get("timestamp"),
+            "category": cat,
+            "signals": signals + ["response-without-correlated-request"],
+            "extension": ext,
+            "content_type": ct,
+            "status": resp_data.get("status"),
+            "response": {
+                "status": resp_data.get("status"),
+                "content_type": resp_data.get("content_type"),
+                "content_length": resp_data.get("content_length"),
+                "content_range": resp_data.get("content_range"),
+                "headers": resp_data.get("headers"),
+                "content_encoding": resp_data.get("content_encoding"),
+            },
+            "confidence": confidence_label(0.45),
+            "downloadability": _downloadability(
+                cat, signals, resp_data.get("status"), ct,
+                resp_data.get("resource_type"), resp_data.get("content_length")
+            ),
+            "server_network": server_network_evidence(response_url),
+            "correlation_status": "RESPONSE_WITHOUT_REQUEST_ID",
+            "player_relation": {
+                "player_id": None,
+                "confidence": "UNKNOWN",
+                "basis": ["request event could not be correlated"],
+            },
+        })
+
+    # Build the latest known native-player state so each media request can be
+    # enriched with its originating page/site and playback duration.
+    player_state_by_id = {}
+    for pe in player_events:
+        pd = pe.get("data") or {}
+        player_id = pd.get("player_id")
+        if player_id:
+            old = player_state_by_id.get(player_id, {})
+            merged = dict(old)
+            merged.update({k: v for k, v in pd.items() if v is not None})
+            player_state_by_id[player_id] = merged
+
     # Add response evidence and player proximity.
     for item in media_requests:
         rid = item["request_id"]
@@ -540,14 +605,18 @@ def analyze(session_dir):
                 best = pd
 
         if best:
+            relation_basis = []
+            if item.get("page_id") and item.get("page_id") == best.get("page_id"):
+                relation_basis.append("page_id_match")
+            if item.get("frame_id") and item.get("frame_id") == best.get("frame_id"):
+                relation_basis.append("frame_id_match")
+            if t0 is not None:
+                relation_basis.append("temporal_proximity")
             item["player_relation"] = {
                 "player_id": best.get("player_id"),
                 "confidence": confidence_label(best_score),
-                "basis": [
-                    "page_id" if item.get("page_id") == best.get("page_id") else None,
-                    "frame_id",
-                    "temporal_proximity",
-                ],
+                "score": round(best_score, 3),
+                "basis": relation_basis,
             }
             item["player_relation"]["basis"] = [
                 x for x in item["player_relation"]["basis"] if x
@@ -558,6 +627,66 @@ def analyze(session_dir):
                 "confidence": "UNKNOWN",
                 "basis": ["no sufficiently strong player observation"],
             }
+
+        # Keep the page/site that initiated the media request separate from
+        # the CDN/media host that actually served the bytes.
+        page_info = pages.get(item.get("page_id"), {})
+        # Prefer PLAYER_OBSERVATION/PLAYER_STATE page_url: the generic `url`
+        # field on a network event is the media request URL, not the page URL.
+        page_url = next((
+            (pe.get("data") or {}).get("page_url")
+            for pe in player_events
+            if item.get("page_id") and (pe.get("data") or {}).get("page_id") == item.get("page_id")
+            and (pe.get("data") or {}).get("page_url")
+        ), None)
+        if not page_url:
+            page_url = page_info.get("page_url")
+        item["site_relation"] = {
+            "page_url": page_url,
+            "page_site": url_host(page_url) if page_url else None,
+            "media_source_host": url_host(item.get("url") or ""),
+            "page_id": item.get("page_id"),
+            "frame_id": item.get("frame_id"),
+            "relation_note": "page_site is the site where the player/page was observed; media_source_host is the host serving this candidate",
+        }
+
+        relation = item.get("player_relation") or {}
+        linked_player = player_state_by_id.get(relation.get("player_id"), {})
+        duration = linked_player.get("duration")
+        item["playback"] = {
+            "player_id": relation.get("player_id"),
+            "duration_seconds": duration,
+            "duration_display": (
+                f"{int(duration)//60}:{int(duration)%60:02d}"
+                if isinstance(duration, (int, float)) and duration >= 0 and duration < 10**7
+                else None
+            ),
+            "duration_source": "native_media_element" if duration is not None else None,
+            "duration_note": "duration may be unavailable for segmented, live, DRM, or non-native players",
+        }
+
+        response_info = item.get("response") or {}
+        try:
+            size_bytes = int(response_info.get("content_length")) if response_info.get("content_length") is not None else None
+        except (TypeError, ValueError):
+            size_bytes = None
+        short_duration = isinstance(duration, (int, float)) and 0 < duration < 60
+        small_file = size_bytes is not None and 0 < size_bytes < 2_000_000
+        review_reasons = []
+        if small_file:
+            review_reasons.append("SMALL_FILE_UNDER_2MB")
+        if short_duration:
+            review_reasons.append("PLAYER_DURATION_UNDER_60_SECONDS")
+        item["ad_review"] = {
+            "status": "REVIEW_AS_POSSIBLE_AD" if review_reasons else "NOT_FLAGGED_BY_SIZE_OR_DURATION",
+            "possible_ad": bool(review_reasons),
+            "reasons": review_reasons,
+            "file_size_bytes": size_bytes,
+            "small_file_threshold_bytes": 2_000_000,
+            "player_duration_seconds": duration,
+            "short_duration_threshold_seconds": 60,
+            "warning": "Heuristic only: short or small media can be legitimate content. Nothing is discarded; all candidates remain in the analysis.",
+        }
 
     # Pattern analysis.
     url_counter = Counter()
@@ -628,6 +757,7 @@ def analyze(session_dir):
         "frames": len(frames),
         "players": len(players),
         "media_request_candidates": len(media_requests),
+        "response_only_media_candidates": sum(1 for x in media_requests if x.get("correlation_status") == "RESPONSE_WITHOUT_REQUEST_ID"),
         "failed_requests": len(failures),
         "page_visibility_events": by_type.get("PAGE_VISIBILITY_CHANGED", 0)
         + by_type.get("PAGE_VISIBILITY_OBSERVED", 0),
@@ -637,8 +767,8 @@ def analyze(session_dir):
 
     media_analysis = {
         "count": len(media_requests),
-        "items": media_requests[:5000],
-        "blob_urls": blob_refs[:500],
+        "items": media_requests,
+        "blob_urls": blob_refs,
         "downloadability_note": (
             "Downloadability is an evidence score only. V3 does not download "
             "media in this build."
@@ -726,10 +856,32 @@ def analyze(session_dir):
 
     critical_player_errors = by_type.get("PLAYER_FRAME_UNAVAILABLE", 0)
     transient_player_navigation_skips = by_type.get("PLAYER_FRAME_NAVIGATION_SKIPPED", 0)
+    unresolved_request_ids = [
+        rid for rid in requests
+        if rid not in responses and rid not in failed_ids and rid not in finished_ids
+    ]
+    response_without_request_ids = [rid for rid in responses if rid not in requests]
+    response_without_request_events = sum(
+        1 for e in events
+        if e.get("event_type") == "NETWORK_RESPONSE"
+        and not (e.get("data") or {}).get("request_id")
+    )
+    audit_flags = []
+    if parse_errors:
+        audit_flags.append("RAW_EVENT_PARSE_ERRORS")
+    if sequence_gaps:
+        audit_flags.append("RAW_EVENT_SEQUENCE_GAPS")
+    if critical_player_errors:
+        audit_flags.append("PLAYER_FRAME_OBSERVATION_ERRORS")
+    if unresolved_request_ids:
+        audit_flags.append("REQUESTS_WITHOUT_TERMINAL_EVENT")
+    if response_without_request_ids or response_without_request_events:
+        audit_flags.append("RESPONSES_WITHOUT_CORRELATED_REQUEST")
+    if transient_player_navigation_skips:
+        audit_flags.append("TRANSIENT_PLAYER_NAVIGATION_SKIPS")
 
-    if parse_errors or sequence_gaps:
-        collection_quality = "REVIEW"
-    elif critical_player_errors > 0:
+    # GOOD means basic event-stream integrity only, not complete observability.
+    if parse_errors or sequence_gaps or critical_player_errors or unresolved_request_ids or response_without_request_ids or response_without_request_events:
         collection_quality = "REVIEW"
     else:
         collection_quality = "GOOD"
@@ -755,6 +907,12 @@ def analyze(session_dir):
         "player_frame_navigation_skipped_events": transient_player_navigation_skips,
         "lossless_guard_note": "PatternGuard does not suppress repeated raw events.",
         "collection_quality": collection_quality,
+        "audit_flags": audit_flags,
+        "unresolved_request_ids": unresolved_request_ids,
+        "response_without_request_ids": response_without_request_ids,
+        "response_without_request_events_missing_id": response_without_request_events,
+        "transient_navigation_skips_are_nonfatal": True,
+        "quality_scope_note": "GOOD indicates basic event-stream integrity only; it does not prove every media source, worker, shadow root, DRM path, or streaming segment was observable.",
     }
 
     outputs = {
@@ -812,8 +970,10 @@ def make_report(summary, media, patterns, players, rels, popups, frames, audit):
         f"- 프레임: {summary['frames']}",
         f"- Player: {summary['players']}",
         f"- 미디어 후보 요청: {summary['media_request_candidates']}",
+        f"- 응답 단독 미디어 후보: {summary.get('response_only_media_candidates', 0)}",
         f"- 실패 요청: {summary['failed_requests']}",
         f"- 수집 품질: {audit['collection_quality']}",
+        f"- 감사 경고: {audit.get('audit_flags', [])}",
         f"- PlayerObserver hard errors: {audit['player_frame_unavailable_events']}",
         f"- Navigation-skip events: {audit['player_frame_navigation_skipped_events']}",
         "",
@@ -825,10 +985,15 @@ def make_report(summary, media, patterns, players, rels, popups, frames, audit):
     lines += ["", "## 미디어 요청 상위 후보", ""]
     for x in media["items"][:100]:
         dl = x.get("downloadability") or {}
+        site = x.get("site_relation") or {}
+        playback = x.get("playback") or {}
+        ad_review = x.get("ad_review") or {}
         lines.append(
             f"- `{x.get('category')}` `{x.get('status', (x.get('response') or {}).get('status'))}` "
             f"`{x.get('url')}` — {x.get('confidence')} / "
-            f"download={dl.get('status')} / player="
+            f"page_site={site.get('page_site')} / source_host={site.get('media_source_host')} / "
+            f"duration={playback.get('duration_display') or 'UNKNOWN'} / "
+            f"ad_review={ad_review.get('status')} / download={dl.get('status')} / player="
             f"{x.get('player_relation', {}).get('player_id') if x.get('player_relation') else None}"
         )
     if not media["items"]:
@@ -888,7 +1053,11 @@ def make_html(summary, media, patterns, players, rels, popups, frames, audit):
             "<tr>"
             f"<td>{escape(str(x.get('category')))}</td>"
             f"<td>{escape(str(x.get('confidence')))}</td>"
+            f"<td>{escape(str((x.get('site_relation') or {}).get('page_site')))}<br>"
+            f"<small>source: {escape(str((x.get('site_relation') or {}).get('media_source_host')))}</small></td>"
             f"<td><code>{escape(str(x.get('url')))}</code></td>"
+            f"<td>{escape(str((x.get('playback') or {}).get('duration_display')))}<br>"
+            f"{escape(str((x.get('ad_review') or {}).get('status')))}</td>"
             f"<td>{escape(str((x.get('player_relation') or {}).get('player_id')))} / "
             f"{escape(str((x.get('player_relation') or {}).get('confidence')))}</td>"
             f"<td>{escape(str(response.get('status')))} "
@@ -928,7 +1097,7 @@ navigation skips: {audit['player_frame_navigation_skipped_events']}
 <ul>{''.join('<li>'+escape(s)+'</li>' for s in summary['sites']) or '<li>없음</li>'}</ul>
 <h2>미디어 후보</h2>
 <table>
-<tr><th>분류</th><th>신뢰도</th><th>URL</th><th>Player 관계</th><th>응답</th><th>다운로드성</th><th>Resolved IP</th></tr>
+<tr><th>분류</th><th>신뢰도</th><th>연계 사이트 / 송출 호스트</th><th>미디어 URL</th><th>영상 길이 / 광고 검토</th><th>Player 관계</th><th>응답</th><th>다운로드성</th><th>Resolved IP</th></tr>
 {''.join(rows)}
 </table>
 <h2>Player</h2><pre>{pre(players)}</pre>

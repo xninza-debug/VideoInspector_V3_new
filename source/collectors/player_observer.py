@@ -15,6 +15,21 @@ class PlayerObserver:
 () => {
   const safe=(fn,fallback=null)=>{try{return fn();}catch(_){return fallback;}};
   const rectOf=el=>safe(()=>{const r=el.getBoundingClientRect();return {x:Math.round(r.x),y:Math.round(r.y),width:Math.round(r.width),height:Math.round(r.height)};},null);
+  // querySelectorAll() does not cross open Shadow DOM boundaries. Walk each
+  // accessible open shadow root so custom-element players are not silently missed.
+  const deepQuery=(selector)=>{
+    const found=[], seen=new Set(), roots=[document];
+    while(roots.length){
+      const root=roots.shift();
+      if(!root || seen.has(root)) continue;
+      seen.add(root);
+      safe(()=>root.querySelectorAll(selector),[]).forEach(el=>found.push(el));
+      safe(()=>root.querySelectorAll('*'),[]).forEach(el=>{
+        if(el.shadowRoot) roots.push(el.shadowRoot);
+      });
+    }
+    return found;
+  };
   const playerRules = [
     ['DPlayer', '.dplayer, [class*="dplayer"]'],
     ['Video.js', '.video-js, [class*="videojs"]'],
@@ -29,7 +44,7 @@ class PlayerObserver:
     ['Panda Player', '[class*="panda-player"]'],
     ['Tencent Player', '[class*="txp_player"]']
   ];
-  const media=Array.from(document.querySelectorAll('video, audio')).map((el,index)=>{
+  const media=deepQuery('video, audio').map((el,index)=>{
     const buffered=safe(()=>Array.from({length:el.buffered.length},(_,i)=>[el.buffered.start(i),el.buffered.end(i)]),[]);
     const seekable=safe(()=>Array.from({length:el.seekable.length},(_,i)=>[el.seekable.start(i),el.seekable.end(i)]),[]);
     const rect=rectOf(el);
@@ -42,11 +57,12 @@ class PlayerObserver:
     if(adContext) role='AD_VIDEO';
     else if(previewContext || (small && (el.duration===0 || (Number.isFinite(el.duration)&&el.duration<=60)))) role='PREVIEW';
     else if(rect && rect.width>=500 && rect.height>=280) role='MAIN_VIDEO_CANDIDATE';
-    return {index,tag:el.tagName.toLowerCase(),id:el.id||null,class_name:typeof el.className==='string'?el.className:null,currentTime:Number.isFinite(el.currentTime)?el.currentTime:null,duration:Number.isFinite(el.duration)?el.duration:null,paused:!!el.paused,ended:!!el.ended,seeking:!!el.seeking,readyState:el.readyState,networkState:el.networkState,src:el.currentSrc||el.src||null,poster:el.poster||null,error:el.error?{code:el.error.code,message:el.error.message||null}:null,buffered,seekable,playbackRate:safe(()=>el.playbackRate,null),defaultPlaybackRate:safe(()=>el.defaultPlaybackRate,null),videoWidth:safe(()=>el.videoWidth,null),videoHeight:safe(()=>el.videoHeight,null),volume:safe(()=>el.volume,null),muted:!!el.muted,autoplay:!!el.autoplay,controls:!!el.controls,crossOrigin:safe(()=>el.crossOrigin,null),rect,ancestors,media_role:role};
+    const sourceChildren=safe(()=>Array.from(el.querySelectorAll('source')).map(x=>({src:x.src||x.getAttribute('src'),type:x.type||null,media:x.media||null})),[]);
+     return {index,tag:el.tagName.toLowerCase(),id:el.id||null,class_name:typeof el.className==='string'?el.className:null,source_children:sourceChildren,src_attribute:el.getAttribute('src'),current_src:el.currentSrc||null,src_object_present:!!el.srcObject,src_object_type:el.srcObject?.constructor?.name||null,media_keys_present:!!el.mediaKeys,currentTime:Number.isFinite(el.currentTime)?el.currentTime:null,duration:Number.isFinite(el.duration)?el.duration:null,paused:!!el.paused,ended:!!el.ended,seeking:!!el.seeking,readyState:el.readyState,networkState:el.networkState,src:el.currentSrc||el.src||null,poster:el.poster||null,error:el.error?{code:el.error.code,message:el.error.message||null}:null,buffered,seekable,playbackRate:safe(()=>el.playbackRate,null),defaultPlaybackRate:safe(()=>el.defaultPlaybackRate,null),videoWidth:safe(()=>el.videoWidth,null),videoHeight:safe(()=>el.videoHeight,null),volume:safe(()=>el.volume,null),muted:!!el.muted,autoplay:!!el.autoplay,controls:!!el.controls,crossOrigin:safe(()=>el.crossOrigin,null),rect,ancestors,media_role:role};
   });
   const wrappers=[];
   for(const [name,selector] of playerRules){
-    const nodes=safe(()=>Array.from(document.querySelectorAll(selector)).slice(0,50),[]);
+    const nodes=deepQuery(selector).slice(0,100);
     for(const node of nodes){
       const rect=rectOf(node);
       wrappers.push({name,selector,id:node.id||null,class_name:typeof node.className==='string'?node.className.slice(0,500):null,visible:!!(rect&&rect.width>0&&rect.height>0),width:rect?rect.width:null,height:rect?rect.height:null});
@@ -57,8 +73,9 @@ class PlayerObserver:
   for(const [name,check] of checks) if(safe(check,false)) globals.push(name);
   const scripts=safe(()=>Array.from(document.scripts).map(s=>s.src).filter(Boolean),[]);
   const playerScripts=scripts.filter(src=>/dplayer|hls(?:\.min)?\.js|video\.js|jwplayer|plyr|artplayer|shaka|clappr|flowplayer|mediaelement|fluidplayer/i.test(src));
-  const iframes=safe(()=>Array.from(document.querySelectorAll('iframe')).map((el,index)=>({index,src:el.src||null,title:el.title||null,id:el.id||null,name:el.name||null,width:el.width||null,height:el.height||null,rect:rectOf(el)})),[]);
-  return {url:location.href,title:document.title,ready_state:document.readyState,visibility_state:document.visibilityState,has_focus:safe(()=>document.hasFocus(),null),media,wrappers,detected_globals:globals,player_scripts:playerScripts.slice(0,100),iframes};
+  const iframes=safe(()=>deepQuery('iframe').map((el,index)=>({index,src:el.src||null,title:el.title||null,id:el.id||null,name:el.name||null,width:el.width||null,height:el.height||null,rect:rectOf(el)})),[]);
+  const shadowRootCount=deepQuery('*').filter(el=>!!el.shadowRoot).length;
+   return {url:location.href,title:document.title,ready_state:document.readyState,visibility_state:document.visibilityState,has_focus:safe(()=>document.hasFocus(),null),media,wrappers,detected_globals:globals,player_scripts:playerScripts.slice(0,100),iframes,shadow_root_count:shadowRootCount};
 }
 """
 
@@ -177,6 +194,7 @@ class PlayerObserver:
                         "detected_players": inferred,
                         "player_scripts": scripts,
                         "iframes": result.get("iframes", []),
+                        "shadow_root_count": result.get("shadow_root_count", 0),
                     }
 
                     fingerprint = hashlib.sha1(
@@ -189,7 +207,7 @@ class PlayerObserver:
                         self._last_observations[key] = fingerprint
 
                     for media_index, media in enumerate(payload["media_elements"]):
-                        player_id = self._player_id(page_id, frame_id, media)
+                        player_id = self._player_id(page_id, frame_id, media, media_index)
                         state = {
                             "player_id": player_id,
                             "media_index": media_index,
@@ -305,8 +323,10 @@ class PlayerObserver:
         return found
 
     @staticmethod
-    def _player_id(page_id, frame_id, media):
-        basis = f"{page_id}|{frame_id}|{media.get('tag')}|{media.get('id')}|{media.get('class_name')}"
+    def _player_id(page_id, frame_id, media, media_index=0):
+        # Include the per-frame media index: two video elements often share
+        # the same tag/class and must not collapse into one synthetic player.
+        basis = f"{page_id}|{frame_id}|{media_index}|{media.get('tag')}|{media.get('id')}|{media.get('class_name')}"
         return "player-" + hashlib.sha1(basis.encode("utf-8", "replace")).hexdigest()[:16]
 
     def stop(self):

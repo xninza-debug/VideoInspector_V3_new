@@ -77,3 +77,21 @@ python analyze_results.py results\analysis_YYYYMMDD_HHMMSS_<id>
 - Shutdown reports collector completion and final flush/save status.
 
 Security header/cookie masking is intentionally not changed in this build per the current task scope.
+
+
+## V9 analysis scope and limitations
+- Player observation traverses the document and accessible open Shadow DOM roots.
+- Native media observations include `<source>` children, `src`/`currentSrc`, `srcObject`, and `mediaKeys` presence.
+- Response-only media-like events are retained with an explicit uncorrelated status.
+- Analysis candidate output is not capped at 5,000 entries.
+- Collection quality `GOOD` means basic event-stream integrity only; it does not establish complete observability.
+- Closed Shadow DOM, worker/service-worker network paths, WebSocket payloads, WebRTC, DRM, and canvas/WebGL playback remain separate instrumentation gaps.
+- Download-related code is outside the V9 change scope.
+
+
+## V10 analysis additions
+- Media candidates include both the observed page site and the actual media source host.
+- Where a candidate is correlated with a native media player, its duration is attached.
+- Under-2-MB files and linked players under 60 seconds receive a possible-ad review flag only.
+- No size/duration filter removes candidates; full collection remains the rule.
+- The 2 MB threshold is provisional and should be reassessed against real target-site results.

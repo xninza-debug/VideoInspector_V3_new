@@ -1,0 +1,201 @@
+# VideoInspector V3 분석 보고서
+
+- 이벤트: 6599
+- 사이트: 2
+- 페이지/탭: 5
+- 프레임: 14
+- Player: 68
+- 미디어 후보 요청: 80
+- 응답 단독 미디어 후보: 0
+- 실패 요청: 66
+- 수집 품질: GOOD
+- 감사 경고: ['TRANSIENT_PLAYER_NAVIGATION_SKIPS']
+- PlayerObserver hard errors: 0
+- Navigation-skip events: 4
+
+## 사이트
+
+- `av19t.com`
+- `mvking19.org`
+
+## 미디어 요청 상위 후보
+
+- `MEDIA_DATA` `200` `https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_20-10@1.0/GongGothicMedium.woff` — PROBABLE / page_site=mvking19.org / source_host=cdn.jsdelivr.net / duration=UNKNOWN / ad_review=REVIEW_AS_POSSIBLE_AD / download=STRONG_DIRECT_CANDIDATE / player=player-7f866c8894a04a57
+- `MEDIA_DATA` `200` `https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_five@.2.0/UhBeeDongKyung.woff` — PROBABLE / page_site=mvking19.org / source_host=cdn.jsdelivr.net / duration=UNKNOWN / ad_review=REVIEW_AS_POSSIBLE_AD / download=STRONG_DIRECT_CANDIDATE / player=player-7f866c8894a04a57
+- `MEDIA_DATA` `200` `https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_20-10@1.0/GongGothicMedium.woff` — PROBABLE / page_site=mvking19.org / source_host=cdn.jsdelivr.net / duration=UNKNOWN / ad_review=REVIEW_AS_POSSIBLE_AD / download=STRONG_DIRECT_CANDIDATE / player=player-7f866c8894a04a57
+- `MEDIA_DATA` `200` `https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_five@.2.0/UhBeeDongKyung.woff` — PROBABLE / page_site=mvking19.org / source_host=cdn.jsdelivr.net / duration=UNKNOWN / ad_review=REVIEW_AS_POSSIBLE_AD / download=STRONG_DIRECT_CANDIDATE / player=player-7f866c8894a04a57
+- `MEDIA_MANIFEST` `200` `https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NjEwNDM2NiwiZXhwIjoxNzk2MTA0NjY2LCJpZCI6NDA5NjM1LCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTIvMDEvNjU0MGE3MWEtZTZlMC00YmVhLTgyYzQtMzNlMzI2MWIyOGE1L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNTkuMC4wLjApIn0.g3O_i15E4OgAwWxflxg2xfvvxLr3-kVwtDM_tzZXlR8` — PROBABLE / page_site=mvking19.org / source_host=player.pongping.top / duration=84:36 / ad_review=NOT_FLAGGED_BY_SIZE_OR_DURATION / download=MANIFEST_CANDIDATE / player=player-897d5dd4fc25b037
+- `MEDIA_DATA` `200` `https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_20-10@1.0/GongGothicMedium.woff` — PROBABLE / page_site=mvking19.org / source_host=cdn.jsdelivr.net / duration=UNKNOWN / ad_review=REVIEW_AS_POSSIBLE_AD / download=STRONG_DIRECT_CANDIDATE / player=player-7f866c8894a04a57
+- `MEDIA_DATA` `200` `https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_five@.2.0/UhBeeDongKyung.woff` — PROBABLE / page_site=mvking19.org / source_host=cdn.jsdelivr.net / duration=UNKNOWN / ad_review=REVIEW_AS_POSSIBLE_AD / download=STRONG_DIRECT_CANDIDATE / player=player-7f866c8894a04a57
+- `MEDIA_DATA` `200` `https://mvking19.org/resource/fonts/Apple%20SD%20Gothic%20Neo/AppleSDGothicNeoL.ttf` — PROBABLE / page_site=mvking19.org / source_host=mvking19.org / duration=UNKNOWN / ad_review=NOT_FLAGGED_BY_SIZE_OR_DURATION / download=STRONG_DIRECT_CANDIDATE / player=player-7f866c8894a04a57
+- `MEDIA_MANIFEST` `200` `https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NjEwNDQwMCwiZXhwIjoxNzk2MTA0NzAwLCJpZCI6NDA5MzcxLCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTEvMzAvMWEyYTczMGEtYTFhNy00YWIzLTg5YTAtNzAxN2U0ZmI5ZTY5L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNTkuMC4wLjApIn0.5Hl1nFZom7qSpQ11Vcfba9DJlUbhzjuP5CcxA1YULXY` — PROBABLE / page_site=mvking19.org / source_host=player.pongping.top / duration=87:58 / ad_review=NOT_FLAGGED_BY_SIZE_OR_DURATION / download=MANIFEST_CANDIDATE / player=player-d56fbb40115cdb40
+- `MEDIA_DATA` `200` `https://jp.tavireo.store/cast2/f9d053251c460628a4e7ef5a4267837d/poster.jpg?v=sogirl-origin-20260719` — PROBABLE / page_site=mvking19.org / source_host=jp.tavireo.store / duration=UNKNOWN / ad_review=REVIEW_AS_POSSIBLE_AD / download=STRONG_DIRECT_CANDIDATE / player=player-7f866c8894a04a57
+- `MEDIA_DATA` `200` `https://k.vdnext.com/cast2/09dc99ac840b172b4461cf38443483b4/preview.gif` — PROBABLE / page_site=mvking19.org / source_host=k.vdnext.com / duration=UNKNOWN / ad_review=NOT_FLAGGED_BY_SIZE_OR_DURATION / download=STRONG_DIRECT_CANDIDATE / player=player-7f866c8894a04a57
+- `MEDIA_DATA` `200` `https://k.vdnext.com/cast2/67ab09d2e0105b0a6025d92cd2f836ce/preview.gif` — PROBABLE / page_site=mvking19.org / source_host=k.vdnext.com / duration=UNKNOWN / ad_review=NOT_FLAGGED_BY_SIZE_OR_DURATION / download=STRONG_DIRECT_CANDIDATE / player=player-7f866c8894a04a57
+- `MEDIA_MANIFEST` `200` `https://k.vdnext.com/cast2/67ab09d2e0105b0a6025d92cd2f836ce/v.html?tok=-ku9ruz_oBYArUs-O8UbFg&exp=1796104762` — PROBABLE / page_site=mvking19.org / source_host=k.vdnext.com / duration=18:37 / ad_review=NOT_FLAGGED_BY_SIZE_OR_DURATION / download=MANIFEST_CANDIDATE / player=player-08e59c167e7ba38e
+- `MEDIA_DATA` `None` `blob:https://p.nnvivi.site/10583b24-64b9-4639-8562-caf236e9ef78` — INFERRED / page_site=mvking19.org / source_host= / duration=18:37 / ad_review=NOT_FLAGGED_BY_SIZE_OR_DURATION / download=WEAK_CANDIDATE / player=player-08e59c167e7ba38e
+- `MEDIA_DATA` `200` `https://linencove681.site/s/cast2/67ab09d2e0105b0a6025d92cd2f836ce/ODY1Yy12MDAwMDI.webp` — PROBABLE / page_site=mvking19.org / source_host=linencove681.site / duration=18:37 / ad_review=REVIEW_AS_POSSIBLE_AD / download=STRONG_DIRECT_CANDIDATE / player=player-08e59c167e7ba38e
+- `SCRIPT` `200` `blob:https://p.nnvivi.site/6a53d96a-df72-4377-b755-792face71f08` — PROBABLE / page_site=mvking19.org / source_host= / duration=18:37 / ad_review=REVIEW_AS_POSSIBLE_AD / download=NOT_CANDIDATE / player=player-08e59c167e7ba38e
+- `MEDIA_DATA` `200` `https://k.vdnext.com/cast2/67ab09d2e0105b0a6025d92cd2f836ce/sprite_0.jpg` — PROBABLE / page_site=mvking19.org / source_host=k.vdnext.com / duration=18:37 / ad_review=REVIEW_AS_POSSIBLE_AD / download=STRONG_DIRECT_CANDIDATE / player=player-08e59c167e7ba38e
+- `MEDIA_DATA` `200` `https://oakwood896.site/s/cast2/67ab09d2e0105b0a6025d92cd2f836ce/ODY1Yy12MDAwMDU.woff` — PROBABLE / page_site=mvking19.org / source_host=oakwood896.site / duration=18:37 / ad_review=REVIEW_AS_POSSIBLE_AD / download=STRONG_DIRECT_CANDIDATE / player=player-08e59c167e7ba38e
+- `MEDIA_DATA` `200` `https://hazelglade859.site/s/cast2/67ab09d2e0105b0a6025d92cd2f836ce/ODY1Yy12MDAwMDY.woff2` — PROBABLE / page_site=mvking19.org / source_host=hazelglade859.site / duration=18:37 / ad_review=REVIEW_AS_POSSIBLE_AD / download=STRONG_DIRECT_CANDIDATE / player=player-08e59c167e7ba38e
+- `MEDIA_DATA` `200` `https://k.vdnext.com/cast2/67ab09d2e0105b0a6025d92cd2f836ce/sprite_1.jpg` — PROBABLE / page_site=mvking19.org / source_host=k.vdnext.com / duration=18:37 / ad_review=REVIEW_AS_POSSIBLE_AD / download=STRONG_DIRECT_CANDIDATE / player=player-08e59c167e7ba38e
+- `MEDIA_DATA` `200` `https://k.vdnext.com/cast2/67ab09d2e0105b0a6025d92cd2f836ce/sprite_0.jpg` — PROBABLE / page_site=mvking19.org / source_host=k.vdnext.com / duration=18:37 / ad_review=REVIEW_AS_POSSIBLE_AD / download=STRONG_DIRECT_CANDIDATE / player=player-08e59c167e7ba38e
+- `MEDIA_DATA` `200` `https://k.vdnext.com/cast2/67ab09d2e0105b0a6025d92cd2f836ce/sprite_2.jpg` — PROBABLE / page_site=mvking19.org / source_host=k.vdnext.com / duration=18:37 / ad_review=REVIEW_AS_POSSIBLE_AD / download=STRONG_DIRECT_CANDIDATE / player=player-08e59c167e7ba38e
+- `MEDIA_DATA` `200` `https://k.vdnext.com/cast2/67ab09d2e0105b0a6025d92cd2f836ce/sprite_4.jpg` — PROBABLE / page_site=mvking19.org / source_host=k.vdnext.com / duration=18:37 / ad_review=REVIEW_AS_POSSIBLE_AD / download=STRONG_DIRECT_CANDIDATE / player=player-08e59c167e7ba38e
+- `MEDIA_DATA` `200` `https://k.vdnext.com/cast2/67ab09d2e0105b0a6025d92cd2f836ce/sprite_3.jpg` — PROBABLE / page_site=mvking19.org / source_host=k.vdnext.com / duration=18:37 / ad_review=REVIEW_AS_POSSIBLE_AD / download=STRONG_DIRECT_CANDIDATE / player=player-08e59c167e7ba38e
+- `MEDIA_DATA` `206` `https://hazelhaven847.site/s/cast2/67ab09d2e0105b0a6025d92cd2f836ce/ODY1Yy12MDAzOTQ.srt` — PROBABLE / page_site=mvking19.org / source_host=hazelhaven847.site / duration=18:37 / ad_review=REVIEW_AS_POSSIBLE_AD / download=STRONG_DIRECT_CANDIDATE / player=player-08e59c167e7ba38e
+- `MEDIA_DATA` `200` `https://k.vdnext.com/cast2/67ab09d2e0105b0a6025d92cd2f836ce/sprite_4.jpg` — PROBABLE / page_site=mvking19.org / source_host=k.vdnext.com / duration=18:37 / ad_review=REVIEW_AS_POSSIBLE_AD / download=STRONG_DIRECT_CANDIDATE / player=player-08e59c167e7ba38e
+- `MEDIA_DATA` `206` `https://oakwood896.site/s/cast2/67ab09d2e0105b0a6025d92cd2f836ce/ODY1Yy12MDAzOTU.js` — PROBABLE / page_site=mvking19.org / source_host=oakwood896.site / duration=18:37 / ad_review=REVIEW_AS_POSSIBLE_AD / download=STRONG_DIRECT_CANDIDATE / player=player-08e59c167e7ba38e
+- `MEDIA_DATA` `206` `https://hazelglade859.site/s/cast2/67ab09d2e0105b0a6025d92cd2f836ce/ODY1Yy12MDAzOTY.css` — PROBABLE / page_site=mvking19.org / source_host=hazelglade859.site / duration=18:37 / ad_review=REVIEW_AS_POSSIBLE_AD / download=STRONG_DIRECT_CANDIDATE / player=player-08e59c167e7ba38e
+- `MEDIA_DATA` `200` `https://k.vdnext.com/cast2/67ab09d2e0105b0a6025d92cd2f836ce/sprite_3.jpg` — PROBABLE / page_site=mvking19.org / source_host=k.vdnext.com / duration=18:37 / ad_review=REVIEW_AS_POSSIBLE_AD / download=STRONG_DIRECT_CANDIDATE / player=player-08e59c167e7ba38e
+- `MEDIA_DATA` `206` `https://frostspring616.site/s/cast2/67ab09d2e0105b0a6025d92cd2f836ce/ODY1Yy12MDAzOTc.svg` — PROBABLE / page_site=mvking19.org / source_host=frostspring616.site / duration=18:37 / ad_review=REVIEW_AS_POSSIBLE_AD / download=STRONG_DIRECT_CANDIDATE / player=player-08e59c167e7ba38e
+- `MEDIA_DATA` `200` `https://oakwood896.site/s/cast2/67ab09d2e0105b0a6025d92cd2f836ce/ODY1Yy12MDEwMjU.webp` — PROBABLE / page_site=mvking19.org / source_host=oakwood896.site / duration=18:37 / ad_review=REVIEW_AS_POSSIBLE_AD / download=STRONG_DIRECT_CANDIDATE / player=player-08e59c167e7ba38e
+- `MEDIA_DATA` `200` `https://linencove681.site/s/cast2/67ab09d2e0105b0a6025d92cd2f836ce/ODY1Yy12MDEwMjg.woff` — PROBABLE / page_site=mvking19.org / source_host=linencove681.site / duration=18:37 / ad_review=REVIEW_AS_POSSIBLE_AD / download=STRONG_DIRECT_CANDIDATE / player=player-08e59c167e7ba38e
+- `MEDIA_DATA` `200` `https://mapleglade323.site/s/cast2/67ab09d2e0105b0a6025d92cd2f836ce/ODY1Yy12MDEwMjk.woff2` — PROBABLE / page_site=mvking19.org / source_host=mapleglade323.site / duration=18:37 / ad_review=REVIEW_AS_POSSIBLE_AD / download=STRONG_DIRECT_CANDIDATE / player=player-08e59c167e7ba38e
+- `MEDIA_DATA` `206` `https://cdn.plyr.io/static/blank.mp4` — CONFIRMED / page_site=mvking19.org / source_host=cdn.plyr.io / duration=18:37 / ad_review=REVIEW_AS_POSSIBLE_AD / download=STRONG_DIRECT_CANDIDATE / player=player-08e59c167e7ba38e
+- `MEDIA_DATA` `200` `https://k.vdnext.com/cast2/f97c29cd847096311b1d09d9f57a1302/preview.gif` — PROBABLE / page_site=mvking19.org / source_host=k.vdnext.com / duration=UNKNOWN / ad_review=NOT_FLAGGED_BY_SIZE_OR_DURATION / download=STRONG_DIRECT_CANDIDATE / player=player-7f866c8894a04a57
+- `MEDIA_MANIFEST` `200` `https://k.vdnext.com/cast/9dffc6c3bfac852182294f854fdd80b0/v.html?tok=gLVk-tN73wi81mh9iQ9zRQ&exp=1796118929` — PROBABLE / page_site=mvking19.org / source_host=k.vdnext.com / duration=0:36 / ad_review=REVIEW_AS_POSSIBLE_AD / download=MANIFEST_CANDIDATE / player=player-c6ce5a5e8a004e01
+- `MEDIA_DATA` `None` `blob:https://p.nnvivi.site/09b8d6cd-b7dc-40ac-9da8-8c667a0367c6` — INFERRED / page_site=mvking19.org / source_host= / duration=0:36 / ad_review=REVIEW_AS_POSSIBLE_AD / download=WEAK_CANDIDATE / player=player-c6ce5a5e8a004e01
+- `SCRIPT` `200` `blob:https://p.nnvivi.site/1e576620-2e44-4163-9520-ab6a6eaf3b4b` — PROBABLE / page_site=mvking19.org / source_host= / duration=0:36 / ad_review=REVIEW_AS_POSSIBLE_AD / download=NOT_CANDIDATE / player=player-c6ce5a5e8a004e01
+- `MEDIA_DATA` `200` `https://linencove681.site/s/cast/9dffc6c3bfac852182294f854fdd80b0/YjViYy12MDAwMDg.vtt` — PROBABLE / page_site=mvking19.org / source_host=linencove681.site / duration=0:36 / ad_review=REVIEW_AS_POSSIBLE_AD / download=STRONG_DIRECT_CANDIDATE / player=player-c6ce5a5e8a004e01
+- `MEDIA_DATA` `200` `https://frostspring616.site/s/cast/9dffc6c3bfac852182294f854fdd80b0/YjViYy12MDAwMTM.webp` — PROBABLE / page_site=mvking19.org / source_host=frostspring616.site / duration=0:36 / ad_review=REVIEW_AS_POSSIBLE_AD / download=STRONG_DIRECT_CANDIDATE / player=player-c6ce5a5e8a004e01
+- `MEDIA_DATA` `200` `https://hazelhaven847.site/s/cast/9dffc6c3bfac852182294f854fdd80b0/YjViYy12MDAwMTY.woff` — PROBABLE / page_site=mvking19.org / source_host=hazelhaven847.site / duration=0:36 / ad_review=REVIEW_AS_POSSIBLE_AD / download=STRONG_DIRECT_CANDIDATE / player=player-c6ce5a5e8a004e01
+- `MEDIA_DATA` `200` `https://oakwood896.site/s/cast/9dffc6c3bfac852182294f854fdd80b0/YjViYy12MDAwMTc.woff2` — PROBABLE / page_site=mvking19.org / source_host=oakwood896.site / duration=0:36 / ad_review=REVIEW_AS_POSSIBLE_AD / download=STRONG_DIRECT_CANDIDATE / player=player-c6ce5a5e8a004e01
+- `MEDIA_MANIFEST` `200` `https://k.vdnext.com/n6/make/84bc126e95bc954539e6f5009b5c3542/script.html?tok=ooUPOxzNLUayx8MinrVBgg&exp=1796118966` — PROBABLE / page_site=av19t.com / source_host=k.vdnext.com / duration=7:53 / ad_review=NOT_FLAGGED_BY_SIZE_OR_DURATION / download=MANIFEST_CANDIDATE / player=player-2da1adcc4821547d
+- `MEDIA_DATA` `None` `blob:https://p.nnvivi.site/a0a3580d-ecbb-4472-bad7-c58040d8b6d2` — INFERRED / page_site=av19t.com / source_host= / duration=7:53 / ad_review=NOT_FLAGGED_BY_SIZE_OR_DURATION / download=WEAK_CANDIDATE / player=player-2da1adcc4821547d
+- `MEDIA_DATA` `200` `https://linencove681.site/s/n6/make/84bc126e95bc954539e6f5009b5c3542/NjdmMy1pbWFnZTI.webp` — PROBABLE / page_site=av19t.com / source_host=linencove681.site / duration=7:53 / ad_review=REVIEW_AS_POSSIBLE_AD / download=STRONG_DIRECT_CANDIDATE / player=player-2da1adcc4821547d
+- `SCRIPT` `200` `blob:https://p.nnvivi.site/82798e3e-02be-4516-80c4-60b4d10a2068` — PROBABLE / page_site=av19t.com / source_host= / duration=7:53 / ad_review=REVIEW_AS_POSSIBLE_AD / download=NOT_CANDIDATE / player=player-2da1adcc4821547d
+- `MEDIA_DATA` `200` `https://frostspring616.site/s/n6/make/84bc126e95bc954539e6f5009b5c3542/NjdmMy1pbWFnZTg1.vtt` — PROBABLE / page_site=av19t.com / source_host=frostspring616.site / duration=7:53 / ad_review=REVIEW_AS_POSSIBLE_AD / download=STRONG_DIRECT_CANDIDATE / player=player-2da1adcc4821547d
+- `MEDIA_DATA` `200` `https://frostspring616.site/s/n6/make/84bc126e95bc954539e6f5009b5c3542/NjdmMy1pbWFnZTE1MQ.vtt` — PROBABLE / page_site=av19t.com / source_host=frostspring616.site / duration=7:53 / ad_review=REVIEW_AS_POSSIBLE_AD / download=STRONG_DIRECT_CANDIDATE / player=player-2da1adcc4821547d
+- `MEDIA_DATA` `200` `https://hazelglade859.site/s/n6/make/84bc126e95bc954539e6f5009b5c3542/NjdmMy1pbWFnZTE1Ng.webp` — PROBABLE / page_site=av19t.com / source_host=hazelglade859.site / duration=7:53 / ad_review=REVIEW_AS_POSSIBLE_AD / download=STRONG_DIRECT_CANDIDATE / player=player-2da1adcc4821547d
+- `MEDIA_MANIFEST` `200` `https://k.vdnext.com/n6/make/d8de31a435449582708601962eb1ef36/script.html?tok=kWZTH5peWxF8IGL5mlJ_uQ&exp=1796118998` — PROBABLE / page_site=av19t.com / source_host=k.vdnext.com / duration=40:57 / ad_review=NOT_FLAGGED_BY_SIZE_OR_DURATION / download=MANIFEST_CANDIDATE / player=player-1426881af0fff5c5
+- `MEDIA_DATA` `None` `blob:https://p.nnvivi.site/67cb1e34-0426-42c2-80cd-37861cd5aa94` — INFERRED / page_site=av19t.com / source_host= / duration=40:57 / ad_review=NOT_FLAGGED_BY_SIZE_OR_DURATION / download=WEAK_CANDIDATE / player=player-1426881af0fff5c5
+- `SCRIPT` `200` `blob:https://p.nnvivi.site/07c107e7-bffc-4186-9c34-a2588353a6f4` — PROBABLE / page_site=av19t.com / source_host= / duration=40:57 / ad_review=REVIEW_AS_POSSIBLE_AD / download=NOT_CANDIDATE / player=player-1426881af0fff5c5
+- `MEDIA_DATA` `200` `https://linencove681.site/s/n6/make/d8de31a435449582708601962eb1ef36/MWE1ZC1pbWFnZTI.webp` — PROBABLE / page_site=av19t.com / source_host=linencove681.site / duration=40:57 / ad_review=REVIEW_AS_POSSIBLE_AD / download=STRONG_DIRECT_CANDIDATE / player=player-1426881af0fff5c5
+- `MEDIA_DATA` `200` `https://frostspring616.site/s/n6/make/d8de31a435449582708601962eb1ef36/MWE1ZC1pbWFnZTE5.vtt` — PROBABLE / page_site=av19t.com / source_host=frostspring616.site / duration=40:57 / ad_review=NOT_FLAGGED_BY_SIZE_OR_DURATION / download=STRONG_DIRECT_CANDIDATE / player=player-1426881af0fff5c5
+- `MEDIA_DATA` `206` `https://hazelglade859.site/s/n6/make/d8de31a435449582708601962eb1ef36/MWE1ZC1pbWFnZTY2.css` — PROBABLE / page_site=av19t.com / source_host=hazelglade859.site / duration=40:57 / ad_review=REVIEW_AS_POSSIBLE_AD / download=STRONG_DIRECT_CANDIDATE / player=player-1426881af0fff5c5
+- `MEDIA_DATA` `206` `https://hazelglade859.site/s/n6/make/d8de31a435449582708601962eb1ef36/MWE1ZC1pbWFnZTY2.css` — PROBABLE / page_site=av19t.com / source_host=hazelglade859.site / duration=40:57 / ad_review=REVIEW_AS_POSSIBLE_AD / download=STRONG_DIRECT_CANDIDATE / player=player-1426881af0fff5c5
+- `MEDIA_DATA` `200` `https://oakwood896.site/s/n6/make/d8de31a435449582708601962eb1ef36/MWE1ZC1pbWFnZTE3Mw.vtt` — PROBABLE / page_site=av19t.com / source_host=oakwood896.site / duration=40:57 / ad_review=REVIEW_AS_POSSIBLE_AD / download=STRONG_DIRECT_CANDIDATE / player=player-1426881af0fff5c5
+- `MEDIA_DATA` `200` `https://mapleglade323.site/s/n6/make/d8de31a435449582708601962eb1ef36/MWE1ZC1pbWFnZTIyNQ.woff` — PROBABLE / page_site=av19t.com / source_host=mapleglade323.site / duration=40:57 / ad_review=REVIEW_AS_POSSIBLE_AD / download=STRONG_DIRECT_CANDIDATE / player=player-1426881af0fff5c5
+- `MEDIA_DATA` `206` `https://linencove681.site/s/n6/make/d8de31a435449582708601962eb1ef36/MWE1ZC1pbWFnZTU2.svg` — PROBABLE / page_site=av19t.com / source_host=linencove681.site / duration=40:57 / ad_review=REVIEW_AS_POSSIBLE_AD / download=STRONG_DIRECT_CANDIDATE / player=player-1426881af0fff5c5
+- `MEDIA_DATA` `206` `https://mapleglade323.site/s/n6/make/d8de31a435449582708601962eb1ef36/MWE1ZC1pbWFnZTU3.webp` — PROBABLE / page_site=av19t.com / source_host=mapleglade323.site / duration=40:57 / ad_review=REVIEW_AS_POSSIBLE_AD / download=STRONG_DIRECT_CANDIDATE / player=player-1426881af0fff5c5
+- `MEDIA_DATA` `200` `https://frostspring616.site/s/n6/make/d8de31a435449582708601962eb1ef36/MWE1ZC1pbWFnZTEz.webp` — PROBABLE / page_site=av19t.com / source_host=frostspring616.site / duration=40:57 / ad_review=NOT_FLAGGED_BY_SIZE_OR_DURATION / download=STRONG_DIRECT_CANDIDATE / player=player-1426881af0fff5c5
+- `MEDIA_DATA` `200` `https://mapleglade323.site/s/n6/make/d8de31a435449582708601962eb1ef36/MWE1ZC1pbWFnZTM5.woff2` — PROBABLE / page_site=av19t.com / source_host=mapleglade323.site / duration=40:57 / ad_review=NOT_FLAGGED_BY_SIZE_OR_DURATION / download=STRONG_DIRECT_CANDIDATE / player=player-1426881af0fff5c5
+- `MEDIA_DATA` `206` `https://mapleglade323.site/s/n6/make/d8de31a435449582708601962eb1ef36/MWE1ZC1pbWFnZTYz.vtt` — PROBABLE / page_site=av19t.com / source_host=mapleglade323.site / duration=40:57 / ad_review=NOT_FLAGGED_BY_SIZE_OR_DURATION / download=STRONG_DIRECT_CANDIDATE / player=player-1426881af0fff5c5
+- `MEDIA_DATA` `206` `https://mapleglade323.site/s/n6/make/d8de31a435449582708601962eb1ef36/MWE1ZC1pbWFnZTYz.vtt` — PROBABLE / page_site=av19t.com / source_host=mapleglade323.site / duration=40:57 / ad_review=NOT_FLAGGED_BY_SIZE_OR_DURATION / download=STRONG_DIRECT_CANDIDATE / player=player-1426881af0fff5c5
+- `MEDIA_DATA` `206` `https://hazelhaven847.site/s/n6/make/d8de31a435449582708601962eb1ef36/MWE1ZC1pbWFnZTY0.srt` — PROBABLE / page_site=av19t.com / source_host=hazelhaven847.site / duration=40:57 / ad_review=REVIEW_AS_POSSIBLE_AD / download=STRONG_DIRECT_CANDIDATE / player=player-1426881af0fff5c5
+- `MEDIA_DATA` `206` `https://hazelhaven847.site/s/n6/make/d8de31a435449582708601962eb1ef36/MWE1ZC1pbWFnZTY0.srt` — PROBABLE / page_site=av19t.com / source_host=hazelhaven847.site / duration=40:57 / ad_review=REVIEW_AS_POSSIBLE_AD / download=STRONG_DIRECT_CANDIDATE / player=player-1426881af0fff5c5
+- `MEDIA_MANIFEST` `200` `https://k.vdnext.com/n6/make/be1a52bdd64fe80f630524d335560670/script.html?tok=PmUrK3UY3pC95E4SFjJ3tg&exp=1796119103` — PROBABLE / page_site=av19t.com / source_host=k.vdnext.com / duration=4:28 / ad_review=NOT_FLAGGED_BY_SIZE_OR_DURATION / download=MANIFEST_CANDIDATE / player=player-0cba212ace964209
+- `MEDIA_DATA` `None` `blob:https://p.nnvivi.site/689c2ffe-e77a-4ba4-9c15-b37119c3c43c` — INFERRED / page_site=av19t.com / source_host= / duration=4:28 / ad_review=NOT_FLAGGED_BY_SIZE_OR_DURATION / download=WEAK_CANDIDATE / player=player-0cba212ace964209
+- `SCRIPT` `200` `blob:https://p.nnvivi.site/f52ebb89-1b21-436c-b37b-23cb4d96648a` — PROBABLE / page_site=av19t.com / source_host= / duration=4:28 / ad_review=REVIEW_AS_POSSIBLE_AD / download=NOT_CANDIDATE / player=player-0cba212ace964209
+- `MEDIA_DATA` `200` `https://hazelhaven847.site/s/n6/make/be1a52bdd64fe80f630524d335560670/ZmE0Yi1pbWFnZTE2.woff` — PROBABLE / page_site=av19t.com / source_host=hazelhaven847.site / duration=4:28 / ad_review=NOT_FLAGGED_BY_SIZE_OR_DURATION / download=STRONG_DIRECT_CANDIDATE / player=player-0cba212ace964209
+- `MEDIA_DATA` `200` `https://oakwood896.site/s/n6/make/be1a52bdd64fe80f630524d335560670/ZmE0Yi1pbWFnZTQx.vtt` — PROBABLE / page_site=av19t.com / source_host=oakwood896.site / duration=4:28 / ad_review=NOT_FLAGGED_BY_SIZE_OR_DURATION / download=STRONG_DIRECT_CANDIDATE / player=player-0cba212ace964209
+- `MEDIA_DATA` `206` `https://linencove681.site/s/n6/make/be1a52bdd64fe80f630524d335560670/ZmE0Yi1pbWFnZTQ0.css` — PROBABLE / page_site=av19t.com / source_host=linencove681.site / duration=4:28 / ad_review=REVIEW_AS_POSSIBLE_AD / download=STRONG_DIRECT_CANDIDATE / player=player-0cba212ace964209
+- `MEDIA_DATA` `206` `https://linencove681.site/s/n6/make/be1a52bdd64fe80f630524d335560670/ZmE0Yi1pbWFnZTQ0.css` — PROBABLE / page_site=av19t.com / source_host=linencove681.site / duration=4:28 / ad_review=REVIEW_AS_POSSIBLE_AD / download=STRONG_DIRECT_CANDIDATE / player=player-0cba212ace964209
+- `MEDIA_DATA` `200` `https://hazelhaven847.site/s/n6/make/be1a52bdd64fe80f630524d335560670/ZmE0Yi1pbWFnZTQ2.webp` — PROBABLE / page_site=av19t.com / source_host=hazelhaven847.site / duration=4:28 / ad_review=NOT_FLAGGED_BY_SIZE_OR_DURATION / download=STRONG_DIRECT_CANDIDATE / player=player-0cba212ace964209
+- `MEDIA_DATA` `200` `https://frostspring616.site/s/n6/make/be1a52bdd64fe80f630524d335560670/ZmE0Yi1pbWFnZTQ5.woff` — PROBABLE / page_site=av19t.com / source_host=frostspring616.site / duration=4:28 / ad_review=NOT_FLAGGED_BY_SIZE_OR_DURATION / download=STRONG_DIRECT_CANDIDATE / player=player-0cba212ace964209
+- `MEDIA_MANIFEST` `200` `https://k.vdnext.com/n6/jm/v/98f062cad9gogo/script.html?tok=hHXP5wt0pfLx3JhSP9VMRA&exp=1796119145` — PROBABLE / page_site=av19t.com / source_host=k.vdnext.com / duration=16:45 / ad_review=NOT_FLAGGED_BY_SIZE_OR_DURATION / download=MANIFEST_CANDIDATE / player=player-bbc8484022e5ec31
+- `MEDIA_DATA` `None` `blob:https://p.nnvivi.site/59d2a1c3-ab28-4521-ab4a-675f4461caac` — INFERRED / page_site=av19t.com / source_host= / duration=16:45 / ad_review=NOT_FLAGGED_BY_SIZE_OR_DURATION / download=WEAK_CANDIDATE / player=player-bbc8484022e5ec31
+- `SCRIPT` `200` `blob:https://p.nnvivi.site/b13b98b6-73d4-4b41-ba48-3e7dfcdad981` — PROBABLE / page_site=av19t.com / source_host= / duration=16:45 / ad_review=REVIEW_AS_POSSIBLE_AD / download=NOT_CANDIDATE / player=player-bbc8484022e5ec31
+- `MEDIA_DATA` `200` `https://oakwood896.site/s/n6/jm/v/98f062cad9gogo/ZmNmOS1pbWFnZTE3.woff2` — PROBABLE / page_site=av19t.com / source_host=oakwood896.site / duration=16:45 / ad_review=REVIEW_AS_POSSIBLE_AD / download=STRONG_DIRECT_CANDIDATE / player=player-bbc8484022e5ec31
+- `MEDIA_DATA` `200` `https://hazelglade859.site/s/n6/jm/v/98f062cad9gogo/ZmNmOS1pbWFnZTkw.webp` — PROBABLE / page_site=av19t.com / source_host=hazelglade859.site / duration=16:45 / ad_review=REVIEW_AS_POSSIBLE_AD / download=STRONG_DIRECT_CANDIDATE / player=player-bbc8484022e5ec31
+
+## Player
+
+- `player-897d5dd4fc25b037` frame=frame-000003 src=`blob:https://player-v2.pongping.top/27714912-f02d-4382-931c-d28aa1f9ef53` duration=5076.696732999972 currentTime=4077.341848 role=MAIN_VIDEO_CANDIDATE visibility=visible detected=['DPlayer', 'Hls.js']
+- `player-d56fbb40115cdb40` frame=frame-000004 src=`blob:https://player-v2.pongping.top/897dc89a-874b-4613-a504-b5df081b90e4` duration=5278.583333 currentTime=4730.444088 role=MAIN_VIDEO_CANDIDATE visibility=visible detected=['DPlayer', 'Hls.js']
+- `player-7f866c8894a04a57` frame=frame-000001 src=`https://k.vdnext.com/cast2/7c38daf4b168c7b4eb57fb3a2a658830/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-dd8b47e09f4f0fcf` frame=frame-000001 src=`https://k.vdnext.com/cast2/21aa963ba5ae1bccf2b45ab3fdf87f67/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-2cf6edc2b51bb568` frame=frame-000001 src=`https://k.vdnext.com/cast2/55dda07f21883f810e5bccdcf3a5158b/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-568288acbe320e81` frame=frame-000001 src=`https://k.vdnext.com/cast2/8922b4fc88608b6cf7f0b354504539d0/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-49c73d271ffd7e8c` frame=frame-000001 src=`https://k.vdnext.com/cast2/ab7089e39df09e3f91982025eb4cefa9/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-94f2e120340caf2c` frame=frame-000001 src=`https://k.vdnext.com/cast2/cbd55fb065383ac8ab29ed834f9fa4fb/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-4a341cfec1cf7a8f` frame=frame-000001 src=`https://k.vdnext.com/cast2/7bcf90203e60ecc21955556cde8129ff/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-eb22bbe718a4adc8` frame=frame-000001 src=`https://k.vdnext.com/cast2/1a5b9312a8cb661783f108227e690a6b/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-ec98c9cbca8f0111` frame=frame-000001 src=`https://k.vdnext.com/cast2/d4524c0511b36345ad177614c6628d66/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-9b26877165929e56` frame=frame-000001 src=`https://k.vdnext.com/cast2/b403457b1cb2231e85a392b3851fd81e/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-358e10566bd96e95` frame=frame-000001 src=`https://k.vdnext.com/cast2/53e6cc240cf73c9923b9eee9cb4b9188/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-f387e8c05dffc6f5` frame=frame-000001 src=`https://k.vdnext.com/cast2/dfe3ade1720cedf8d44ea1517371b49b/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-08e59c167e7ba38e` frame=frame-000005 src=`blob:https://p.nnvivi.site/10583b24-64b9-4639-8562-caf236e9ef78` duration=1117.4 currentTime=1026.267895 role=MAIN_VIDEO_CANDIDATE visibility=visible detected=['Hls.js', 'Plyr']
+- `player-c6ce5a5e8a004e01` frame=frame-000006 src=`blob:https://p.nnvivi.site/09b8d6cd-b7dc-40ac-9da8-8c667a0367c6` duration=36.224 currentTime=34.455141 role=MAIN_VIDEO_CANDIDATE visibility=visible detected=['Hls.js', 'Plyr']
+- `player-c96d09f3ffa10e23` frame=frame-000007 src=`https://k.vdnext.com/cast2/a5f5c3404e46a882431d805cbf4497c4/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-879c1f35753fa3c0` frame=frame-000007 src=`https://k.vdnext.com/cast2/168d81aca4a8fc984d1f609a1d0f9ed1/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-a83ebdaa5293c588` frame=frame-000007 src=`https://k.vdnext.com/cast2/6d20d7bc79f8bb7b335195f67ea193fb/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-40279e72e9cc5c6f` frame=frame-000007 src=`https://k.vdnext.com/cast2/7315b30dad7fbb74491153b6b2540a85/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-e2f53e6c985d6415` frame=frame-000007 src=`https://k.vdnext.com/cast2/210b297e7d7bd22e7e90b1e121a30a12/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-e3c68dbc01842e12` frame=frame-000007 src=`https://k.vdnext.com/cast2/794d3c44ec10a7eec65e8bd5bc649c72/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-8d2892498a5e73a3` frame=frame-000007 src=`https://k.vdnext.com/cast2/cbd55fb065383ac8ab29ed834f9fa4fb/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-99d210382ec513eb` frame=frame-000007 src=`https://k.vdnext.com/cast2/a80a98dd492bcbbe93e2b2507ef5cb52/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-40b791e556c85ea2` frame=frame-000007 src=`https://k.vdnext.com/cast2/81f7a168ec6102900e5c4041a55a1876/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-a882d006e7dc589b` frame=frame-000007 src=`https://k.vdnext.com/cast2/faea70abc2604b0666ae6c3b74e98b41/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-ec0d20e6045e0ac4` frame=frame-000007 src=`https://k.vdnext.com/cast2/fa653ce9701645c16d25aa24fd0ecc9e/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-9fcaeffb2f2b1fb2` frame=frame-000007 src=`https://k.vdnext.com/cast2/731df30a8d05289e71e1b926bb56f044/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-2da1adcc4821547d` frame=frame-000008 src=`blob:https://p.nnvivi.site/a0a3580d-ecbb-4472-bad7-c58040d8b6d2` duration=473.29999700000013 currentTime=428.605424 role=MAIN_VIDEO_CANDIDATE visibility=visible detected=['Hls.js', 'Plyr']
+- `player-da429d677f6e14ce` frame=frame-000009 src=`https://k.vdnext.com/cast2/5c6d4d848b0f890779a5beab5bb77c0d/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-2519cc22b84d2d58` frame=frame-000009 src=`https://k.vdnext.com/cast2/f2dad2dc2890c835381609baa6442956/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-82ad88f195aff3f5` frame=frame-000009 src=`https://k.vdnext.com/cast2/6ae8d5386c0fcffdbeea0d9e174b511d/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-e8c559f3ec67b25a` frame=frame-000009 src=`https://k.vdnext.com/cast2/5fd4093d9a1abb0b5d0b7f5b058025d1/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-ab62426ab724d968` frame=frame-000009 src=`https://k.vdnext.com/cast2/f23a0c5481e270af98a51eaf355faff0/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-2b2ab5cfb0db2abe` frame=frame-000009 src=`https://k.vdnext.com/cast2/088a6d831e515cbcce569affa167232d/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-4b22399eb6a19935` frame=frame-000009 src=`https://k.vdnext.com/cast2/1e9449c6f84991ebb21ea07c1449acc4/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-a24ea82bb70497e7` frame=frame-000009 src=`https://k.vdnext.com/cast2/b4dc3f2a2f06407eaf3b67e807eb17b4/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-92e2f00766a6a275` frame=frame-000009 src=`https://k.vdnext.com/cast2/021e83f19bd51a3eaa66f894aedbb6b8/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-94f95ae7a032ea26` frame=frame-000009 src=`https://k.vdnext.com/cast2/b75e66505dea18a2b3510732504e2d83/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-54c28742e58af5a9` frame=frame-000009 src=`https://k.vdnext.com/cast2/72ad11e9415c30ffb3147987634d7029/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-71339faffb24eb38` frame=frame-000009 src=`https://k.vdnext.com/cast2/67ab09d2e0105b0a6025d92cd2f836ce/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-1426881af0fff5c5` frame=frame-000010 src=`blob:https://p.nnvivi.site/67cb1e34-0426-42c2-80cd-37861cd5aa94` duration=2457.785562000005 currentTime=625.272306 role=MAIN_VIDEO_CANDIDATE visibility=visible detected=['Hls.js', 'Plyr']
+- `player-ff9fae30053b63d1` frame=frame-000011 src=`https://k.vdnext.com/cast2/c5b6919de656a436e0db1337b9fff973/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-c404264bc659ed5c` frame=frame-000011 src=`https://k.vdnext.com/cast2/69ab036eba1f9422daca946b0c86dff7/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-75a2fd508f27fade` frame=frame-000011 src=`https://k.vdnext.com/cast2/9bb264ca6a07cdb5a40e430eb4af7f27/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-79c0885e73a4b9d6` frame=frame-000011 src=`https://k.vdnext.com/cast2/1e4b7cb544391fe1411ab65fe2302cbb/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-0866a0bfed9f2d3c` frame=frame-000011 src=`https://k.vdnext.com/cast2/210b297e7d7bd22e7e90b1e121a30a12/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-1d7b161132395833` frame=frame-000011 src=`https://k.vdnext.com/cast2/ced185a731b53d94572e8ec2e309b752/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-19d9fd78700c579b` frame=frame-000011 src=`https://k.vdnext.com/cast2/9f2928d6912f3542a9a31c2f5f05816c/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-74547a25cf696afd` frame=frame-000011 src=`https://k.vdnext.com/cast2/794d3c44ec10a7eec65e8bd5bc649c72/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-12a4e18169d170a7` frame=frame-000011 src=`https://k.vdnext.com/cast2/81f7a168ec6102900e5c4041a55a1876/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-8c4c0d78140c1aac` frame=frame-000011 src=`https://k.vdnext.com/cast2/9fd9b6c4144395baa26989a8e81ec143/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-b1496af6686ffa0b` frame=frame-000011 src=`https://k.vdnext.com/cast2/dfe3ade1720cedf8d44ea1517371b49b/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-eb731e70225e7387` frame=frame-000011 src=`https://k.vdnext.com/cast2/ce47b7295ab9abb3b8e755b672354be5/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-0cba212ace964209` frame=frame-000012 src=`blob:https://p.nnvivi.site/689c2ffe-e77a-4ba4-9c15-b37119c3c43c` duration=268.79999599999985 currentTime=243.97007 role=MAIN_VIDEO_CANDIDATE visibility=visible detected=['Hls.js', 'Plyr']
+- `player-1ce326296dd3102a` frame=frame-000013 src=`https://k.vdnext.com/cast2/757845e54a5c32fdc52f4e42c9c712e3/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-7d4fd60ac5590a58` frame=frame-000013 src=`https://k.vdnext.com/cast2/f08828e6788d950e23f761a0d5c66066/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-0152c1787b58a91c` frame=frame-000013 src=`https://k.vdnext.com/cast2/1e4b7cb544391fe1411ab65fe2302cbb/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-97697f7b9d954f19` frame=frame-000013 src=`https://k.vdnext.com/cast2/6ae8d5386c0fcffdbeea0d9e174b511d/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-ac548c07c7a2af5e` frame=frame-000013 src=`https://k.vdnext.com/cast2/9891574fa6a31c0e56feb982b33d0d24/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-2ec8d793a744b1a5` frame=frame-000013 src=`https://k.vdnext.com/cast2/4b33dd6a8c9ba9a852d702d3a3abbf6f/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-2991f010ade08e62` frame=frame-000013 src=`https://k.vdnext.com/cast2/25933fcadbe963866fc4ef1bd6781b00/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-b29621cb4d28d920` frame=frame-000013 src=`https://k.vdnext.com/cast2/ece83041e4639752fee38db968ade7c4/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-5c19636f753c9a77` frame=frame-000013 src=`https://k.vdnext.com/cast2/23ae355d8d1e43d625a7c44ab4b6a5be/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-e16d99c9c58eeafa` frame=frame-000013 src=`https://k.vdnext.com/cast2/e432f9c2e37596cee561467b22eca9ea/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-1eadde85f7d98517` frame=frame-000013 src=`https://k.vdnext.com/cast2/20324356eda9d33c2f9b14e86389545e/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-b4519157ff940d5c` frame=frame-000013 src=`https://k.vdnext.com/cast2/63ba1f0180a532845ddfefc3ccf0c472/preview.gif` duration=None currentTime=0 role=PREVIEW visibility=visible detected=[]
+- `player-bbc8484022e5ec31` frame=frame-000014 src=`blob:https://p.nnvivi.site/59d2a1c3-ab28-4521-ab4a-675f4461caac` duration=1005.9583639999986 currentTime=935.805831 role=MAIN_VIDEO_CANDIDATE visibility=visible detected=['Hls.js', 'Plyr']
+
+## 팝업/새 페이지 관계
+
+- `page-00001` → `page-00002` `https://av19t.com/korea/282` (CONFIRMED)
+- `page-00001` → `page-00002` `https://av19t.com/korea/282` (CONFIRMED)
+- `page-00001` → `page-00003` `https://av19t.com/korea/742` (CONFIRMED)
+- `page-00001` → `page-00003` `https://av19t.com/korea/742` (CONFIRMED)
+- `page-00001` → `page-00004` `https://av19t.com/korea/62` (CONFIRMED)
+- `page-00001` → `page-00004` `https://av19t.com/korea/62` (CONFIRMED)
+- `page-00001` → `page-00005` `https://av19t.com/korea/14920` (CONFIRMED)
+- `page-00001` → `page-00005` `https://av19t.com/korea/14920` (CONFIRMED)
+
+## 패턴
+
+- 반복 URL: 200
+- 연속 번호 후보: 394
+- MIME 종류: 21
+
+## 수집 감사
+
+- request=1761 response=1739
+- request without response=22
+- response without request=0
+- request states={'FINISHED': 1692, 'FAILED': 66, 'RESPONSE_RECEIVED_NO_FINISH_EVENT': 3}
+- sequence gaps=0
+- parse errors=0
+- PlayerObserver hard errors=0
+- navigation skips=4
