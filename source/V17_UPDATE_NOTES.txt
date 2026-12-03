@@ -1,0 +1,29 @@
+VideoInspector V3 V17
+Build: 2026-12-02-shutdown-storage-integrity-v17
+
+Changes
+- BrowserManager now marks shutdown first and detaches context/page listeners before waiting for in-flight callbacks.
+- Added bounded callback drain after Playwright shutdown; a drain timeout is recorded as an error instead of silently hanging.
+- Request lifecycle maps are cleaned when requests finish/fail to avoid unbounded request-id retention.
+- Timeline manifest/summary JSON are written atomically with fsync + os.replace.
+- Timeline close records storage-close errors and does not claim flush_completed when a site writer close fails.
+- Existing HLS/DASH parsing, manifest capture, player linkage, and download analysis are preserved.
+- download_test.py is unchanged.
+\Validation
+- All six existing project test scripts pass.
+- Python compile check passes.
+- download_test.py SHA-256: 0f161d4888e40afbb0228952c284d715387354fd0f01c58d5b487b893d99c6bf
+- Shutdown race test now verifies listener detachment returns promptly and callback drain can be completed separately.
+\Important
+- No real Chrome Beta/CDP runtime test was performed in this build environment.
+
+V18 transition note
+- V17 is the direct source baseline for V18.
+- Raw events remain lossless; no sampling or aggregation was introduced.
+- Event files now use a 20 MiB byte limit by default; max_events=0 disables count-based rotation.
+- Events with event-time top-level page URL are stored under sites/<host>/<page-url-folder>/events_XXXX.jsonl.
+- Page folders include a readable path slug plus a short URL digest so query-string variants do not collide.
+- Events without page URL context remain in the session root event stream.
+- New tabs/windows remain separate page_id values; opener_page_id is preserved. Iframes remain frame_id/parent_frame_id relationships within the owning page.
+- Manifest and summary now expose page-scoped files and exact URL mapping.
+- No media segment body capture was added; V17 manifest-body policy remains unchanged.
