@@ -1,0 +1,1441 @@
+================================================================
+          VideoInspector V3
+ Browser Observation & Collection Audit
+================================================================
+
+CDP endpoint 확인: http://127.0.0.1:9222
+브라우저: Chrome/160.0.8195.7
+
+현재 Chrome Beta 대상:
+  [1] 드라마 다시보기 - 무비킹 | 
+
+연결 및 관찰을 시작했습니다.
+분석할 사이트는 수집기 실행 전에 Chrome Beta에서 열어 두세요.
+이제 영상 재생을 진행하세요. 필수 광고가 있으면 정상적인 재생 흐름도 관찰합니다.
+초기 페이지 접근 전 네트워크 요청은 기록되지 않으며, 현재 페이지/플레이어 상태부터 관찰합니다.
+광고 탭은 자동으로 닫지 않습니다. 필요한 관찰 후 Enter로 수집을 종료하세요.
+수집 중 CMD에 이벤트 수·증가 속도·저장 용량·이벤트 유형이 표시됩니다.
+
+수집 중입니다. Enter를 누르면 현재 세션을 종료합니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:01
+전체 이벤트        : 8
+이벤트 증가 속도   : 3.3 events/sec
+누적 저장 용량     : 15.3 KB
+  페이지 이벤트    : 6 / 14.9 KB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                               2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+  PAGE_VISIBILITY_OBSERVED                   1
+  PAGE_FOCUS_OBSERVED                        1
+  PLAYER_OBSERVATION                         1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 6 events | 14.9 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:03
+전체 이벤트        : 9
+이벤트 증가 속도   : 0.7 events/sec
+누적 저장 용량     : 15.8 KB
+  페이지 이벤트    : 7 / 15.4 KB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                               3
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+  PAGE_VISIBILITY_OBSERVED                   1
+  PAGE_FOCUS_OBSERVED                        1
+  PLAYER_OBSERVATION                         1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 7 events | 15.4 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:05
+전체 이벤트        : 17
+이벤트 증가 속도   : 3.3 events/sec
+누적 저장 용량     : 37.2 KB
+  페이지 이벤트    : 15 / 36.8 KB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                               5
+  PLAYER_OBSERVATION                         2
+  NETWORK_REQUEST                            2
+  NETWORK_RESPONSE                           2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+  PAGE_VISIBILITY_OBSERVED                   1
+  PAGE_FOCUS_OBSERVED                        1
+  NETWORK_REQUEST_FINISHED                   1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 13 events | 23.2 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  mvking19.org | 2 events | 13.6 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:07
+전체 이벤트        : 592
+이벤트 증가 속도   : 271.6 events/sec
+누적 저장 용량     : 908.5 KB
+  페이지 이벤트    : 590 / 908.1 KB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_RESPONSE                         233
+  NETWORK_REQUEST_FINISHED                 219
+  NETWORK_REQUEST                          121
+  PLAYER_STATE                               6
+  PLAYER_OBSERVATION                         3
+  FRAME_NAVIGATED                            2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+  PAGE_VISIBILITY_OBSERVED                   1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 365 events | 550.7 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  mvking19.org | 212 events | 334.2 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  mvking19.org | 13 events | 23.2 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:09
+전체 이벤트        : 755
+이벤트 증가 속도   : 105.0 events/sec
+누적 저장 용량     : 1.1 MB
+  페이지 이벤트    : 753 / 1.1 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          244
+  NETWORK_RESPONSE                         244
+  NETWORK_REQUEST_FINISHED                 244
+  PLAYER_STATE                               7
+  PLAYER_OBSERVATION                         4
+  FRAME_NAVIGATED                            2
+  PAGE_DOMCONTENTLOADED                      2
+  PAGE_LOAD                                  2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 375 events | 567.0 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  mvking19.org | 365 events | 550.7 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  mvking19.org | 13 events | 23.2 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:11
+전체 이벤트        : 940
+이벤트 증가 속도   : 78.4 events/sec
+누적 저장 용량     : 1.4 MB
+  페이지 이벤트    : 938 / 1.4 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_RESPONSE                         334
+  NETWORK_REQUEST_FINISHED                 333
+  NETWORK_REQUEST                          245
+  PLAYER_STATE                               9
+  PLAYER_OBSERVATION                         6
+  FRAME_NAVIGATED                            3
+  PAGE_DOMCONTENTLOADED                      2
+  PAGE_LOAD                                  2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 379 events | 585.1 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  mvking19.org | 365 events | 550.7 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  mvking19.org | 181 events | 284.0 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  mvking19.org | 13 events | 23.2 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:13
+전체 이벤트        : 1,133
+이벤트 증가 속도   : 121.6 events/sec
+누적 저장 용량     : 1.7 MB
+  페이지 이벤트    : 1,131 / 1.7 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          367
+  NETWORK_RESPONSE                         367
+  NETWORK_REQUEST_FINISHED                 367
+  PLAYER_STATE                              11
+  PLAYER_OBSERVATION                         6
+  FRAME_NAVIGATED                            3
+  PAGE_DOMCONTENTLOADED                      3
+  PAGE_LOAD                                  3
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 379 events | 585.1 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  mvking19.org | 374 events | 569.6 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  mvking19.org | 365 events | 550.7 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  mvking19.org | 13 events | 23.2 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:15
+전체 이벤트        : 1,321
+이벤트 증가 속도   : 90.9 events/sec
+누적 저장 용량     : 2.0 MB
+  페이지 이벤트    : 1,319 / 2.0 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_RESPONSE                         458
+  NETWORK_REQUEST_FINISHED                 458
+  NETWORK_REQUEST                          369
+  PLAYER_STATE                              12
+  PLAYER_OBSERVATION                         7
+  FRAME_NAVIGATED                            4
+  PAGE_DOMCONTENTLOADED                      3
+  PAGE_LOAD                                  3
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 379 events | 585.1 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  mvking19.org | 379 events | 579.9 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  mvking19.org | 365 events | 550.7 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  mvking19.org | 183 events | 314.5 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 13 events | 23.2 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:16
+전체 이벤트        : 1,541
+이벤트 증가 속도   : 141.4 events/sec
+누적 저장 용량     : 2.5 MB
+  페이지 이벤트    : 1,539 / 2.5 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          497
+  NETWORK_RESPONSE                         497
+  NETWORK_REQUEST_FINISHED                 497
+  PLAYER_STATE                              16
+  PLAYER_OBSERVATION                        11
+  FRAME_NAVIGATED                            5
+  PAGE_DOMCONTENTLOADED                      4
+  PAGE_LOAD                                  4
+  PAGE_FOCUS_CHANGED                         3
+  SESSION_START                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 403 events | 830.2 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 379 events | 585.1 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  mvking19.org | 379 events | 579.9 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  mvking19.org | 365 events | 550.7 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  mvking19.org | 13 events | 23.2 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:18
+전체 이벤트        : 1,555
+이벤트 증가 속도   : 9.2 events/sec
+누적 저장 용량     : 2.6 MB
+  페이지 이벤트    : 1,553 / 2.6 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          500
+  NETWORK_RESPONSE                         500
+  NETWORK_REQUEST_FINISHED                 500
+  PLAYER_STATE                              17
+  PLAYER_OBSERVATION                        13
+  FRAME_NAVIGATED                            5
+  PAGE_FOCUS_CHANGED                         5
+  PAGE_DOMCONTENTLOADED                      4
+  PAGE_LOAD                                  4
+  SESSION_START                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 417 events | 876.0 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 379 events | 585.1 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  mvking19.org | 379 events | 579.9 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  mvking19.org | 365 events | 550.7 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  mvking19.org | 13 events | 23.2 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:20
+전체 이벤트        : 1,823
+이벤트 증가 속도   : 108.7 events/sec
+누적 저장 용량     : 3.0 MB
+  페이지 이벤트    : 1,821 / 3.0 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_RESPONSE                         624
+  NETWORK_REQUEST_FINISHED                 624
+  NETWORK_REQUEST                          507
+  PLAYER_STATE                              19
+  PLAYER_OBSERVATION                        15
+  FRAME_NAVIGATED                            7
+  PAGE_FOCUS_CHANGED                         7
+  PAGE_DOMCONTENTLOADED                      5
+  PAGE_LOAD                                  4
+  PLAYER_FRAME_NAVIGATION_SKIPPED            3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 421 events | 882.6 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 379 events | 585.1 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  mvking19.org | 379 events | 579.9 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  mvking19.org | 365 events | 550.7 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  mvking19.org | 264 events | 426.9 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:22
+전체 이벤트        : 1,985
+이벤트 증가 속도   : 103.0 events/sec
+누적 저장 용량     : 3.4 MB
+  페이지 이벤트    : 1,983 / 3.4 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          636
+  NETWORK_RESPONSE                         635
+  NETWORK_REQUEST_FINISHED                 635
+  PLAYER_STATE                              22
+  PLAYER_OBSERVATION                        18
+  PAGE_FOCUS_CHANGED                        10
+  FRAME_NAVIGATED                            7
+  PAGE_DOMCONTENTLOADED                      5
+  PAGE_LOAD                                  5
+  PLAYER_FRAME_NAVIGATION_SKIPPED            3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 421 events | 882.6 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 426 events | 876.9 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 379 events | 585.1 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  mvking19.org | 379 events | 579.9 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  mvking19.org | 365 events | 550.7 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:23
+전체 이벤트        : 1,994
+이벤트 증가 속도   : 5.9 events/sec
+누적 저장 용량     : 3.4 MB
+  페이지 이벤트    : 1,992 / 3.4 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          638
+  NETWORK_RESPONSE                         637
+  NETWORK_REQUEST_FINISHED                 637
+  PLAYER_STATE                              23
+  PLAYER_OBSERVATION                        19
+  PAGE_FOCUS_CHANGED                        10
+  FRAME_NAVIGATED                            7
+  PAGE_DOMCONTENTLOADED                      5
+  PAGE_LOAD                                  5
+  PLAYER_FRAME_NAVIGATION_SKIPPED            3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 435 events | 906.8 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 421 events | 882.6 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 379 events | 585.1 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  mvking19.org | 379 events | 579.9 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  mvking19.org | 365 events | 550.7 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:25
+전체 이벤트        : 2,003
+이벤트 증가 속도   : 5.8 events/sec
+누적 저장 용량     : 3.5 MB
+  페이지 이벤트    : 2,001 / 3.5 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          639
+  NETWORK_RESPONSE                         638
+  NETWORK_REQUEST_FINISHED                 638
+  PLAYER_STATE                              25
+  PLAYER_OBSERVATION                        21
+  PAGE_FOCUS_CHANGED                        10
+  FRAME_NAVIGATED                            7
+  PAGE_DOMCONTENTLOADED                      5
+  PAGE_LOAD                                  5
+  PLAYER_FRAME_NAVIGATION_SKIPPED            3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 444 events | 952.0 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 421 events | 882.6 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 379 events | 585.1 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  mvking19.org | 379 events | 579.9 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  mvking19.org | 365 events | 550.7 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:26
+전체 이벤트        : 2,009
+이벤트 증가 속도   : 3.8 events/sec
+누적 저장 용량     : 3.5 MB
+  페이지 이벤트    : 2,007 / 3.5 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          640
+  NETWORK_RESPONSE                         639
+  NETWORK_REQUEST_FINISHED                 638
+  PLAYER_STATE                              26
+  PLAYER_OBSERVATION                        22
+  PAGE_FOCUS_CHANGED                        10
+  FRAME_NAVIGATED                            7
+  PAGE_DOMCONTENTLOADED                      5
+  PAGE_LOAD                                  5
+  PLAYER_FRAME_NAVIGATION_SKIPPED            3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 450 events | 977.9 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 421 events | 882.6 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 379 events | 585.1 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  mvking19.org | 379 events | 579.9 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  mvking19.org | 365 events | 550.7 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:28
+전체 이벤트        : 2,014
+이벤트 증가 속도   : 3.3 events/sec
+누적 저장 용량     : 3.5 MB
+  페이지 이벤트    : 2,012 / 3.5 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          641
+  NETWORK_RESPONSE                         640
+  NETWORK_REQUEST_FINISHED                 639
+  PLAYER_STATE                              27
+  PLAYER_OBSERVATION                        23
+  PAGE_FOCUS_CHANGED                        10
+  FRAME_NAVIGATED                            7
+  PAGE_DOMCONTENTLOADED                      5
+  PAGE_LOAD                                  5
+  PLAYER_FRAME_NAVIGATION_SKIPPED            3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 455 events | 1,002.1 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 421 events | 882.6 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 379 events | 585.1 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  mvking19.org | 379 events | 579.9 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  mvking19.org | 365 events | 550.7 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:29
+전체 이벤트        : 2,023
+이벤트 증가 속도   : 5.8 events/sec
+누적 저장 용량     : 3.6 MB
+  페이지 이벤트    : 2,021 / 3.6 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          642
+  NETWORK_RESPONSE                         641
+  NETWORK_REQUEST_FINISHED                 639
+  PLAYER_STATE                              29
+  PLAYER_OBSERVATION                        25
+  PAGE_FOCUS_CHANGED                        10
+  FRAME_NAVIGATED                            7
+  PAGE_DOMCONTENTLOADED                      5
+  PAGE_LOAD                                  5
+  PLAYER_PLAYING                             4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 464 events | 1.0 MB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 421 events | 882.6 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 379 events | 585.1 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  mvking19.org | 379 events | 579.9 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  mvking19.org | 365 events | 550.7 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:31
+전체 이벤트        : 2,028
+이벤트 증가 속도   : 3.3 events/sec
+누적 저장 용량     : 3.6 MB
+  페이지 이벤트    : 2,026 / 3.6 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          643
+  NETWORK_RESPONSE                         641
+  NETWORK_REQUEST_FINISHED                 640
+  PLAYER_STATE                              30
+  PLAYER_OBSERVATION                        26
+  PAGE_FOCUS_CHANGED                        10
+  FRAME_NAVIGATED                            7
+  PAGE_DOMCONTENTLOADED                      5
+  PAGE_LOAD                                  5
+  PLAYER_PLAYING                             5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 469 events | 1.0 MB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 421 events | 882.6 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 379 events | 585.1 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  mvking19.org | 379 events | 579.9 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  mvking19.org | 365 events | 550.7 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:32
+전체 이벤트        : 2,041
+이벤트 증가 속도   : 8.4 events/sec
+누적 저장 용량     : 3.7 MB
+  페이지 이벤트    : 2,039 / 3.7 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          645
+  NETWORK_RESPONSE                         643
+  NETWORK_REQUEST_FINISHED                 642
+  PLAYER_STATE                              34
+  PLAYER_OBSERVATION                        29
+  PAGE_FOCUS_CHANGED                        10
+  FRAME_NAVIGATED                            7
+  PAGE_DOMCONTENTLOADED                      5
+  PAGE_LOAD                                  5
+  PLAYER_PLAYING                             5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 482 events | 1.1 MB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 421 events | 882.6 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 379 events | 585.1 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  mvking19.org | 379 events | 579.9 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  mvking19.org | 365 events | 550.7 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:34
+전체 이벤트        : 2,043
+이벤트 증가 속도   : 1.3 events/sec
+누적 저장 용량     : 3.7 MB
+  페이지 이벤트    : 2,041 / 3.7 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          645
+  NETWORK_RESPONSE                         644
+  NETWORK_REQUEST_FINISHED                 642
+  PLAYER_STATE                              35
+  PLAYER_OBSERVATION                        29
+  PAGE_FOCUS_CHANGED                        10
+  FRAME_NAVIGATED                            7
+  PAGE_DOMCONTENTLOADED                      5
+  PAGE_LOAD                                  5
+  PLAYER_PLAYING                             5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 484 events | 1.1 MB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 421 events | 882.6 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 379 events | 585.1 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  mvking19.org | 379 events | 579.9 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  mvking19.org | 365 events | 550.7 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:36
+전체 이벤트        : 2,316
+이벤트 증가 속도   : 109.8 events/sec
+누적 저장 용량     : 4.1 MB
+  페이지 이벤트    : 2,314 / 4.1 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_RESPONSE                         772
+  NETWORK_REQUEST_FINISHED                 771
+  NETWORK_REQUEST                          648
+  PLAYER_STATE                              37
+  PLAYER_OBSERVATION                        31
+  PAGE_FOCUS_CHANGED                        11
+  FRAME_NAVIGATED                            9
+  PAGE_DOMCONTENTLOADED                      6
+  PAGE_LOAD                                  5
+  PLAYER_FRAME_NAVIGATION_SKIPPED            5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 491 events | 1.1 MB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 421 events | 882.6 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 379 events | 585.1 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  mvking19.org | 379 events | 579.9 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  mvking19.org | 365 events | 550.7 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:38
+전체 이벤트        : 2,479
+이벤트 증가 속도   : 104.1 events/sec
+누적 저장 용량     : 4.5 MB
+  페이지 이벤트    : 2,477 / 4.5 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          784
+  NETWORK_RESPONSE                         781
+  NETWORK_REQUEST_FINISHED                 779
+  PLAYER_STATE                              40
+  PLAYER_OBSERVATION                        33
+  PAGE_FOCUS_CHANGED                        14
+  FRAME_NAVIGATED                            9
+  PAGE_DOMCONTENTLOADED                      6
+  PAGE_LOAD                                  6
+  PLAYER_PLAYING                             6
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 491 events | 1.1 MB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 421 events | 882.6 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 429 events | 808.1 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 379 events | 585.1 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  mvking19.org | 379 events | 579.9 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:40
+전체 이벤트        : 2,501
+이벤트 증가 속도   : 14.4 events/sec
+누적 저장 용량     : 4.5 MB
+  페이지 이벤트    : 2,499 / 4.5 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          790
+  NETWORK_RESPONSE                         787
+  NETWORK_REQUEST_FINISHED                 785
+  PLAYER_STATE                              41
+  PLAYER_OBSERVATION                        34
+  PAGE_FOCUS_CHANGED                        14
+  FRAME_NAVIGATED                            9
+  PLAYER_PLAYING                             7
+  PAGE_DOMCONTENTLOADED                      6
+  PAGE_LOAD                                  6
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 491 events | 1.1 MB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 421 events | 882.6 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 451 events | 863.0 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 379 events | 585.1 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  mvking19.org | 379 events | 579.9 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:41
+전체 이벤트        : 2,509
+이벤트 증가 속도   : 5.2 events/sec
+누적 저장 용량     : 4.6 MB
+  페이지 이벤트    : 2,507 / 4.6 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          791
+  NETWORK_RESPONSE                         788
+  NETWORK_REQUEST_FINISHED                 786
+  PLAYER_STATE                              43
+  PLAYER_OBSERVATION                        36
+  PAGE_FOCUS_CHANGED                        14
+  FRAME_NAVIGATED                            9
+  PLAYER_PLAYING                             7
+  PAGE_DOMCONTENTLOADED                      6
+  PAGE_LOAD                                  6
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 491 events | 1.1 MB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 459 events | 906.7 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 421 events | 882.6 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 379 events | 585.1 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  mvking19.org | 379 events | 579.9 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:43
+전체 이벤트        : 2,515
+이벤트 증가 속도   : 4.0 events/sec
+누적 저장 용량     : 4.6 MB
+  페이지 이벤트    : 2,513 / 4.6 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          792
+  NETWORK_RESPONSE                         789
+  NETWORK_REQUEST_FINISHED                 786
+  PLAYER_STATE                              44
+  PLAYER_OBSERVATION                        37
+  PAGE_FOCUS_CHANGED                        14
+  FRAME_NAVIGATED                            9
+  PLAYER_PLAYING                             7
+  PAGE_DOMCONTENTLOADED                      6
+  PAGE_LOAD                                  6
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 491 events | 1.1 MB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 465 events | 932.6 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 421 events | 882.6 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 379 events | 585.1 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  mvking19.org | 379 events | 579.9 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:44
+전체 이벤트        : 2,519
+이벤트 증가 속도   : 2.6 events/sec
+누적 저장 용량     : 4.6 MB
+  페이지 이벤트    : 2,517 / 4.6 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          793
+  NETWORK_RESPONSE                         789
+  NETWORK_REQUEST_FINISHED                 787
+  PLAYER_STATE                              45
+  PLAYER_OBSERVATION                        38
+  PAGE_FOCUS_CHANGED                        14
+  FRAME_NAVIGATED                            9
+  PLAYER_PLAYING                             7
+  PAGE_DOMCONTENTLOADED                      6
+  PAGE_LOAD                                  6
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 491 events | 1.1 MB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 469 events | 953.9 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 421 events | 882.6 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 379 events | 585.1 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  mvking19.org | 379 events | 579.9 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:46
+전체 이벤트        : 2,529
+이벤트 증가 속도   : 6.4 events/sec
+누적 저장 용량     : 4.7 MB
+  페이지 이벤트    : 2,527 / 4.7 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          794
+  NETWORK_RESPONSE                         790
+  NETWORK_REQUEST_FINISHED                 788
+  PLAYER_STATE                              48
+  PLAYER_OBSERVATION                        41
+  PAGE_FOCUS_CHANGED                        14
+  FRAME_NAVIGATED                            9
+  PLAYER_PLAYING                             8
+  PAGE_DOMCONTENTLOADED                      6
+  PAGE_LOAD                                  6
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 491 events | 1.1 MB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 479 events | 1,012.6 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 421 events | 882.6 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 379 events | 585.1 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  mvking19.org | 379 events | 579.9 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:47
+전체 이벤트        : 2,537
+이벤트 증가 속도   : 5.1 events/sec
+누적 저장 용량     : 4.7 MB
+  페이지 이벤트    : 2,535 / 4.7 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          796
+  NETWORK_RESPONSE                         792
+  NETWORK_REQUEST_FINISHED                 790
+  PLAYER_STATE                              49
+  PLAYER_OBSERVATION                        42
+  PAGE_FOCUS_CHANGED                        14
+  FRAME_NAVIGATED                            9
+  PLAYER_PLAYING                             8
+  PAGE_DOMCONTENTLOADED                      6
+  PAGE_LOAD                                  6
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 491 events | 1.1 MB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 487 events | 1.0 MB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 421 events | 882.6 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 379 events | 585.1 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  mvking19.org | 379 events | 579.9 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:50
+전체 이벤트        : 2,803
+이벤트 증가 속도   : 109.8 events/sec
+누적 저장 용량     : 5.1 MB
+  페이지 이벤트    : 2,801 / 5.1 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_RESPONSE                         918
+  NETWORK_REQUEST_FINISHED                 916
+  NETWORK_REQUEST                          797
+  PLAYER_STATE                              53
+  PLAYER_OBSERVATION                        45
+  PAGE_FOCUS_CHANGED                        15
+  FRAME_NAVIGATED                           11
+  PLAYER_PLAYING                             8
+  PAGE_DOMCONTENTLOADED                      6
+  PAGE_LOAD                                  6
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 491 events | 1.1 MB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 494 events | 1.0 MB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 421 events | 882.6 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 379 events | 585.1 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  mvking19.org | 379 events | 579.9 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:51
+전체 이벤트        : 2,953
+이벤트 증가 속도   : 96.1 events/sec
+누적 저장 용량     : 5.5 MB
+  페이지 이벤트    : 2,951 / 5.5 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          928
+  NETWORK_RESPONSE                         923
+  NETWORK_REQUEST_FINISHED                 920
+  PLAYER_STATE                              56
+  PLAYER_OBSERVATION                        47
+  PAGE_FOCUS_CHANGED                        18
+  FRAME_NAVIGATED                           11
+  PLAYER_PLAYING                             8
+  PAGE_DOMCONTENTLOADED                      7
+  PAGE_LOAD                                  7
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 491 events | 1.1 MB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 494 events | 1.0 MB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 421 events | 882.6 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 409 events | 827.3 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 379 events | 585.1 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:53
+전체 이벤트        : 2,968
+이벤트 증가 속도   : 9.9 events/sec
+누적 저장 용량     : 5.6 MB
+  페이지 이벤트    : 2,966 / 5.6 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          932
+  NETWORK_RESPONSE                         926
+  NETWORK_REQUEST_FINISHED                 924
+  PLAYER_STATE                              57
+  PLAYER_OBSERVATION                        48
+  PAGE_FOCUS_CHANGED                        18
+  FRAME_NAVIGATED                           11
+  PLAYER_PLAYING                             9
+  PAGE_DOMCONTENTLOADED                      7
+  PAGE_LOAD                                  7
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 491 events | 1.1 MB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 494 events | 1.0 MB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 421 events | 882.6 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 424 events | 864.0 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 379 events | 585.1 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:54
+전체 이벤트        : 2,979
+이벤트 증가 속도   : 7.1 events/sec
+누적 저장 용량     : 5.6 MB
+  페이지 이벤트    : 2,977 / 5.6 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          934
+  NETWORK_RESPONSE                         928
+  NETWORK_REQUEST_FINISHED                 926
+  PLAYER_STATE                              59
+  PLAYER_OBSERVATION                        50
+  PAGE_FOCUS_CHANGED                        18
+  FRAME_NAVIGATED                           11
+  PLAYER_PLAYING                             9
+  PAGE_DOMCONTENTLOADED                      7
+  PAGE_LOAD                                  7
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 491 events | 1.1 MB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 494 events | 1.0 MB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 435 events | 911.7 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 421 events | 882.6 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 379 events | 585.1 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:56
+전체 이벤트        : 2,985
+이벤트 증가 속도   : 4.0 events/sec
+누적 저장 용량     : 5.6 MB
+  페이지 이벤트    : 2,983 / 5.6 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          935
+  NETWORK_RESPONSE                         929
+  NETWORK_REQUEST_FINISHED                 926
+  PLAYER_STATE                              60
+  PLAYER_OBSERVATION                        51
+  PAGE_FOCUS_CHANGED                        18
+  FRAME_NAVIGATED                           11
+  PLAYER_PLAYING                             9
+  NETWORK_REQUEST_FAILED                     8
+  PAGE_DOMCONTENTLOADED                      7
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 491 events | 1.1 MB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 494 events | 1.0 MB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 441 events | 937.6 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 421 events | 882.6 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 379 events | 585.1 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:57
+전체 이벤트        : 2,992
+이벤트 증가 속도   : 4.5 events/sec
+누적 저장 용량     : 5.7 MB
+  페이지 이벤트    : 2,990 / 5.7 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          936
+  NETWORK_RESPONSE                         929
+  NETWORK_REQUEST_FINISHED                 927
+  PLAYER_STATE                              62
+  PLAYER_OBSERVATION                        53
+  PAGE_FOCUS_CHANGED                        18
+  FRAME_NAVIGATED                           11
+  PLAYER_PLAYING                            10
+  NETWORK_REQUEST_FAILED                     8
+  PAGE_DOMCONTENTLOADED                      7
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 491 events | 1.1 MB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 494 events | 1.0 MB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 448 events | 978.3 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 421 events | 882.6 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 379 events | 585.1 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:59
+전체 이벤트        : 2,998
+이벤트 증가 속도   : 4.0 events/sec
+누적 저장 용량     : 5.7 MB
+  페이지 이벤트    : 2,996 / 5.7 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          937
+  NETWORK_RESPONSE                         930
+  NETWORK_REQUEST_FINISHED                 927
+  PLAYER_STATE                              63
+  PLAYER_OBSERVATION                        54
+  PAGE_FOCUS_CHANGED                        18
+  FRAME_NAVIGATED                           11
+  PLAYER_PLAYING                            10
+  NETWORK_REQUEST_FAILED                     9
+  PLAYER_SEEKING                             8
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 491 events | 1.1 MB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 494 events | 1.0 MB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 454 events | 1,004.2 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 421 events | 882.6 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 379 events | 585.1 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:00
+전체 이벤트        : 3,004
+이벤트 증가 속도   : 4.0 events/sec
+누적 저장 용량     : 5.7 MB
+  페이지 이벤트    : 3,002 / 5.7 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          938
+  NETWORK_RESPONSE                         931
+  NETWORK_REQUEST_FINISHED                 928
+  PLAYER_STATE                              64
+  PLAYER_OBSERVATION                        55
+  PAGE_FOCUS_CHANGED                        18
+  FRAME_NAVIGATED                           11
+  PLAYER_PLAYING                            11
+  NETWORK_REQUEST_FAILED                     9
+  PLAYER_SEEKING                             8
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 491 events | 1.1 MB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 494 events | 1.0 MB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 460 events | 1.0 MB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 421 events | 882.6 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 379 events | 585.1 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:02
+전체 이벤트        : 3,012
+이벤트 증가 속도   : 5.2 events/sec
+누적 저장 용량     : 5.8 MB
+  페이지 이벤트    : 3,010 / 5.8 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          939
+  NETWORK_RESPONSE                         931
+  NETWORK_REQUEST_FINISHED                 929
+  PLAYER_STATE                              66
+  PLAYER_OBSERVATION                        57
+  PAGE_FOCUS_CHANGED                        18
+  PLAYER_PLAYING                            13
+  FRAME_NAVIGATED                           11
+  NETWORK_REQUEST_FAILED                     9
+  PLAYER_SEEKING                             8
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 491 events | 1.1 MB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 468 events | 1.0 MB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 494 events | 1.0 MB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 421 events | 882.6 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 379 events | 585.1 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:03
+전체 이벤트        : 3,018
+이벤트 증가 속도   : 4.0 events/sec
+누적 저장 용량     : 5.8 MB
+  페이지 이벤트    : 3,016 / 5.8 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          940
+  NETWORK_RESPONSE                         932
+  NETWORK_REQUEST_FINISHED                 930
+  PLAYER_STATE                              68
+  PLAYER_OBSERVATION                        58
+  PAGE_FOCUS_CHANGED                        18
+  PLAYER_PLAYING                            13
+  FRAME_NAVIGATED                           11
+  NETWORK_REQUEST_FAILED                     9
+  PLAYER_SEEKING                             8
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 491 events | 1.1 MB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 474 events | 1.1 MB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 494 events | 1.0 MB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 421 events | 882.6 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 379 events | 585.1 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:05
+전체 이벤트        : 3,026
+이벤트 증가 속도   : 5.2 events/sec
+누적 저장 용량     : 5.8 MB
+  페이지 이벤트    : 3,024 / 5.8 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          940
+  NETWORK_RESPONSE                         933
+  NETWORK_REQUEST_FINISHED                 930
+  PLAYER_STATE                              72
+  PLAYER_OBSERVATION                        60
+  PAGE_FOCUS_CHANGED                        19
+  PLAYER_PLAYING                            13
+  FRAME_NAVIGATED                           11
+  NETWORK_REQUEST_FAILED                     9
+  PLAYER_SEEKING                             8
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 491 events | 1.1 MB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 482 events | 1.1 MB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 494 events | 1.0 MB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 421 events | 882.6 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%85%B0%ED%94%84-2...
+  mvking19.org | 379 events | 585.1 KB
+    https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+
+[1/6] 세션 종료 요청을 기록했습니다.
+
+---------------- 종료 처리 시작 ----------------
+[2/6] PlayerObserver 종료 완료.
+[3/6] Chrome Beta 브라우저는 종료하지 않고 V3 리스너만 분리합니다.
+[3/6] V3 리스너 분리 완료. (진행 중 callback=0)
+[3/6] 진행 중 네트워크 callback 정리 완료.
+[4/6] Collector 종료 처리 완료.
+Playwright 연결 종료 완료. callback 정리 완료.
+[5/6] 이벤트 flush, manifest.json 및 summary.json 저장 완료.
+[6/6] 수집 결과 오프라인 분석 및 보고서 생성 중...
+[6/6] 분석 완료: G:\VideoInspector_V3\results\analysis_20261204_155719_b9b22082\analysis
+       HTML 보고서: G:\VideoInspector_V3\results\analysis_20261204_155719_b9b22082\analysis\report.html
+       Markdown 보고서: G:\VideoInspector_V3\results\analysis_20261204_155719_b9b22082\analysis\report.md
+       이벤트=3034 / 사이트=1 / Player=4 / 미디어 후보=4
+-----------------------------------------------
+분석 종료: 정상
+결과 폴더: G:\VideoInspector_V3\results\analysis_20261204_155719_b9b22082

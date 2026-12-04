@@ -1,0 +1,915 @@
+================================================================
+          VideoInspector V3
+ Browser Observation & Collection Audit
+================================================================
+
+CDP endpoint 확인: http://127.0.0.1:9222
+브라우저: Chrome/160.0.8195.7
+
+현재 Chrome Beta 대상:
+  [1] Loading https://nooo43.tv/nnnn/program_list.php?section=kr_movie | 
+
+연결 및 관찰을 시작했습니다.
+분석할 사이트는 수집기 실행 전에 Chrome Beta에서 열어 두세요.
+이제 영상 재생을 진행하세요. 필수 광고가 있으면 정상적인 재생 흐름도 관찰합니다.
+초기 페이지 접근 전 네트워크 요청은 기록되지 않으며, 현재 페이지/플레이어 상태부터 관찰합니다.
+광고 탭은 자동으로 닫지 않습니다. 필요한 관찰 후 Enter로 수집을 종료하세요.
+수집 중 CMD에 이벤트 수·증가 속도·저장 용량·이벤트 유형이 표시됩니다.
+
+수집 중입니다. Enter를 누르면 현재 세션을 종료합니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:01
+전체 이벤트        : 200
+이벤트 증가 속도   : 121.1 events/sec
+누적 저장 용량     : 327.6 KB
+  페이지 이벤트    : 198 / 327.2 KB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_RESPONSE                          64
+  NETWORK_REQUEST_FINISHED                  64
+  NETWORK_REQUEST                           61
+  PLAYER_OBSERVATION                         2
+  PLAYER_STATE                               2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+  FRAME_NAVIGATED                            1
+  PAGE_VISIBILITY_OBSERVED                   1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 195 events | 322.9 KB
+    https://nooo43.tv/nnnn/program_list.php?section=kr_movie
+  tvmon1.com | 3 events | 4.3 KB
+    https://tvmon1.com/kor_movie
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:03
+전체 이벤트        : 249
+이벤트 증가 속도   : 32.3 events/sec
+누적 저장 용량     : 416.2 KB
+  페이지 이벤트    : 247 / 415.8 KB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           80
+  NETWORK_RESPONSE                          78
+  NETWORK_REQUEST_FINISHED                  78
+  PLAYER_OBSERVATION                         3
+  PLAYER_STATE                               3
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+  FRAME_NAVIGATED                            1
+  PAGE_VISIBILITY_OBSERVED                   1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 244 events | 411.5 KB
+    https://nooo43.tv/nnnn/program_list.php?section=kr_movie
+  tvmon1.com | 3 events | 4.3 KB
+    https://tvmon1.com/kor_movie
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:04
+전체 이벤트        : 278
+이벤트 증가 속도   : 19.2 events/sec
+누적 저장 용량     : 465.8 KB
+  페이지 이벤트    : 276 / 465.3 KB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           87
+  NETWORK_RESPONSE                          87
+  NETWORK_REQUEST_FINISHED                  87
+  PLAYER_STATE                               5
+  PLAYER_OBSERVATION                         4
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+  FRAME_NAVIGATED                            1
+  PAGE_VISIBILITY_OBSERVED                   1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 273 events | 461.1 KB
+    https://nooo43.tv/nnnn/program_list.php?section=kr_movie
+  tvmon1.com | 3 events | 4.3 KB
+    https://tvmon1.com/kor_movie
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:06
+전체 이벤트        : 280
+이벤트 증가 속도   : 1.3 events/sec
+누적 저장 용량     : 476.9 KB
+  페이지 이벤트    : 278 / 476.5 KB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           87
+  NETWORK_RESPONSE                          87
+  NETWORK_REQUEST_FINISHED                  87
+  PLAYER_STATE                               6
+  PLAYER_OBSERVATION                         5
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+  FRAME_NAVIGATED                            1
+  PAGE_VISIBILITY_OBSERVED                   1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 275 events | 472.2 KB
+    https://nooo43.tv/nnnn/program_list.php?section=kr_movie
+  tvmon1.com | 3 events | 4.3 KB
+    https://tvmon1.com/kor_movie
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:07
+전체 이벤트        : 282
+이벤트 증가 속도   : 1.3 events/sec
+누적 저장 용량     : 488.0 KB
+  페이지 이벤트    : 280 / 487.6 KB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           87
+  NETWORK_RESPONSE                          87
+  NETWORK_REQUEST_FINISHED                  87
+  PLAYER_STATE                               7
+  PLAYER_OBSERVATION                         6
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+  FRAME_NAVIGATED                            1
+  PAGE_VISIBILITY_OBSERVED                   1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 277 events | 483.3 KB
+    https://nooo43.tv/nnnn/program_list.php?section=kr_movie
+  tvmon1.com | 3 events | 4.3 KB
+    https://tvmon1.com/kor_movie
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:09
+전체 이벤트        : 291
+이벤트 증가 속도   : 5.9 events/sec
+누적 저장 용량     : 506.1 KB
+  페이지 이벤트    : 289 / 505.7 KB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           89
+  NETWORK_RESPONSE                          88
+  NETWORK_REQUEST_FINISHED                  88
+  PLAYER_STATE                               9
+  PLAYER_OBSERVATION                         7
+  FRAME_NAVIGATED                            3
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+  PAGE_VISIBILITY_OBSERVED                   1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 284 events | 499.7 KB
+    https://nooo43.tv/nnnn/program_list.php?section=kr_movie
+  tvmon1.com | 5 events | 5.9 KB
+    https://tvmon1.com/kor_movie
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:10
+전체 이벤트        : 305
+이벤트 증가 속도   : 9.2 events/sec
+누적 저장 용량     : 521.0 KB
+  페이지 이벤트    : 303 / 520.6 KB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           93
+  NETWORK_RESPONSE                          91
+  NETWORK_REQUEST_FINISHED                  91
+  PLAYER_STATE                              10
+  PLAYER_OBSERVATION                         7
+  FRAME_NAVIGATED                            6
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+  PAGE_VISIBILITY_OBSERVED                   1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 288 events | 503.4 KB
+    https://nooo43.tv/nnnn/program_list.php?section=kr_movie
+  tvmon1.com | 15 events | 17.2 KB
+    https://tvmon1.com/kor_movie
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:12
+전체 이벤트        : 316
+이벤트 증가 속도   : 6.9 events/sec
+누적 저장 용량     : 530.5 KB
+  페이지 이벤트    : 314 / 530.1 KB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           94
+  NETWORK_RESPONSE                          93
+  NETWORK_REQUEST_FINISHED                  92
+  PLAYER_STATE                              12
+  PLAYER_OBSERVATION                         8
+  FRAME_NAVIGATED                            7
+  PAGE_DOMCONTENTLOADED                      2
+  PAGE_LOAD                                  2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 288 events | 503.4 KB
+    https://nooo43.tv/nnnn/program_list.php?section=kr_movie
+  tvmon1.com | 16 events | 19.1 KB
+    https://tvmon1.com/kor_movie
+  theajack.github.io | 10 events | 7.6 KB
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:13
+전체 이벤트        : 317
+이벤트 증가 속도   : 0.7 events/sec
+누적 저장 용량     : 531.0 KB
+  페이지 이벤트    : 315 / 530.6 KB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           94
+  NETWORK_RESPONSE                          93
+  NETWORK_REQUEST_FINISHED                  92
+  PLAYER_STATE                              13
+  PLAYER_OBSERVATION                         8
+  FRAME_NAVIGATED                            7
+  PAGE_DOMCONTENTLOADED                      2
+  PAGE_LOAD                                  2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 288 events | 503.4 KB
+    https://nooo43.tv/nnnn/program_list.php?section=kr_movie
+  tvmon1.com | 16 events | 19.1 KB
+    https://tvmon1.com/kor_movie
+  theajack.github.io | 11 events | 8.1 KB
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:15
+전체 이벤트        : 318
+이벤트 증가 속도   : 0.7 events/sec
+누적 저장 용량     : 531.5 KB
+  페이지 이벤트    : 316 / 531.1 KB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           94
+  NETWORK_RESPONSE                          93
+  NETWORK_REQUEST_FINISHED                  92
+  PLAYER_STATE                              14
+  PLAYER_OBSERVATION                         8
+  FRAME_NAVIGATED                            7
+  PAGE_DOMCONTENTLOADED                      2
+  PAGE_LOAD                                  2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 288 events | 503.4 KB
+    https://nooo43.tv/nnnn/program_list.php?section=kr_movie
+  tvmon1.com | 16 events | 19.1 KB
+    https://tvmon1.com/kor_movie
+  theajack.github.io | 12 events | 8.6 KB
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:16
+전체 이벤트        : 320
+이벤트 증가 속도   : 1.3 events/sec
+누적 저장 용량     : 532.5 KB
+  페이지 이벤트    : 318 / 532.1 KB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           94
+  NETWORK_RESPONSE                          93
+  NETWORK_REQUEST_FINISHED                  92
+  PLAYER_STATE                              16
+  PLAYER_OBSERVATION                         8
+  FRAME_NAVIGATED                            7
+  PAGE_DOMCONTENTLOADED                      2
+  PAGE_LOAD                                  2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 288 events | 503.4 KB
+    https://nooo43.tv/nnnn/program_list.php?section=kr_movie
+  tvmon1.com | 16 events | 19.1 KB
+    https://tvmon1.com/kor_movie
+  theajack.github.io | 14 events | 9.6 KB
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:18
+전체 이벤트        : 321
+이벤트 증가 속도   : 0.7 events/sec
+누적 저장 용량     : 533.0 KB
+  페이지 이벤트    : 319 / 532.6 KB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           94
+  NETWORK_RESPONSE                          93
+  NETWORK_REQUEST_FINISHED                  92
+  PLAYER_STATE                              17
+  PLAYER_OBSERVATION                         8
+  FRAME_NAVIGATED                            7
+  PAGE_DOMCONTENTLOADED                      2
+  PAGE_LOAD                                  2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 288 events | 503.4 KB
+    https://nooo43.tv/nnnn/program_list.php?section=kr_movie
+  tvmon1.com | 16 events | 19.1 KB
+    https://tvmon1.com/kor_movie
+  theajack.github.io | 15 events | 10.1 KB
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:19
+전체 이벤트        : 323
+이벤트 증가 속도   : 1.3 events/sec
+누적 저장 용량     : 534.0 KB
+  페이지 이벤트    : 321 / 533.6 KB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           94
+  NETWORK_RESPONSE                          93
+  NETWORK_REQUEST_FINISHED                  92
+  PLAYER_STATE                              19
+  PLAYER_OBSERVATION                         8
+  FRAME_NAVIGATED                            7
+  PAGE_DOMCONTENTLOADED                      2
+  PAGE_LOAD                                  2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 288 events | 503.4 KB
+    https://nooo43.tv/nnnn/program_list.php?section=kr_movie
+  tvmon1.com | 16 events | 19.1 KB
+    https://tvmon1.com/kor_movie
+  theajack.github.io | 17 events | 11.1 KB
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:21
+전체 이벤트        : 324
+이벤트 증가 속도   : 0.7 events/sec
+누적 저장 용량     : 534.5 KB
+  페이지 이벤트    : 322 / 534.1 KB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           94
+  NETWORK_RESPONSE                          93
+  NETWORK_REQUEST_FINISHED                  92
+  PLAYER_STATE                              20
+  PLAYER_OBSERVATION                         8
+  FRAME_NAVIGATED                            7
+  PAGE_DOMCONTENTLOADED                      2
+  PAGE_LOAD                                  2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 288 events | 503.4 KB
+    https://nooo43.tv/nnnn/program_list.php?section=kr_movie
+  tvmon1.com | 16 events | 19.1 KB
+    https://tvmon1.com/kor_movie
+  theajack.github.io | 18 events | 11.6 KB
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:22
+전체 이벤트        : 326
+이벤트 증가 속도   : 1.3 events/sec
+누적 저장 용량     : 535.6 KB
+  페이지 이벤트    : 324 / 535.1 KB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           94
+  NETWORK_RESPONSE                          93
+  NETWORK_REQUEST_FINISHED                  92
+  PLAYER_STATE                              22
+  PLAYER_OBSERVATION                         8
+  FRAME_NAVIGATED                            7
+  PAGE_DOMCONTENTLOADED                      2
+  PAGE_LOAD                                  2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 288 events | 503.4 KB
+    https://nooo43.tv/nnnn/program_list.php?section=kr_movie
+  tvmon1.com | 16 events | 19.1 KB
+    https://tvmon1.com/kor_movie
+  theajack.github.io | 20 events | 12.6 KB
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:24
+전체 이벤트        : 327
+이벤트 증가 속도   : 0.6 events/sec
+누적 저장 용량     : 536.1 KB
+  페이지 이벤트    : 325 / 535.6 KB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           94
+  NETWORK_RESPONSE                          93
+  NETWORK_REQUEST_FINISHED                  92
+  PLAYER_STATE                              23
+  PLAYER_OBSERVATION                         8
+  FRAME_NAVIGATED                            7
+  PAGE_DOMCONTENTLOADED                      2
+  PAGE_LOAD                                  2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 288 events | 503.4 KB
+    https://nooo43.tv/nnnn/program_list.php?section=kr_movie
+  tvmon1.com | 16 events | 19.1 KB
+    https://tvmon1.com/kor_movie
+  theajack.github.io | 21 events | 13.2 KB
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:25
+전체 이벤트        : 328
+이벤트 증가 속도   : 0.7 events/sec
+누적 저장 용량     : 536.6 KB
+  페이지 이벤트    : 326 / 536.2 KB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           94
+  NETWORK_RESPONSE                          93
+  NETWORK_REQUEST_FINISHED                  92
+  PLAYER_STATE                              24
+  PLAYER_OBSERVATION                         8
+  FRAME_NAVIGATED                            7
+  PAGE_DOMCONTENTLOADED                      2
+  PAGE_LOAD                                  2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 288 events | 503.4 KB
+    https://nooo43.tv/nnnn/program_list.php?section=kr_movie
+  tvmon1.com | 16 events | 19.1 KB
+    https://tvmon1.com/kor_movie
+  theajack.github.io | 22 events | 13.7 KB
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:27
+전체 이벤트        : 333
+이벤트 증가 속도   : 3.3 events/sec
+누적 저장 용량     : 541.6 KB
+  페이지 이벤트    : 331 / 541.1 KB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           95
+  NETWORK_RESPONSE                          94
+  NETWORK_REQUEST_FINISHED                  92
+  PLAYER_STATE                              26
+  PLAYER_OBSERVATION                         8
+  FRAME_NAVIGATED                            7
+  PAGE_DOMCONTENTLOADED                      2
+  PAGE_LOAD                                  2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 288 events | 503.4 KB
+    https://nooo43.tv/nnnn/program_list.php?section=kr_movie
+  tvmon1.com | 17 events | 19.6 KB
+    https://tvmon1.com/kor_movie
+  theajack.github.io | 26 events | 18.1 KB
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:29
+전체 이벤트        : 580
+이벤트 증가 속도   : 156.7 events/sec
+누적 저장 용량     : 891.1 KB
+  페이지 이벤트    : 578 / 890.7 KB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_RESPONSE                         211
+  NETWORK_REQUEST_FINISHED                 210
+  NETWORK_REQUEST                          104
+  PLAYER_STATE                              27
+  PLAYER_OBSERVATION                         9
+  FRAME_NAVIGATED                            8
+  PAGE_DOMCONTENTLOADED                      2
+  PAGE_LOAD                                  2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 288 events | 503.4 KB
+    https://nooo43.tv/nnnn/program_list.php?section=kr_movie
+  tvmon1.com | 264 events | 369.1 KB
+    https://tvmon1.com/kor_movie
+  theajack.github.io | 26 events | 18.1 KB
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:30
+전체 이벤트        : 702
+이벤트 증가 속도   : 76.0 events/sec
+누적 저장 용량     : 1.0 MB
+  페이지 이벤트    : 700 / 1.0 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          215
+  NETWORK_RESPONSE                         214
+  NETWORK_REQUEST_FINISHED                 213
+  PLAYER_STATE                              29
+  PLAYER_OBSERVATION                        10
+  FRAME_NAVIGATED                            8
+  PAGE_DOMCONTENTLOADED                      3
+  PAGE_LOAD                                  3
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvmon1.com | 386 events | 548.3 KB
+    https://tvmon1.com/kor_movie
+  nooo43.tv | 288 events | 503.4 KB
+    https://nooo43.tv/nnnn/program_list.php?section=kr_movie
+  theajack.github.io | 26 events | 18.1 KB
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:32
+전체 이벤트        : 705
+이벤트 증가 속도   : 1.9 events/sec
+누적 저장 용량     : 1.0 MB
+  페이지 이벤트    : 703 / 1.0 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          215
+  NETWORK_RESPONSE                         214
+  NETWORK_REQUEST_FINISHED                 213
+  PLAYER_STATE                              30
+  PLAYER_OBSERVATION                        11
+  FRAME_NAVIGATED                            9
+  PAGE_DOMCONTENTLOADED                      3
+  PAGE_LOAD                                  3
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvmon1.com | 386 events | 548.3 KB
+    https://tvmon1.com/kor_movie
+  nooo43.tv | 288 events | 503.4 KB
+    https://nooo43.tv/nnnn/program_list.php?section=kr_movie
+  theajack.github.io | 29 events | 19.9 KB
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:33
+전체 이벤트        : 707
+이벤트 증가 속도   : 1.3 events/sec
+누적 저장 용량     : 1.0 MB
+  페이지 이벤트    : 705 / 1.0 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          215
+  NETWORK_RESPONSE                         214
+  NETWORK_REQUEST_FINISHED                 213
+  PLAYER_STATE                              32
+  PLAYER_OBSERVATION                        11
+  FRAME_NAVIGATED                            9
+  PAGE_DOMCONTENTLOADED                      3
+  PAGE_LOAD                                  3
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvmon1.com | 386 events | 548.3 KB
+    https://tvmon1.com/kor_movie
+  nooo43.tv | 288 events | 503.4 KB
+    https://nooo43.tv/nnnn/program_list.php?section=kr_movie
+  theajack.github.io | 31 events | 20.9 KB
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:35
+전체 이벤트        : 708
+이벤트 증가 속도   : 0.6 events/sec
+누적 저장 용량     : 1.0 MB
+  페이지 이벤트    : 706 / 1.0 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          215
+  NETWORK_RESPONSE                         214
+  NETWORK_REQUEST_FINISHED                 213
+  PLAYER_STATE                              33
+  PLAYER_OBSERVATION                        11
+  FRAME_NAVIGATED                            9
+  PAGE_DOMCONTENTLOADED                      3
+  PAGE_LOAD                                  3
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvmon1.com | 386 events | 548.3 KB
+    https://tvmon1.com/kor_movie
+  nooo43.tv | 288 events | 503.4 KB
+    https://nooo43.tv/nnnn/program_list.php?section=kr_movie
+  theajack.github.io | 32 events | 21.4 KB
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:36
+전체 이벤트        : 710
+이벤트 증가 속도   : 1.2 events/sec
+누적 저장 용량     : 1.0 MB
+  페이지 이벤트    : 708 / 1.0 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          215
+  NETWORK_RESPONSE                         214
+  NETWORK_REQUEST_FINISHED                 213
+  PLAYER_STATE                              35
+  PLAYER_OBSERVATION                        11
+  FRAME_NAVIGATED                            9
+  PAGE_DOMCONTENTLOADED                      3
+  PAGE_LOAD                                  3
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvmon1.com | 386 events | 548.3 KB
+    https://tvmon1.com/kor_movie
+  nooo43.tv | 288 events | 503.4 KB
+    https://nooo43.tv/nnnn/program_list.php?section=kr_movie
+  theajack.github.io | 34 events | 22.5 KB
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:38
+전체 이벤트        : 711
+이벤트 증가 속도   : 0.6 events/sec
+누적 저장 용량     : 1.0 MB
+  페이지 이벤트    : 709 / 1.0 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          215
+  NETWORK_RESPONSE                         214
+  NETWORK_REQUEST_FINISHED                 213
+  PLAYER_STATE                              36
+  PLAYER_OBSERVATION                        11
+  FRAME_NAVIGATED                            9
+  PAGE_DOMCONTENTLOADED                      3
+  PAGE_LOAD                                  3
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvmon1.com | 386 events | 548.3 KB
+    https://tvmon1.com/kor_movie
+  nooo43.tv | 288 events | 503.4 KB
+    https://nooo43.tv/nnnn/program_list.php?section=kr_movie
+  theajack.github.io | 35 events | 23.0 KB
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:40
+전체 이벤트        : 712
+이벤트 증가 속도   : 0.6 events/sec
+누적 저장 용량     : 1.1 MB
+  페이지 이벤트    : 710 / 1.1 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          215
+  NETWORK_RESPONSE                         214
+  NETWORK_REQUEST_FINISHED                 213
+  PLAYER_STATE                              37
+  PLAYER_OBSERVATION                        11
+  FRAME_NAVIGATED                            9
+  PAGE_DOMCONTENTLOADED                      3
+  PAGE_LOAD                                  3
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvmon1.com | 386 events | 548.3 KB
+    https://tvmon1.com/kor_movie
+  nooo43.tv | 288 events | 503.4 KB
+    https://nooo43.tv/nnnn/program_list.php?section=kr_movie
+  theajack.github.io | 36 events | 23.5 KB
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:41
+전체 이벤트        : 713
+이벤트 증가 속도   : 0.6 events/sec
+누적 저장 용량     : 1.1 MB
+  페이지 이벤트    : 711 / 1.1 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          215
+  NETWORK_RESPONSE                         214
+  NETWORK_REQUEST_FINISHED                 213
+  PLAYER_STATE                              38
+  PLAYER_OBSERVATION                        11
+  FRAME_NAVIGATED                            9
+  PAGE_DOMCONTENTLOADED                      3
+  PAGE_LOAD                                  3
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvmon1.com | 386 events | 548.3 KB
+    https://tvmon1.com/kor_movie
+  nooo43.tv | 288 events | 503.4 KB
+    https://nooo43.tv/nnnn/program_list.php?section=kr_movie
+  theajack.github.io | 37 events | 24.0 KB
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+
+[1/6] 세션 종료 요청을 기록했습니다.
+
+---------------- 종료 처리 시작 ----------------
+[2/6] PlayerObserver 종료 완료.
+[3/6] Chrome Beta 브라우저는 종료하지 않고 V3 리스너만 분리합니다.
+[3/6] V3 리스너 분리 완료. (진행 중 callback=0)
+[3/6] 진행 중 네트워크 callback 정리 완료.
+[4/6] Collector 종료 처리 완료.
+Playwright 연결 종료 완료. callback 정리 완료.
+[5/6] 이벤트 flush, manifest.json 및 summary.json 저장 완료.
+[6/6] 수집 결과 오프라인 분석 및 보고서 생성 중...
+[6/6] 분석 완료: G:\VideoInspector_V3\results\analysis_20261204_161332_4bff73ee\analysis
+       HTML 보고서: G:\VideoInspector_V3\results\analysis_20261204_161332_4bff73ee\analysis\report.html
+       Markdown 보고서: G:\VideoInspector_V3\results\analysis_20261204_161332_4bff73ee\analysis\report.md
+       이벤트=720 / 사이트=3 / Player=0 / 미디어 후보=0
+-----------------------------------------------
+분석 종료: 정상
+결과 폴더: G:\VideoInspector_V3\results\analysis_20261204_161332_4bff73ee
