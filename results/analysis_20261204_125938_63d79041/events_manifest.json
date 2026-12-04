@@ -1,0 +1,497 @@
+{
+  "session_id": "63d79041fec24f70bb4f8e4b99e182b4",
+  "lossless_raw_events": true,
+  "aggregation_or_drop_in_raw_stream": false,
+  "chunking_enabled": true,
+  "max_bytes": 614400,
+  "max_events": 0,
+  "chunk_size_policy": "614400 byte limit; max_events disabled by default",
+  "total_chunks": 1,
+  "total_events": 6826,
+  "root_event_count": 9,
+  "page_attributed_event_count": 6817,
+  "root_stream_contains_page_event_copies": false,
+  "site_page_event_files": {
+    "mvking19.org": {
+      "root__ba8c6d76fd": [
+        "sites\\mvking19.org\\root__ba8c6d76fd\\events_0001.jsonl"
+      ],
+      "video__d54a0c20f3": [
+        "sites\\mvking19.org\\video__d54a0c20f3\\events_0001.jsonl",
+        "sites\\mvking19.org\\video__d54a0c20f3\\events_0002.jsonl",
+        "sites\\mvking19.org\\video__d54a0c20f3\\events_0003.jsonl"
+      ],
+      "video__050204cf1a": [
+        "sites\\mvking19.org\\video__050204cf1a\\events_0001.jsonl",
+        "sites\\mvking19.org\\video__050204cf1a\\events_0002.jsonl"
+      ],
+      "video__c467e7bd8c": [
+        "sites\\mvking19.org\\video__c467e7bd8c\\events_0001.jsonl"
+      ],
+      "video_-2024__bc5c271050": [
+        "sites\\mvking19.org\\video_-2024__bc5c271050\\events_0001.jsonl",
+        "sites\\mvking19.org\\video_-2024__bc5c271050\\events_0002.jsonl",
+        "sites\\mvking19.org\\video_-2024__bc5c271050\\events_0003.jsonl"
+      ],
+      "video__e60c132c0c": [
+        "sites\\mvking19.org\\video__e60c132c0c\\events_0001.jsonl"
+      ],
+      "video__f93a1c7cf2": [
+        "sites\\mvking19.org\\video__f93a1c7cf2\\events_0001.jsonl"
+      ],
+      "video__60373da1ca": [
+        "sites\\mvking19.org\\video__60373da1ca\\events_0001.jsonl"
+      ],
+      "video_-_-2023__28454a924b": [
+        "sites\\mvking19.org\\video_-_-2023__28454a924b\\events_0001.jsonl",
+        "sites\\mvking19.org\\video_-_-2023__28454a924b\\events_0002.jsonl"
+      ],
+      "video_-_-2023_02__6693f2808b": [
+        "sites\\mvking19.org\\video_-_-2023_02__6693f2808b\\events_0001.jsonl",
+        "sites\\mvking19.org\\video_-_-2023_02__6693f2808b\\events_0002.jsonl"
+      ],
+      "video_-_-2023_08__3fc049831d": [
+        "sites\\mvking19.org\\video_-_-2023_08__3fc049831d\\events_0001.jsonl",
+        "sites\\mvking19.org\\video_-_-2023_08__3fc049831d\\events_0002.jsonl",
+        "sites\\mvking19.org\\video_-_-2023_08__3fc049831d\\events_0003.jsonl"
+      ]
+    },
+    "tvroom51.org": {
+      "root__c4423893a8": [
+        "sites\\tvroom51.org\\root__c4423893a8\\events_0001.jsonl",
+        "sites\\tvroom51.org\\root__c4423893a8\\events_0002.jsonl"
+      ],
+      "video__e24ed46b4d": [
+        "sites\\tvroom51.org\\video__e24ed46b4d\\events_0001.jsonl"
+      ],
+      "video__440722c554": [
+        "sites\\tvroom51.org\\video__440722c554\\events_0001.jsonl"
+      ],
+      "video__4d2f1e8794": [
+        "sites\\tvroom51.org\\video__4d2f1e8794\\events_0001.jsonl"
+      ],
+      "video_2-2024__7c63924d17": [
+        "sites\\tvroom51.org\\video_2-2024__7c63924d17\\events_0001.jsonl",
+        "sites\\tvroom51.org\\video_2-2024__7c63924d17\\events_0002.jsonl",
+        "sites\\tvroom51.org\\video_2-2024__7c63924d17\\events_0003.jsonl"
+      ]
+    }
+  },
+  "site_page_event_chunks": {
+    "mvking19.org": {
+      "root__ba8c6d76fd": {
+        "page_url": "https://mvking19.org/",
+        "chunks": [
+          "sites\\mvking19.org\\root__ba8c6d76fd\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\mvking19.org\\root__ba8c6d76fd\\events_0001.jsonl",
+            "first_sequence": 2,
+            "last_sequence": 25,
+            "event_count": 20,
+            "bytes": 50875
+          }
+        ],
+        "total_events": 20,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "video__d54a0c20f3": {
+        "page_url": "https://mvking19.org/video/%EC%98%81%ED%99%94",
+        "chunks": [
+          "sites\\mvking19.org\\video__d54a0c20f3\\events_0001.jsonl",
+          "sites\\mvking19.org\\video__d54a0c20f3\\events_0002.jsonl",
+          "sites\\mvking19.org\\video__d54a0c20f3\\events_0003.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\mvking19.org\\video__d54a0c20f3\\events_0001.jsonl",
+            "first_sequence": 22,
+            "last_sequence": 2716,
+            "event_count": 484,
+            "bytes": 613829
+          },
+          {
+            "file": "sites\\mvking19.org\\video__d54a0c20f3\\events_0002.jsonl",
+            "first_sequence": 2717,
+            "last_sequence": 3137,
+            "event_count": 421,
+            "bytes": 614339
+          },
+          {
+            "file": "sites\\mvking19.org\\video__d54a0c20f3\\events_0003.jsonl",
+            "first_sequence": 3138,
+            "last_sequence": 3285,
+            "event_count": 47,
+            "bytes": 61556
+          }
+        ],
+        "total_events": 952,
+        "total_chunks": 3,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "video__050204cf1a": {
+        "page_url": "https://mvking19.org/video/%EC%98%81%ED%99%94/%ED%95%9C%EA%B5%AD/%EC%8B%9C%EA%B0%84%EC%88%9C",
+        "chunks": [
+          "sites\\mvking19.org\\video__050204cf1a\\events_0001.jsonl",
+          "sites\\mvking19.org\\video__050204cf1a\\events_0002.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\mvking19.org\\video__050204cf1a\\events_0001.jsonl",
+            "first_sequence": 364,
+            "last_sequence": 761,
+            "event_count": 398,
+            "bytes": 614079
+          },
+          {
+            "file": "sites\\mvking19.org\\video__050204cf1a\\events_0002.jsonl",
+            "first_sequence": 762,
+            "last_sequence": 3595,
+            "event_count": 321,
+            "bytes": 459502
+          }
+        ],
+        "total_events": 719,
+        "total_chunks": 2,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "video__c467e7bd8c": {
+        "page_url": "https://mvking19.org/video/%EC%98%81%ED%99%94/%ED%95%9C%EA%B5%AD/%EC%9D%B8%EA%B8%B0%EC%88%9C",
+        "chunks": [
+          "sites\\mvking19.org\\video__c467e7bd8c\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\mvking19.org\\video__c467e7bd8c\\events_0001.jsonl",
+            "first_sequence": 3477,
+            "last_sequence": 3818,
+            "event_count": 341,
+            "bytes": 526336
+          }
+        ],
+        "total_events": 341,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "video_-2024__bc5c271050": {
+        "page_url": "https://mvking19.org/video/%ED%83%88%EC%A3%BC-2024/%EB%B3%B8%ED%8E%B8",
+        "chunks": [
+          "sites\\mvking19.org\\video_-2024__bc5c271050\\events_0001.jsonl",
+          "sites\\mvking19.org\\video_-2024__bc5c271050\\events_0002.jsonl",
+          "sites\\mvking19.org\\video_-2024__bc5c271050\\events_0003.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\mvking19.org\\video_-2024__bc5c271050\\events_0001.jsonl",
+            "first_sequence": 3819,
+            "last_sequence": 4182,
+            "event_count": 364,
+            "bytes": 570344
+          },
+          {
+            "file": "sites\\mvking19.org\\video_-2024__bc5c271050\\events_0002.jsonl",
+            "first_sequence": 4183,
+            "last_sequence": 4269,
+            "event_count": 87,
+            "bytes": 614236
+          },
+          {
+            "file": "sites\\mvking19.org\\video_-2024__bc5c271050\\events_0003.jsonl",
+            "first_sequence": 4270,
+            "last_sequence": 4307,
+            "event_count": 38,
+            "bytes": 178799
+          }
+        ],
+        "total_events": 489,
+        "total_chunks": 3,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "video__e60c132c0c": {
+        "page_url": "https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88",
+        "chunks": [
+          "sites\\mvking19.org\\video__e60c132c0c\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\mvking19.org\\video__e60c132c0c\\events_0001.jsonl",
+            "first_sequence": 4308,
+            "last_sequence": 4663,
+            "event_count": 356,
+            "bytes": 502932
+          }
+        ],
+        "total_events": 356,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "video__f93a1c7cf2": {
+        "page_url": "https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%EC%8B%9C%EA%B0%84%EC%88%9C",
+        "chunks": [
+          "sites\\mvking19.org\\video__f93a1c7cf2\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\mvking19.org\\video__f93a1c7cf2\\events_0001.jsonl",
+            "first_sequence": 4664,
+            "last_sequence": 5106,
+            "event_count": 342,
+            "bytes": 522497
+          }
+        ],
+        "total_events": 342,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "video__60373da1ca": {
+        "page_url": "https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%EC%9D%B8%EA%B8%B0%EC%88%9C",
+        "chunks": [
+          "sites\\mvking19.org\\video__60373da1ca\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\mvking19.org\\video__60373da1ca\\events_0001.jsonl",
+            "first_sequence": 5005,
+            "last_sequence": 5370,
+            "event_count": 365,
+            "bytes": 580379
+          }
+        ],
+        "total_events": 365,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "video_-_-2023__28454a924b": {
+        "page_url": "https://mvking19.org/video/%EC%B5%9C%EC%95%85%EC%9D%98-%EC%95%85-2023/%EC%B5%9C%EC%A2%85%ED%9A%8C",
+        "chunks": [
+          "sites\\mvking19.org\\video_-_-2023__28454a924b\\events_0001.jsonl",
+          "sites\\mvking19.org\\video_-_-2023__28454a924b\\events_0002.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\mvking19.org\\video_-_-2023__28454a924b\\events_0001.jsonl",
+            "first_sequence": 5371,
+            "last_sequence": 5739,
+            "event_count": 369,
+            "bytes": 594552
+          },
+          {
+            "file": "sites\\mvking19.org\\video_-_-2023__28454a924b\\events_0002.jsonl",
+            "first_sequence": 5740,
+            "last_sequence": 5781,
+            "event_count": 42,
+            "bytes": 260533
+          }
+        ],
+        "total_events": 411,
+        "total_chunks": 2,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "video_-_-2023_02__6693f2808b": {
+        "page_url": "https://mvking19.org/video/%EC%B5%9C%EC%95%85%EC%9D%98-%EC%95%85-2023/%EC%A0%9C02%ED%9A%8C",
+        "chunks": [
+          "sites\\mvking19.org\\video_-_-2023_02__6693f2808b\\events_0001.jsonl",
+          "sites\\mvking19.org\\video_-_-2023_02__6693f2808b\\events_0002.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\mvking19.org\\video_-_-2023_02__6693f2808b\\events_0001.jsonl",
+            "first_sequence": 5782,
+            "last_sequence": 6158,
+            "event_count": 377,
+            "bytes": 603538
+          },
+          {
+            "file": "sites\\mvking19.org\\video_-_-2023_02__6693f2808b\\events_0002.jsonl",
+            "first_sequence": 6159,
+            "last_sequence": 6251,
+            "event_count": 93,
+            "bytes": 391352
+          }
+        ],
+        "total_events": 470,
+        "total_chunks": 2,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "video_-_-2023_08__3fc049831d": {
+        "page_url": "https://mvking19.org/video/%EC%B5%9C%EC%95%85%EC%9D%98-%EC%95%85-2023/%EC%A0%9C08%ED%9A%8C",
+        "chunks": [
+          "sites\\mvking19.org\\video_-_-2023_08__3fc049831d\\events_0001.jsonl",
+          "sites\\mvking19.org\\video_-_-2023_08__3fc049831d\\events_0002.jsonl",
+          "sites\\mvking19.org\\video_-_-2023_08__3fc049831d\\events_0003.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\mvking19.org\\video_-_-2023_08__3fc049831d\\events_0001.jsonl",
+            "first_sequence": 6252,
+            "last_sequence": 6626,
+            "event_count": 375,
+            "bytes": 606028
+          },
+          {
+            "file": "sites\\mvking19.org\\video_-_-2023_08__3fc049831d\\events_0002.jsonl",
+            "first_sequence": 6627,
+            "last_sequence": 6783,
+            "event_count": 157,
+            "bytes": 603689
+          },
+          {
+            "file": "sites\\mvking19.org\\video_-_-2023_08__3fc049831d\\events_0003.jsonl",
+            "first_sequence": 6784,
+            "last_sequence": 6819,
+            "event_count": 36,
+            "bytes": 114517
+          }
+        ],
+        "total_events": 568,
+        "total_chunks": 3,
+        "max_bytes": 614400,
+        "max_events": 0
+      }
+    },
+    "tvroom51.org": {
+      "root__c4423893a8": {
+        "page_url": "https://tvroom51.org/",
+        "chunks": [
+          "sites\\tvroom51.org\\root__c4423893a8\\events_0001.jsonl",
+          "sites\\tvroom51.org\\root__c4423893a8\\events_0002.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\tvroom51.org\\root__c4423893a8\\events_0001.jsonl",
+            "first_sequence": 789,
+            "last_sequence": 1115,
+            "event_count": 326,
+            "bytes": 598481
+          },
+          {
+            "file": "sites\\tvroom51.org\\root__c4423893a8\\events_0002.jsonl",
+            "first_sequence": 1116,
+            "last_sequence": 1140,
+            "event_count": 25,
+            "bytes": 93744
+          }
+        ],
+        "total_events": 351,
+        "total_chunks": 2,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "video__e24ed46b4d": {
+        "page_url": "https://tvroom51.org/video/%EC%98%81%ED%99%94",
+        "chunks": [
+          "sites\\tvroom51.org\\video__e24ed46b4d\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\tvroom51.org\\video__e24ed46b4d\\events_0001.jsonl",
+            "first_sequence": 1141,
+            "last_sequence": 1544,
+            "event_count": 302,
+            "bytes": 419669
+          }
+        ],
+        "total_events": 302,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "video__440722c554": {
+        "page_url": "https://tvroom51.org/video/%EC%98%81%ED%99%94/%ED%95%9C%EA%B5%AD/%EC%8B%9C%EA%B0%84%EC%88%9C",
+        "chunks": [
+          "sites\\tvroom51.org\\video__440722c554\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\tvroom51.org\\video__440722c554\\events_0001.jsonl",
+            "first_sequence": 1442,
+            "last_sequence": 1853,
+            "event_count": 301,
+            "bytes": 459689
+          }
+        ],
+        "total_events": 301,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "video__4d2f1e8794": {
+        "page_url": "https://tvroom51.org/video/%EC%98%81%ED%99%94/%ED%95%9C%EA%B5%AD/%EC%9D%B8%EA%B8%B0%EC%88%9C",
+        "chunks": [
+          "sites\\tvroom51.org\\video__4d2f1e8794\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\tvroom51.org\\video__4d2f1e8794\\events_0001.jsonl",
+            "first_sequence": 1657,
+            "last_sequence": 2090,
+            "event_count": 347,
+            "bytes": 554040
+          }
+        ],
+        "total_events": 347,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "video_2-2024__7c63924d17": {
+        "page_url": "https://tvroom51.org/video/%EB%B2%A0%ED%85%8C%EB%9E%912-2024/%EB%B3%B8%ED%8E%B8",
+        "chunks": [
+          "sites\\tvroom51.org\\video_2-2024__7c63924d17\\events_0001.jsonl",
+          "sites\\tvroom51.org\\video_2-2024__7c63924d17\\events_0002.jsonl",
+          "sites\\tvroom51.org\\video_2-2024__7c63924d17\\events_0003.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\tvroom51.org\\video_2-2024__7c63924d17\\events_0001.jsonl",
+            "first_sequence": 2091,
+            "last_sequence": 2423,
+            "event_count": 333,
+            "bytes": 543662
+          },
+          {
+            "file": "sites\\tvroom51.org\\video_2-2024__7c63924d17\\events_0002.jsonl",
+            "first_sequence": 2424,
+            "last_sequence": 2558,
+            "event_count": 135,
+            "bytes": 612391
+          },
+          {
+            "file": "sites\\tvroom51.org\\video_2-2024__7c63924d17\\events_0003.jsonl",
+            "first_sequence": 2559,
+            "last_sequence": 2573,
+            "event_count": 15,
+            "bytes": 50302
+          }
+        ],
+        "total_events": 483,
+        "total_chunks": 3,
+        "max_bytes": 614400,
+        "max_events": 0
+      }
+    }
+  },
+  "chunks": [
+    {
+      "file": "events_0001.jsonl",
+      "first_sequence": 1,
+      "last_sequence": 6826,
+      "event_count": 9,
+      "bytes": 2171
+    }
+  ],
+  "storage_close_errors": [],
+  "storage_close_verified": true
+}

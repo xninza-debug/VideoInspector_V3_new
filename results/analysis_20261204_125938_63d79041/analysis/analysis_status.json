@@ -1,0 +1,1370 @@
+{
+  "schema_version": "1.1",
+  "producer": "VideoInspector V3",
+  "build": "v21",
+  "overall_status": "REVIEW_REQUIRED",
+  "source_of_truth": "원본 events_*.jsonl 전체 파일. 이 보고서는 해당 파일을 분석기가 실제로 읽은 범위와 분석 결과를 기록함.",
+  "raw_file_coverage": {
+    "files_found": 29,
+    "files_read": 29,
+    "parsed_events": 6826,
+    "raw_bytes": 12424887,
+    "line_count_including_blank": 6826,
+    "file_details": [
+      {
+        "file": "events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 2180,
+        "line_count_including_blank": 9
+      },
+      {
+        "file": "sites\\mvking19.org\\root__ba8c6d76fd\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 50895,
+        "line_count_including_blank": 20
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-2024__bc5c271050\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 570708,
+        "line_count_including_blank": 364
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-2024__bc5c271050\\events_0002.jsonl",
+        "read_status": "READ",
+        "size_bytes": 614323,
+        "line_count_including_blank": 87
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-2024__bc5c271050\\events_0003.jsonl",
+        "read_status": "READ",
+        "size_bytes": 178837,
+        "line_count_including_blank": 38
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-_-2023_02__6693f2808b\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 603915,
+        "line_count_including_blank": 377
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-_-2023_02__6693f2808b\\events_0002.jsonl",
+        "read_status": "READ",
+        "size_bytes": 391445,
+        "line_count_including_blank": 93
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-_-2023_08__3fc049831d\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 606403,
+        "line_count_including_blank": 375
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-_-2023_08__3fc049831d\\events_0002.jsonl",
+        "read_status": "READ",
+        "size_bytes": 603846,
+        "line_count_including_blank": 157
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-_-2023_08__3fc049831d\\events_0003.jsonl",
+        "read_status": "READ",
+        "size_bytes": 114553,
+        "line_count_including_blank": 36
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-_-2023__28454a924b\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 594921,
+        "line_count_including_blank": 369
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-_-2023__28454a924b\\events_0002.jsonl",
+        "read_status": "READ",
+        "size_bytes": 260575,
+        "line_count_including_blank": 42
+      },
+      {
+        "file": "sites\\mvking19.org\\video__050204cf1a\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 614477,
+        "line_count_including_blank": 398
+      },
+      {
+        "file": "sites\\mvking19.org\\video__050204cf1a\\events_0002.jsonl",
+        "read_status": "READ",
+        "size_bytes": 459823,
+        "line_count_including_blank": 321
+      },
+      {
+        "file": "sites\\mvking19.org\\video__60373da1ca\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 580744,
+        "line_count_including_blank": 365
+      },
+      {
+        "file": "sites\\mvking19.org\\video__c467e7bd8c\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 526677,
+        "line_count_including_blank": 341
+      },
+      {
+        "file": "sites\\mvking19.org\\video__d54a0c20f3\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 614313,
+        "line_count_including_blank": 484
+      },
+      {
+        "file": "sites\\mvking19.org\\video__d54a0c20f3\\events_0002.jsonl",
+        "read_status": "READ",
+        "size_bytes": 614760,
+        "line_count_including_blank": 421
+      },
+      {
+        "file": "sites\\mvking19.org\\video__d54a0c20f3\\events_0003.jsonl",
+        "read_status": "READ",
+        "size_bytes": 61603,
+        "line_count_including_blank": 47
+      },
+      {
+        "file": "sites\\mvking19.org\\video__e60c132c0c\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 503288,
+        "line_count_including_blank": 356
+      },
+      {
+        "file": "sites\\mvking19.org\\video__f93a1c7cf2\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 522839,
+        "line_count_including_blank": 342
+      },
+      {
+        "file": "sites\\tvroom51.org\\root__c4423893a8\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 598807,
+        "line_count_including_blank": 326
+      },
+      {
+        "file": "sites\\tvroom51.org\\root__c4423893a8\\events_0002.jsonl",
+        "read_status": "READ",
+        "size_bytes": 93769,
+        "line_count_including_blank": 25
+      },
+      {
+        "file": "sites\\tvroom51.org\\video_2-2024__7c63924d17\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 543995,
+        "line_count_including_blank": 333
+      },
+      {
+        "file": "sites\\tvroom51.org\\video_2-2024__7c63924d17\\events_0002.jsonl",
+        "read_status": "READ",
+        "size_bytes": 612526,
+        "line_count_including_blank": 135
+      },
+      {
+        "file": "sites\\tvroom51.org\\video_2-2024__7c63924d17\\events_0003.jsonl",
+        "read_status": "READ",
+        "size_bytes": 50317,
+        "line_count_including_blank": 15
+      },
+      {
+        "file": "sites\\tvroom51.org\\video__440722c554\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 459990,
+        "line_count_including_blank": 301
+      },
+      {
+        "file": "sites\\tvroom51.org\\video__4d2f1e8794\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 554387,
+        "line_count_including_blank": 347
+      },
+      {
+        "file": "sites\\tvroom51.org\\video__e24ed46b4d\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 419971,
+        "line_count_including_blank": 302
+      }
+    ],
+    "parse_errors": []
+  },
+  "analysis_items": [
+    {
+      "item": "원본 JSONL 파일 읽기",
+      "status": "COMPLETE",
+      "files_found": 29,
+      "files_read": 29,
+      "events_parsed": 6826,
+      "bytes_read_from_files": 12424887,
+      "line_count_including_blank": 6826
+    },
+    {
+      "item": "JSON 파싱",
+      "status": "COMPLETE",
+      "errors": 0
+    },
+    {
+      "item": "이벤트 순서/중복 검증",
+      "status": "COMPLETE",
+      "sequence_gaps": 0,
+      "duplicate_sequence_values": 0,
+      "events_without_sequence": 0
+    },
+    {
+      "item": "네트워크 요청·응답 상관관계",
+      "status": "PARTIAL",
+      "requests": 2125,
+      "responses": 2119
+    },
+    {
+      "item": "플레이어 및 Manifest 분석",
+      "status": "COMPLETE",
+      "players": 5,
+      "manifest_count": 5,
+      "parsed_manifests": 5
+    },
+    {
+      "item": "실제 파일 바이트/무결성 검증",
+      "status": "NOT_PERFORMED",
+      "reason": "V19/V20 관찰 데이터에는 미디어 세그먼트 본문 및 완성 파일 바이트 검증이 포함되지 않음"
+    },
+    {
+      "item": "실제 다운로드 실행",
+      "status": "NOT_PERFORMED",
+      "reason": "분석 단계에서는 다운로드 실행 여부를 검증하지 않음"
+    }
+  ],
+  "event_integrity": {
+    "sequence_gaps": [],
+    "duplicate_sequences": [],
+    "events_without_sequence": 0
+  },
+  "media_summary": {
+    "category_counts": {
+      "MEDIA_MANIFEST": 5,
+      "MEDIA_SEGMENT": 41
+    },
+    "direct_file_candidates": 0,
+    "manifest_candidates": 5,
+    "segment_candidates": 41,
+    "media_data_candidates": 0,
+    "actual_download_tests": 0,
+    "video_file_details": [
+      {
+        "title_or_page_title": "베테랑2 (2024) - 본편 - 티비룸",
+        "file_name": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NjM1NjkyMiwiZXhwIjoxNzk2MzU3MjIyLCJpZCI6MTgyNjI2LCJwYXRoIjoiL3ZpZGVvcy8yMDI0MTEvMTUvODI3ZTQ3OGMtNTMzOS00YmExLThkMDItODRkNTJlMDFmODVmL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjAuMC4wLjApIn0.8MYif65dU7o9tzXta-b6Xvq_q9pENK31I0lszBzW4vM",
+        "url": "https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NjM1NjkyMiwiZXhwIjoxNzk2MzU3MjIyLCJpZCI6MTgyNjI2LCJwYXRoIjoiL3ZpZGVvcy8yMDI0MTEvMTUvODI3ZTQ3OGMtNTMzOS00YmExLThkMDItODRkNTJlMDFmODVmL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjAuMC4wLjApIn0.8MYif65dU7o9tzXta-b6Xvq_q9pENK31I0lszBzW4vM",
+        "url_path": "/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NjM1NjkyMiwiZXhwIjoxNzk2MzU3MjIyLCJpZCI6MTgyNjI2LCJwYXRoIjoiL3ZpZGVvcy8yMDI0MTEvMTUvODI3ZTQ3OGMtNTMzOS00YmExLThkMDItODRkNTJlMDFmODVmL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjAuMC4wLjApIn0.8MYif65dU7o9tzXta-b6Xvq_q9pENK31I0lszBzW4vM",
+        "category": "MEDIA_MANIFEST",
+        "extension": ".8myif65du7o9tzxta-b6xvq_q9penk31i0lszbzw4vm",
+        "content_type": "application/vnd.apple.mpegurl",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-488204b2838ef65c",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "MANIFEST_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "탈주 (2024) - 본편 - 무비킹",
+        "file_name": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NjM1Njk1NCwiZXhwIjoxNzk2MzU3MjU0LCJpZCI6MTY1MjA4LCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDgvMjYvZTA4YTc2ZmUtNmUwMi00ZDhmLWFmZjYtZTU5MDdlMGMyZmFkL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjAuMC4wLjApIn0.R5B91a0-ovN5icgh91Vlo9dOdLfLoERMeaPCWo_hP0I",
+        "url": "https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NjM1Njk1NCwiZXhwIjoxNzk2MzU3MjU0LCJpZCI6MTY1MjA4LCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDgvMjYvZTA4YTc2ZmUtNmUwMi00ZDhmLWFmZjYtZTU5MDdlMGMyZmFkL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjAuMC4wLjApIn0.R5B91a0-ovN5icgh91Vlo9dOdLfLoERMeaPCWo_hP0I",
+        "url_path": "/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NjM1Njk1NCwiZXhwIjoxNzk2MzU3MjU0LCJpZCI6MTY1MjA4LCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDgvMjYvZTA4YTc2ZmUtNmUwMi00ZDhmLWFmZjYtZTU5MDdlMGMyZmFkL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjAuMC4wLjApIn0.R5B91a0-ovN5icgh91Vlo9dOdLfLoERMeaPCWo_hP0I",
+        "category": "MEDIA_MANIFEST",
+        "extension": ".r5b91a0-ovn5icgh91vlo9dodlfloermeapcwo_hp0i",
+        "content_type": "application/vnd.apple.mpegurl",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-80c820f3eb6f3e81",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "MANIFEST_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "최악의 악 (2023) - 최종회 - 무비킹",
+        "file_name": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NjM1Njk3NiwiZXhwIjoxNzk2MzU3Mjc2LCJpZCI6MTIzMzc2LCJwYXRoIjoiL3ZpZGVvcy8yMDIzMTAvMjUvNjUzOGU5NzFiYWI1ZGUwOTZkYTJkNTI2LzlkMGdmZC9pbmRleC5tM3U4IiwiaXAiOiIxLjIzOS4yNDQuMTQ0IiwidWEiOiJDaHJvbWUoMTYwLjAuMC4wKSJ9.ZJfSdIKCHlgz2QDxrSvOFirjKY9QhvXn4ywB6EAXI9A",
+        "url": "https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NjM1Njk3NiwiZXhwIjoxNzk2MzU3Mjc2LCJpZCI6MTIzMzc2LCJwYXRoIjoiL3ZpZGVvcy8yMDIzMTAvMjUvNjUzOGU5NzFiYWI1ZGUwOTZkYTJkNTI2LzlkMGdmZC9pbmRleC5tM3U4IiwiaXAiOiIxLjIzOS4yNDQuMTQ0IiwidWEiOiJDaHJvbWUoMTYwLjAuMC4wKSJ9.ZJfSdIKCHlgz2QDxrSvOFirjKY9QhvXn4ywB6EAXI9A",
+        "url_path": "/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NjM1Njk3NiwiZXhwIjoxNzk2MzU3Mjc2LCJpZCI6MTIzMzc2LCJwYXRoIjoiL3ZpZGVvcy8yMDIzMTAvMjUvNjUzOGU5NzFiYWI1ZGUwOTZkYTJkNTI2LzlkMGdmZC9pbmRleC5tM3U4IiwiaXAiOiIxLjIzOS4yNDQuMTQ0IiwidWEiOiJDaHJvbWUoMTYwLjAuMC4wKSJ9.ZJfSdIKCHlgz2QDxrSvOFirjKY9QhvXn4ywB6EAXI9A",
+        "category": "MEDIA_MANIFEST",
+        "extension": ".zjfsdikchlgz2qdxrsvofirjky9qhvxn4ywb6eaxi9a",
+        "content_type": "application/vnd.apple.mpegurl",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-d17b525e88ee1da2",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "MANIFEST_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "최악의 악 (2023) - 최종회 - 무비킹",
+        "file_name": "index0.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202310/25/6538e971bab5de096da2d526/9d0gfd/index0.ts",
+        "url_path": "/videos/202310/25/6538e971bab5de096da2d526/9d0gfd/index0.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-d17b525e88ee1da2",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "DIRECT_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "최악의 악 (2023) - 최종회 - 무비킹",
+        "file_name": "index1.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202310/25/6538e971bab5de096da2d526/9d0gfd/index1.ts",
+        "url_path": "/videos/202310/25/6538e971bab5de096da2d526/9d0gfd/index1.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-d17b525e88ee1da2",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "DIRECT_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "최악의 악 (2023) - 최종회 - 무비킹",
+        "file_name": "index2.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202310/25/6538e971bab5de096da2d526/9d0gfd/index2.ts",
+        "url_path": "/videos/202310/25/6538e971bab5de096da2d526/9d0gfd/index2.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-d17b525e88ee1da2",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "DIRECT_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "최악의 악 (2023) - 최종회 - 무비킹",
+        "file_name": "index3.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202310/25/6538e971bab5de096da2d526/9d0gfd/index3.ts",
+        "url_path": "/videos/202310/25/6538e971bab5de096da2d526/9d0gfd/index3.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-d17b525e88ee1da2",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "DIRECT_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "최악의 악 (2023) - 최종회 - 무비킹",
+        "file_name": "index4.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202310/25/6538e971bab5de096da2d526/9d0gfd/index4.ts",
+        "url_path": "/videos/202310/25/6538e971bab5de096da2d526/9d0gfd/index4.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-d17b525e88ee1da2",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "DIRECT_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "최악의 악 (2023) - 최종회 - 무비킹",
+        "file_name": "index5.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202310/25/6538e971bab5de096da2d526/9d0gfd/index5.ts",
+        "url_path": "/videos/202310/25/6538e971bab5de096da2d526/9d0gfd/index5.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-d17b525e88ee1da2",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "DIRECT_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "최악의 악 (2023) - 최종회 - 무비킹",
+        "file_name": "index6.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202310/25/6538e971bab5de096da2d526/9d0gfd/index6.ts",
+        "url_path": "/videos/202310/25/6538e971bab5de096da2d526/9d0gfd/index6.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-d17b525e88ee1da2",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "DIRECT_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "최악의 악 (2023) - 제02회 - 무비킹",
+        "file_name": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NjM1Njk4MSwiZXhwIjoxNzk2MzU3MjgxLCJpZCI6MjQ1NDM3LCJwYXRoIjoiL3ZpZGVvcy8yMDI1MDcvMTMvNTAyNGQxZjktYWQxMS00MTgwLWFhYjItNzk2NTE0MjFhMGRmL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjAuMC4wLjApIn0.-A8nYjgUx7yLkE8y0LxL_BNaKt5SSmm0vnqUaw6hMFY",
+        "url": "https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NjM1Njk4MSwiZXhwIjoxNzk2MzU3MjgxLCJpZCI6MjQ1NDM3LCJwYXRoIjoiL3ZpZGVvcy8yMDI1MDcvMTMvNTAyNGQxZjktYWQxMS00MTgwLWFhYjItNzk2NTE0MjFhMGRmL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjAuMC4wLjApIn0.-A8nYjgUx7yLkE8y0LxL_BNaKt5SSmm0vnqUaw6hMFY",
+        "url_path": "/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NjM1Njk4MSwiZXhwIjoxNzk2MzU3MjgxLCJpZCI6MjQ1NDM3LCJwYXRoIjoiL3ZpZGVvcy8yMDI1MDcvMTMvNTAyNGQxZjktYWQxMS00MTgwLWFhYjItNzk2NTE0MjFhMGRmL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjAuMC4wLjApIn0.-A8nYjgUx7yLkE8y0LxL_BNaKt5SSmm0vnqUaw6hMFY",
+        "category": "MEDIA_MANIFEST",
+        "extension": ".-a8nyjgux7ylke8y0lxl_bnakt5ssmm0vnquaw6hmfy",
+        "content_type": "application/vnd.apple.mpegurl",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-5e8ba50b40729acf",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "MANIFEST_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "최악의 악 (2023) - 제08회 - 무비킹",
+        "file_name": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NjM1Njk5MywiZXhwIjoxNzk2MzU3MjkzLCJpZCI6MTIxODMxLCJwYXRoIjoiL3ZpZGVvcy8yMDIzMTAvMTgvNjUyZmIwZmQ1MDg1YTAwOTVhNGRhYWFjL2dhY2c5Zi9pbmRleC5tM3U4IiwiaXAiOiIxLjIzOS4yNDQuMTQ0IiwidWEiOiJDaHJvbWUoMTYwLjAuMC4wKSJ9.uolHCjcKnRNj7-erkt48q6sP3ytuQv_8JqeyhKLX-pE",
+        "url": "https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NjM1Njk5MywiZXhwIjoxNzk2MzU3MjkzLCJpZCI6MTIxODMxLCJwYXRoIjoiL3ZpZGVvcy8yMDIzMTAvMTgvNjUyZmIwZmQ1MDg1YTAwOTVhNGRhYWFjL2dhY2c5Zi9pbmRleC5tM3U4IiwiaXAiOiIxLjIzOS4yNDQuMTQ0IiwidWEiOiJDaHJvbWUoMTYwLjAuMC4wKSJ9.uolHCjcKnRNj7-erkt48q6sP3ytuQv_8JqeyhKLX-pE",
+        "url_path": "/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NjM1Njk5MywiZXhwIjoxNzk2MzU3MjkzLCJpZCI6MTIxODMxLCJwYXRoIjoiL3ZpZGVvcy8yMDIzMTAvMTgvNjUyZmIwZmQ1MDg1YTAwOTVhNGRhYWFjL2dhY2c5Zi9pbmRleC5tM3U4IiwiaXAiOiIxLjIzOS4yNDQuMTQ0IiwidWEiOiJDaHJvbWUoMTYwLjAuMC4wKSJ9.uolHCjcKnRNj7-erkt48q6sP3ytuQv_8JqeyhKLX-pE",
+        "category": "MEDIA_MANIFEST",
+        "extension": ".uolhcjcknrnj7-erkt48q6sp3ytuqv_8jqeyhklx-pe",
+        "content_type": "application/vnd.apple.mpegurl",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-0a64e267e8c60b8a",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "MANIFEST_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "최악의 악 (2023) - 제08회 - 무비킹",
+        "file_name": "index0.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index0.ts",
+        "url_path": "/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index0.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-0a64e267e8c60b8a",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "DIRECT_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "최악의 악 (2023) - 제08회 - 무비킹",
+        "file_name": "index1.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index1.ts",
+        "url_path": "/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index1.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-0a64e267e8c60b8a",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "DIRECT_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "최악의 악 (2023) - 제08회 - 무비킹",
+        "file_name": "index2.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index2.ts",
+        "url_path": "/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index2.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-0a64e267e8c60b8a",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "DIRECT_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "최악의 악 (2023) - 제08회 - 무비킹",
+        "file_name": "index3.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index3.ts",
+        "url_path": "/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index3.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-0a64e267e8c60b8a",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "DIRECT_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "최악의 악 (2023) - 제08회 - 무비킹",
+        "file_name": "index4.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index4.ts",
+        "url_path": "/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index4.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-0a64e267e8c60b8a",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "DIRECT_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "최악의 악 (2023) - 제08회 - 무비킹",
+        "file_name": "index92.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index92.ts",
+        "url_path": "/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index92.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-0a64e267e8c60b8a",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "DIRECT_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "최악의 악 (2023) - 제08회 - 무비킹",
+        "file_name": "index93.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index93.ts",
+        "url_path": "/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index93.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-0a64e267e8c60b8a",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "DIRECT_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "최악의 악 (2023) - 제08회 - 무비킹",
+        "file_name": "index94.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index94.ts",
+        "url_path": "/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index94.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-0a64e267e8c60b8a",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "DIRECT_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "최악의 악 (2023) - 제08회 - 무비킹",
+        "file_name": "index95.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index95.ts",
+        "url_path": "/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index95.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-0a64e267e8c60b8a",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "DIRECT_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "최악의 악 (2023) - 제08회 - 무비킹",
+        "file_name": "index96.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index96.ts",
+        "url_path": "/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index96.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-0a64e267e8c60b8a",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "DIRECT_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "최악의 악 (2023) - 제08회 - 무비킹",
+        "file_name": "index97.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index97.ts",
+        "url_path": "/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index97.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-0a64e267e8c60b8a",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "DIRECT_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "최악의 악 (2023) - 제08회 - 무비킹",
+        "file_name": "index98.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index98.ts",
+        "url_path": "/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index98.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-0a64e267e8c60b8a",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "DIRECT_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "최악의 악 (2023) - 제08회 - 무비킹",
+        "file_name": "index99.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index99.ts",
+        "url_path": "/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index99.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-0a64e267e8c60b8a",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "DIRECT_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "최악의 악 (2023) - 제08회 - 무비킹",
+        "file_name": "index100.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index100.ts",
+        "url_path": "/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index100.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-0a64e267e8c60b8a",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "DIRECT_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "최악의 악 (2023) - 제08회 - 무비킹",
+        "file_name": "index294.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index294.ts",
+        "url_path": "/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index294.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-0a64e267e8c60b8a",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "DIRECT_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "최악의 악 (2023) - 제08회 - 무비킹",
+        "file_name": "index295.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index295.ts",
+        "url_path": "/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index295.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-0a64e267e8c60b8a",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "DIRECT_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "최악의 악 (2023) - 제08회 - 무비킹",
+        "file_name": "index296.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index296.ts",
+        "url_path": "/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index296.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-0a64e267e8c60b8a",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "DIRECT_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "최악의 악 (2023) - 제08회 - 무비킹",
+        "file_name": "index297.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index297.ts",
+        "url_path": "/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index297.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-0a64e267e8c60b8a",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "DIRECT_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "최악의 악 (2023) - 제08회 - 무비킹",
+        "file_name": "index298.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index298.ts",
+        "url_path": "/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index298.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-0a64e267e8c60b8a",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "DIRECT_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "최악의 악 (2023) - 제08회 - 무비킹",
+        "file_name": "index299.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index299.ts",
+        "url_path": "/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index299.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-0a64e267e8c60b8a",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "DIRECT_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "최악의 악 (2023) - 제08회 - 무비킹",
+        "file_name": "index300.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index300.ts",
+        "url_path": "/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index300.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-0a64e267e8c60b8a",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "DIRECT_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "최악의 악 (2023) - 제08회 - 무비킹",
+        "file_name": "index301.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index301.ts",
+        "url_path": "/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index301.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-0a64e267e8c60b8a",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "DIRECT_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "최악의 악 (2023) - 제08회 - 무비킹",
+        "file_name": "index302.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index302.ts",
+        "url_path": "/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index302.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-0a64e267e8c60b8a",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "DIRECT_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "최악의 악 (2023) - 제08회 - 무비킹",
+        "file_name": "index303.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index303.ts",
+        "url_path": "/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index303.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-0a64e267e8c60b8a",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "DIRECT_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "최악의 악 (2023) - 제08회 - 무비킹",
+        "file_name": "index304.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index304.ts",
+        "url_path": "/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index304.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-0a64e267e8c60b8a",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "DIRECT_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "최악의 악 (2023) - 제08회 - 무비킹",
+        "file_name": "index591.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index591.ts",
+        "url_path": "/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index591.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-0a64e267e8c60b8a",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "DIRECT_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "최악의 악 (2023) - 제08회 - 무비킹",
+        "file_name": "index592.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index592.ts",
+        "url_path": "/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index592.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-0a64e267e8c60b8a",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "DIRECT_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "최악의 악 (2023) - 제08회 - 무비킹",
+        "file_name": "index593.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index593.ts",
+        "url_path": "/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index593.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-0a64e267e8c60b8a",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "DIRECT_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "최악의 악 (2023) - 제08회 - 무비킹",
+        "file_name": "index594.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index594.ts",
+        "url_path": "/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index594.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-0a64e267e8c60b8a",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "DIRECT_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "최악의 악 (2023) - 제08회 - 무비킹",
+        "file_name": "index595.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index595.ts",
+        "url_path": "/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index595.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-0a64e267e8c60b8a",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "DIRECT_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "최악의 악 (2023) - 제08회 - 무비킹",
+        "file_name": "index596.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index596.ts",
+        "url_path": "/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index596.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-0a64e267e8c60b8a",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "DIRECT_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "최악의 악 (2023) - 제08회 - 무비킹",
+        "file_name": "index597.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index597.ts",
+        "url_path": "/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index597.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-0a64e267e8c60b8a",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "DIRECT_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "최악의 악 (2023) - 제08회 - 무비킹",
+        "file_name": "index598.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index598.ts",
+        "url_path": "/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index598.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-0a64e267e8c60b8a",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "DIRECT_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "최악의 악 (2023) - 제08회 - 무비킹",
+        "file_name": "index599.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index599.ts",
+        "url_path": "/videos/202310/18/652fb0fd5085a0095a4daaac/gacg9f/index599.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-0a64e267e8c60b8a",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "DIRECT_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      }
+    ]
+  },
+  "issues_and_errors": [
+    {
+      "severity": "MEDIUM",
+      "issue": "REQUEST_WITHOUT_RESPONSE",
+      "count": 6,
+      "meaning": "요청은 기록됐지만 응답이 연결되지 않음",
+      "next_required": "실패 이벤트, 타임아웃, 탭 종료 및 수집 경계 이벤트 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 349,
+      "url": "https://mvking19.org/video/%EC%98%81%ED%99%94/%EC%A0%84%EC%B2%B4/%EC%9D%B8%EA%B8%B0%EC%88%9C",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 735,
+      "url": "https://mvking19.org/video/%EB%98%91%EB%B0%94%EB%A1%9C-%EC%82%B4%EC%95%84%EB%9D%BC-1997",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 741,
+      "url": "https://mvking19.org/video/%EB%98%91%EB%B0%94%EB%A1%9C-%EC%82%B4%EC%95%84%EB%9D%BC-1997",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 745,
+      "url": "https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 754,
+      "url": "https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 2514,
+      "url": "https://cdn-bm.pongping.top/videos/202411/15/827e478c-5339-4ba1-8d02-84d52e01f85f/827e478c-5339-4ba1-8d02-84d52e01f85f-317.png",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 4304,
+      "url": "https://cdn-bm.pongping.top/videos/202408/26/e08a76fe-6e02-4d8f-aff6-e5907e0c2fad/e08a76fe-6e02-4d8f-aff6-e5907e0c2fad-283.png",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    }
+  ],
+  "analysis_needed": [
+    {
+      "priority": "HIGH",
+      "current_evidence": "Manifest가 수집/파싱됨",
+      "missing_or_uncertain": "Manifest 선언 리소스 4677개 중 미관측 4572개; 응답 MIME은 바이트 서명 검증이 아님",
+      "next_data_needed": [
+        "선언된 하위 리소스 URL과 실제 네트워크 요청 대조",
+        "각 리소스의 상태·MIME·Content-Length·Content-Range",
+        "리다이렉트 및 요청 ID 연결 정보"
+      ],
+      "follow_on_checks": [
+        "미관측 리소스가 수집 시간 범위 밖인지 확인",
+        "세그먼트 순서와 플레이어/프레임 관계 확인",
+        "초기화 세그먼트 및 변형 스트림 관계 확인"
+      ]
+    },
+    {
+      "priority": "HIGH",
+      "current_evidence": "직접 파일형 MEDIA_FILE 후보가 관측되지 않음",
+      "missing_or_uncertain": "Manifest/세그먼트/확장자 없는 미디어 요청 형태일 수 있어 직접 파일명과 전체 크기 확정 불가",
+      "next_data_needed": [
+        "Manifest 하위 리소스 관측",
+        "응답 MIME 및 길이/범위 정보",
+        "플레이어 currentSrc와 네트워크 요청의 시간·프레임 연결"
+      ],
+      "follow_on_checks": [
+        "개별 리소스가 영상 본체인지 보조 데이터인지 분류",
+        "세그먼트 전체 집합과 총량 추정 가능 여부 검증"
+      ]
+    }
+  ],
+  "scope_notes": [
+    "다운로드 후보 점수/HTTP 응답 성공은 완전한 파일 다운로드 성공을 의미하지 않음.",
+    "Content-Length는 해당 응답의 크기이며 전체 영상 크기와 동일하다고 단정하지 않음.",
+    "HLS/DASH 세그먼트 크기의 합은 미관측 세그먼트·중복·암호화·컨테이너 오버헤드 때문에 전체 영상 크기와 다를 수 있음.",
+    "코덱·해상도·프레임레이트는 실제 미디어 바이트나 신뢰할 수 있는 메타데이터가 없으면 UNKNOWN으로 둠.",
+    "GOOD 수집 품질은 기본 이벤트 무결성만 뜻하며 모든 미디어 경로의 관측 완전성을 보장하지 않음."
+  ]
+}
