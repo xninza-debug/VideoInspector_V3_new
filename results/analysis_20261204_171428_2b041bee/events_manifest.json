@@ -1,0 +1,265 @@
+{
+  "session_id": "2b041bee7d5c4efeb96645f55842e4ac",
+  "lossless_raw_events": true,
+  "aggregation_or_drop_in_raw_stream": false,
+  "chunking_enabled": true,
+  "max_bytes": 614400,
+  "max_events": 0,
+  "chunk_size_policy": "614400 byte limit; max_events disabled by default",
+  "total_chunks": 1,
+  "total_events": 1323,
+  "root_event_count": 14,
+  "page_attributed_event_count": 1309,
+  "root_stream_contains_page_event_copies": false,
+  "site_page_event_files": {
+    "tvpang.live": {
+      "root__89022c8919": [
+        "sites\\tvpang.live\\root__89022c8919\\events_0001.jsonl"
+      ],
+      "vodlist.php__4872b38233": [
+        "sites\\tvpang.live\\vodlist.php__4872b38233\\events_0001.jsonl"
+      ],
+      "vodview.php__9ae1bf2eb5": [
+        "sites\\tvpang.live\\vodview.php__9ae1bf2eb5\\events_0001.jsonl"
+      ],
+      "vodview.php__cd5f75e06d": [
+        "sites\\tvpang.live\\vodview.php__cd5f75e06d\\events_0001.jsonl"
+      ]
+    },
+    "tvchak.org": {
+      "root__1957b5020a": [
+        "sites\\tvchak.org\\root__1957b5020a\\events_0001.jsonl"
+      ],
+      "main.html__a02ff70d11": [
+        "sites\\tvchak.org\\main.html__a02ff70d11\\events_0001.jsonl"
+      ]
+    },
+    "tvchak208.com": {
+      "root__d9453011fa": [
+        "sites\\tvchak208.com\\root__d9453011fa\\events_0001.jsonl"
+      ],
+      "index.php_vod_type_id_1.html__c979b8530e": [
+        "sites\\tvchak208.com\\index.php_vod_type_id_1.html__c979b8530e\\events_0001.jsonl"
+      ],
+      "index.php_vod_detail_id_123997.html__8df6cc9e70": [
+        "sites\\tvchak208.com\\index.php_vod_detail_id_123997.html__8df6cc9e70\\events_0001.jsonl"
+      ]
+    },
+    "t.me": {
+      "juso33__506d4fd8db": [
+        "sites\\t.me\\juso33__506d4fd8db\\events_0001.jsonl"
+      ]
+    }
+  },
+  "site_page_event_chunks": {
+    "tvpang.live": {
+      "root__89022c8919": {
+        "page_url": "https://tvpang.live/",
+        "chunks": [
+          "sites\\tvpang.live\\root__89022c8919\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\tvpang.live\\root__89022c8919\\events_0001.jsonl",
+            "first_sequence": 2,
+            "last_sequence": 11,
+            "event_count": 9,
+            "bytes": 29113
+          }
+        ],
+        "total_events": 9,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "vodlist.php__4872b38233": {
+        "page_url": "https://tvpang.live/vodlist.php?type_id_1=1&order_type=",
+        "chunks": [
+          "sites\\tvpang.live\\vodlist.php__4872b38233\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\tvpang.live\\vodlist.php__4872b38233\\events_0001.jsonl",
+            "first_sequence": 12,
+            "last_sequence": 261,
+            "event_count": 250,
+            "bytes": 410726
+          }
+        ],
+        "total_events": 250,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "vodview.php__9ae1bf2eb5": {
+        "page_url": "https://tvpang.live/vodview.php?id=123969",
+        "chunks": [
+          "sites\\tvpang.live\\vodview.php__9ae1bf2eb5\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\tvpang.live\\vodview.php__9ae1bf2eb5\\events_0001.jsonl",
+            "first_sequence": 262,
+            "last_sequence": 1074,
+            "event_count": 232,
+            "bytes": 330450
+          }
+        ],
+        "total_events": 232,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "vodview.php__cd5f75e06d": {
+        "page_url": "https://tvpang.live/vodview.php?id=123969&idd=0",
+        "chunks": [
+          "sites\\tvpang.live\\vodview.php__cd5f75e06d\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\tvpang.live\\vodview.php__cd5f75e06d\\events_0001.jsonl",
+            "first_sequence": 1075,
+            "last_sequence": 1317,
+            "event_count": 204,
+            "bytes": 304279
+          }
+        ],
+        "total_events": 204,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      }
+    },
+    "tvchak.org": {
+      "root__1957b5020a": {
+        "page_url": "https://tvchak.org/",
+        "chunks": [
+          "sites\\tvchak.org\\root__1957b5020a\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\tvchak.org\\root__1957b5020a\\events_0001.jsonl",
+            "first_sequence": 452,
+            "last_sequence": 479,
+            "event_count": 25,
+            "bytes": 21781
+          }
+        ],
+        "total_events": 25,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "main.html__a02ff70d11": {
+        "page_url": "https://tvchak.org/main.html",
+        "chunks": [
+          "sites\\tvchak.org\\main.html__a02ff70d11\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\tvchak.org\\main.html__a02ff70d11\\events_0001.jsonl",
+            "first_sequence": 480,
+            "last_sequence": 1063,
+            "event_count": 93,
+            "bytes": 99249
+          }
+        ],
+        "total_events": 93,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      }
+    },
+    "tvchak208.com": {
+      "root__d9453011fa": {
+        "page_url": "https://tvchak208.com/",
+        "chunks": [
+          "sites\\tvchak208.com\\root__d9453011fa\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\tvchak208.com\\root__d9453011fa\\events_0001.jsonl",
+            "first_sequence": 555,
+            "last_sequence": 781,
+            "event_count": 204,
+            "bytes": 277009
+          }
+        ],
+        "total_events": 204,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "index.php_vod_type_id_1.html__c979b8530e": {
+        "page_url": "https://tvchak208.com/index.php/vod/type/id/1.html",
+        "chunks": [
+          "sites\\tvchak208.com\\index.php_vod_type_id_1.html__c979b8530e\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\tvchak208.com\\index.php_vod_type_id_1.html__c979b8530e\\events_0001.jsonl",
+            "first_sequence": 782,
+            "last_sequence": 935,
+            "event_count": 144,
+            "bytes": 197515
+          }
+        ],
+        "total_events": 144,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "index.php_vod_detail_id_123997.html__8df6cc9e70": {
+        "page_url": "https://tvchak208.com/index.php/vod/detail/id/123997.html",
+        "chunks": [
+          "sites\\tvchak208.com\\index.php_vod_detail_id_123997.html__8df6cc9e70\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\tvchak208.com\\index.php_vod_detail_id_123997.html__8df6cc9e70\\events_0001.jsonl",
+            "first_sequence": 937,
+            "last_sequence": 1058,
+            "event_count": 111,
+            "bytes": 156819
+          }
+        ],
+        "total_events": 111,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      }
+    },
+    "t.me": {
+      "juso33__506d4fd8db": {
+        "page_url": "https://t.me/juso33",
+        "chunks": [
+          "sites\\t.me\\juso33__506d4fd8db\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\t.me\\juso33__506d4fd8db\\events_0001.jsonl",
+            "first_sequence": 1261,
+            "last_sequence": 1302,
+            "event_count": 37,
+            "bytes": 31659
+          }
+        ],
+        "total_events": 37,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      }
+    }
+  },
+  "chunks": [
+    {
+      "file": "events_0001.jsonl",
+      "first_sequence": 1,
+      "last_sequence": 1323,
+      "event_count": 14,
+      "bytes": 3942
+    }
+  ],
+  "storage_close_errors": [],
+  "storage_close_verified": true
+}

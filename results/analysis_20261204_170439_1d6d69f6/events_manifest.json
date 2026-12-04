@@ -1,0 +1,316 @@
+{
+  "session_id": "1d6d69f61dd54250b910e1dbac0d2e70",
+  "lossless_raw_events": true,
+  "aggregation_or_drop_in_raw_stream": false,
+  "chunking_enabled": true,
+  "max_bytes": 614400,
+  "max_events": 0,
+  "chunk_size_policy": "614400 byte limit; max_events disabled by default",
+  "total_chunks": 1,
+  "total_events": 4009,
+  "root_event_count": 8,
+  "page_attributed_event_count": 4001,
+  "root_stream_contains_page_event_copies": false,
+  "site_page_event_files": {
+    "mvking19.org": {
+      "root__ba8c6d76fd": [
+        "sites\\mvking19.org\\root__ba8c6d76fd\\events_0001.jsonl"
+      ],
+      "video__d54a0c20f3": [
+        "sites\\mvking19.org\\video__d54a0c20f3\\events_0001.jsonl"
+      ],
+      "video__050204cf1a": [
+        "sites\\mvking19.org\\video__050204cf1a\\events_0001.jsonl"
+      ],
+      "video__c467e7bd8c": [
+        "sites\\mvking19.org\\video__c467e7bd8c\\events_0001.jsonl"
+      ],
+      "video_2-2025__f82687224c": [
+        "sites\\mvking19.org\\video_2-2025__f82687224c\\events_0001.jsonl",
+        "sites\\mvking19.org\\video_2-2025__f82687224c\\events_0002.jsonl",
+        "sites\\mvking19.org\\video_2-2025__f82687224c\\events_0003.jsonl"
+      ],
+      "video_-_-2014__66a8e872f8": [
+        "sites\\mvking19.org\\video_-_-2014__66a8e872f8\\events_0001.jsonl",
+        "sites\\mvking19.org\\video_-_-2014__66a8e872f8\\events_0002.jsonl",
+        "sites\\mvking19.org\\video_-_-2014__66a8e872f8\\events_0003.jsonl"
+      ],
+      "video__e60c132c0c": [
+        "sites\\mvking19.org\\video__e60c132c0c\\events_0001.jsonl"
+      ],
+      "video_-_-2026_71_-261203__2d9453b9db": [
+        "sites\\mvking19.org\\video_-_-2026_71_-261203__2d9453b9db\\events_0001.jsonl",
+        "sites\\mvking19.org\\video_-_-2026_71_-261203__2d9453b9db\\events_0002.jsonl"
+      ],
+      "video_-_-2026_65_-261125__d9a4ee7b92": [
+        "sites\\mvking19.org\\video_-_-2026_65_-261125__d9a4ee7b92\\events_0001.jsonl",
+        "sites\\mvking19.org\\video_-_-2026_65_-261125__d9a4ee7b92\\events_0002.jsonl"
+      ],
+      "video_-_-2026_60_-261118__eeedf803ff": [
+        "sites\\mvking19.org\\video_-_-2026_60_-261118__eeedf803ff\\events_0001.jsonl",
+        "sites\\mvking19.org\\video_-_-2026_60_-261118__eeedf803ff\\events_0002.jsonl"
+      ]
+    }
+  },
+  "site_page_event_chunks": {
+    "mvking19.org": {
+      "root__ba8c6d76fd": {
+        "page_url": "https://mvking19.org/",
+        "chunks": [
+          "sites\\mvking19.org\\root__ba8c6d76fd\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\mvking19.org\\root__ba8c6d76fd\\events_0001.jsonl",
+            "first_sequence": 2,
+            "last_sequence": 22,
+            "event_count": 20,
+            "bytes": 48282
+          }
+        ],
+        "total_events": 20,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "video__d54a0c20f3": {
+        "page_url": "https://mvking19.org/video/%EC%98%81%ED%99%94",
+        "chunks": [
+          "sites\\mvking19.org\\video__d54a0c20f3\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\mvking19.org\\video__d54a0c20f3\\events_0001.jsonl",
+            "first_sequence": 23,
+            "last_sequence": 367,
+            "event_count": 345,
+            "bytes": 448813
+          }
+        ],
+        "total_events": 345,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "video__050204cf1a": {
+        "page_url": "https://mvking19.org/video/%EC%98%81%ED%99%94/%ED%95%9C%EA%B5%AD/%EC%8B%9C%EA%B0%84%EC%88%9C",
+        "chunks": [
+          "sites\\mvking19.org\\video__050204cf1a\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\mvking19.org\\video__050204cf1a\\events_0001.jsonl",
+            "first_sequence": 368,
+            "last_sequence": 703,
+            "event_count": 334,
+            "bytes": 501675
+          }
+        ],
+        "total_events": 334,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "video__c467e7bd8c": {
+        "page_url": "https://mvking19.org/video/%EC%98%81%ED%99%94/%ED%95%9C%EA%B5%AD/%EC%9D%B8%EA%B8%B0%EC%88%9C",
+        "chunks": [
+          "sites\\mvking19.org\\video__c467e7bd8c\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\mvking19.org\\video__c467e7bd8c\\events_0001.jsonl",
+            "first_sequence": 635,
+            "last_sequence": 1622,
+            "event_count": 362,
+            "bytes": 545502
+          }
+        ],
+        "total_events": 362,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "video_2-2025__f82687224c": {
+        "page_url": "https://mvking19.org/video/%ED%9E%88%ED%8A%B8%EB%A7%A82-2025/%EB%B3%B8%ED%8E%B8",
+        "chunks": [
+          "sites\\mvking19.org\\video_2-2025__f82687224c\\events_0001.jsonl",
+          "sites\\mvking19.org\\video_2-2025__f82687224c\\events_0002.jsonl",
+          "sites\\mvking19.org\\video_2-2025__f82687224c\\events_0003.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\mvking19.org\\video_2-2025__f82687224c\\events_0001.jsonl",
+            "first_sequence": 1063,
+            "last_sequence": 1449,
+            "event_count": 387,
+            "bytes": 597182
+          },
+          {
+            "file": "sites\\mvking19.org\\video_2-2025__f82687224c\\events_0002.jsonl",
+            "first_sequence": 1450,
+            "last_sequence": 1505,
+            "event_count": 56,
+            "bytes": 612590
+          },
+          {
+            "file": "sites\\mvking19.org\\video_2-2025__f82687224c\\events_0003.jsonl",
+            "first_sequence": 1506,
+            "last_sequence": 2076,
+            "event_count": 130,
+            "bytes": 424923
+          }
+        ],
+        "total_events": 573,
+        "total_chunks": 3,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "video_-_-2014__66a8e872f8": {
+        "page_url": "https://mvking19.org/video/%EB%A9%94%EC%9D%B4%EC%A6%88-%EB%9F%AC%EB%84%88-2014/%EB%B3%B8%ED%8E%B8",
+        "chunks": [
+          "sites\\mvking19.org\\video_-_-2014__66a8e872f8\\events_0001.jsonl",
+          "sites\\mvking19.org\\video_-_-2014__66a8e872f8\\events_0002.jsonl",
+          "sites\\mvking19.org\\video_-_-2014__66a8e872f8\\events_0003.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\mvking19.org\\video_-_-2014__66a8e872f8\\events_0001.jsonl",
+            "first_sequence": 1636,
+            "last_sequence": 1897,
+            "event_count": 262,
+            "bytes": 414268
+          },
+          {
+            "file": "sites\\mvking19.org\\video_-_-2014__66a8e872f8\\events_0002.jsonl",
+            "first_sequence": 1898,
+            "last_sequence": 2072,
+            "event_count": 175,
+            "bytes": 604359
+          },
+          {
+            "file": "sites\\mvking19.org\\video_-_-2014__66a8e872f8\\events_0003.jsonl",
+            "first_sequence": 2073,
+            "last_sequence": 2122,
+            "event_count": 49,
+            "bytes": 210212
+          }
+        ],
+        "total_events": 486,
+        "total_chunks": 3,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "video__e60c132c0c": {
+        "page_url": "https://mvking19.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88",
+        "chunks": [
+          "sites\\mvking19.org\\video__e60c132c0c\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\mvking19.org\\video__e60c132c0c\\events_0001.jsonl",
+            "first_sequence": 2123,
+            "last_sequence": 2525,
+            "event_count": 403,
+            "bytes": 551890
+          }
+        ],
+        "total_events": 403,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "video_-_-2026_71_-261203__2d9453b9db": {
+        "page_url": "https://mvking19.org/video/%EC%9A%95%EB%A7%9D%EC%9D%98-%EB%8D%AB-2026/%EC%A0%9C71%ED%9A%8C-261203",
+        "chunks": [
+          "sites\\mvking19.org\\video_-_-2026_71_-261203__2d9453b9db\\events_0001.jsonl",
+          "sites\\mvking19.org\\video_-_-2026_71_-261203__2d9453b9db\\events_0002.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\mvking19.org\\video_-_-2026_71_-261203__2d9453b9db\\events_0001.jsonl",
+            "first_sequence": 2526,
+            "last_sequence": 2866,
+            "event_count": 341,
+            "bytes": 612385
+          },
+          {
+            "file": "sites\\mvking19.org\\video_-_-2026_71_-261203__2d9453b9db\\events_0002.jsonl",
+            "first_sequence": 2867,
+            "last_sequence": 3960,
+            "event_count": 111,
+            "bytes": 228810
+          }
+        ],
+        "total_events": 452,
+        "total_chunks": 2,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "video_-_-2026_65_-261125__d9a4ee7b92": {
+        "page_url": "https://mvking19.org/video/%EC%9A%95%EB%A7%9D%EC%9D%98-%EB%8D%AB-2026/%EC%A0%9C65%ED%9A%8C-261125",
+        "chunks": [
+          "sites\\mvking19.org\\video_-_-2026_65_-261125__d9a4ee7b92\\events_0001.jsonl",
+          "sites\\mvking19.org\\video_-_-2026_65_-261125__d9a4ee7b92\\events_0002.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\mvking19.org\\video_-_-2026_65_-261125__d9a4ee7b92\\events_0001.jsonl",
+            "first_sequence": 2977,
+            "last_sequence": 3365,
+            "event_count": 389,
+            "bytes": 608399
+          },
+          {
+            "file": "sites\\mvking19.org\\video_-_-2026_65_-261125__d9a4ee7b92\\events_0002.jsonl",
+            "first_sequence": 3366,
+            "last_sequence": 3512,
+            "event_count": 147,
+            "bytes": 493140
+          }
+        ],
+        "total_events": 536,
+        "total_chunks": 2,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "video_-_-2026_60_-261118__eeedf803ff": {
+        "page_url": "https://mvking19.org/video/%EC%9A%95%EB%A7%9D%EC%9D%98-%EB%8D%AB-2026/%EC%A0%9C60%ED%9A%8C-261118",
+        "chunks": [
+          "sites\\mvking19.org\\video_-_-2026_60_-261118__eeedf803ff\\events_0001.jsonl",
+          "sites\\mvking19.org\\video_-_-2026_60_-261118__eeedf803ff\\events_0002.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\mvking19.org\\video_-_-2026_60_-261118__eeedf803ff\\events_0001.jsonl",
+            "first_sequence": 3513,
+            "last_sequence": 3907,
+            "event_count": 395,
+            "bytes": 612771
+          },
+          {
+            "file": "sites\\mvking19.org\\video_-_-2026_60_-261118__eeedf803ff\\events_0002.jsonl",
+            "first_sequence": 3908,
+            "last_sequence": 4003,
+            "event_count": 95,
+            "bytes": 385616
+          }
+        ],
+        "total_events": 490,
+        "total_chunks": 2,
+        "max_bytes": 614400,
+        "max_events": 0
+      }
+    }
+  },
+  "chunks": [
+    {
+      "file": "events_0001.jsonl",
+      "first_sequence": 1,
+      "last_sequence": 4009,
+      "event_count": 8,
+      "bytes": 1925
+    }
+  ],
+  "storage_close_errors": [],
+  "storage_close_verified": true
+}

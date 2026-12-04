@@ -1,0 +1,1897 @@
+================================================================
+          VideoInspector V3
+ Browser Observation & Collection Audit
+================================================================
+
+CDP endpoint 확인: http://127.0.0.1:9222
+브라우저: Chrome/160.0.8195.7
+
+현재 Chrome Beta 대상:
+  [1] 티비팡 - 무료 드라마 영화 예능 다시보기 누누티비 대체 사이트 | 
+
+연결 및 관찰을 시작했습니다.
+분석할 사이트는 수집기 실행 전에 Chrome Beta에서 열어 두세요.
+이제 영상 재생을 진행하세요. 필수 광고가 있으면 정상적인 재생 흐름도 관찰합니다.
+초기 페이지 접근 전 네트워크 요청은 기록되지 않으며, 현재 페이지/플레이어 상태부터 관찰합니다.
+광고 탭은 자동으로 닫지 않습니다. 필요한 관찰 후 Enter로 수집을 종료하세요.
+수집 중 CMD에 이벤트 수·증가 속도·저장 용량·이벤트 유형이 표시됩니다.
+
+수집 중입니다. Enter를 누르면 현재 세션을 종료합니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:01
+전체 이벤트        : 8
+이벤트 증가 속도   : 2.9 events/sec
+누적 저장 용량     : 25.6 KB
+  페이지 이벤트    : 6 / 25.1 KB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                               2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+  PAGE_VISIBILITY_OBSERVED                   1
+  PAGE_FOCUS_OBSERVED                        1
+  PLAYER_OBSERVATION                         1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvpang.live | 6 events | 25.1 KB
+    https://tvpang.live/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:03
+전체 이벤트        : 134
+이벤트 증가 속도   : 60.6 events/sec
+누적 저장 용량     : 204.9 KB
+  페이지 이벤트    : 132 / 204.5 KB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_RESPONSE                          60
+  NETWORK_REQUEST_FINISHED                  60
+  PLAYER_STATE                               4
+  PLAYER_OBSERVATION                         2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+  PAGE_VISIBILITY_OBSERVED                   1
+  PAGE_FOCUS_OBSERVED                        1
+  NETWORK_REQUEST                            1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvpang.live | 123 events | 176.1 KB
+    https://tvpang.live/vodlist.php?type_id_1=1&order_type=
+  tvpang.live | 9 events | 28.4 KB
+    https://tvpang.live/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:05
+전체 이벤트        : 249
+이벤트 증가 속도   : 72.8 events/sec
+누적 저장 용량     : 374.3 KB
+  페이지 이벤트    : 247 / 373.9 KB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           78
+  NETWORK_RESPONSE                          77
+  NETWORK_REQUEST_FINISHED                  77
+  PLAYER_STATE                               5
+  PLAYER_OBSERVATION                         3
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+  PAGE_VISIBILITY_OBSERVED                   1
+  PAGE_FOCUS_OBSERVED                        1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvpang.live | 238 events | 345.5 KB
+    https://tvpang.live/vodlist.php?type_id_1=1&order_type=
+  tvpang.live | 9 events | 28.4 KB
+    https://tvpang.live/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:06
+전체 이벤트        : 253
+이벤트 증가 속도   : 2.6 events/sec
+누적 저장 용량     : 403.9 KB
+  페이지 이벤트    : 251 / 403.5 KB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           78
+  NETWORK_RESPONSE                          77
+  NETWORK_REQUEST_FINISHED                  77
+  PLAYER_STATE                               7
+  PLAYER_OBSERVATION                         5
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+  PAGE_VISIBILITY_OBSERVED                   1
+  PAGE_FOCUS_OBSERVED                        1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvpang.live | 242 events | 375.1 KB
+    https://tvpang.live/vodlist.php?type_id_1=1&order_type=
+  tvpang.live | 9 events | 28.4 KB
+    https://tvpang.live/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:08
+전체 이벤트        : 258
+이벤트 증가 속도   : 3.3 events/sec
+누적 저장 용량     : 426.4 KB
+  페이지 이벤트    : 256 / 426.0 KB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           79
+  NETWORK_RESPONSE                          78
+  NETWORK_REQUEST_FINISHED                  78
+  PLAYER_STATE                               8
+  PLAYER_OBSERVATION                         6
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+  PAGE_VISIBILITY_OBSERVED                   1
+  PAGE_FOCUS_OBSERVED                        1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvpang.live | 247 events | 397.5 KB
+    https://tvpang.live/vodlist.php?type_id_1=1&order_type=
+  tvpang.live | 9 events | 28.4 KB
+    https://tvpang.live/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:10
+전체 이벤트        : 364
+이벤트 증가 속도   : 60.5 events/sec
+누적 저장 용량     : 573.0 KB
+  페이지 이벤트    : 362 / 572.6 KB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_RESPONSE                         128
+  NETWORK_REQUEST_FINISHED                 128
+  NETWORK_REQUEST                           80
+  PLAYER_STATE                              10
+  PLAYER_OBSERVATION                         7
+  FRAME_NAVIGATED                            2
+  NETWORK_REQUEST_FAILED                     2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvpang.live | 250 events | 401.1 KB
+    https://tvpang.live/vodlist.php?type_id_1=1&order_type=
+  tvpang.live | 103 events | 143.1 KB
+    https://tvpang.live/vodview.php?id=123969
+  tvpang.live | 9 events | 28.4 KB
+    https://tvpang.live/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:11
+전체 이벤트        : 432
+이벤트 증가 속도   : 43.5 events/sec
+누적 저장 용량     : 667.2 KB
+  페이지 이벤트    : 430 / 666.8 KB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          135
+  NETWORK_RESPONSE                         133
+  NETWORK_REQUEST_FINISHED                 133
+  PLAYER_STATE                              11
+  PLAYER_OBSERVATION                         7
+  FRAME_NAVIGATED                            2
+  NETWORK_REQUEST_FAILED                     2
+  PAGE_DOMCONTENTLOADED                      2
+  PAGE_LOAD                                  2
+  SESSION_START                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvpang.live | 250 events | 401.1 KB
+    https://tvpang.live/vodlist.php?type_id_1=1&order_type=
+  tvpang.live | 171 events | 237.3 KB
+    https://tvpang.live/vodview.php?id=123969
+  tvpang.live | 9 events | 28.4 KB
+    https://tvpang.live/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:13
+전체 이벤트        : 439
+이벤트 증가 속도   : 4.5 events/sec
+누적 저장 용량     : 690.9 KB
+  페이지 이벤트    : 437 / 690.4 KB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          136
+  NETWORK_RESPONSE                         134
+  NETWORK_REQUEST_FINISHED                 134
+  PLAYER_STATE                              13
+  PLAYER_OBSERVATION                         9
+  FRAME_NAVIGATED                            2
+  NETWORK_REQUEST_FAILED                     2
+  PAGE_DOMCONTENTLOADED                      2
+  PAGE_LOAD                                  2
+  SESSION_START                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvpang.live | 250 events | 401.1 KB
+    https://tvpang.live/vodlist.php?type_id_1=1&order_type=
+  tvpang.live | 178 events | 260.9 KB
+    https://tvpang.live/vodview.php?id=123969
+  tvpang.live | 9 events | 28.4 KB
+    https://tvpang.live/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:14
+전체 이벤트        : 440
+이벤트 증가 속도   : 0.7 events/sec
+누적 저장 용량     : 691.3 KB
+  페이지 이벤트    : 438 / 690.9 KB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          136
+  NETWORK_RESPONSE                         134
+  NETWORK_REQUEST_FINISHED                 134
+  PLAYER_STATE                              14
+  PLAYER_OBSERVATION                         9
+  FRAME_NAVIGATED                            2
+  NETWORK_REQUEST_FAILED                     2
+  PAGE_DOMCONTENTLOADED                      2
+  PAGE_LOAD                                  2
+  SESSION_START                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvpang.live | 250 events | 401.1 KB
+    https://tvpang.live/vodlist.php?type_id_1=1&order_type=
+  tvpang.live | 179 events | 261.4 KB
+    https://tvpang.live/vodview.php?id=123969
+  tvpang.live | 9 events | 28.4 KB
+    https://tvpang.live/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:16
+전체 이벤트        : 443
+이벤트 증가 속도   : 2.0 events/sec
+누적 저장 용량     : 699.3 KB
+  페이지 이벤트    : 441 / 698.9 KB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          136
+  NETWORK_RESPONSE                         134
+  NETWORK_REQUEST_FINISHED                 134
+  PLAYER_STATE                              16
+  PLAYER_OBSERVATION                        10
+  FRAME_NAVIGATED                            2
+  NETWORK_REQUEST_FAILED                     2
+  PAGE_DOMCONTENTLOADED                      2
+  PAGE_LOAD                                  2
+  SESSION_START                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvpang.live | 250 events | 401.1 KB
+    https://tvpang.live/vodlist.php?type_id_1=1&order_type=
+  tvpang.live | 182 events | 269.4 KB
+    https://tvpang.live/vodview.php?id=123969
+  tvpang.live | 9 events | 28.4 KB
+    https://tvpang.live/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:17
+전체 이벤트        : 448
+이벤트 증가 속도   : 3.3 events/sec
+누적 저장 용량     : 715.5 KB
+  페이지 이벤트    : 446 / 715.1 KB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          137
+  NETWORK_RESPONSE                         135
+  NETWORK_REQUEST_FINISHED                 135
+  PLAYER_STATE                              17
+  PLAYER_OBSERVATION                        11
+  FRAME_NAVIGATED                            2
+  NETWORK_REQUEST_FAILED                     2
+  PAGE_DOMCONTENTLOADED                      2
+  PAGE_LOAD                                  2
+  SESSION_START                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvpang.live | 250 events | 401.1 KB
+    https://tvpang.live/vodlist.php?type_id_1=1&order_type=
+  tvpang.live | 187 events | 285.6 KB
+    https://tvpang.live/vodview.php?id=123969
+  tvpang.live | 9 events | 28.4 KB
+    https://tvpang.live/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:19
+전체 이벤트        : 449
+이벤트 증가 속도   : 0.7 events/sec
+누적 저장 용량     : 716.0 KB
+  페이지 이벤트    : 447 / 715.6 KB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          137
+  NETWORK_RESPONSE                         135
+  NETWORK_REQUEST_FINISHED                 135
+  PLAYER_STATE                              18
+  PLAYER_OBSERVATION                        11
+  FRAME_NAVIGATED                            2
+  NETWORK_REQUEST_FAILED                     2
+  PAGE_DOMCONTENTLOADED                      2
+  PAGE_LOAD                                  2
+  SESSION_START                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvpang.live | 250 events | 401.1 KB
+    https://tvpang.live/vodlist.php?type_id_1=1&order_type=
+  tvpang.live | 188 events | 286.0 KB
+    https://tvpang.live/vodview.php?id=123969
+  tvpang.live | 9 events | 28.4 KB
+    https://tvpang.live/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:20
+전체 이벤트        : 456
+이벤트 증가 속도   : 4.6 events/sec
+누적 저장 용량     : 719.7 KB
+  페이지 이벤트    : 453 / 719.0 KB
+  세션 이벤트      : 3 / 766.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          138
+  NETWORK_REQUEST_FINISHED                 136
+  NETWORK_RESPONSE                         135
+  PLAYER_STATE                              20
+  PLAYER_OBSERVATION                        11
+  FRAME_NAVIGATED                            3
+  PAGE_ATTACHED                              2
+  NETWORK_REQUEST_FAILED                     2
+  PAGE_DOMCONTENTLOADED                      2
+  PAGE_LOAD                                  2
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvpang.live | 250 events | 401.1 KB
+    https://tvpang.live/vodlist.php?type_id_1=1&order_type=
+  tvpang.live | 190 events | 287.0 KB
+    https://tvpang.live/vodview.php?id=123969
+  tvpang.live | 9 events | 28.4 KB
+    https://tvpang.live/
+  tvchak.org | 4 events | 2.5 KB
+    https://tvchak.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:22
+전체 이벤트        : 480
+이벤트 증가 속도   : 15.4 events/sec
+누적 저장 용량     : 739.8 KB
+  페이지 이벤트    : 476 / 738.7 KB
+  세션 이벤트      : 4 / 1.1 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          142
+  NETWORK_RESPONSE                         140
+  NETWORK_REQUEST_FINISHED                 140
+  PLAYER_STATE                              22
+  PLAYER_OBSERVATION                        12
+  FRAME_NAVIGATED                            4
+  PAGE_DOMCONTENTLOADED                      3
+  PAGE_LOAD                                  3
+  PAGE_ATTACHED                              2
+  PAGE_VISIBILITY_OBSERVED                   2
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvpang.live | 250 events | 401.1 KB
+    https://tvpang.live/vodlist.php?type_id_1=1&order_type=
+  tvpang.live | 191 events | 287.4 KB
+    https://tvpang.live/vodview.php?id=123969
+  tvpang.live | 9 events | 28.4 KB
+    https://tvpang.live/
+  tvchak.org | 25 events | 21.3 KB
+    https://tvchak.org/
+  tvchak.org | 1 events | 513.0 B
+    https://tvchak.org/main.html
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:24
+전체 이벤트        : 543
+이벤트 증가 속도   : 39.8 events/sec
+누적 저장 용량     : 816.1 KB
+  페이지 이벤트    : 539 / 815.0 KB
+  세션 이벤트      : 4 / 1.1 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          160
+  NETWORK_RESPONSE                         158
+  NETWORK_REQUEST_FINISHED                 158
+  PLAYER_STATE                              26
+  PLAYER_OBSERVATION                        14
+  FRAME_NAVIGATED                            4
+  PAGE_DOMCONTENTLOADED                      4
+  PAGE_LOAD                                  4
+  NETWORK_REQUEST_FAILED                     3
+  PAGE_ATTACHED                              2
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvpang.live | 250 events | 401.1 KB
+    https://tvpang.live/vodlist.php?type_id_1=1&order_type=
+  tvpang.live | 193 events | 288.4 KB
+    https://tvpang.live/vodview.php?id=123969
+  tvchak.org | 62 events | 75.8 KB
+    https://tvchak.org/main.html
+  tvpang.live | 9 events | 28.4 KB
+    https://tvpang.live/
+  tvchak.org | 25 events | 21.3 KB
+    https://tvchak.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:25
+전체 이벤트        : 545
+이벤트 증가 속도   : 1.3 events/sec
+누적 저장 용량     : 817.0 KB
+  페이지 이벤트    : 541 / 815.9 KB
+  세션 이벤트      : 4 / 1.1 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          160
+  NETWORK_RESPONSE                         158
+  NETWORK_REQUEST_FINISHED                 158
+  PLAYER_STATE                              28
+  PLAYER_OBSERVATION                        14
+  FRAME_NAVIGATED                            4
+  PAGE_DOMCONTENTLOADED                      4
+  PAGE_LOAD                                  4
+  NETWORK_REQUEST_FAILED                     3
+  PAGE_ATTACHED                              2
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvpang.live | 250 events | 401.1 KB
+    https://tvpang.live/vodlist.php?type_id_1=1&order_type=
+  tvpang.live | 194 events | 288.8 KB
+    https://tvpang.live/vodview.php?id=123969
+  tvchak.org | 63 events | 76.3 KB
+    https://tvchak.org/main.html
+  tvpang.live | 9 events | 28.4 KB
+    https://tvpang.live/
+  tvchak.org | 25 events | 21.3 KB
+    https://tvchak.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:27
+전체 이벤트        : 554
+이벤트 증가 속도   : 5.9 events/sec
+누적 저장 용량     : 829.9 KB
+  페이지 이벤트    : 550 / 828.8 KB
+  세션 이벤트      : 4 / 1.1 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          161
+  NETWORK_RESPONSE                         159
+  NETWORK_REQUEST_FINISHED                 159
+  PLAYER_STATE                              32
+  PLAYER_OBSERVATION                        16
+  FRAME_NAVIGATED                            4
+  PAGE_DOMCONTENTLOADED                      4
+  PAGE_LOAD                                  4
+  NETWORK_REQUEST_FAILED                     3
+  PAGE_ATTACHED                              2
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvpang.live | 250 events | 401.1 KB
+    https://tvpang.live/vodlist.php?type_id_1=1&order_type=
+  tvpang.live | 199 events | 298.7 KB
+    https://tvpang.live/vodview.php?id=123969
+  tvchak.org | 67 events | 79.3 KB
+    https://tvchak.org/main.html
+  tvpang.live | 9 events | 28.4 KB
+    https://tvpang.live/
+  tvchak.org | 25 events | 21.3 KB
+    https://tvchak.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:28
+전체 이벤트        : 572
+이벤트 증가 속도   : 10.3 events/sec
+누적 저장 용량     : 840.9 KB
+  페이지 이벤트    : 566 / 839.2 KB
+  세션 이벤트      : 6 / 1.7 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          162
+  NETWORK_REQUEST_FINISHED                 162
+  NETWORK_RESPONSE                         161
+  PLAYER_STATE                              35
+  PLAYER_OBSERVATION                        17
+  FRAME_NAVIGATED                            5
+  PAGE_DOMCONTENTLOADED                      4
+  PAGE_LOAD                                  4
+  PAGE_ATTACHED                              3
+  PAGE_VISIBILITY_OBSERVED                   3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvpang.live | 250 events | 401.1 KB
+    https://tvpang.live/vodlist.php?type_id_1=1&order_type=
+  tvpang.live | 200 events | 299.2 KB
+    https://tvpang.live/vodview.php?id=123969
+  tvchak.org | 68 events | 79.7 KB
+    https://tvchak.org/main.html
+  tvpang.live | 9 events | 28.4 KB
+    https://tvpang.live/
+  tvchak.org | 25 events | 21.3 KB
+    https://tvchak.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:30
+전체 이벤트        : 750
+이벤트 증가 속도   : 113.9 events/sec
+누적 저장 용량     : 1.0 MB
+  페이지 이벤트    : 744 / 1.0 MB
+  세션 이벤트      : 6 / 1.7 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          219
+  NETWORK_RESPONSE                         217
+  NETWORK_REQUEST_FINISHED                 216
+  PLAYER_STATE                              41
+  PLAYER_OBSERVATION                        18
+  FRAME_NAVIGATED                            6
+  PAGE_DOMCONTENTLOADED                      6
+  PAGE_LOAD                                  5
+  PAGE_ATTACHED                              3
+  PAGE_VISIBILITY_OBSERVED                   3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvpang.live | 250 events | 401.1 KB
+    https://tvpang.live/vodlist.php?type_id_1=1&order_type=
+  tvpang.live | 202 events | 300.1 KB
+    https://tvpang.live/vodview.php?id=123969
+  tvchak208.com | 188 events | 241.7 KB
+    https://tvchak208.com/
+  tvchak.org | 70 events | 80.6 KB
+    https://tvchak.org/main.html
+  tvpang.live | 9 events | 28.4 KB
+    https://tvpang.live/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:31
+전체 이벤트        : 760
+이벤트 증가 속도   : 6.5 events/sec
+누적 저장 용량     : 1.1 MB
+  페이지 이벤트    : 754 / 1.1 MB
+  세션 이벤트      : 6 / 1.7 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          220
+  NETWORK_REQUEST_FINISHED                 219
+  NETWORK_RESPONSE                         218
+  PLAYER_STATE                              44
+  PLAYER_OBSERVATION                        19
+  FRAME_NAVIGATED                            6
+  PAGE_DOMCONTENTLOADED                      6
+  PAGE_LOAD                                  6
+  PAGE_ATTACHED                              3
+  PAGE_VISIBILITY_OBSERVED                   3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvpang.live | 250 events | 401.1 KB
+    https://tvpang.live/vodlist.php?type_id_1=1&order_type=
+  tvpang.live | 203 events | 300.6 KB
+    https://tvpang.live/vodview.php?id=123969
+  tvchak208.com | 196 events | 256.3 KB
+    https://tvchak208.com/
+  tvchak.org | 71 events | 81.0 KB
+    https://tvchak.org/main.html
+  tvpang.live | 9 events | 28.4 KB
+    https://tvpang.live/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:33
+전체 이벤트        : 766
+이벤트 증가 속도   : 4.0 events/sec
+누적 저장 용량     : 1.1 MB
+  페이지 이벤트    : 760 / 1.1 MB
+  세션 이벤트      : 6 / 1.7 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          221
+  NETWORK_REQUEST_FINISHED                 220
+  NETWORK_RESPONSE                         219
+  PLAYER_STATE                              47
+  PLAYER_OBSERVATION                        19
+  FRAME_NAVIGATED                            6
+  PAGE_DOMCONTENTLOADED                      6
+  PAGE_LOAD                                  6
+  PAGE_ATTACHED                              3
+  PAGE_VISIBILITY_OBSERVED                   3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvpang.live | 250 events | 401.1 KB
+    https://tvpang.live/vodlist.php?type_id_1=1&order_type=
+  tvpang.live | 204 events | 301.0 KB
+    https://tvpang.live/vodview.php?id=123969
+  tvchak208.com | 197 events | 256.7 KB
+    https://tvchak208.com/
+  tvchak.org | 75 events | 89.2 KB
+    https://tvchak.org/main.html
+  tvpang.live | 9 events | 28.4 KB
+    https://tvpang.live/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:34
+전체 이벤트        : 773
+이벤트 증가 속도   : 4.4 events/sec
+누적 저장 용량     : 1.1 MB
+  페이지 이벤트    : 767 / 1.1 MB
+  세션 이벤트      : 6 / 1.7 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          221
+  NETWORK_REQUEST_FINISHED                 220
+  NETWORK_RESPONSE                         219
+  PLAYER_STATE                              53
+  PLAYER_OBSERVATION                        20
+  FRAME_NAVIGATED                            6
+  PAGE_DOMCONTENTLOADED                      6
+  PAGE_LOAD                                  6
+  PAGE_ATTACHED                              3
+  PAGE_VISIBILITY_OBSERVED                   3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvpang.live | 250 events | 401.1 KB
+    https://tvpang.live/vodlist.php?type_id_1=1&order_type=
+  tvpang.live | 206 events | 302.0 KB
+    https://tvpang.live/vodview.php?id=123969
+  tvchak208.com | 200 events | 266.5 KB
+    https://tvchak208.com/
+  tvchak.org | 77 events | 90.0 KB
+    https://tvchak.org/main.html
+  tvpang.live | 9 events | 28.4 KB
+    https://tvpang.live/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:36
+전체 이벤트        : 776
+이벤트 증가 속도   : 1.9 events/sec
+누적 저장 용량     : 1.1 MB
+  페이지 이벤트    : 770 / 1.1 MB
+  세션 이벤트      : 6 / 1.7 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          221
+  NETWORK_REQUEST_FINISHED                 220
+  NETWORK_RESPONSE                         219
+  PLAYER_STATE                              56
+  PLAYER_OBSERVATION                        20
+  FRAME_NAVIGATED                            6
+  PAGE_DOMCONTENTLOADED                      6
+  PAGE_LOAD                                  6
+  PAGE_ATTACHED                              3
+  PAGE_VISIBILITY_OBSERVED                   3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvpang.live | 250 events | 401.1 KB
+    https://tvpang.live/vodlist.php?type_id_1=1&order_type=
+  tvpang.live | 207 events | 302.4 KB
+    https://tvpang.live/vodview.php?id=123969
+  tvchak208.com | 201 events | 266.9 KB
+    https://tvchak208.com/
+  tvchak.org | 78 events | 90.5 KB
+    https://tvchak.org/main.html
+  tvpang.live | 9 events | 28.4 KB
+    https://tvpang.live/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:38
+전체 이벤트        : 891
+이벤트 증가 속도   : 75.8 events/sec
+누적 저장 용량     : 1.2 MB
+  페이지 이벤트    : 885 / 1.2 MB
+  세션 이벤트      : 6 / 1.7 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          257
+  NETWORK_RESPONSE                         255
+  NETWORK_REQUEST_FINISHED                 254
+  PLAYER_STATE                              62
+  PLAYER_OBSERVATION                        21
+  FRAME_NAVIGATED                            7
+  PAGE_DOMCONTENTLOADED                      7
+  PAGE_LOAD                                  6
+  PAGE_ATTACHED                              3
+  PAGE_VISIBILITY_OBSERVED                   3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvpang.live | 250 events | 401.1 KB
+    https://tvpang.live/vodlist.php?type_id_1=1&order_type=
+  tvpang.live | 209 events | 303.4 KB
+    https://tvpang.live/vodview.php?id=123969
+  tvchak208.com | 204 events | 270.5 KB
+    https://tvchak208.com/
+  tvchak208.com | 108 events | 144.0 KB
+    https://tvchak208.com/index.php/vod/type/id/1.html
+  tvchak.org | 80 events | 91.3 KB
+    https://tvchak.org/main.html
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:39
+전체 이벤트        : 895
+이벤트 증가 속도   : 2.6 events/sec
+누적 저장 용량     : 1.2 MB
+  페이지 이벤트    : 889 / 1.2 MB
+  세션 이벤트      : 6 / 1.7 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          257
+  NETWORK_RESPONSE                         255
+  NETWORK_REQUEST_FINISHED                 255
+  PLAYER_STATE                              65
+  PLAYER_OBSERVATION                        21
+  FRAME_NAVIGATED                            7
+  PAGE_DOMCONTENTLOADED                      7
+  PAGE_LOAD                                  6
+  PAGE_ATTACHED                              3
+  PAGE_VISIBILITY_OBSERVED                   3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvpang.live | 250 events | 401.1 KB
+    https://tvpang.live/vodlist.php?type_id_1=1&order_type=
+  tvpang.live | 210 events | 303.8 KB
+    https://tvpang.live/vodview.php?id=123969
+  tvchak208.com | 204 events | 270.5 KB
+    https://tvchak208.com/
+  tvchak208.com | 110 events | 145.1 KB
+    https://tvchak208.com/index.php/vod/type/id/1.html
+  tvchak.org | 81 events | 91.8 KB
+    https://tvchak.org/main.html
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:41
+전체 이벤트        : 923
+이벤트 증가 속도   : 17.9 events/sec
+누적 저장 용량     : 1.3 MB
+  페이지 이벤트    : 917 / 1.3 MB
+  세션 이벤트      : 6 / 1.7 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          265
+  NETWORK_RESPONSE                         263
+  NETWORK_REQUEST_FINISHED                 261
+  PLAYER_STATE                              71
+  PLAYER_OBSERVATION                        21
+  FRAME_NAVIGATED                            7
+  PAGE_DOMCONTENTLOADED                      7
+  PAGE_LOAD                                  6
+  PAGE_ATTACHED                              3
+  PAGE_VISIBILITY_OBSERVED                   3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvpang.live | 250 events | 401.1 KB
+    https://tvpang.live/vodlist.php?type_id_1=1&order_type=
+  tvpang.live | 212 events | 304.7 KB
+    https://tvpang.live/vodview.php?id=123969
+  tvchak208.com | 204 events | 270.5 KB
+    https://tvchak208.com/
+  tvchak208.com | 134 events | 179.4 KB
+    https://tvchak208.com/index.php/vod/type/id/1.html
+  tvchak.org | 83 events | 92.6 KB
+    https://tvchak.org/main.html
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:42
+전체 이벤트        : 933
+이벤트 증가 속도   : 6.6 events/sec
+누적 저장 용량     : 1.3 MB
+  페이지 이벤트    : 927 / 1.3 MB
+  세션 이벤트      : 6 / 1.7 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          266
+  NETWORK_REQUEST_FINISHED                 265
+  NETWORK_RESPONSE                         264
+  PLAYER_STATE                              74
+  PLAYER_OBSERVATION                        21
+  FRAME_NAVIGATED                            7
+  PAGE_DOMCONTENTLOADED                      7
+  PAGE_LOAD                                  7
+  PAGE_ATTACHED                              3
+  PAGE_VISIBILITY_OBSERVED                   3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvpang.live | 250 events | 401.1 KB
+    https://tvpang.live/vodlist.php?type_id_1=1&order_type=
+  tvpang.live | 213 events | 305.2 KB
+    https://tvpang.live/vodview.php?id=123969
+  tvchak208.com | 204 events | 270.5 KB
+    https://tvchak208.com/
+  tvchak208.com | 142 events | 189.5 KB
+    https://tvchak208.com/index.php/vod/type/id/1.html
+  tvchak.org | 84 events | 93.1 KB
+    https://tvchak.org/main.html
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:44
+전체 이벤트        : 1,042
+이벤트 증가 속도   : 68.5 events/sec
+누적 저장 용량     : 1.4 MB
+  페이지 이벤트    : 1,036 / 1.4 MB
+  세션 이벤트      : 6 / 1.7 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          299
+  NETWORK_REQUEST_FINISHED                 298
+  NETWORK_RESPONSE                         297
+  PLAYER_STATE                              80
+  PLAYER_OBSERVATION                        22
+  FRAME_NAVIGATED                            8
+  PAGE_DOMCONTENTLOADED                      8
+  PAGE_LOAD                                  8
+  PAGE_ATTACHED                              3
+  PAGE_VISIBILITY_OBSERVED                   3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvpang.live | 250 events | 401.1 KB
+    https://tvpang.live/vodlist.php?type_id_1=1&order_type=
+  tvpang.live | 215 events | 306.1 KB
+    https://tvpang.live/vodview.php?id=123969
+  tvchak208.com | 204 events | 270.5 KB
+    https://tvchak208.com/
+  tvchak208.com | 144 events | 192.9 KB
+    https://tvchak208.com/index.php/vod/type/id/1.html
+  tvchak208.com | 103 events | 143.1 KB
+    https://tvchak208.com/index.php/vod/detail/id/123997.html
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:45
+전체 이벤트        : 1,045
+이벤트 증가 속도   : 2.0 events/sec
+누적 저장 용량     : 1.4 MB
+  페이지 이벤트    : 1,039 / 1.4 MB
+  세션 이벤트      : 6 / 1.7 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          299
+  NETWORK_REQUEST_FINISHED                 298
+  NETWORK_RESPONSE                         297
+  PLAYER_STATE                              83
+  PLAYER_OBSERVATION                        22
+  FRAME_NAVIGATED                            8
+  PAGE_DOMCONTENTLOADED                      8
+  PAGE_LOAD                                  8
+  PAGE_ATTACHED                              3
+  PAGE_VISIBILITY_OBSERVED                   3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvpang.live | 250 events | 401.1 KB
+    https://tvpang.live/vodlist.php?type_id_1=1&order_type=
+  tvpang.live | 216 events | 306.6 KB
+    https://tvpang.live/vodview.php?id=123969
+  tvchak208.com | 204 events | 270.5 KB
+    https://tvchak208.com/
+  tvchak208.com | 144 events | 192.9 KB
+    https://tvchak208.com/index.php/vod/type/id/1.html
+  tvchak208.com | 104 events | 143.6 KB
+    https://tvchak208.com/index.php/vod/detail/id/123997.html
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:47
+전체 이벤트        : 1,048
+이벤트 증가 속도   : 2.0 events/sec
+누적 저장 용량     : 1.4 MB
+  페이지 이벤트    : 1,042 / 1.4 MB
+  세션 이벤트      : 6 / 1.7 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          299
+  NETWORK_REQUEST_FINISHED                 298
+  NETWORK_RESPONSE                         297
+  PLAYER_STATE                              86
+  PLAYER_OBSERVATION                        22
+  FRAME_NAVIGATED                            8
+  PAGE_DOMCONTENTLOADED                      8
+  PAGE_LOAD                                  8
+  PAGE_ATTACHED                              3
+  PAGE_VISIBILITY_OBSERVED                   3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvpang.live | 250 events | 401.1 KB
+    https://tvpang.live/vodlist.php?type_id_1=1&order_type=
+  tvpang.live | 217 events | 307.1 KB
+    https://tvpang.live/vodview.php?id=123969
+  tvchak208.com | 204 events | 270.5 KB
+    https://tvchak208.com/
+  tvchak208.com | 144 events | 192.9 KB
+    https://tvchak208.com/index.php/vod/type/id/1.html
+  tvchak208.com | 105 events | 144.1 KB
+    https://tvchak208.com/index.php/vod/detail/id/123997.html
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:48
+전체 이벤트        : 1,057
+이벤트 증가 속도   : 5.8 events/sec
+누적 저장 용량     : 1.4 MB
+  페이지 이벤트    : 1,051 / 1.4 MB
+  세션 이벤트      : 6 / 1.7 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          300
+  NETWORK_REQUEST_FINISHED                 299
+  NETWORK_RESPONSE                         298
+  PLAYER_STATE                              92
+  PLAYER_OBSERVATION                        22
+  FRAME_NAVIGATED                            8
+  PAGE_DOMCONTENTLOADED                      8
+  PAGE_LOAD                                  8
+  PAGE_ATTACHED                              3
+  PAGE_VISIBILITY_OBSERVED                   3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvpang.live | 250 events | 401.1 KB
+    https://tvpang.live/vodlist.php?type_id_1=1&order_type=
+  tvpang.live | 219 events | 308.0 KB
+    https://tvpang.live/vodview.php?id=123969
+  tvchak208.com | 204 events | 270.5 KB
+    https://tvchak208.com/
+  tvchak208.com | 144 events | 192.9 KB
+    https://tvchak208.com/index.php/vod/type/id/1.html
+  tvchak208.com | 110 events | 152.8 KB
+    https://tvchak208.com/index.php/vod/detail/id/123997.html
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:50
+전체 이벤트        : 1,060
+이벤트 증가 속도   : 2.0 events/sec
+누적 저장 용량     : 1.4 MB
+  페이지 이벤트    : 1,054 / 1.4 MB
+  세션 이벤트      : 6 / 1.7 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          300
+  NETWORK_REQUEST_FINISHED                 299
+  NETWORK_RESPONSE                         298
+  PLAYER_STATE                              94
+  PLAYER_OBSERVATION                        22
+  FRAME_NAVIGATED                            8
+  PAGE_DOMCONTENTLOADED                      8
+  PAGE_LOAD                                  8
+  PAGE_ATTACHED                              3
+  PAGE_VISIBILITY_OBSERVED                   3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvpang.live | 250 events | 401.1 KB
+    https://tvpang.live/vodlist.php?type_id_1=1&order_type=
+  tvpang.live | 220 events | 308.4 KB
+    https://tvpang.live/vodview.php?id=123969
+  tvchak208.com | 204 events | 270.5 KB
+    https://tvchak208.com/
+  tvchak208.com | 144 events | 192.9 KB
+    https://tvchak208.com/index.php/vod/type/id/1.html
+  tvchak208.com | 111 events | 153.1 KB
+    https://tvchak208.com/index.php/vod/detail/id/123997.html
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:51
+전체 이벤트        : 1,064
+이벤트 증가 속도   : 2.6 events/sec
+누적 저장 용량     : 1.4 MB
+  페이지 이벤트    : 1,058 / 1.4 MB
+  세션 이벤트      : 6 / 1.7 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          300
+  NETWORK_REQUEST_FINISHED                 299
+  NETWORK_RESPONSE                         298
+  PLAYER_STATE                              97
+  PLAYER_OBSERVATION                        22
+  FRAME_NAVIGATED                            8
+  PAGE_DOMCONTENTLOADED                      8
+  PAGE_LOAD                                  8
+  PAGE_ATTACHED                              3
+  PAGE_VISIBILITY_OBSERVED                   3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvpang.live | 250 events | 401.1 KB
+    https://tvpang.live/vodlist.php?type_id_1=1&order_type=
+  tvpang.live | 222 events | 309.4 KB
+    https://tvpang.live/vodview.php?id=123969
+  tvchak208.com | 204 events | 270.5 KB
+    https://tvchak208.com/
+  tvchak208.com | 144 events | 192.9 KB
+    https://tvchak208.com/index.php/vod/type/id/1.html
+  tvchak208.com | 111 events | 153.1 KB
+    https://tvchak208.com/index.php/vod/detail/id/123997.html
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:53
+전체 이벤트        : 1,065
+이벤트 증가 속도   : 0.7 events/sec
+누적 저장 용량     : 1.4 MB
+  페이지 이벤트    : 1,059 / 1.4 MB
+  세션 이벤트      : 6 / 1.7 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          300
+  NETWORK_REQUEST_FINISHED                 299
+  NETWORK_RESPONSE                         298
+  PLAYER_STATE                              98
+  PLAYER_OBSERVATION                        22
+  FRAME_NAVIGATED                            8
+  PAGE_DOMCONTENTLOADED                      8
+  PAGE_LOAD                                  8
+  PAGE_ATTACHED                              3
+  PAGE_VISIBILITY_OBSERVED                   3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvpang.live | 250 events | 401.1 KB
+    https://tvpang.live/vodlist.php?type_id_1=1&order_type=
+  tvpang.live | 223 events | 309.8 KB
+    https://tvpang.live/vodview.php?id=123969
+  tvchak208.com | 204 events | 270.5 KB
+    https://tvchak208.com/
+  tvchak208.com | 144 events | 192.9 KB
+    https://tvchak208.com/index.php/vod/type/id/1.html
+  tvchak208.com | 111 events | 153.1 KB
+    https://tvchak208.com/index.php/vod/detail/id/123997.html
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:54
+전체 이벤트        : 1,068
+이벤트 증가 속도   : 2.0 events/sec
+누적 저장 용량     : 1.4 MB
+  페이지 이벤트    : 1,062 / 1.4 MB
+  세션 이벤트      : 6 / 1.7 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          300
+  NETWORK_REQUEST_FINISHED                 299
+  NETWORK_RESPONSE                         298
+  PLAYER_STATE                             100
+  PLAYER_OBSERVATION                        23
+  FRAME_NAVIGATED                            8
+  PAGE_DOMCONTENTLOADED                      8
+  PAGE_LOAD                                  8
+  PAGE_ATTACHED                              3
+  PAGE_VISIBILITY_OBSERVED                   3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvpang.live | 250 events | 401.1 KB
+    https://tvpang.live/vodlist.php?type_id_1=1&order_type=
+  tvpang.live | 226 events | 317.9 KB
+    https://tvpang.live/vodview.php?id=123969
+  tvchak208.com | 204 events | 270.5 KB
+    https://tvchak208.com/
+  tvchak208.com | 144 events | 192.9 KB
+    https://tvchak208.com/index.php/vod/type/id/1.html
+  tvchak208.com | 111 events | 153.1 KB
+    https://tvchak208.com/index.php/vod/detail/id/123997.html
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:56
+전체 이벤트        : 1,069
+이벤트 증가 속도   : 0.6 events/sec
+누적 저장 용량     : 1.4 MB
+  페이지 이벤트    : 1,063 / 1.4 MB
+  세션 이벤트      : 6 / 1.7 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          300
+  NETWORK_REQUEST_FINISHED                 299
+  NETWORK_RESPONSE                         298
+  PLAYER_STATE                             101
+  PLAYER_OBSERVATION                        23
+  FRAME_NAVIGATED                            8
+  PAGE_DOMCONTENTLOADED                      8
+  PAGE_LOAD                                  8
+  PAGE_ATTACHED                              3
+  PAGE_VISIBILITY_OBSERVED                   3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvpang.live | 250 events | 401.1 KB
+    https://tvpang.live/vodlist.php?type_id_1=1&order_type=
+  tvpang.live | 227 events | 318.3 KB
+    https://tvpang.live/vodview.php?id=123969
+  tvchak208.com | 204 events | 270.5 KB
+    https://tvchak208.com/
+  tvchak208.com | 144 events | 192.9 KB
+    https://tvchak208.com/index.php/vod/type/id/1.html
+  tvchak208.com | 111 events | 153.1 KB
+    https://tvchak208.com/index.php/vod/detail/id/123997.html
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:58
+전체 이벤트        : 1,071
+이벤트 증가 속도   : 1.3 events/sec
+누적 저장 용량     : 1.5 MB
+  페이지 이벤트    : 1,065 / 1.4 MB
+  세션 이벤트      : 6 / 1.7 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          300
+  NETWORK_REQUEST_FINISHED                 299
+  NETWORK_RESPONSE                         298
+  PLAYER_STATE                             103
+  PLAYER_OBSERVATION                        23
+  FRAME_NAVIGATED                            8
+  PAGE_DOMCONTENTLOADED                      8
+  PAGE_LOAD                                  8
+  PAGE_ATTACHED                              3
+  PAGE_VISIBILITY_OBSERVED                   3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvpang.live | 250 events | 401.1 KB
+    https://tvpang.live/vodlist.php?type_id_1=1&order_type=
+  tvpang.live | 229 events | 319.2 KB
+    https://tvpang.live/vodview.php?id=123969
+  tvchak208.com | 204 events | 270.5 KB
+    https://tvchak208.com/
+  tvchak208.com | 144 events | 192.9 KB
+    https://tvchak208.com/index.php/vod/type/id/1.html
+  tvchak208.com | 111 events | 153.1 KB
+    https://tvchak208.com/index.php/vod/detail/id/123997.html
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:59
+전체 이벤트        : 1,074
+이벤트 증가 속도   : 1.8 events/sec
+누적 저장 용량     : 1.5 MB
+  페이지 이벤트    : 1,068 / 1.5 MB
+  세션 이벤트      : 6 / 1.7 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          301
+  NETWORK_RESPONSE                         299
+  NETWORK_REQUEST_FINISHED                 299
+  PLAYER_STATE                             104
+  PLAYER_OBSERVATION                        23
+  FRAME_NAVIGATED                            8
+  PAGE_DOMCONTENTLOADED                      8
+  PAGE_LOAD                                  8
+  PAGE_ATTACHED                              3
+  PAGE_VISIBILITY_OBSERVED                   3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvpang.live | 250 events | 401.1 KB
+    https://tvpang.live/vodlist.php?type_id_1=1&order_type=
+  tvpang.live | 232 events | 322.7 KB
+    https://tvpang.live/vodview.php?id=123969
+  tvchak208.com | 204 events | 270.5 KB
+    https://tvchak208.com/
+  tvchak208.com | 144 events | 192.9 KB
+    https://tvchak208.com/index.php/vod/type/id/1.html
+  tvchak208.com | 111 events | 153.1 KB
+    https://tvchak208.com/index.php/vod/detail/id/123997.html
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:01
+전체 이벤트        : 1,252
+이벤트 증가 속도   : 112.2 events/sec
+누적 저장 용량     : 1.7 MB
+  페이지 이벤트    : 1,246 / 1.7 MB
+  세션 이벤트      : 6 / 1.7 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          358
+  NETWORK_REQUEST_FINISHED                 356
+  NETWORK_RESPONSE                         355
+  PLAYER_STATE                             106
+  PLAYER_OBSERVATION                        25
+  FRAME_NAVIGATED                            9
+  PAGE_DOMCONTENTLOADED                      9
+  PAGE_LOAD                                  9
+  NETWORK_REQUEST_FAILED                     4
+  PAGE_ATTACHED                              3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvpang.live | 250 events | 401.1 KB
+    https://tvpang.live/vodlist.php?type_id_1=1&order_type=
+  tvpang.live | 232 events | 322.7 KB
+    https://tvpang.live/vodview.php?id=123969
+  tvchak208.com | 204 events | 270.5 KB
+    https://tvchak208.com/
+  tvpang.live | 178 events | 256.9 KB
+    https://tvpang.live/vodview.php?id=123969&idd=0
+  tvchak208.com | 144 events | 192.9 KB
+    https://tvchak208.com/index.php/vod/type/id/1.html
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:02
+전체 이벤트        : 1,254
+이벤트 증가 속도   : 1.3 events/sec
+누적 저장 용량     : 1.7 MB
+  페이지 이벤트    : 1,248 / 1.7 MB
+  세션 이벤트      : 6 / 1.7 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          358
+  NETWORK_REQUEST_FINISHED                 356
+  NETWORK_RESPONSE                         355
+  PLAYER_STATE                             107
+  PLAYER_OBSERVATION                        26
+  FRAME_NAVIGATED                            9
+  PAGE_DOMCONTENTLOADED                      9
+  PAGE_LOAD                                  9
+  NETWORK_REQUEST_FAILED                     4
+  PAGE_ATTACHED                              3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvpang.live | 250 events | 401.1 KB
+    https://tvpang.live/vodlist.php?type_id_1=1&order_type=
+  tvpang.live | 232 events | 322.7 KB
+    https://tvpang.live/vodview.php?id=123969
+  tvchak208.com | 204 events | 270.5 KB
+    https://tvchak208.com/
+  tvpang.live | 180 events | 264.5 KB
+    https://tvpang.live/vodview.php?id=123969&idd=0
+  tvchak208.com | 144 events | 192.9 KB
+    https://tvchak208.com/index.php/vod/type/id/1.html
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:04
+전체 이벤트        : 1,255
+이벤트 증가 속도   : 0.7 events/sec
+누적 저장 용량     : 1.7 MB
+  페이지 이벤트    : 1,249 / 1.7 MB
+  세션 이벤트      : 6 / 1.7 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          358
+  NETWORK_REQUEST_FINISHED                 356
+  NETWORK_RESPONSE                         355
+  PLAYER_STATE                             108
+  PLAYER_OBSERVATION                        26
+  FRAME_NAVIGATED                            9
+  PAGE_DOMCONTENTLOADED                      9
+  PAGE_LOAD                                  9
+  NETWORK_REQUEST_FAILED                     4
+  PAGE_ATTACHED                              3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvpang.live | 250 events | 401.1 KB
+    https://tvpang.live/vodlist.php?type_id_1=1&order_type=
+  tvpang.live | 232 events | 322.7 KB
+    https://tvpang.live/vodview.php?id=123969
+  tvchak208.com | 204 events | 270.5 KB
+    https://tvchak208.com/
+  tvpang.live | 181 events | 264.9 KB
+    https://tvpang.live/vodview.php?id=123969&idd=0
+  tvchak208.com | 144 events | 192.9 KB
+    https://tvchak208.com/index.php/vod/type/id/1.html
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:05
+전체 이벤트        : 1,271
+이벤트 증가 속도   : 10.6 events/sec
+누적 저장 용량     : 1.7 MB
+  페이지 이벤트    : 1,263 / 1.7 MB
+  세션 이벤트      : 8 / 2.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          363
+  NETWORK_REQUEST_FINISHED                 358
+  NETWORK_RESPONSE                         356
+  PLAYER_STATE                             110
+  PLAYER_OBSERVATION                        26
+  FRAME_NAVIGATED                           10
+  PAGE_DOMCONTENTLOADED                      9
+  PAGE_LOAD                                  9
+  PAGE_ATTACHED                              4
+  NETWORK_REQUEST_FAILED                     4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvpang.live | 250 events | 401.1 KB
+    https://tvpang.live/vodlist.php?type_id_1=1&order_type=
+  tvpang.live | 232 events | 322.7 KB
+    https://tvpang.live/vodview.php?id=123969
+  tvpang.live | 186 events | 274.4 KB
+    https://tvpang.live/vodview.php?id=123969&idd=0
+  tvchak208.com | 204 events | 270.5 KB
+    https://tvchak208.com/
+  tvchak208.com | 144 events | 192.9 KB
+    https://tvchak208.com/index.php/vod/type/id/1.html
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:07
+전체 이벤트        : 1,282
+이벤트 증가 속도   : 7.3 events/sec
+누적 저장 용량     : 1.7 MB
+  페이지 이벤트    : 1,274 / 1.7 MB
+  세션 이벤트      : 8 / 2.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          363
+  NETWORK_REQUEST_FINISHED                 361
+  NETWORK_RESPONSE                         359
+  PLAYER_STATE                             112
+  PLAYER_OBSERVATION                        27
+  FRAME_NAVIGATED                           10
+  PAGE_DOMCONTENTLOADED                      9
+  PAGE_LOAD                                  9
+  PAGE_ATTACHED                              4
+  PAGE_VISIBILITY_OBSERVED                   4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvpang.live | 250 events | 401.1 KB
+    https://tvpang.live/vodlist.php?type_id_1=1&order_type=
+  tvpang.live | 232 events | 322.7 KB
+    https://tvpang.live/vodview.php?id=123969
+  tvpang.live | 187 events | 274.9 KB
+    https://tvpang.live/vodview.php?id=123969&idd=0
+  tvchak208.com | 204 events | 270.5 KB
+    https://tvchak208.com/
+  tvchak208.com | 144 events | 192.9 KB
+    https://tvchak208.com/index.php/vod/type/id/1.html
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:08
+전체 이벤트        : 1,301
+이벤트 증가 속도   : 12.4 events/sec
+누적 저장 용량     : 1.8 MB
+  페이지 이벤트    : 1,293 / 1.8 MB
+  세션 이벤트      : 8 / 2.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          367
+  NETWORK_REQUEST_FINISHED                 365
+  NETWORK_RESPONSE                         363
+  PLAYER_STATE                             116
+  PLAYER_OBSERVATION                        28
+  FRAME_NAVIGATED                           10
+  PAGE_DOMCONTENTLOADED                     10
+  PAGE_LOAD                                  9
+  NETWORK_REQUEST_FAILED                     5
+  PAGE_ATTACHED                              4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvpang.live | 250 events | 401.1 KB
+    https://tvpang.live/vodlist.php?type_id_1=1&order_type=
+  tvpang.live | 232 events | 322.7 KB
+    https://tvpang.live/vodview.php?id=123969
+  tvpang.live | 189 events | 275.8 KB
+    https://tvpang.live/vodview.php?id=123969&idd=0
+  tvchak208.com | 204 events | 270.5 KB
+    https://tvchak208.com/
+  tvchak208.com | 144 events | 192.9 KB
+    https://tvchak208.com/index.php/vod/type/id/1.html
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:10
+전체 이벤트        : 1,306
+이벤트 증가 속도   : 3.3 events/sec
+누적 저장 용량     : 1.8 MB
+  페이지 이벤트    : 1,298 / 1.8 MB
+  세션 이벤트      : 8 / 2.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          368
+  NETWORK_REQUEST_FINISHED                 366
+  NETWORK_RESPONSE                         364
+  PLAYER_STATE                             117
+  PLAYER_OBSERVATION                        28
+  FRAME_NAVIGATED                           10
+  PAGE_DOMCONTENTLOADED                     10
+  PAGE_LOAD                                  9
+  NETWORK_REQUEST_FAILED                     5
+  PAGE_ATTACHED                              4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvpang.live | 250 events | 401.1 KB
+    https://tvpang.live/vodlist.php?type_id_1=1&order_type=
+  tvpang.live | 232 events | 322.7 KB
+    https://tvpang.live/vodview.php?id=123969
+  tvpang.live | 193 events | 285.3 KB
+    https://tvpang.live/vodview.php?id=123969&idd=0
+  tvchak208.com | 204 events | 270.5 KB
+    https://tvchak208.com/
+  tvchak208.com | 144 events | 192.9 KB
+    https://tvchak208.com/index.php/vod/type/id/1.html
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:12
+전체 이벤트        : 1,308
+이벤트 증가 속도   : 1.3 events/sec
+누적 저장 용량     : 1.8 MB
+  페이지 이벤트    : 1,300 / 1.8 MB
+  세션 이벤트      : 8 / 2.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          368
+  NETWORK_REQUEST_FINISHED                 366
+  NETWORK_RESPONSE                         364
+  PLAYER_STATE                             119
+  PLAYER_OBSERVATION                        28
+  FRAME_NAVIGATED                           10
+  PAGE_DOMCONTENTLOADED                     10
+  PAGE_LOAD                                  9
+  NETWORK_REQUEST_FAILED                     5
+  PAGE_ATTACHED                              4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvpang.live | 250 events | 401.1 KB
+    https://tvpang.live/vodlist.php?type_id_1=1&order_type=
+  tvpang.live | 232 events | 322.7 KB
+    https://tvpang.live/vodview.php?id=123969
+  tvpang.live | 195 events | 286.2 KB
+    https://tvpang.live/vodview.php?id=123969&idd=0
+  tvchak208.com | 204 events | 270.5 KB
+    https://tvchak208.com/
+  tvchak208.com | 144 events | 192.9 KB
+    https://tvchak208.com/index.php/vod/type/id/1.html
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:13
+전체 이벤트        : 1,309
+이벤트 증가 속도   : 0.7 events/sec
+누적 저장 용량     : 1.8 MB
+  페이지 이벤트    : 1,301 / 1.8 MB
+  세션 이벤트      : 8 / 2.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          368
+  NETWORK_REQUEST_FINISHED                 366
+  NETWORK_RESPONSE                         364
+  PLAYER_STATE                             120
+  PLAYER_OBSERVATION                        28
+  FRAME_NAVIGATED                           10
+  PAGE_DOMCONTENTLOADED                     10
+  PAGE_LOAD                                  9
+  NETWORK_REQUEST_FAILED                     5
+  PAGE_ATTACHED                              4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvpang.live | 250 events | 401.1 KB
+    https://tvpang.live/vodlist.php?type_id_1=1&order_type=
+  tvpang.live | 232 events | 322.7 KB
+    https://tvpang.live/vodview.php?id=123969
+  tvpang.live | 196 events | 286.7 KB
+    https://tvpang.live/vodview.php?id=123969&idd=0
+  tvchak208.com | 204 events | 270.5 KB
+    https://tvchak208.com/
+  tvchak208.com | 144 events | 192.9 KB
+    https://tvchak208.com/index.php/vod/type/id/1.html
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:15
+전체 이벤트        : 1,310
+이벤트 증가 속도   : 0.7 events/sec
+누적 저장 용량     : 1.8 MB
+  페이지 이벤트    : 1,302 / 1.8 MB
+  세션 이벤트      : 8 / 2.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          368
+  NETWORK_REQUEST_FINISHED                 366
+  NETWORK_RESPONSE                         364
+  PLAYER_STATE                             121
+  PLAYER_OBSERVATION                        28
+  FRAME_NAVIGATED                           10
+  PAGE_DOMCONTENTLOADED                     10
+  PAGE_LOAD                                  9
+  NETWORK_REQUEST_FAILED                     5
+  PAGE_ATTACHED                              4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvpang.live | 250 events | 401.1 KB
+    https://tvpang.live/vodlist.php?type_id_1=1&order_type=
+  tvpang.live | 232 events | 322.7 KB
+    https://tvpang.live/vodview.php?id=123969
+  tvpang.live | 197 events | 287.2 KB
+    https://tvpang.live/vodview.php?id=123969&idd=0
+  tvchak208.com | 204 events | 270.5 KB
+    https://tvchak208.com/
+  tvchak208.com | 144 events | 192.9 KB
+    https://tvchak208.com/index.php/vod/type/id/1.html
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:16
+전체 이벤트        : 1,312
+이벤트 증가 속도   : 1.3 events/sec
+누적 저장 용량     : 1.8 MB
+  페이지 이벤트    : 1,304 / 1.8 MB
+  세션 이벤트      : 8 / 2.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          368
+  NETWORK_REQUEST_FINISHED                 366
+  NETWORK_RESPONSE                         364
+  PLAYER_STATE                             123
+  PLAYER_OBSERVATION                        28
+  FRAME_NAVIGATED                           10
+  PAGE_DOMCONTENTLOADED                     10
+  PAGE_LOAD                                  9
+  NETWORK_REQUEST_FAILED                     5
+  PAGE_ATTACHED                              4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvpang.live | 250 events | 401.1 KB
+    https://tvpang.live/vodlist.php?type_id_1=1&order_type=
+  tvpang.live | 232 events | 322.7 KB
+    https://tvpang.live/vodview.php?id=123969
+  tvpang.live | 199 events | 288.1 KB
+    https://tvpang.live/vodview.php?id=123969&idd=0
+  tvchak208.com | 204 events | 270.5 KB
+    https://tvchak208.com/
+  tvchak208.com | 144 events | 192.9 KB
+    https://tvchak208.com/index.php/vod/type/id/1.html
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:18
+전체 이벤트        : 1,313
+이벤트 증가 속도   : 0.7 events/sec
+누적 저장 용량     : 1.8 MB
+  페이지 이벤트    : 1,305 / 1.8 MB
+  세션 이벤트      : 8 / 2.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          368
+  NETWORK_REQUEST_FINISHED                 366
+  NETWORK_RESPONSE                         364
+  PLAYER_STATE                             124
+  PLAYER_OBSERVATION                        28
+  FRAME_NAVIGATED                           10
+  PAGE_DOMCONTENTLOADED                     10
+  PAGE_LOAD                                  9
+  NETWORK_REQUEST_FAILED                     5
+  PAGE_ATTACHED                              4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvpang.live | 250 events | 401.1 KB
+    https://tvpang.live/vodlist.php?type_id_1=1&order_type=
+  tvpang.live | 232 events | 322.7 KB
+    https://tvpang.live/vodview.php?id=123969
+  tvpang.live | 200 events | 288.6 KB
+    https://tvpang.live/vodview.php?id=123969&idd=0
+  tvchak208.com | 204 events | 270.5 KB
+    https://tvchak208.com/
+  tvchak208.com | 144 events | 192.9 KB
+    https://tvchak208.com/index.php/vod/type/id/1.html
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:19
+전체 이벤트        : 1,316
+이벤트 증가 속도   : 2.0 events/sec
+누적 저장 용량     : 1.8 MB
+  페이지 이벤트    : 1,308 / 1.8 MB
+  세션 이벤트      : 8 / 2.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          368
+  NETWORK_REQUEST_FINISHED                 366
+  NETWORK_RESPONSE                         364
+  PLAYER_STATE                             126
+  PLAYER_OBSERVATION                        29
+  FRAME_NAVIGATED                           10
+  PAGE_DOMCONTENTLOADED                     10
+  PAGE_LOAD                                  9
+  NETWORK_REQUEST_FAILED                     5
+  PAGE_ATTACHED                              4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvpang.live | 250 events | 401.1 KB
+    https://tvpang.live/vodlist.php?type_id_1=1&order_type=
+  tvpang.live | 232 events | 322.7 KB
+    https://tvpang.live/vodview.php?id=123969
+  tvpang.live | 203 events | 296.7 KB
+    https://tvpang.live/vodview.php?id=123969&idd=0
+  tvchak208.com | 204 events | 270.5 KB
+    https://tvchak208.com/
+  tvchak208.com | 144 events | 192.9 KB
+    https://tvchak208.com/index.php/vod/type/id/1.html
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:21
+전체 이벤트        : 1,317
+이벤트 증가 속도   : 0.7 events/sec
+누적 저장 용량     : 1.8 MB
+  페이지 이벤트    : 1,309 / 1.8 MB
+  세션 이벤트      : 8 / 2.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          368
+  NETWORK_REQUEST_FINISHED                 366
+  NETWORK_RESPONSE                         364
+  PLAYER_STATE                             127
+  PLAYER_OBSERVATION                        29
+  FRAME_NAVIGATED                           10
+  PAGE_DOMCONTENTLOADED                     10
+  PAGE_LOAD                                  9
+  NETWORK_REQUEST_FAILED                     5
+  PAGE_ATTACHED                              4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvpang.live | 250 events | 401.1 KB
+    https://tvpang.live/vodlist.php?type_id_1=1&order_type=
+  tvpang.live | 232 events | 322.7 KB
+    https://tvpang.live/vodview.php?id=123969
+  tvpang.live | 204 events | 297.1 KB
+    https://tvpang.live/vodview.php?id=123969&idd=0
+  tvchak208.com | 204 events | 270.5 KB
+    https://tvchak208.com/
+  tvchak208.com | 144 events | 192.9 KB
+    https://tvchak208.com/index.php/vod/type/id/1.html
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+
+[1/6] 세션 종료 요청을 기록했습니다.
+
+---------------- 종료 처리 시작 ----------------
+[2/6] PlayerObserver 종료 완료.
+[3/6] Chrome Beta 브라우저는 종료하지 않고 V3 리스너만 분리합니다.
+[3/6] V3 리스너 분리 완료. (진행 중 callback=0)
+[3/6] 진행 중 네트워크 callback 정리 완료.
+[4/6] Collector 종료 처리 완료.
+Playwright 연결 종료 완료. callback 정리 완료.
+[5/6] 이벤트 flush, manifest.json 및 summary.json 저장 완료.
+[6/6] 수집 결과 오프라인 분석 및 보고서 생성 중...
+[6/6] 분석 완료: G:\VideoInspector_V3\results\analysis_20261204_171428_2b041bee\analysis
+       HTML 보고서: G:\VideoInspector_V3\results\analysis_20261204_171428_2b041bee\analysis\report.html
+       Markdown 보고서: G:\VideoInspector_V3\results\analysis_20261204_171428_2b041bee\analysis\report.md
+       이벤트=1323 / 사이트=4 / Player=0 / 미디어 후보=0
+-----------------------------------------------
+분석 종료: 정상
+결과 폴더: G:\VideoInspector_V3\results\analysis_20261204_171428_2b041bee

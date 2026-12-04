@@ -1,0 +1,67 @@
+{
+  "schema": "VideoInspector V3 download_test_v28",
+  "session": "analysis_20261204_170439_1d6d69f6",
+  "candidate": {
+    "id": "",
+    "category": "MEDIA_SEGMENT",
+    "status": "DIRECT_CANDIDATE",
+    "score": null,
+    "http": null,
+    "mime": "video/mp2t",
+    "size": null,
+    "range": "",
+    "player": "{'player_id': 'player-d56fbb40115cdb40', 'confidence': 'CONFIRMED', 'score': 1.0, 'basis': ['page_id_match', 'frame_id_match', 'temporal_proximity']}",
+    "player_confidence": "CONFIRMED",
+    "url": "https://cdn-bm.pongping.top/videos/202307/19/64b76296a33ba478c8a5b271/61ge53/index20ga8fC4g1dBgDD4.ts",
+    "source_site": "mvking19.org",
+    "video_title": "",
+    "page_title": "메이즈 러너 (2014) - 본편 - 무비킹",
+    "page_url": "https://mvking19.org/video/%EB%A9%94%EC%9D%B4%EC%A6%88-%EB%9F%AC%EB%84%88-2014/%EB%B3%B8%ED%8E%B8",
+    "player_id": "player-d56fbb40115cdb40",
+    "duration_seconds": null,
+    "source_page_urls": [
+      "https://mvking19.org/video/%EB%A9%94%EC%9D%B4%EC%A6%88-%EB%9F%AC%EB%84%88-2014/%EB%B3%B8%ED%8E%B8"
+    ],
+    "analysis_session": "analysis_20261204_170439_1d6d69f6",
+    "analysis_file": "G:\\VideoInspector_V3\\results\\analysis_20261204_170439_1d6d69f6\\analysis\\media_analysis.json",
+    "session_refs": [
+      "analysis_20261204_170439_1d6d69f6"
+    ]
+  },
+  "source_site": "mvking19.org",
+  "page_title": "메이즈 러너 (2014) - 본편 - 무비킹",
+  "page_url": "https://mvking19.org/video/%EB%A9%94%EC%9D%B4%EC%A6%88-%EB%9F%AC%EB%84%88-2014/%EB%B3%B8%ED%8E%B8",
+  "test_policy": {
+    "connections": 8,
+    "parallel_range_limit": 8,
+    "range_requests_only_when_advertised_and_verified": true,
+    "retries": 0,
+    "cookie_sent": false,
+    "authorization_sent": false,
+    "vpn_control": false,
+    "proxy_control": false
+  },
+  "request": {
+    "url": "https://cdn-bm.pongping.top/videos/202307/19/64b76296a33ba478c8a5b271/61ge53/index20ga8fC4g1dBgDD4.ts",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "Accept": "video/mp4,video/webm,video/*;q=0.9,application/vnd.apple.mpegurl,*/*;q=0.8",
+      "Accept-Language": "ko-KR,ko;q=0.9,en-US;q=0.8,en;q=0.7"
+    }
+  },
+  "result": {
+    "status": "DOWNLOAD_SUCCESS",
+    "http": 206,
+    "bytes": 1430320,
+    "elapsed_seconds": 2.387309,
+    "average_bytes_per_second": 599213.76,
+    "file_check": "OK",
+    "validation": "파일 수신 완료 (TS 구조는 추가 분석 필요)",
+    "whole_file_playback_tested": false,
+    "output_path": "G:\\VideoInspector_V3\\downloads\\analysis_20261204_170439_1d6d69f6\\mvking19.org\\메이즈 러너 (2014) - 본편 - 무비킹__001\\메이즈 러너 (2014) - 본편 - 무비킹.ts",
+    "error": null,
+    "transfer_mode": "parallel-range",
+    "connections_used": 8,
+    "range_parts": 8
+  }
+}

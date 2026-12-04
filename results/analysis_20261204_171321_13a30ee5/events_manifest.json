@@ -1,0 +1,107 @@
+{
+  "session_id": "13a30ee524884206a00312bdaa62fc6b",
+  "lossless_raw_events": true,
+  "aggregation_or_drop_in_raw_stream": false,
+  "chunking_enabled": true,
+  "max_bytes": 614400,
+  "max_events": 0,
+  "chunk_size_policy": "614400 byte limit; max_events disabled by default",
+  "total_chunks": 1,
+  "total_events": 43,
+  "root_event_count": 8,
+  "page_attributed_event_count": 35,
+  "root_stream_contains_page_event_copies": false,
+  "site_page_event_files": {
+    "tvmon1.com": {
+      "root__676b71beab": [
+        "sites\\tvmon1.com\\root__676b71beab\\events_0001.jsonl"
+      ]
+    },
+    "nooo43.tv": {
+      "nnnn_program_view.php__2fc5de1ede": [
+        "sites\\nooo43.tv\\nnnn_program_view.php__2fc5de1ede\\events_0001.jsonl"
+      ]
+    },
+    "theajack.github.io": {
+      "disable-devtool_404.html__5ea107219c": [
+        "sites\\theajack.github.io\\disable-devtool_404.html__5ea107219c\\events_0001.jsonl"
+      ]
+    }
+  },
+  "site_page_event_chunks": {
+    "tvmon1.com": {
+      "root__676b71beab": {
+        "page_url": "https://tvmon1.com/",
+        "chunks": [
+          "sites\\tvmon1.com\\root__676b71beab\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\tvmon1.com\\root__676b71beab\\events_0001.jsonl",
+            "first_sequence": 2,
+            "last_sequence": 23,
+            "event_count": 17,
+            "bytes": 70643
+          }
+        ],
+        "total_events": 17,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      }
+    },
+    "nooo43.tv": {
+      "nnnn_program_view.php__2fc5de1ede": {
+        "page_url": "https://nooo43.tv/nnnn/program_view.php?id=7938",
+        "chunks": [
+          "sites\\nooo43.tv\\nnnn_program_view.php__2fc5de1ede\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\nooo43.tv\\nnnn_program_view.php__2fc5de1ede\\events_0001.jsonl",
+            "first_sequence": 12,
+            "last_sequence": 16,
+            "event_count": 4,
+            "bytes": 10770
+          }
+        ],
+        "total_events": 4,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      }
+    },
+    "theajack.github.io": {
+      "disable-devtool_404.html__5ea107219c": {
+        "page_url": "https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com",
+        "chunks": [
+          "sites\\theajack.github.io\\disable-devtool_404.html__5ea107219c\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\theajack.github.io\\disable-devtool_404.html__5ea107219c\\events_0001.jsonl",
+            "first_sequence": 24,
+            "last_sequence": 37,
+            "event_count": 14,
+            "bytes": 9821
+          }
+        ],
+        "total_events": 14,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      }
+    }
+  },
+  "chunks": [
+    {
+      "file": "events_0001.jsonl",
+      "first_sequence": 1,
+      "last_sequence": 43,
+      "event_count": 8,
+      "bytes": 1906
+    }
+  ],
+  "storage_close_errors": [],
+  "storage_close_verified": true
+}

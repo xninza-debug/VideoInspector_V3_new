@@ -1,0 +1,1531 @@
+================================================================
+          VideoInspector V3
+ Browser Observation & Collection Audit
+================================================================
+
+CDP endpoint 확인: http://127.0.0.1:9222
+브라우저: Chrome/160.0.8195.7
+
+현재 Chrome Beta 대상:
+  [1] 최신 무료 영화·드라마·예능·애니 다시보기 - 티비룸 | 
+
+연결 및 관찰을 시작했습니다.
+분석할 사이트는 수집기 실행 전에 Chrome Beta에서 열어 두세요.
+이제 영상 재생을 진행하세요. 필수 광고가 있으면 정상적인 재생 흐름도 관찰합니다.
+초기 페이지 접근 전 네트워크 요청은 기록되지 않으며, 현재 페이지/플레이어 상태부터 관찰합니다.
+광고 탭은 자동으로 닫지 않습니다. 필요한 관찰 후 Enter로 수집을 종료하세요.
+수집 중 CMD에 이벤트 수·증가 속도·저장 용량·이벤트 유형이 표시됩니다.
+
+수집 중입니다. Enter를 누르면 현재 세션을 종료합니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:01
+전체 이벤트        : 18
+이벤트 증가 속도   : 9.0 events/sec
+누적 저장 용량     : 44.3 KB
+  페이지 이벤트    : 16 / 43.9 KB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                               3
+  NETWORK_REQUEST                            2
+  PLAYER_OBSERVATION                         2
+  PAGE_FOCUS_CHANGED                         2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+  BROWSER_CONNECTED                          1
+  PAGE_VISIBILITY_OBSERVED                   1
+  PAGE_FOCUS_OBSERVED                        1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom51.org | 16 events | 43.9 KB
+    https://tvroom51.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:03
+전체 이벤트        : 334
+이벤트 증가 속도   : 197.1 events/sec
+누적 저장 용량     : 452.3 KB
+  페이지 이벤트    : 332 / 451.9 KB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_RESPONSE                         107
+  NETWORK_REQUEST_FINISHED                 107
+  NETWORK_REQUEST                          100
+  PLAYER_STATE                               4
+  PLAYER_OBSERVATION                         3
+  PAGE_FOCUS_CHANGED                         2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+  BROWSER_CONNECTED                          1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom51.org | 314 events | 405.7 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94
+  tvroom51.org | 18 events | 46.2 KB
+    https://tvroom51.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:05
+전체 이벤트        : 516
+이벤트 증가 속도   : 89.3 events/sec
+누적 저장 용량     : 744.7 KB
+  페이지 이벤트    : 514 / 744.3 KB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_RESPONSE                         191
+  NETWORK_REQUEST_FINISHED                 191
+  NETWORK_REQUEST                          109
+  PLAYER_STATE                               6
+  PLAYER_OBSERVATION                         5
+  PAGE_FOCUS_CHANGED                         2
+  FRAME_NAVIGATED                            2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom51.org | 326 events | 438.8 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94
+  tvroom51.org | 170 events | 259.3 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94/%ED%95%9C%EA%B5%AD/%EC%8B%9C%...
+  tvroom51.org | 18 events | 46.2 KB
+    https://tvroom51.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:07
+전체 이벤트        : 840
+이벤트 증가 속도   : 144.0 events/sec
+누적 저장 용량     : 1.2 MB
+  페이지 이벤트    : 838 / 1.2 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_RESPONSE                         296
+  NETWORK_REQUEST_FINISHED                 296
+  NETWORK_REQUEST                          216
+  PLAYER_STATE                               8
+  PLAYER_OBSERVATION                         7
+  FRAME_NAVIGATED                            3
+  PAGE_FOCUS_CHANGED                         2
+  PAGE_DOMCONTENTLOADED                      2
+  PAGE_LOAD                                  2
+  SESSION_START                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom51.org | 326 events | 491.7 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94/%ED%95%9C%EA%B5%AD/%EC%8B%9C%...
+  tvroom51.org | 326 events | 438.8 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94
+  tvroom51.org | 168 events | 255.8 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94/%ED%95%9C%EA%B5%AD/%EC%9D%B8%...
+  tvroom51.org | 18 events | 46.2 KB
+    https://tvroom51.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:09
+전체 이벤트        : 1,006
+이벤트 증가 속도   : 106.0 events/sec
+누적 저장 용량     : 1.5 MB
+  페이지 이벤트    : 1,004 / 1.5 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          324
+  NETWORK_RESPONSE                         322
+  NETWORK_REQUEST_FINISHED                 322
+  PLAYER_STATE                              10
+  PLAYER_OBSERVATION                         9
+  FRAME_NAVIGATED                            3
+  PAGE_DOMCONTENTLOADED                      3
+  PAGE_LOAD                                  3
+  PAGE_FOCUS_CHANGED                         2
+  SESSION_START                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom51.org | 334 events | 516.9 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94/%ED%95%9C%EA%B5%AD/%EC%9D%B8%...
+  tvroom51.org | 326 events | 491.7 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94/%ED%95%9C%EA%B5%AD/%EC%8B%9C%...
+  tvroom51.org | 326 events | 438.8 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94
+  tvroom51.org | 18 events | 46.2 KB
+    https://tvroom51.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:10
+전체 이벤트        : 1,015
+이벤트 증가 속도   : 5.0 events/sec
+누적 저장 용량     : 1.5 MB
+  페이지 이벤트    : 1,013 / 1.5 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          327
+  NETWORK_RESPONSE                         325
+  NETWORK_REQUEST_FINISHED                 324
+  PLAYER_STATE                              11
+  PLAYER_OBSERVATION                         9
+  FRAME_NAVIGATED                            3
+  PAGE_DOMCONTENTLOADED                      3
+  PAGE_LOAD                                  3
+  PAGE_FOCUS_CHANGED                         2
+  SESSION_START                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom51.org | 343 events | 530.1 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94/%ED%95%9C%EA%B5%AD/%EC%9D%B8%...
+  tvroom51.org | 326 events | 491.7 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94/%ED%95%9C%EA%B5%AD/%EC%8B%9C%...
+  tvroom51.org | 326 events | 438.8 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94
+  tvroom51.org | 18 events | 46.2 KB
+    https://tvroom51.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:12
+전체 이벤트        : 1,370
+이벤트 증가 속도   : 217.7 events/sec
+누적 저장 용량     : 2.2 MB
+  페이지 이벤트    : 1,368 / 2.2 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          439
+  NETWORK_RESPONSE                         439
+  NETWORK_REQUEST_FINISHED                 437
+  PLAYER_STATE                              15
+  PLAYER_OBSERVATION                        13
+  PAGE_FOCUS_CHANGED                         5
+  FRAME_NAVIGATED                            5
+  PAGE_DOMCONTENTLOADED                      4
+  PAGE_LOAD                                  4
+  SESSION_START                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom51.org | 355 events | 729.8 KB
+    https://tvroom51.org/video/%EC%A7%B1%EA%B5%AC-2026/%EB%B3%B8%ED%8E%B8
+  tvroom51.org | 343 events | 530.1 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94/%ED%95%9C%EA%B5%AD/%EC%9D%B8%...
+  tvroom51.org | 326 events | 491.7 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94/%ED%95%9C%EA%B5%AD/%EC%8B%9C%...
+  tvroom51.org | 326 events | 438.8 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94
+  tvroom51.org | 18 events | 46.2 KB
+    https://tvroom51.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:13
+전체 이벤트        : 1,395
+이벤트 증가 속도   : 16.5 events/sec
+누적 저장 용량     : 2.2 MB
+  페이지 이벤트    : 1,393 / 2.2 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          447
+  NETWORK_RESPONSE                         445
+  NETWORK_REQUEST_FINISHED                 444
+  PLAYER_STATE                              16
+  PLAYER_OBSERVATION                        14
+  PAGE_FOCUS_CHANGED                         6
+  FRAME_NAVIGATED                            5
+  PAGE_DOMCONTENTLOADED                      4
+  PAGE_LOAD                                  4
+  SESSION_START                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom51.org | 380 events | 781.5 KB
+    https://tvroom51.org/video/%EC%A7%B1%EA%B5%AC-2026/%EB%B3%B8%ED%8E%B8
+  tvroom51.org | 343 events | 530.1 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94/%ED%95%9C%EA%B5%AD/%EC%9D%B8%...
+  tvroom51.org | 326 events | 491.7 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94/%ED%95%9C%EA%B5%AD/%EC%8B%9C%...
+  tvroom51.org | 326 events | 438.8 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94
+  tvroom51.org | 18 events | 46.2 KB
+    https://tvroom51.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:15
+전체 이벤트        : 1,406
+이벤트 증가 속도   : 7.3 events/sec
+누적 저장 용량     : 2.3 MB
+  페이지 이벤트    : 1,404 / 2.3 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          450
+  NETWORK_RESPONSE                         448
+  NETWORK_REQUEST_FINISHED                 446
+  PLAYER_STATE                              17
+  PLAYER_OBSERVATION                        15
+  PAGE_FOCUS_CHANGED                         6
+  FRAME_NAVIGATED                            5
+  PAGE_DOMCONTENTLOADED                      4
+  PAGE_LOAD                                  4
+  PLAYER_PLAYING                             2
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom51.org | 391 events | 815.2 KB
+    https://tvroom51.org/video/%EC%A7%B1%EA%B5%AC-2026/%EB%B3%B8%ED%8E%B8
+  tvroom51.org | 343 events | 530.1 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94/%ED%95%9C%EA%B5%AD/%EC%9D%B8%...
+  tvroom51.org | 326 events | 491.7 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94/%ED%95%9C%EA%B5%AD/%EC%8B%9C%...
+  tvroom51.org | 326 events | 438.8 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94
+  tvroom51.org | 18 events | 46.2 KB
+    https://tvroom51.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:17
+전체 이벤트        : 1,433
+이벤트 증가 속도   : 17.5 events/sec
+누적 저장 용량     : 2.3 MB
+  페이지 이벤트    : 1,431 / 2.3 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          457
+  NETWORK_RESPONSE                         455
+  NETWORK_REQUEST_FINISHED                 452
+  PLAYER_STATE                              19
+  PLAYER_OBSERVATION                        17
+  PAGE_FOCUS_CHANGED                         6
+  FRAME_NAVIGATED                            5
+  PAGE_DOMCONTENTLOADED                      4
+  PAGE_LOAD                                  4
+  PLAYER_PLAYING                             4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom51.org | 418 events | 895.8 KB
+    https://tvroom51.org/video/%EC%A7%B1%EA%B5%AC-2026/%EB%B3%B8%ED%8E%B8
+  tvroom51.org | 343 events | 530.1 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94/%ED%95%9C%EA%B5%AD/%EC%9D%B8%...
+  tvroom51.org | 326 events | 491.7 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94/%ED%95%9C%EA%B5%AD/%EC%8B%9C%...
+  tvroom51.org | 326 events | 438.8 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94
+  tvroom51.org | 18 events | 46.2 KB
+    https://tvroom51.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:18
+전체 이벤트        : 1,456
+이벤트 증가 속도   : 15.2 events/sec
+누적 저장 용량     : 2.4 MB
+  페이지 이벤트    : 1,454 / 2.4 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          464
+  NETWORK_RESPONSE                         461
+  NETWORK_REQUEST_FINISHED                 458
+  PLAYER_STATE                              20
+  PLAYER_OBSERVATION                        18
+  PAGE_FOCUS_CHANGED                         6
+  FRAME_NAVIGATED                            5
+  PLAYER_PLAYING                             5
+  PAGE_DOMCONTENTLOADED                      4
+  PAGE_LOAD                                  4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom51.org | 441 events | 951.9 KB
+    https://tvroom51.org/video/%EC%A7%B1%EA%B5%AC-2026/%EB%B3%B8%ED%8E%B8
+  tvroom51.org | 343 events | 530.1 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94/%ED%95%9C%EA%B5%AD/%EC%9D%B8%...
+  tvroom51.org | 326 events | 491.7 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94/%ED%95%9C%EA%B5%AD/%EC%8B%9C%...
+  tvroom51.org | 326 events | 438.8 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94
+  tvroom51.org | 18 events | 46.2 KB
+    https://tvroom51.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:20
+전체 이벤트        : 1,484
+이벤트 증가 속도   : 17.9 events/sec
+누적 저장 용량     : 2.5 MB
+  페이지 이벤트    : 1,482 / 2.5 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          471
+  NETWORK_RESPONSE                         468
+  NETWORK_REQUEST_FINISHED                 466
+  PLAYER_STATE                              22
+  PLAYER_OBSERVATION                        20
+  PLAYER_PLAYING                             7
+  PAGE_FOCUS_CHANGED                         6
+  FRAME_NAVIGATED                            5
+  PAGE_DOMCONTENTLOADED                      4
+  PAGE_LOAD                                  4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom51.org | 469 events | 1.0 MB
+    https://tvroom51.org/video/%EC%A7%B1%EA%B5%AC-2026/%EB%B3%B8%ED%8E%B8
+  tvroom51.org | 343 events | 530.1 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94/%ED%95%9C%EA%B5%AD/%EC%9D%B8%...
+  tvroom51.org | 326 events | 491.7 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94/%ED%95%9C%EA%B5%AD/%EC%8B%9C%...
+  tvroom51.org | 326 events | 438.8 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94
+  tvroom51.org | 18 events | 46.2 KB
+    https://tvroom51.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:21
+전체 이벤트        : 1,507
+이벤트 증가 속도   : 15.1 events/sec
+누적 저장 용량     : 2.5 MB
+  페이지 이벤트    : 1,505 / 2.5 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          478
+  NETWORK_RESPONSE                         474
+  NETWORK_REQUEST_FINISHED                 472
+  PLAYER_STATE                              23
+  PLAYER_OBSERVATION                        21
+  PLAYER_PLAYING                             8
+  PAGE_FOCUS_CHANGED                         6
+  FRAME_NAVIGATED                            5
+  PAGE_DOMCONTENTLOADED                      4
+  PAGE_LOAD                                  4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom51.org | 491 events | 1.1 MB
+    https://tvroom51.org/video/%EC%A7%B1%EA%B5%AC-2026/%EB%B3%B8%ED%8E%B8
+  tvroom51.org | 343 events | 530.1 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94/%ED%95%9C%EA%B5%AD/%EC%9D%B8%...
+  tvroom51.org | 326 events | 491.7 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94/%ED%95%9C%EA%B5%AD/%EC%8B%9C%...
+  tvroom51.org | 327 events | 439.4 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94
+  tvroom51.org | 18 events | 46.2 KB
+    https://tvroom51.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:23
+전체 이벤트        : 1,519
+이벤트 증가 속도   : 7.7 events/sec
+누적 저장 용량     : 2.6 MB
+  페이지 이벤트    : 1,517 / 2.6 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          479
+  NETWORK_RESPONSE                         476
+  NETWORK_REQUEST_FINISHED                 474
+  PLAYER_STATE                              25
+  PLAYER_OBSERVATION                        23
+  PLAYER_PLAYING                            10
+  PAGE_FOCUS_CHANGED                         6
+  FRAME_NAVIGATED                            5
+  PAGE_DOMCONTENTLOADED                      4
+  PAGE_LOAD                                  4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom51.org | 502 events | 1.1 MB
+    https://tvroom51.org/video/%EC%A7%B1%EA%B5%AC-2026/%EB%B3%B8%ED%8E%B8
+  tvroom51.org | 343 events | 530.1 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94/%ED%95%9C%EA%B5%AD/%EC%9D%B8%...
+  tvroom51.org | 327 events | 492.4 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94/%ED%95%9C%EA%B5%AD/%EC%8B%9C%...
+  tvroom51.org | 327 events | 439.4 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94
+  tvroom51.org | 18 events | 46.2 KB
+    https://tvroom51.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:24
+전체 이벤트        : 1,524
+이벤트 증가 속도   : 3.2 events/sec
+누적 저장 용량     : 2.6 MB
+  페이지 이벤트    : 1,522 / 2.6 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          480
+  NETWORK_RESPONSE                         477
+  NETWORK_REQUEST_FINISHED                 474
+  PLAYER_STATE                              26
+  PLAYER_OBSERVATION                        24
+  PLAYER_PLAYING                            10
+  PAGE_FOCUS_CHANGED                         7
+  FRAME_NAVIGATED                            5
+  PAGE_DOMCONTENTLOADED                      4
+  PAGE_LOAD                                  4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom51.org | 507 events | 1.1 MB
+    https://tvroom51.org/video/%EC%A7%B1%EA%B5%AC-2026/%EB%B3%B8%ED%8E%B8
+  tvroom51.org | 343 events | 530.1 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94/%ED%95%9C%EA%B5%AD/%EC%9D%B8%...
+  tvroom51.org | 327 events | 492.4 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94/%ED%95%9C%EA%B5%AD/%EC%8B%9C%...
+  tvroom51.org | 327 events | 439.4 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94
+  tvroom51.org | 18 events | 46.2 KB
+    https://tvroom51.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:26
+전체 이벤트        : 1,844
+이벤트 증가 속도   : 203.7 events/sec
+누적 저장 용량     : 3.0 MB
+  페이지 이벤트    : 1,842 / 3.0 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          587
+  NETWORK_RESPONSE                         584
+  NETWORK_REQUEST_FINISHED                 571
+  PLAYER_STATE                              28
+  PLAYER_OBSERVATION                        26
+  PLAYER_PLAYING                            10
+  PAGE_FOCUS_CHANGED                         8
+  FRAME_NAVIGATED                            6
+  PAGE_DOMCONTENTLOADED                      5
+  PAGE_LOAD                                  5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom51.org | 508 events | 1.1 MB
+    https://tvroom51.org/video/%EC%A7%B1%EA%B5%AC-2026/%EB%B3%B8%ED%8E%B8
+  tvroom51.org | 343 events | 530.1 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94/%ED%95%9C%EA%B5%AD/%EC%9D%B8%...
+  tvroom51.org | 327 events | 492.4 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94/%ED%95%9C%EA%B5%AD/%EC%8B%9C%...
+  tvroom51.org | 319 events | 447.8 KB
+    https://tvroom51.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom51.org | 327 events | 439.4 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:27
+전체 이벤트        : 1,859
+이벤트 증가 속도   : 9.9 events/sec
+누적 저장 용량     : 3.1 MB
+  페이지 이벤트    : 1,857 / 3.1 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          588
+  NETWORK_RESPONSE                         584
+  NETWORK_REQUEST_FINISHED                 582
+  PLAYER_STATE                              29
+  PLAYER_OBSERVATION                        27
+  PLAYER_PLAYING                            10
+  PAGE_FOCUS_CHANGED                         8
+  FRAME_NAVIGATED                            6
+  PAGE_DOMCONTENTLOADED                      5
+  PAGE_LOAD                                  5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom51.org | 509 events | 1.1 MB
+    https://tvroom51.org/video/%EC%A7%B1%EA%B5%AC-2026/%EB%B3%B8%ED%8E%B8
+  tvroom51.org | 343 events | 530.1 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94/%ED%95%9C%EA%B5%AD/%EC%9D%B8%...
+  tvroom51.org | 327 events | 492.4 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94/%ED%95%9C%EA%B5%AD/%EC%8B%9C%...
+  tvroom51.org | 333 events | 474.2 KB
+    https://tvroom51.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom51.org | 327 events | 439.4 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:29
+전체 이벤트        : 1,868
+이벤트 증가 속도   : 5.9 events/sec
+누적 저장 용량     : 3.1 MB
+  페이지 이벤트    : 1,866 / 3.1 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          590
+  NETWORK_RESPONSE                         587
+  NETWORK_REQUEST_FINISHED                 585
+  PLAYER_STATE                              30
+  PLAYER_OBSERVATION                        27
+  PLAYER_PLAYING                            10
+  PAGE_FOCUS_CHANGED                         8
+  FRAME_NAVIGATED                            6
+  PAGE_DOMCONTENTLOADED                      5
+  PAGE_LOAD                                  5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom51.org | 509 events | 1.1 MB
+    https://tvroom51.org/video/%EC%A7%B1%EA%B5%AC-2026/%EB%B3%B8%ED%8E%B8
+  tvroom51.org | 343 events | 530.1 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94/%ED%95%9C%EA%B5%AD/%EC%9D%B8%...
+  tvroom51.org | 327 events | 492.4 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94/%ED%95%9C%EA%B5%AD/%EC%8B%9C%...
+  tvroom51.org | 342 events | 483.7 KB
+    https://tvroom51.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom51.org | 327 events | 439.4 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:30
+전체 이벤트        : 1,870
+이벤트 증가 속도   : 1.3 events/sec
+누적 저장 용량     : 3.1 MB
+  페이지 이벤트    : 1,868 / 3.1 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          590
+  NETWORK_RESPONSE                         587
+  NETWORK_REQUEST_FINISHED                 585
+  PLAYER_STATE                              32
+  PLAYER_OBSERVATION                        27
+  PLAYER_PLAYING                            10
+  PAGE_FOCUS_CHANGED                         8
+  FRAME_NAVIGATED                            6
+  PAGE_DOMCONTENTLOADED                      5
+  PAGE_LOAD                                  5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom51.org | 509 events | 1.1 MB
+    https://tvroom51.org/video/%EC%A7%B1%EA%B5%AC-2026/%EB%B3%B8%ED%8E%B8
+  tvroom51.org | 343 events | 530.1 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94/%ED%95%9C%EA%B5%AD/%EC%9D%B8%...
+  tvroom51.org | 327 events | 492.4 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94/%ED%95%9C%EA%B5%AD/%EC%8B%9C%...
+  tvroom51.org | 344 events | 484.7 KB
+    https://tvroom51.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom51.org | 327 events | 439.4 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:32
+전체 이벤트        : 1,871
+이벤트 증가 속도   : 0.7 events/sec
+누적 저장 용량     : 3.1 MB
+  페이지 이벤트    : 1,869 / 3.1 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          590
+  NETWORK_RESPONSE                         587
+  NETWORK_REQUEST_FINISHED                 585
+  PLAYER_STATE                              33
+  PLAYER_OBSERVATION                        27
+  PLAYER_PLAYING                            10
+  PAGE_FOCUS_CHANGED                         8
+  FRAME_NAVIGATED                            6
+  PAGE_DOMCONTENTLOADED                      5
+  PAGE_LOAD                                  5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom51.org | 509 events | 1.1 MB
+    https://tvroom51.org/video/%EC%A7%B1%EA%B5%AC-2026/%EB%B3%B8%ED%8E%B8
+  tvroom51.org | 343 events | 530.1 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94/%ED%95%9C%EA%B5%AD/%EC%9D%B8%...
+  tvroom51.org | 327 events | 492.4 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94/%ED%95%9C%EA%B5%AD/%EC%8B%9C%...
+  tvroom51.org | 345 events | 485.2 KB
+    https://tvroom51.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom51.org | 327 events | 439.4 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:33
+전체 이벤트        : 1,892
+이벤트 증가 속도   : 13.3 events/sec
+누적 저장 용량     : 3.1 MB
+  페이지 이벤트    : 1,890 / 3.1 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          596
+  NETWORK_RESPONSE                         593
+  NETWORK_REQUEST_FINISHED                 591
+  PLAYER_STATE                              35
+  PLAYER_OBSERVATION                        28
+  PLAYER_PLAYING                            10
+  PAGE_FOCUS_CHANGED                         8
+  FRAME_NAVIGATED                            6
+  PAGE_DOMCONTENTLOADED                      5
+  PAGE_LOAD                                  5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom51.org | 509 events | 1.1 MB
+    https://tvroom51.org/video/%EC%A7%B1%EA%B5%AC-2026/%EB%B3%B8%ED%8E%B8
+  tvroom51.org | 343 events | 530.1 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94/%ED%95%9C%EA%B5%AD/%EC%9D%B8%...
+  tvroom51.org | 366 events | 528.5 KB
+    https://tvroom51.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom51.org | 327 events | 492.4 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94/%ED%95%9C%EA%B5%AD/%EC%8B%9C%...
+  tvroom51.org | 327 events | 439.4 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:35
+전체 이벤트        : 1,897
+이벤트 증가 속도   : 3.3 events/sec
+누적 저장 용량     : 3.1 MB
+  페이지 이벤트    : 1,895 / 3.1 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          597
+  NETWORK_RESPONSE                         594
+  NETWORK_REQUEST_FINISHED                 592
+  PLAYER_STATE                              36
+  PLAYER_OBSERVATION                        29
+  PLAYER_PLAYING                            10
+  PAGE_FOCUS_CHANGED                         8
+  FRAME_NAVIGATED                            6
+  PAGE_DOMCONTENTLOADED                      5
+  PAGE_LOAD                                  5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom51.org | 509 events | 1.1 MB
+    https://tvroom51.org/video/%EC%A7%B1%EA%B5%AC-2026/%EB%B3%B8%ED%8E%B8
+  tvroom51.org | 371 events | 550.1 KB
+    https://tvroom51.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom51.org | 343 events | 530.1 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94/%ED%95%9C%EA%B5%AD/%EC%9D%B8%...
+  tvroom51.org | 327 events | 492.4 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94/%ED%95%9C%EA%B5%AD/%EC%8B%9C%...
+  tvroom51.org | 327 events | 439.4 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:37
+전체 이벤트        : 2,090
+이벤트 증가 속도   : 77.4 events/sec
+누적 저장 용량     : 3.4 MB
+  페이지 이벤트    : 2,088 / 3.4 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_RESPONSE                         687
+  NETWORK_REQUEST_FINISHED                 685
+  NETWORK_REQUEST                          599
+  PLAYER_STATE                              38
+  PLAYER_OBSERVATION                        31
+  PLAYER_PLAYING                            10
+  PAGE_FOCUS_CHANGED                         8
+  FRAME_NAVIGATED                            7
+  PAGE_DOMCONTENTLOADED                      5
+  PAGE_LOAD                                  5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom51.org | 509 events | 1.1 MB
+    https://tvroom51.org/video/%EC%A7%B1%EA%B5%AC-2026/%EB%B3%B8%ED%8E%B8
+  tvroom51.org | 376 events | 573.6 KB
+    https://tvroom51.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom51.org | 343 events | 530.1 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94/%ED%95%9C%EA%B5%AD/%EC%9D%B8%...
+  tvroom51.org | 327 events | 492.4 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94/%ED%95%9C%EA%B5%AD/%EC%8B%9C%...
+  tvroom51.org | 327 events | 439.4 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:39
+전체 이벤트        : 2,463
+이벤트 증가 속도   : 215.7 events/sec
+누적 저장 용량     : 4.0 MB
+  페이지 이벤트    : 2,461 / 4.0 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_RESPONSE                         816
+  NETWORK_REQUEST_FINISHED                 814
+  NETWORK_REQUEST                          706
+  PLAYER_STATE                              40
+  PLAYER_OBSERVATION                        32
+  PLAYER_PLAYING                            10
+  PAGE_FOCUS_CHANGED                         8
+  FRAME_NAVIGATED                            8
+  PAGE_DOMCONTENTLOADED                      7
+  PAGE_LOAD                                  7
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom51.org | 509 events | 1.1 MB
+    https://tvroom51.org/video/%EC%A7%B1%EA%B5%AC-2026/%EB%B3%B8%ED%8E%B8
+  tvroom51.org | 376 events | 573.6 KB
+    https://tvroom51.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom51.org | 343 events | 530.1 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94/%ED%95%9C%EA%B5%AD/%EC%9D%B8%...
+  tvroom51.org | 327 events | 492.4 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94/%ED%95%9C%EA%B5%AD/%EC%8B%9C%...
+  tvroom51.org | 298 events | 448.7 KB
+    https://tvroom51.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:41
+전체 이벤트        : 2,726
+이벤트 증가 속도   : 144.7 events/sec
+누적 저장 용량     : 4.4 MB
+  페이지 이벤트    : 2,724 / 4.4 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_RESPONSE                         886
+  NETWORK_REQUEST_FINISHED                 884
+  NETWORK_REQUEST                          825
+  PLAYER_STATE                              41
+  PLAYER_OBSERVATION                        33
+  PLAYER_PLAYING                            10
+  FRAME_NAVIGATED                            9
+  PAGE_FOCUS_CHANGED                         8
+  PAGE_DOMCONTENTLOADED                      7
+  PAGE_LOAD                                  7
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom51.org | 509 events | 1.1 MB
+    https://tvroom51.org/video/%EC%A7%B1%EA%B5%AC-2026/%EB%B3%B8%ED%8E%B8
+  tvroom51.org | 426 events | 633.8 KB
+    https://tvroom51.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  tvroom51.org | 376 events | 573.6 KB
+    https://tvroom51.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom51.org | 343 events | 530.1 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94/%ED%95%9C%EA%B5%AD/%EC%9D%B8%...
+  tvroom51.org | 327 events | 492.4 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94/%ED%95%9C%EA%B5%AD/%EC%8B%9C%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:42
+전체 이벤트        : 2,925
+이벤트 증가 속도   : 129.7 events/sec
+누적 저장 용량     : 4.8 MB
+  페이지 이벤트    : 2,923 / 4.8 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          931
+  NETWORK_RESPONSE                         927
+  NETWORK_REQUEST_FINISHED                 923
+  PLAYER_STATE                              45
+  PLAYER_OBSERVATION                        36
+  PAGE_FOCUS_CHANGED                        11
+  FRAME_NAVIGATED                           10
+  PLAYER_PLAYING                            10
+  PAGE_DOMCONTENTLOADED                      8
+  PAGE_LOAD                                  8
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom51.org | 509 events | 1.1 MB
+    https://tvroom51.org/video/%EC%A7%B1%EA%B5%AC-2026/%EB%B3%B8%ED%8E%B8
+  tvroom51.org | 334 events | 693.9 KB
+    https://tvroom51.org/video/%EA%B9%80%EB%B6%80%EC%9E%A5-2026/%EB%8D%94-%EC%9...
+  tvroom51.org | 426 events | 633.8 KB
+    https://tvroom51.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  tvroom51.org | 376 events | 573.6 KB
+    https://tvroom51.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom51.org | 343 events | 530.1 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94/%ED%95%9C%EA%B5%AD/%EC%9D%B8%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:44
+전체 이벤트        : 2,946
+이벤트 증가 속도   : 13.8 events/sec
+누적 저장 용량     : 4.9 MB
+  페이지 이벤트    : 2,944 / 4.9 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          936
+  NETWORK_RESPONSE                         932
+  NETWORK_REQUEST_FINISHED                 929
+  PLAYER_STATE                              47
+  PLAYER_OBSERVATION                        37
+  PAGE_FOCUS_CHANGED                        13
+  FRAME_NAVIGATED                           10
+  PLAYER_PLAYING                            10
+  PAGE_DOMCONTENTLOADED                      8
+  PAGE_LOAD                                  8
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom51.org | 509 events | 1.1 MB
+    https://tvroom51.org/video/%EC%A7%B1%EA%B5%AC-2026/%EB%B3%B8%ED%8E%B8
+  tvroom51.org | 355 events | 737.8 KB
+    https://tvroom51.org/video/%EA%B9%80%EB%B6%80%EC%9E%A5-2026/%EB%8D%94-%EC%9...
+  tvroom51.org | 426 events | 633.8 KB
+    https://tvroom51.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  tvroom51.org | 376 events | 573.6 KB
+    https://tvroom51.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom51.org | 343 events | 530.1 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94/%ED%95%9C%EA%B5%AD/%EC%9D%B8%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:46
+전체 이벤트        : 3,252
+이벤트 증가 속도   : 128.9 events/sec
+누적 저장 용량     : 5.3 MB
+  페이지 이벤트    : 3,250 / 5.3 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_RESPONSE                       1,041
+  NETWORK_REQUEST_FINISHED               1,037
+  NETWORK_REQUEST                        1,011
+  PLAYER_STATE                              49
+  PLAYER_OBSERVATION                        39
+  PAGE_FOCUS_CHANGED                        15
+  FRAME_NAVIGATED                           12
+  PLAYER_PLAYING                            10
+  PAGE_DOMCONTENTLOADED                      9
+  PAGE_LOAD                                  9
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom51.org | 509 events | 1.1 MB
+    https://tvroom51.org/video/%EC%A7%B1%EA%B5%AC-2026/%EB%B3%B8%ED%8E%B8
+  tvroom51.org | 359 events | 743.7 KB
+    https://tvroom51.org/video/%EA%B9%80%EB%B6%80%EC%9E%A5-2026/%EB%8D%94-%EC%9...
+  tvroom51.org | 426 events | 633.8 KB
+    https://tvroom51.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  tvroom51.org | 376 events | 573.6 KB
+    https://tvroom51.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom51.org | 343 events | 530.1 KB
+    https://tvroom51.org/video/%EC%98%81%ED%99%94/%ED%95%9C%EA%B5%AD/%EC%9D%B8%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:48
+전체 이벤트        : 3,335
+이벤트 증가 속도   : 54.3 events/sec
+누적 저장 용량     : 5.6 MB
+  페이지 이벤트    : 3,333 / 5.6 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                        1,060
+  NETWORK_RESPONSE                       1,055
+  NETWORK_REQUEST_FINISHED               1,051
+  PLAYER_STATE                              51
+  PLAYER_OBSERVATION                        41
+  PAGE_FOCUS_CHANGED                        17
+  FRAME_NAVIGATED                           12
+  PLAYER_PLAYING                            10
+  PAGE_DOMCONTENTLOADED                      9
+  PAGE_LOAD                                  9
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom51.org | 509 events | 1.1 MB
+    https://tvroom51.org/video/%EC%A7%B1%EA%B5%AC-2026/%EB%B3%B8%ED%8E%B8
+  tvroom51.org | 385 events | 775.0 KB
+    https://tvroom51.org/video/%EA%B9%80%EB%B6%80%EC%9E%A5-2026/%EC%B5%9C%EC%A2...
+  tvroom51.org | 359 events | 743.7 KB
+    https://tvroom51.org/video/%EA%B9%80%EB%B6%80%EC%9E%A5-2026/%EB%8D%94-%EC%9...
+  tvroom51.org | 426 events | 633.8 KB
+    https://tvroom51.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  tvroom51.org | 376 events | 573.6 KB
+    https://tvroom51.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:49
+전체 이벤트        : 3,357
+이벤트 증가 속도   : 14.0 events/sec
+누적 저장 용량     : 5.7 MB
+  페이지 이벤트    : 3,355 / 5.7 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                        1,065
+  NETWORK_RESPONSE                       1,060
+  NETWORK_REQUEST_FINISHED               1,056
+  PLAYER_STATE                              53
+  PLAYER_OBSERVATION                        43
+  PAGE_FOCUS_CHANGED                        18
+  FRAME_NAVIGATED                           12
+  PLAYER_PLAYING                            12
+  PAGE_DOMCONTENTLOADED                      9
+  PAGE_LOAD                                  9
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom51.org | 509 events | 1.1 MB
+    https://tvroom51.org/video/%EC%A7%B1%EA%B5%AC-2026/%EB%B3%B8%ED%8E%B8
+  tvroom51.org | 407 events | 841.2 KB
+    https://tvroom51.org/video/%EA%B9%80%EB%B6%80%EC%9E%A5-2026/%EC%B5%9C%EC%A2...
+  tvroom51.org | 359 events | 743.7 KB
+    https://tvroom51.org/video/%EA%B9%80%EB%B6%80%EC%9E%A5-2026/%EB%8D%94-%EC%9...
+  tvroom51.org | 426 events | 633.8 KB
+    https://tvroom51.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  tvroom51.org | 376 events | 573.6 KB
+    https://tvroom51.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:51
+전체 이벤트        : 3,372
+이벤트 증가 속도   : 10.0 events/sec
+누적 저장 용량     : 5.8 MB
+  페이지 이벤트    : 3,370 / 5.8 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                        1,069
+  NETWORK_RESPONSE                       1,064
+  NETWORK_REQUEST_FINISHED               1,060
+  PLAYER_STATE                              54
+  PLAYER_OBSERVATION                        44
+  PAGE_FOCUS_CHANGED                        18
+  PLAYER_PLAYING                            13
+  FRAME_NAVIGATED                           12
+  PAGE_DOMCONTENTLOADED                      9
+  PAGE_LOAD                                  9
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom51.org | 509 events | 1.1 MB
+    https://tvroom51.org/video/%EC%A7%B1%EA%B5%AC-2026/%EB%B3%B8%ED%8E%B8
+  tvroom51.org | 422 events | 885.7 KB
+    https://tvroom51.org/video/%EA%B9%80%EB%B6%80%EC%9E%A5-2026/%EC%B5%9C%EC%A2...
+  tvroom51.org | 359 events | 743.7 KB
+    https://tvroom51.org/video/%EA%B9%80%EB%B6%80%EC%9E%A5-2026/%EB%8D%94-%EC%9...
+  tvroom51.org | 426 events | 633.8 KB
+    https://tvroom51.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  tvroom51.org | 376 events | 573.6 KB
+    https://tvroom51.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:53
+전체 이벤트        : 3,398
+이벤트 증가 속도   : 16.7 events/sec
+누적 저장 용량     : 5.8 MB
+  페이지 이벤트    : 3,396 / 5.8 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                        1,075
+  NETWORK_RESPONSE                       1,071
+  NETWORK_REQUEST_FINISHED               1,067
+  PLAYER_STATE                              56
+  PLAYER_OBSERVATION                        46
+  PAGE_FOCUS_CHANGED                        18
+  PLAYER_PLAYING                            15
+  FRAME_NAVIGATED                           12
+  PAGE_DOMCONTENTLOADED                      9
+  PAGE_LOAD                                  9
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom51.org | 509 events | 1.1 MB
+    https://tvroom51.org/video/%EC%A7%B1%EA%B5%AC-2026/%EB%B3%B8%ED%8E%B8
+  tvroom51.org | 448 events | 966.3 KB
+    https://tvroom51.org/video/%EA%B9%80%EB%B6%80%EC%9E%A5-2026/%EC%B5%9C%EC%A2...
+  tvroom51.org | 359 events | 743.7 KB
+    https://tvroom51.org/video/%EA%B9%80%EB%B6%80%EC%9E%A5-2026/%EB%8D%94-%EC%9...
+  tvroom51.org | 426 events | 633.8 KB
+    https://tvroom51.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  tvroom51.org | 376 events | 573.6 KB
+    https://tvroom51.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:54
+전체 이벤트        : 3,402
+이벤트 증가 속도   : 2.6 events/sec
+누적 저장 용량     : 5.8 MB
+  페이지 이벤트    : 3,400 / 5.8 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                        1,075
+  NETWORK_RESPONSE                       1,071
+  NETWORK_REQUEST_FINISHED               1,067
+  PLAYER_STATE                              57
+  PLAYER_OBSERVATION                        47
+  PAGE_FOCUS_CHANGED                        18
+  PLAYER_PLAYING                            16
+  FRAME_NAVIGATED                           12
+  PAGE_DOMCONTENTLOADED                      9
+  PAGE_LOAD                                  9
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom51.org | 509 events | 1.1 MB
+    https://tvroom51.org/video/%EC%A7%B1%EA%B5%AC-2026/%EB%B3%B8%ED%8E%B8
+  tvroom51.org | 451 events | 985.7 KB
+    https://tvroom51.org/video/%EA%B9%80%EB%B6%80%EC%9E%A5-2026/%EC%B5%9C%EC%A2...
+  tvroom51.org | 359 events | 743.7 KB
+    https://tvroom51.org/video/%EA%B9%80%EB%B6%80%EC%9E%A5-2026/%EB%8D%94-%EC%9...
+  tvroom51.org | 426 events | 633.8 KB
+    https://tvroom51.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  tvroom51.org | 377 events | 574.1 KB
+    https://tvroom51.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:56
+전체 이벤트        : 3,409
+이벤트 증가 속도   : 4.5 events/sec
+누적 저장 용량     : 5.9 MB
+  페이지 이벤트    : 3,407 / 5.9 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                        1,076
+  NETWORK_RESPONSE                       1,072
+  NETWORK_REQUEST_FINISHED               1,067
+  PLAYER_STATE                              59
+  PLAYER_OBSERVATION                        48
+  PAGE_FOCUS_CHANGED                        18
+  PLAYER_PLAYING                            16
+  FRAME_NAVIGATED                           12
+  PAGE_DOMCONTENTLOADED                      9
+  PAGE_LOAD                                  9
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom51.org | 509 events | 1.1 MB
+    https://tvroom51.org/video/%EC%A7%B1%EA%B5%AC-2026/%EB%B3%B8%ED%8E%B8
+  tvroom51.org | 457 events | 1,009.9 KB
+    https://tvroom51.org/video/%EA%B9%80%EB%B6%80%EC%9E%A5-2026/%EC%B5%9C%EC%A2...
+  tvroom51.org | 359 events | 743.7 KB
+    https://tvroom51.org/video/%EA%B9%80%EB%B6%80%EC%9E%A5-2026/%EB%8D%94-%EC%9...
+  tvroom51.org | 426 events | 633.8 KB
+    https://tvroom51.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  tvroom51.org | 377 events | 574.1 KB
+    https://tvroom51.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:57
+전체 이벤트        : 3,719
+이벤트 증가 속도   : 170.3 events/sec
+누적 저장 용량     : 6.5 MB
+  페이지 이벤트    : 3,717 / 6.5 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_RESPONSE                       1,174
+  NETWORK_REQUEST                        1,172
+  NETWORK_REQUEST_FINISHED               1,168
+  PLAYER_STATE                              61
+  PLAYER_OBSERVATION                        50
+  PAGE_FOCUS_CHANGED                        19
+  PLAYER_PLAYING                            16
+  FRAME_NAVIGATED                           14
+  PAGE_DOMCONTENTLOADED                     10
+  PAGE_LOAD                                 10
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom51.org | 509 events | 1.1 MB
+    https://tvroom51.org/video/%EC%A7%B1%EA%B5%AC-2026/%EB%B3%B8%ED%8E%B8
+  tvroom51.org | 458 events | 1,010.8 KB
+    https://tvroom51.org/video/%EA%B9%80%EB%B6%80%EC%9E%A5-2026/%EC%B5%9C%EC%A2...
+  tvroom51.org | 359 events | 743.7 KB
+    https://tvroom51.org/video/%EA%B9%80%EB%B6%80%EC%9E%A5-2026/%EB%8D%94-%EC%9...
+  tvroom51.org | 426 events | 633.8 KB
+    https://tvroom51.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  tvroom51.org | 310 events | 605.0 KB
+    https://tvroom51.org/video/%EA%B9%80%EB%B6%80%EC%9E%A5-2026/%EC%A0%9C6%ED%9...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:59
+전체 이벤트        : 3,792
+이벤트 증가 속도   : 47.9 events/sec
+누적 저장 용량     : 6.6 MB
+  페이지 이벤트    : 3,790 / 6.6 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                        1,198
+  NETWORK_RESPONSE                       1,194
+  NETWORK_REQUEST_FINISHED               1,188
+  PLAYER_STATE                              62
+  PLAYER_OBSERVATION                        52
+  PAGE_FOCUS_CHANGED                        20
+  PLAYER_PLAYING                            17
+  FRAME_NAVIGATED                           14
+  PAGE_DOMCONTENTLOADED                     10
+  PAGE_LOAD                                 10
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom51.org | 509 events | 1.1 MB
+    https://tvroom51.org/video/%EC%A7%B1%EA%B5%AC-2026/%EB%B3%B8%ED%8E%B8
+  tvroom51.org | 458 events | 1,010.8 KB
+    https://tvroom51.org/video/%EA%B9%80%EB%B6%80%EC%9E%A5-2026/%EC%B5%9C%EC%A2...
+  tvroom51.org | 382 events | 747.1 KB
+    https://tvroom51.org/video/%EA%B9%80%EB%B6%80%EC%9E%A5-2026/%EC%A0%9C6%ED%9...
+  tvroom51.org | 360 events | 744.3 KB
+    https://tvroom51.org/video/%EA%B9%80%EB%B6%80%EC%9E%A5-2026/%EB%8D%94-%EC%9...
+  tvroom51.org | 426 events | 633.8 KB
+    https://tvroom51.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:01
+전체 이벤트        : 3,814
+이벤트 증가 속도   : 14.2 events/sec
+누적 저장 용량     : 6.7 MB
+  페이지 이벤트    : 3,812 / 6.7 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                        1,204
+  NETWORK_RESPONSE                       1,199
+  NETWORK_REQUEST_FINISHED               1,192
+  PLAYER_STATE                              64
+  PLAYER_OBSERVATION                        54
+  PAGE_FOCUS_CHANGED                        20
+  PLAYER_PLAYING                            17
+  FRAME_NAVIGATED                           14
+  PAGE_DOMCONTENTLOADED                     10
+  PAGE_LOAD                                 10
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom51.org | 509 events | 1.1 MB
+    https://tvroom51.org/video/%EC%A7%B1%EA%B5%AC-2026/%EB%B3%B8%ED%8E%B8
+  tvroom51.org | 458 events | 1,010.8 KB
+    https://tvroom51.org/video/%EA%B9%80%EB%B6%80%EC%9E%A5-2026/%EC%B5%9C%EC%A2...
+  tvroom51.org | 404 events | 816.5 KB
+    https://tvroom51.org/video/%EA%B9%80%EB%B6%80%EC%9E%A5-2026/%EC%A0%9C6%ED%9...
+  tvroom51.org | 360 events | 744.3 KB
+    https://tvroom51.org/video/%EA%B9%80%EB%B6%80%EC%9E%A5-2026/%EB%8D%94-%EC%9...
+  tvroom51.org | 426 events | 633.8 KB
+    https://tvroom51.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:02
+전체 이벤트        : 3,830
+이벤트 증가 속도   : 10.6 events/sec
+누적 저장 용량     : 6.7 MB
+  페이지 이벤트    : 3,828 / 6.7 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                        1,208
+  NETWORK_RESPONSE                       1,203
+  NETWORK_REQUEST_FINISHED               1,196
+  PLAYER_STATE                              65
+  PLAYER_OBSERVATION                        55
+  PAGE_FOCUS_CHANGED                        20
+  PLAYER_PLAYING                            18
+  FRAME_NAVIGATED                           14
+  PAGE_DOMCONTENTLOADED                     10
+  PAGE_LOAD                                 10
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom51.org | 509 events | 1.1 MB
+    https://tvroom51.org/video/%EC%A7%B1%EA%B5%AC-2026/%EB%B3%B8%ED%8E%B8
+  tvroom51.org | 459 events | 1,011.3 KB
+    https://tvroom51.org/video/%EA%B9%80%EB%B6%80%EC%9E%A5-2026/%EC%B5%9C%EC%A2...
+  tvroom51.org | 419 events | 860.8 KB
+    https://tvroom51.org/video/%EA%B9%80%EB%B6%80%EC%9E%A5-2026/%EC%A0%9C6%ED%9...
+  tvroom51.org | 360 events | 744.3 KB
+    https://tvroom51.org/video/%EA%B9%80%EB%B6%80%EC%9E%A5-2026/%EB%8D%94-%EC%9...
+  tvroom51.org | 426 events | 633.8 KB
+    https://tvroom51.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:04
+전체 이벤트        : 3,845
+이벤트 증가 속도   : 9.6 events/sec
+누적 저장 용량     : 6.8 MB
+  페이지 이벤트    : 3,843 / 6.8 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                        1,211
+  NETWORK_RESPONSE                       1,206
+  NETWORK_REQUEST_FINISHED               1,199
+  PLAYER_STATE                              67
+  PLAYER_OBSERVATION                        57
+  PAGE_FOCUS_CHANGED                        20
+  PLAYER_PLAYING                            20
+  FRAME_NAVIGATED                           14
+  PAGE_DOMCONTENTLOADED                     10
+  PAGE_LOAD                                 10
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom51.org | 509 events | 1.1 MB
+    https://tvroom51.org/video/%EC%A7%B1%EA%B5%AC-2026/%EB%B3%B8%ED%8E%B8
+  tvroom51.org | 459 events | 1,011.3 KB
+    https://tvroom51.org/video/%EA%B9%80%EB%B6%80%EC%9E%A5-2026/%EC%B5%9C%EC%A2...
+  tvroom51.org | 434 events | 918.1 KB
+    https://tvroom51.org/video/%EA%B9%80%EB%B6%80%EC%9E%A5-2026/%EC%A0%9C6%ED%9...
+  tvroom51.org | 360 events | 744.3 KB
+    https://tvroom51.org/video/%EA%B9%80%EB%B6%80%EC%9E%A5-2026/%EB%8D%94-%EC%9...
+  tvroom51.org | 426 events | 633.8 KB
+    https://tvroom51.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:05
+전체 이벤트        : 3,849
+이벤트 증가 속도   : 2.7 events/sec
+누적 저장 용량     : 6.8 MB
+  페이지 이벤트    : 3,847 / 6.8 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                        1,211
+  NETWORK_RESPONSE                       1,206
+  NETWORK_REQUEST_FINISHED               1,200
+  PLAYER_STATE                              69
+  PLAYER_OBSERVATION                        58
+  PAGE_FOCUS_CHANGED                        20
+  PLAYER_PLAYING                            20
+  FRAME_NAVIGATED                           14
+  PAGE_DOMCONTENTLOADED                     10
+  PAGE_LOAD                                 10
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom51.org | 509 events | 1.1 MB
+    https://tvroom51.org/video/%EC%A7%B1%EA%B5%AC-2026/%EB%B3%B8%ED%8E%B8
+  tvroom51.org | 459 events | 1,011.3 KB
+    https://tvroom51.org/video/%EA%B9%80%EB%B6%80%EC%9E%A5-2026/%EC%B5%9C%EC%A2...
+  tvroom51.org | 438 events | 938.5 KB
+    https://tvroom51.org/video/%EA%B9%80%EB%B6%80%EC%9E%A5-2026/%EC%A0%9C6%ED%9...
+  tvroom51.org | 360 events | 744.3 KB
+    https://tvroom51.org/video/%EA%B9%80%EB%B6%80%EC%9E%A5-2026/%EB%8D%94-%EC%9...
+  tvroom51.org | 426 events | 633.8 KB
+    https://tvroom51.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:07
+전체 이벤트        : 3,856
+이벤트 증가 속도   : 4.6 events/sec
+누적 저장 용량     : 6.8 MB
+  페이지 이벤트    : 3,854 / 6.8 MB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                        1,212
+  NETWORK_RESPONSE                       1,207
+  NETWORK_REQUEST_FINISHED               1,201
+  PLAYER_STATE                              71
+  PLAYER_OBSERVATION                        59
+  PAGE_FOCUS_CHANGED                        21
+  PLAYER_PLAYING                            20
+  FRAME_NAVIGATED                           14
+  PAGE_DOMCONTENTLOADED                     10
+  PAGE_LOAD                                 10
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom51.org | 509 events | 1.1 MB
+    https://tvroom51.org/video/%EC%A7%B1%EA%B5%AC-2026/%EB%B3%B8%ED%8E%B8
+  tvroom51.org | 459 events | 1,011.3 KB
+    https://tvroom51.org/video/%EA%B9%80%EB%B6%80%EC%9E%A5-2026/%EC%B5%9C%EC%A2...
+  tvroom51.org | 445 events | 962.0 KB
+    https://tvroom51.org/video/%EA%B9%80%EB%B6%80%EC%9E%A5-2026/%EC%A0%9C6%ED%9...
+  tvroom51.org | 360 events | 744.3 KB
+    https://tvroom51.org/video/%EA%B9%80%EB%B6%80%EC%9E%A5-2026/%EB%8D%94-%EC%9...
+  tvroom51.org | 426 events | 633.8 KB
+    https://tvroom51.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+
+[1/6] 세션 종료 요청을 기록했습니다.
+
+---------------- 종료 처리 시작 ----------------
+[2/6] PlayerObserver 종료 완료.
+[3/6] Chrome Beta 브라우저는 종료하지 않고 V3 리스너만 분리합니다.
+[3/6] V3 리스너 분리 완료. (진행 중 callback=0)
+[3/6] 진행 중 네트워크 callback 정리 완료.
+[4/6] Collector 종료 처리 완료.
+Playwright 연결 종료 완료. callback 정리 완료.
+[5/6] 이벤트 flush, manifest.json 및 summary.json 저장 완료.
+[6/6] 수집 결과 오프라인 분석 및 보고서 생성 중...
+[6/6] 분석 완료: G:\VideoInspector_V3\results\analysis_20261204_171633_5e98e4e5\analysis
+       HTML 보고서: G:\VideoInspector_V3\results\analysis_20261204_171633_5e98e4e5\analysis\report.html
+       Markdown 보고서: G:\VideoInspector_V3\results\analysis_20261204_171633_5e98e4e5\analysis\report.md
+       이벤트=3865 / 사이트=1 / Player=4 / 미디어 후보=4
+-----------------------------------------------
+분석 종료: 정상
+결과 폴더: G:\VideoInspector_V3\results\analysis_20261204_171633_5e98e4e5
