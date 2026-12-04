@@ -1,0 +1,538 @@
+{
+  "schema_version": "1.1",
+  "producer": "VideoInspector V3",
+  "build": "v21",
+  "overall_status": "REVIEW_REQUIRED",
+  "source_of_truth": "원본 events_*.jsonl 전체 파일. 이 보고서는 해당 파일을 분석기가 실제로 읽은 범위와 분석 결과를 기록함.",
+  "raw_file_coverage": {
+    "files_found": 14,
+    "files_read": 14,
+    "parsed_events": 2108,
+    "raw_bytes": 4080042,
+    "line_count_including_blank": 2108,
+    "file_details": [
+      {
+        "file": "events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 1932,
+        "line_count_including_blank": 8
+      },
+      {
+        "file": "sites\\av19t.com\\bbs_best.php__0c0ffd59a8\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 47704,
+        "line_count_including_blank": 19
+      },
+      {
+        "file": "sites\\av19t.com\\bbs_best.php__1500b5937f\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 240836,
+        "line_count_including_blank": 89
+      },
+      {
+        "file": "sites\\av19t.com\\bbs_best.php__30fa16b8a8\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 134416,
+        "line_count_including_blank": 80
+      },
+      {
+        "file": "sites\\av19t.com\\bbs_best.php__335fae254f\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 215018,
+        "line_count_including_blank": 169
+      },
+      {
+        "file": "sites\\av19t.com\\korea_109749__f9e1f8e533\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 614386,
+        "line_count_including_blank": 348
+      },
+      {
+        "file": "sites\\av19t.com\\korea_109749__f9e1f8e533\\events_0002.jsonl",
+        "read_status": "READ",
+        "size_bytes": 122665,
+        "line_count_including_blank": 38
+      },
+      {
+        "file": "sites\\av19t.com\\korea_109862__fe0c567e7d\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 584098,
+        "line_count_including_blank": 321
+      },
+      {
+        "file": "sites\\av19t.com\\korea_109862__fe0c567e7d\\events_0002.jsonl",
+        "read_status": "READ",
+        "size_bytes": 332219,
+        "line_count_including_blank": 124
+      },
+      {
+        "file": "sites\\av19t.com\\korea_109869__4c42e5a257\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 476475,
+        "line_count_including_blank": 304
+      },
+      {
+        "file": "sites\\av19t.com\\korea_109869__4c42e5a257\\events_0002.jsonl",
+        "read_status": "READ",
+        "size_bytes": 445220,
+        "line_count_including_blank": 44
+      },
+      {
+        "file": "sites\\av19t.com\\korea__d3d58068fd\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 614440,
+        "line_count_including_blank": 387
+      },
+      {
+        "file": "sites\\av19t.com\\korea__d3d58068fd\\events_0002.jsonl",
+        "read_status": "READ",
+        "size_bytes": 223110,
+        "line_count_including_blank": 167
+      },
+      {
+        "file": "sites\\av19t.com\\root__cfc9cc12e2\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 27523,
+        "line_count_including_blank": 10
+      }
+    ],
+    "parse_errors": []
+  },
+  "analysis_items": [
+    {
+      "item": "원본 JSONL 파일 읽기",
+      "status": "COMPLETE",
+      "files_found": 14,
+      "files_read": 14,
+      "events_parsed": 2108,
+      "bytes_read_from_files": 4080042,
+      "line_count_including_blank": 2108
+    },
+    {
+      "item": "JSON 파싱",
+      "status": "COMPLETE",
+      "errors": 0
+    },
+    {
+      "item": "이벤트 순서/중복 검증",
+      "status": "COMPLETE",
+      "sequence_gaps": 0,
+      "duplicate_sequence_values": 0,
+      "events_without_sequence": 0
+    },
+    {
+      "item": "네트워크 요청·응답 상관관계",
+      "status": "PARTIAL",
+      "requests": 608,
+      "responses": 605
+    },
+    {
+      "item": "플레이어 및 Manifest 분석",
+      "status": "COMPLETE",
+      "players": 15,
+      "manifest_count": 3,
+      "parsed_manifests": 3
+    },
+    {
+      "item": "실제 파일 바이트/무결성 검증",
+      "status": "NOT_PERFORMED",
+      "reason": "V19/V20 관찰 데이터에는 미디어 세그먼트 본문 및 완성 파일 바이트 검증이 포함되지 않음"
+    },
+    {
+      "item": "실제 다운로드 실행",
+      "status": "NOT_PERFORMED",
+      "reason": "분석 단계에서는 다운로드 실행 여부를 검증하지 않음"
+    }
+  ],
+  "event_integrity": {
+    "sequence_gaps": [],
+    "duplicate_sequences": [],
+    "events_without_sequence": 0
+  },
+  "media_summary": {
+    "category_counts": {
+      "MEDIA_MANIFEST": 3,
+      "MEDIA_DATA": 3,
+      "SCRIPT": 3,
+      "PLAYER_PLACEHOLDER": 2
+    },
+    "direct_file_candidates": 0,
+    "manifest_candidates": 3,
+    "segment_candidates": 0,
+    "media_data_candidates": 3,
+    "actual_download_tests": 0,
+    "video_file_details": [
+      {
+        "title_or_page_title": "쓰리썸 도파민 터져",
+        "file_name": "v.html",
+        "url": "https://k.vdnext.com/cast2/5f5f03bf9a39a8ac1486a18bd62b321e/v.html?tok=CeOwMLMU-3M7rCj1_gXbZw&exp=1796363787",
+        "url_path": "/cast2/5f5f03bf9a39a8ac1486a18bd62b321e/v.html",
+        "category": "MEDIA_MANIFEST",
+        "extension": ".html",
+        "content_type": "application/vnd.apple.mpegurl",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-fa53800feae8f39a",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "MANIFEST_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "쓰리썸 도파민 터져",
+        "file_name": "8f8ff2c7-2c46-4f07-8df1-6df3af32ec11",
+        "url": "blob:https://p.nnvivi.site/8f8ff2c7-2c46-4f07-8df1-6df3af32ec11",
+        "url_path": "https://p.nnvivi.site/8f8ff2c7-2c46-4f07-8df1-6df3af32ec11",
+        "category": "MEDIA_DATA",
+        "extension": "",
+        "content_type": "",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": null,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-fa53800feae8f39a",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "WEAK_CANDIDATE",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "유부녀의 맛",
+        "file_name": "v.html",
+        "url": "https://k.vdnext.com/cast2/6510ecca8d5362f3af30947a41c300f6/v.html?tok=gErFpJ_RBM9cMbrp-wX6ZA&exp=1796363799",
+        "url_path": "/cast2/6510ecca8d5362f3af30947a41c300f6/v.html",
+        "category": "MEDIA_MANIFEST",
+        "extension": ".html",
+        "content_type": "application/vnd.apple.mpegurl",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-6b19ceff1be4365e",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "MANIFEST_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "유부녀의 맛",
+        "file_name": "3f40d6a1-6935-4f81-89e0-f50ead057fc1",
+        "url": "blob:https://p.nnvivi.site/3f40d6a1-6935-4f81-89e0-f50ead057fc1",
+        "url_path": "https://p.nnvivi.site/3f40d6a1-6935-4f81-89e0-f50ead057fc1",
+        "category": "MEDIA_DATA",
+        "extension": "",
+        "content_type": "",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": null,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-6b19ceff1be4365e",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "WEAK_CANDIDATE",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "차안에서 조건녀 섹스까지",
+        "file_name": "v.html",
+        "url": "https://k.vdnext.com/cast2/17accf100bc610fc45f5d0cd3a42d263/v.html?tok=vgjsYZf4FnsgPV2r5IWdDw&exp=1796363839",
+        "url_path": "/cast2/17accf100bc610fc45f5d0cd3a42d263/v.html",
+        "category": "MEDIA_MANIFEST",
+        "extension": ".html",
+        "content_type": "application/vnd.apple.mpegurl",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-1bae09640f9070a7",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "MANIFEST_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "차안에서 조건녀 섹스까지",
+        "file_name": "37f61019-11df-42a1-8ce0-b06193b75047",
+        "url": "blob:https://p.nnvivi.site/37f61019-11df-42a1-8ce0-b06193b75047",
+        "url_path": "https://p.nnvivi.site/37f61019-11df-42a1-8ce0-b06193b75047",
+        "category": "MEDIA_DATA",
+        "extension": "",
+        "content_type": "",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": null,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-1bae09640f9070a7",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "WEAK_CANDIDATE",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      }
+    ]
+  },
+  "issues_and_errors": [
+    {
+      "severity": "MEDIUM",
+      "issue": "REQUEST_WITHOUT_RESPONSE",
+      "count": 3,
+      "meaning": "요청은 기록됐지만 응답이 연결되지 않음",
+      "next_required": "실패 이벤트, 타임아웃, 탭 종료 및 수집 경계 이벤트 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 585,
+      "url": "blob:https://p.nnvivi.site/8f8ff2c7-2c46-4f07-8df1-6df3af32ec11",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 614,
+      "url": "https://linencove681.site/s/cast2/5f5f03bf9a39a8ac1486a18bd62b321e/ZGE2MC12MDAwMDI.webp",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 1183,
+      "url": "blob:https://p.nnvivi.site/3f40d6a1-6935-4f81-89e0-f50ead057fc1",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 1218,
+      "url": "https://linencove681.site/s/cast2/6510ecca8d5362f3af30947a41c300f6/YzgzZS12MDAwMDI.webp",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 1267,
+      "url": "https://linencove681.site/s/cast2/6510ecca8d5362f3af30947a41c300f6/YzgzZS12MDAwODY.srt",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 1271,
+      "url": "https://mapleglade323.site/s/cast2/6510ecca8d5362f3af30947a41c300f6/YzgzZS12MDAwODc.js",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 1276,
+      "url": "https://hazelhaven847.site/s/cast2/6510ecca8d5362f3af30947a41c300f6/YzgzZS12MDAwODg.css",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 1281,
+      "url": "https://oakwood896.site/s/cast2/6510ecca8d5362f3af30947a41c300f6/YzgzZS12MDAwODk.svg",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 1296,
+      "url": "https://hazelglade859.site/s/cast2/6510ecca8d5362f3af30947a41c300f6/YzgzZS12MDAzODQ.js",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 1299,
+      "url": "https://frostspring616.site/s/cast2/6510ecca8d5362f3af30947a41c300f6/YzgzZS12MDAzODU.css",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 1305,
+      "url": "https://oakwood896.site/s/cast2/6510ecca8d5362f3af30947a41c300f6/YzgzZS12MDA1MTU.srt",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 1310,
+      "url": "https://hazelglade859.site/s/cast2/6510ecca8d5362f3af30947a41c300f6/YzgzZS12MDA1MTY.js",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 1314,
+      "url": "https://frostspring616.site/s/cast2/6510ecca8d5362f3af30947a41c300f6/YzgzZS12MDA1MTc.css",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 1321,
+      "url": "https://linencove681.site/s/cast2/6510ecca8d5362f3af30947a41c300f6/YzgzZS12MDA1MTg.svg",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 1341,
+      "url": "https://hazelhaven847.site/s/cast2/6510ecca8d5362f3af30947a41c300f6/YzgzZS12MDA1MjA.xml",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 2003,
+      "url": "blob:https://p.nnvivi.site/37f61019-11df-42a1-8ce0-b06193b75047",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 2017,
+      "url": "https://linencove681.site/s/cast2/17accf100bc610fc45f5d0cd3a42d263/MzdlNi12MDAwMDI.webp",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 2059,
+      "url": "https://frostspring616.site/s/cast2/17accf100bc610fc45f5d0cd3a42d263/MzdlNi12MDAwOTc.srt",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 2064,
+      "url": "https://linencove681.site/s/cast2/17accf100bc610fc45f5d0cd3a42d263/MzdlNi12MDAwOTg.js",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 2069,
+      "url": "https://mapleglade323.site/s/cast2/17accf100bc610fc45f5d0cd3a42d263/MzdlNi12MDAwOTk.css",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 2072,
+      "url": "https://hazelhaven847.site/s/cast2/17accf100bc610fc45f5d0cd3a42d263/MzdlNi12MDAxMDA.svg",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 2076,
+      "url": "https://hazelglade859.site/s/cast2/17accf100bc610fc45f5d0cd3a42d263/MzdlNi12MDAyMTA.svg",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 2083,
+      "url": "https://frostspring616.site/s/cast2/17accf100bc610fc45f5d0cd3a42d263/MzdlNi12MDAyMTE.webp",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 2086,
+      "url": "https://linencove681.site/s/cast2/17accf100bc610fc45f5d0cd3a42d263/MzdlNi12MDAyMTI.xml",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    }
+  ],
+  "analysis_needed": [
+    {
+      "priority": "HIGH",
+      "current_evidence": "Manifest가 수집/파싱됨",
+      "missing_or_uncertain": "Manifest 선언 리소스 3001개 중 미관측 2967개; 응답 MIME은 바이트 서명 검증이 아님",
+      "next_data_needed": [
+        "선언된 하위 리소스 URL과 실제 네트워크 요청 대조",
+        "각 리소스의 상태·MIME·Content-Length·Content-Range",
+        "리다이렉트 및 요청 ID 연결 정보"
+      ],
+      "follow_on_checks": [
+        "미관측 리소스가 수집 시간 범위 밖인지 확인",
+        "세그먼트 순서와 플레이어/프레임 관계 확인",
+        "초기화 세그먼트 및 변형 스트림 관계 확인"
+      ]
+    },
+    {
+      "priority": "HIGH",
+      "current_evidence": "직접 파일형 MEDIA_FILE 후보가 관측되지 않음",
+      "missing_or_uncertain": "Manifest/세그먼트/확장자 없는 미디어 요청 형태일 수 있어 직접 파일명과 전체 크기 확정 불가",
+      "next_data_needed": [
+        "Manifest 하위 리소스 관측",
+        "응답 MIME 및 길이/범위 정보",
+        "플레이어 currentSrc와 네트워크 요청의 시간·프레임 연결"
+      ],
+      "follow_on_checks": [
+        "개별 리소스가 영상 본체인지 보조 데이터인지 분류",
+        "세그먼트 전체 집합과 총량 추정 가능 여부 검증"
+      ]
+    }
+  ],
+  "scope_notes": [
+    "다운로드 후보 점수/HTTP 응답 성공은 완전한 파일 다운로드 성공을 의미하지 않음.",
+    "Content-Length는 해당 응답의 크기이며 전체 영상 크기와 동일하다고 단정하지 않음.",
+    "HLS/DASH 세그먼트 크기의 합은 미관측 세그먼트·중복·암호화·컨테이너 오버헤드 때문에 전체 영상 크기와 다를 수 있음.",
+    "코덱·해상도·프레임레이트는 실제 미디어 바이트나 신뢰할 수 있는 메타데이터가 없으면 UNKNOWN으로 둠.",
+    "GOOD 수집 품질은 기본 이벤트 무결성만 뜻하며 모든 미디어 경로의 관측 완전성을 보장하지 않음."
+  ]
+}
