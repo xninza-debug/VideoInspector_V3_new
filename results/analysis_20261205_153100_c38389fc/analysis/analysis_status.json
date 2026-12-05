@@ -1,0 +1,933 @@
+{
+  "schema_version": "1.1",
+  "producer": "VideoInspector V3",
+  "build": "v21",
+  "overall_status": "REVIEW_REQUIRED",
+  "source_of_truth": "원본 events_*.jsonl 전체 파일. 이 보고서는 해당 파일을 분석기가 실제로 읽은 범위와 분석 결과를 기록함.",
+  "raw_file_coverage": {
+    "files_found": 6,
+    "files_read": 6,
+    "parsed_events": 1171,
+    "raw_bytes": 2305453,
+    "line_count_including_blank": 1171,
+    "file_details": [
+      {
+        "file": "events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 1933,
+        "line_count_including_blank": 8
+      },
+      {
+        "file": "sites\\lewdteen.com\\root__debf5d09a9\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 284739,
+        "line_count_including_blank": 57
+      },
+      {
+        "file": "sites\\lewdteen.com\\videos_cnikfw_cherrypimps-alex-gets-one-hot-mouthful-live-cherrypimps-porn-video__17b0895fba\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 611491,
+        "line_count_including_blank": 340
+      },
+      {
+        "file": "sites\\lewdteen.com\\videos_cnikfw_cherrypimps-alex-gets-one-hot-mouthful-live-cherrypimps-porn-video__17b0895fba\\events_0002.jsonl",
+        "read_status": "READ",
+        "size_bytes": 340897,
+        "line_count_including_blank": 201
+      },
+      {
+        "file": "sites\\lewdteen.com\\videos_cnikfw_christina-shine-joss-lescaf-pound-daddy-mixedx-porn-video__e0d6928894\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 614518,
+        "line_count_including_blank": 325
+      },
+      {
+        "file": "sites\\lewdteen.com\\videos_cnikfw_christina-shine-joss-lescaf-pound-daddy-mixedx-porn-video__e0d6928894\\events_0002.jsonl",
+        "read_status": "READ",
+        "size_bytes": 451875,
+        "line_count_including_blank": 240
+      }
+    ],
+    "parse_errors": []
+  },
+  "analysis_items": [
+    {
+      "item": "원본 JSONL 파일 읽기",
+      "status": "COMPLETE",
+      "files_found": 6,
+      "files_read": 6,
+      "events_parsed": 1171,
+      "bytes_read_from_files": 2305453,
+      "line_count_including_blank": 1171
+    },
+    {
+      "item": "JSON 파싱",
+      "status": "COMPLETE",
+      "errors": 0
+    },
+    {
+      "item": "이벤트 순서/중복 검증",
+      "status": "COMPLETE",
+      "sequence_gaps": 0,
+      "duplicate_sequence_values": 0,
+      "events_without_sequence": 0
+    },
+    {
+      "item": "네트워크 요청·응답 상관관계",
+      "status": "PARTIAL",
+      "requests": 167,
+      "responses": 165
+    },
+    {
+      "item": "플레이어 및 Manifest 분석",
+      "status": "COMPLETE",
+      "players": 14,
+      "manifest_count": 0,
+      "parsed_manifests": 0
+    },
+    {
+      "item": "실제 파일 바이트/무결성 검증",
+      "status": "NOT_PERFORMED",
+      "reason": "V19/V20 관찰 데이터에는 미디어 세그먼트 본문 및 완성 파일 바이트 검증이 포함되지 않음"
+    },
+    {
+      "item": "실제 다운로드 실행",
+      "status": "NOT_PERFORMED",
+      "reason": "분석 단계에서는 다운로드 실행 여부를 검증하지 않음"
+    }
+  ],
+  "event_integrity": {
+    "sequence_gaps": [],
+    "duplicate_sequences": [],
+    "events_without_sequence": 0
+  },
+  "media_summary": {
+    "category_counts": {
+      "MEDIA_DATA": 23,
+      "MEDIA_FILE": 8
+    },
+    "direct_file_candidates": 8,
+    "manifest_candidates": 0,
+    "segment_candidates": 0,
+    "media_data_candidates": 23,
+    "actual_download_tests": 0,
+    "video_file_details": [
+      {
+        "title_or_page_title": "LewdTeen: 18+ Teen Porn Tube - LewdTeen.com",
+        "file_name": "7167.mp4",
+        "url": "https://lewdteen.com/content/preview/7167.mp4",
+        "url_path": "/content/preview/7167.mp4",
+        "category": "MEDIA_DATA",
+        "extension": ".mp4",
+        "content_type": "video/mp4",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 206,
+        "size_bytes": "160104",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-0c1798b61ccfa6d2",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "LewdTeen: 18+ Teen Porn Tube - LewdTeen.com",
+        "file_name": "7167.mp4",
+        "url": "https://lewdteen.com/content/preview/7167.mp4",
+        "url_path": "/content/preview/7167.mp4",
+        "category": "MEDIA_DATA",
+        "extension": ".mp4",
+        "content_type": "video/mp4",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 206,
+        "size_bytes": "160104",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-0c1798b61ccfa6d2",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "LewdTeen: 18+ Teen Porn Tube - LewdTeen.com",
+        "file_name": "22545.mp4",
+        "url": "https://lewdteen.com/content/preview/22545.mp4",
+        "url_path": "/content/preview/22545.mp4",
+        "category": "MEDIA_DATA",
+        "extension": ".mp4",
+        "content_type": "video/mp4",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 206,
+        "size_bytes": "17569",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-0c1798b61ccfa6d2",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "LewdTeen: 18+ Teen Porn Tube - LewdTeen.com",
+        "file_name": "22545.mp4",
+        "url": "https://lewdteen.com/content/preview/22545.mp4",
+        "url_path": "/content/preview/22545.mp4",
+        "category": "MEDIA_DATA",
+        "extension": ".mp4",
+        "content_type": "video/mp4",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 206,
+        "size_bytes": "17569",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-0c1798b61ccfa6d2",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "LewdTeen: 18+ Teen Porn Tube - LewdTeen.com",
+        "file_name": "28113.mp4",
+        "url": "https://lewdteen.com/content/preview/28113.mp4",
+        "url_path": "/content/preview/28113.mp4",
+        "category": "MEDIA_DATA",
+        "extension": ".mp4",
+        "content_type": "video/mp4",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 206,
+        "size_bytes": "530397",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-0c1798b61ccfa6d2",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "LewdTeen: 18+ Teen Porn Tube - LewdTeen.com",
+        "file_name": "28114.mp4",
+        "url": "https://lewdteen.com/content/preview/28114.mp4",
+        "url_path": "/content/preview/28114.mp4",
+        "category": "MEDIA_DATA",
+        "extension": ".mp4",
+        "content_type": "video/mp4",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 206,
+        "size_bytes": "298313",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-40cc8e23ea7349f6",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "Christina Shine Joss Lescaf Pound Daddy Mixedx Porn Video | LewdTeen.com",
+        "file_name": "f432a26d4f6f015fd79bb5a96e820d73f828d7fd.mp4",
+        "url": "https://n2j9y0x0.bxcdn.net/library/974714/f432a26d4f6f015fd79bb5a96e820d73f828d7fd.mp4",
+        "url_path": "/library/974714/f432a26d4f6f015fd79bb5a96e820d73f828d7fd.mp4",
+        "category": "MEDIA_DATA",
+        "extension": ".mp4",
+        "content_type": "video/mp4",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 206,
+        "size_bytes": "3557835",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-40cc8e23ea7349f6",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "Christina Shine Joss Lescaf Pound Daddy Mixedx Porn Video | LewdTeen.com",
+        "file_name": "49d80a543c8759396654f5d125c40e0e29ccdfcf.mp4",
+        "url": "https://z6v2p9a8.bkcdn.net/library/319620/49d80a543c8759396654f5d125c40e0e29ccdfcf.mp4",
+        "url_path": "/library/319620/49d80a543c8759396654f5d125c40e0e29ccdfcf.mp4",
+        "category": "MEDIA_DATA",
+        "extension": ".mp4",
+        "content_type": "video/mp4",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 206,
+        "size_bytes": "104514",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-d7f67f3c7f9e508c",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "Christina Shine Joss Lescaf Pound Daddy Mixedx Porn Video | LewdTeen.com",
+        "file_name": "deac27e347a9fb64741dbc6d6d419a46edc5dcbb.mp4",
+        "url": "https://z6v2p9a8.bkcdn.net/library/984100/deac27e347a9fb64741dbc6d6d419a46edc5dcbb.mp4",
+        "url_path": "/library/984100/deac27e347a9fb64741dbc6d6d419a46edc5dcbb.mp4",
+        "category": "MEDIA_DATA",
+        "extension": ".mp4",
+        "content_type": "video/mp4",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": "393346",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-d7f67f3c7f9e508c",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "Christina Shine Joss Lescaf Pound Daddy Mixedx Porn Video | LewdTeen.com",
+        "file_name": "deac27e347a9fb64741dbc6d6d419a46edc5dcbb.mp4",
+        "url": "https://z6v2p9a8.bkcdn.net/library/984100/deac27e347a9fb64741dbc6d6d419a46edc5dcbb.mp4",
+        "url_path": "/library/984100/deac27e347a9fb64741dbc6d6d419a46edc5dcbb.mp4",
+        "category": "MEDIA_DATA",
+        "extension": ".mp4",
+        "content_type": "video/mp4",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 206,
+        "size_bytes": "393346",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-d7f67f3c7f9e508c",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "Christina Shine Joss Lescaf Pound Daddy Mixedx Porn Video | LewdTeen.com",
+        "file_name": "9969-0-300x250.medium.mp4",
+        "url": "https://cdn.storagexhd.com/files/video/9969-0-300x250.medium.mp4",
+        "url_path": "/files/video/9969-0-300x250.medium.mp4",
+        "category": "MEDIA_DATA",
+        "extension": ".mp4",
+        "content_type": "video/mp4",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 206,
+        "size_bytes": "674205",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-e606eab4a9698321",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "Christina Shine Joss Lescaf Pound Daddy Mixedx Porn Video | LewdTeen.com",
+        "file_name": "9969-0-300x250.medium.mp4",
+        "url": "https://cdn.storagexhd.com/files/video/9969-0-300x250.medium.mp4",
+        "url_path": "/files/video/9969-0-300x250.medium.mp4",
+        "category": "MEDIA_DATA",
+        "extension": ".mp4",
+        "content_type": "video/mp4",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 206,
+        "size_bytes": "18845",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-e606eab4a9698321",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "Christina Shine Joss Lescaf Pound Daddy Mixedx Porn Video | LewdTeen.com",
+        "file_name": "9969-0-300x250.medium.mp4",
+        "url": "https://cdn.storagexhd.com/files/video/9969-0-300x250.medium.mp4",
+        "url_path": "/files/video/9969-0-300x250.medium.mp4",
+        "category": "MEDIA_DATA",
+        "extension": ".mp4",
+        "content_type": "video/mp4",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 206,
+        "size_bytes": "641437",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-e606eab4a9698321",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "Christina Shine Joss Lescaf Pound Daddy Mixedx Porn Video | LewdTeen.com",
+        "file_name": "6b0ef6d508199.vid",
+        "url": "https://cdn1.lewdteen.com/vid/6b0ef6d508199.vid",
+        "url_path": "/vid/6b0ef6d508199.vid",
+        "category": "MEDIA_FILE",
+        "extension": ".vid",
+        "content_type": "",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": null,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-0763cd173d23b01c",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "DIRECT_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "Christina Shine Joss Lescaf Pound Daddy Mixedx Porn Video | LewdTeen.com",
+        "file_name": "d5b760e394f3e236aa26a0016e3638affd21bab4.mp4",
+        "url": "https://n2j9y0x0.bxcdn.net/library/934790/d5b760e394f3e236aa26a0016e3638affd21bab4.mp4",
+        "url_path": "/library/934790/d5b760e394f3e236aa26a0016e3638affd21bab4.mp4",
+        "category": "MEDIA_DATA",
+        "extension": ".mp4",
+        "content_type": "video/mp4",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": "3210013",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-0763cd173d23b01c",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "Christina Shine Joss Lescaf Pound Daddy Mixedx Porn Video | LewdTeen.com",
+        "file_name": "d5b760e394f3e236aa26a0016e3638affd21bab4.mp4",
+        "url": "https://n2j9y0x0.bxcdn.net/library/934790/d5b760e394f3e236aa26a0016e3638affd21bab4.mp4",
+        "url_path": "/library/934790/d5b760e394f3e236aa26a0016e3638affd21bab4.mp4",
+        "category": "MEDIA_DATA",
+        "extension": ".mp4",
+        "content_type": "video/mp4",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 206,
+        "size_bytes": "3210013",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-0763cd173d23b01c",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "Christina Shine Joss Lescaf Pound Daddy Mixedx Porn Video | LewdTeen.com",
+        "file_name": "6b0ef6d508199.vid",
+        "url": "https://cdn1.lewdteen.com/vid/6b0ef6d508199.vid",
+        "url_path": "/vid/6b0ef6d508199.vid",
+        "category": "MEDIA_FILE",
+        "extension": ".vid",
+        "content_type": "application/octet-stream",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 206,
+        "size_bytes": "395370579",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-0763cd173d23b01c",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "Christina Shine Joss Lescaf Pound Daddy Mixedx Porn Video | LewdTeen.com",
+        "file_name": "6b0ef6d508199.vid",
+        "url": "https://cdn1.lewdteen.com/vid/6b0ef6d508199.vid",
+        "url_path": "/vid/6b0ef6d508199.vid",
+        "category": "MEDIA_FILE",
+        "extension": ".vid",
+        "content_type": "application/octet-stream",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 206,
+        "size_bytes": "373743699",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-0763cd173d23b01c",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "Christina Shine Joss Lescaf Pound Daddy Mixedx Porn Video | LewdTeen.com",
+        "file_name": "6b0ef6d508199.vid",
+        "url": "https://cdn1.lewdteen.com/vid/6b0ef6d508199.vid",
+        "url_path": "/vid/6b0ef6d508199.vid",
+        "category": "MEDIA_FILE",
+        "extension": ".vid",
+        "content_type": "application/octet-stream",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 206,
+        "size_bytes": "241819731",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-0763cd173d23b01c",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "Christina Shine Joss Lescaf Pound Daddy Mixedx Porn Video | LewdTeen.com",
+        "file_name": "26607.mp4",
+        "url": "https://lewdteen.com/content/preview/26607.mp4",
+        "url_path": "/content/preview/26607.mp4",
+        "category": "MEDIA_DATA",
+        "extension": ".mp4",
+        "content_type": "video/mp4",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 206,
+        "size_bytes": "288052",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-40cc8e23ea7349f6",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "Christina Shine Joss Lescaf Pound Daddy Mixedx Porn Video | LewdTeen.com",
+        "file_name": "25060.mp4",
+        "url": "https://lewdteen.com/content/preview/25060.mp4",
+        "url_path": "/content/preview/25060.mp4",
+        "category": "MEDIA_DATA",
+        "extension": ".mp4",
+        "content_type": "video/mp4",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 206,
+        "size_bytes": "430641",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-40cc8e23ea7349f6",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "Cherrypimps Alex Gets One Hot Mouthful Live Cherrypimps Porn Video | LewdTeen.com",
+        "file_name": "98fa0c7be5427b3eaa4ff3be28961452370e3107.mp4",
+        "url": "https://n2j9y0x0.bxcdn.net/library/934790/98fa0c7be5427b3eaa4ff3be28961452370e3107.mp4",
+        "url_path": "/library/934790/98fa0c7be5427b3eaa4ff3be28961452370e3107.mp4",
+        "category": "MEDIA_DATA",
+        "extension": ".mp4",
+        "content_type": "video/mp4",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 206,
+        "size_bytes": "3821529",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-40cc8e23ea7349f6",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "Cherrypimps Alex Gets One Hot Mouthful Live Cherrypimps Porn Video | LewdTeen.com",
+        "file_name": "dd11200ece9b1f776a3b48109b19889f4d9ca37f.mp4",
+        "url": "https://z6v2p9a8.bkcdn.net/library/984100/dd11200ece9b1f776a3b48109b19889f4d9ca37f.mp4",
+        "url_path": "/library/984100/dd11200ece9b1f776a3b48109b19889f4d9ca37f.mp4",
+        "category": "MEDIA_DATA",
+        "extension": ".mp4",
+        "content_type": "video/mp4",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": "248574",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-40cc8e23ea7349f6",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "Cherrypimps Alex Gets One Hot Mouthful Live Cherrypimps Porn Video | LewdTeen.com",
+        "file_name": "dd11200ece9b1f776a3b48109b19889f4d9ca37f.mp4",
+        "url": "https://z6v2p9a8.bkcdn.net/library/984100/dd11200ece9b1f776a3b48109b19889f4d9ca37f.mp4",
+        "url_path": "/library/984100/dd11200ece9b1f776a3b48109b19889f4d9ca37f.mp4",
+        "category": "MEDIA_DATA",
+        "extension": ".mp4",
+        "content_type": "video/mp4",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 206,
+        "size_bytes": "248574",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-40cc8e23ea7349f6",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "Cherrypimps Alex Gets One Hot Mouthful Live Cherrypimps Porn Video | LewdTeen.com",
+        "file_name": "9969-0-300x250.medium.mp4",
+        "url": "https://cdn.storagexhd.com/files/video/9969-0-300x250.medium.mp4",
+        "url_path": "/files/video/9969-0-300x250.medium.mp4",
+        "category": "MEDIA_DATA",
+        "extension": ".mp4",
+        "content_type": "video/mp4",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 206,
+        "size_bytes": "674205",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-9b4136f387a60893",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "Cherrypimps Alex Gets One Hot Mouthful Live Cherrypimps Porn Video | LewdTeen.com",
+        "file_name": "6afb0fba8e280.vid",
+        "url": "https://cdn1.lewdteen.com/vid/6afb0fba8e280.vid",
+        "url_path": "/vid/6afb0fba8e280.vid",
+        "category": "MEDIA_FILE",
+        "extension": ".vid",
+        "content_type": "",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": null,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-f833ae2e576d1514",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "DIRECT_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "Cherrypimps Alex Gets One Hot Mouthful Live Cherrypimps Porn Video | LewdTeen.com",
+        "file_name": "6afb0fba8e280.vid",
+        "url": "https://cdn1.lewdteen.com/vid/6afb0fba8e280.vid",
+        "url_path": "/vid/6afb0fba8e280.vid",
+        "category": "MEDIA_FILE",
+        "extension": ".vid",
+        "content_type": "application/octet-stream",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 206,
+        "size_bytes": "687728293",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-f833ae2e576d1514",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "Cherrypimps Alex Gets One Hot Mouthful Live Cherrypimps Porn Video | LewdTeen.com",
+        "file_name": "6afb0fba8e280.vid",
+        "url": "https://cdn1.lewdteen.com/vid/6afb0fba8e280.vid",
+        "url_path": "/vid/6afb0fba8e280.vid",
+        "category": "MEDIA_FILE",
+        "extension": ".vid",
+        "content_type": "application/octet-stream",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 206,
+        "size_bytes": "378463909",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-f833ae2e576d1514",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "Cherrypimps Alex Gets One Hot Mouthful Live Cherrypimps Porn Video | LewdTeen.com",
+        "file_name": "6afb0fba8e280.vid",
+        "url": "https://cdn1.lewdteen.com/vid/6afb0fba8e280.vid",
+        "url_path": "/vid/6afb0fba8e280.vid",
+        "category": "MEDIA_FILE",
+        "extension": ".vid",
+        "content_type": "application/octet-stream",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 206,
+        "size_bytes": "173794981",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-f833ae2e576d1514",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "Cherrypimps Alex Gets One Hot Mouthful Live Cherrypimps Porn Video | LewdTeen.com",
+        "file_name": "26446.mp4",
+        "url": "https://lewdteen.com/content/preview/26446.mp4",
+        "url_path": "/content/preview/26446.mp4",
+        "category": "MEDIA_DATA",
+        "extension": ".mp4",
+        "content_type": "video/mp4",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 206,
+        "size_bytes": "506073",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-25bbd39a1f4a283f",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "Cherrypimps Alex Gets One Hot Mouthful Live Cherrypimps Porn Video | LewdTeen.com",
+        "file_name": "10522.mp4",
+        "url": "https://lewdteen.com/content/preview/10522.mp4",
+        "url_path": "/content/preview/10522.mp4",
+        "category": "MEDIA_DATA",
+        "extension": ".mp4",
+        "content_type": "video/mp4",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 206,
+        "size_bytes": "528228",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-466aaee1a7c58a43",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      }
+    ]
+  },
+  "issues_and_errors": [
+    {
+      "severity": "MEDIUM",
+      "issue": "REQUEST_WITHOUT_RESPONSE",
+      "count": 2,
+      "meaning": "요청은 기록됐지만 응답이 연결되지 않음",
+      "next_required": "실패 이벤트, 타임아웃, 탭 종료 및 수집 경계 이벤트 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 16,
+      "url": "https://lewdteen.com/content/preview/7167.mp4",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 21,
+      "url": "https://lewdteen.com/content/preview/22545.mp4",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 187,
+      "url": "https://z6v2p9a8.bkcdn.net/library/984100/deac27e347a9fb64741dbc6d6d419a46edc5dcbb.mp4",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 221,
+      "url": "https://cdn.storagexhd.com/files/video/9969-0-300x250.medium.mp4",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 239,
+      "url": "https://cdn.storagexhd.com/files/video/9969-0-300x250.medium.mp4",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 307,
+      "url": "https://cdn1.lewdteen.com/vid/6b0ef6d508199.vid",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 353,
+      "url": "https://n2j9y0x0.bxcdn.net/library/934790/d5b760e394f3e236aa26a0016e3638affd21bab4.mp4",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 416,
+      "url": "https://cdn1.lewdteen.com/vid/6b0ef6d508199.vid",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 455,
+      "url": "https://cdn1.lewdteen.com/vid/6b0ef6d508199.vid",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 738,
+      "url": "https://z6v2p9a8.bkcdn.net/library/984100/dd11200ece9b1f776a3b48109b19889f4d9ca37f.mp4",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 827,
+      "url": "https://cdn1.lewdteen.com/vid/6afb0fba8e280.vid",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 895,
+      "url": "https://cdn1.lewdteen.com/vid/6afb0fba8e280.vid",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 957,
+      "url": "https://cdn1.lewdteen.com/vid/6afb0fba8e280.vid",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 1165,
+      "url": "https://cdn1.lewdteen.com/vid/6afb0fba8e280.vid",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    }
+  ],
+  "site_protection_indicators": {
+    "detected": false,
+    "markers": [],
+    "events": []
+  },
+  "analysis_needed": [],
+  "scope_notes": [
+    "다운로드 후보 점수/HTTP 응답 성공은 완전한 파일 다운로드 성공을 의미하지 않음.",
+    "Content-Length는 해당 응답의 크기이며 전체 영상 크기와 동일하다고 단정하지 않음.",
+    "HLS/DASH 세그먼트 크기의 합은 미관측 세그먼트·중복·암호화·컨테이너 오버헤드 때문에 전체 영상 크기와 다를 수 있음.",
+    "코덱·해상도·프레임레이트는 실제 미디어 바이트나 신뢰할 수 있는 메타데이터가 없으면 UNKNOWN으로 둠.",
+    "GOOD 수집 품질은 기본 이벤트 무결성만 뜻하며 모든 미디어 경로의 관측 완전성을 보장하지 않음."
+  ]
+}
