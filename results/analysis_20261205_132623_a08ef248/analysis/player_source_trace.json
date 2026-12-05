@@ -1,0 +1,156 @@
+{
+  "known_player_placeholder_count": 0,
+  "placeholder_items": [],
+  "primary_video_candidate_count": 4,
+  "primary_video_candidates": [
+    {
+      "request_id": "req-00000084",
+      "url": "https://k.vdnext.com/n6/jm/v/ab18feacfegogo/script.html?tok=wZah8CqTUa-dxWt1PwT3oQ&exp=1796459199",
+      "category": "MEDIA_MANIFEST",
+      "content_type": "application/vnd.apple.mpegurl",
+      "http_status": 200,
+      "player_relation": {
+        "player_id": "player-233fdf7a716fe1d0",
+        "confidence": "CONFIRMED",
+        "score": 1.0,
+        "basis": [
+          "page_id_match",
+          "frame_id_match",
+          "temporal_proximity"
+        ]
+      },
+      "playback": {
+        "player_id": "player-233fdf7a716fe1d0",
+        "player_context_duration_seconds": 945.5833629999988,
+        "player_context_duration_display": "15:45",
+        "duration_meaning": "duration of the linked player element; NOT the duration of this individual network file/segment",
+        "duration_source": "native_media_element",
+        "duration_note": "player duration may be unavailable for segmented, live, DRM, or non-native players"
+      },
+      "downloadability": {
+        "candidate": true,
+        "method": "hls_or_dash_manifest",
+        "score": 0.65,
+        "confidence": "PROBABLE",
+        "status": "MANIFEST_CANDIDATE",
+        "reasons": [
+          "MEDIA_MANIFEST",
+          "successful_http_status"
+        ]
+      },
+      "timestamp": "2026-12-05T04:26:36.097686+00:00"
+    },
+    {
+      "request_id": "req-00000087",
+      "url": "blob:https://p.nnvivi.site/f8dd9872-b025-4b28-9ec8-1f41687eb225",
+      "category": "MEDIA_DATA",
+      "content_type": "",
+      "http_status": null,
+      "player_relation": {
+        "player_id": "player-233fdf7a716fe1d0",
+        "confidence": "CONFIRMED",
+        "score": 1.0,
+        "basis": [
+          "page_id_match",
+          "frame_id_match",
+          "temporal_proximity"
+        ]
+      },
+      "playback": {
+        "player_id": "player-233fdf7a716fe1d0",
+        "player_context_duration_seconds": 945.5833629999988,
+        "player_context_duration_display": "15:45",
+        "duration_meaning": "duration of the linked player element; NOT the duration of this individual network file/segment",
+        "duration_source": "native_media_element",
+        "duration_note": "player duration may be unavailable for segmented, live, DRM, or non-native players"
+      },
+      "downloadability": {
+        "candidate": true,
+        "method": "direct_media_candidate",
+        "score": 0.55,
+        "confidence": "INFERRED",
+        "status": "WEAK_CANDIDATE",
+        "reasons": [
+          "MEDIA_DATA",
+          "browser_media_resource"
+        ]
+      },
+      "timestamp": "2026-12-05T04:26:36.522122+00:00"
+    },
+    {
+      "request_id": "req-00000211",
+      "url": "https://k.vdnext.com/n6/vod/366d68a12eaa4f203983fd96fa46bb79/ming.html?tok=TqUKFrsPtHEd8N9YXEbFFA&exp=1796459221",
+      "category": "MEDIA_MANIFEST",
+      "content_type": "application/vnd.apple.mpegurl",
+      "http_status": 200,
+      "player_relation": {
+        "player_id": "player-b9cf5c2ead664349",
+        "confidence": "CONFIRMED",
+        "score": 1.0,
+        "basis": [
+          "page_id_match",
+          "frame_id_match",
+          "temporal_proximity"
+        ]
+      },
+      "playback": {
+        "player_id": "player-b9cf5c2ead664349",
+        "player_context_duration_seconds": 634.44,
+        "player_context_duration_display": "10:34",
+        "duration_meaning": "duration of the linked player element; NOT the duration of this individual network file/segment",
+        "duration_source": "native_media_element",
+        "duration_note": "player duration may be unavailable for segmented, live, DRM, or non-native players"
+      },
+      "downloadability": {
+        "candidate": true,
+        "method": "hls_or_dash_manifest",
+        "score": 0.65,
+        "confidence": "PROBABLE",
+        "status": "MANIFEST_CANDIDATE",
+        "reasons": [
+          "MEDIA_MANIFEST",
+          "successful_http_status"
+        ]
+      },
+      "timestamp": "2026-12-05T04:26:58.766035+00:00"
+    },
+    {
+      "request_id": "req-00000214",
+      "url": "blob:https://p.nnvivi.site/d16c3127-a8ee-4b9d-89cf-56fd40416901",
+      "category": "MEDIA_DATA",
+      "content_type": "",
+      "http_status": null,
+      "player_relation": {
+        "player_id": "player-b9cf5c2ead664349",
+        "confidence": "CONFIRMED",
+        "score": 1.0,
+        "basis": [
+          "page_id_match",
+          "frame_id_match",
+          "temporal_proximity"
+        ]
+      },
+      "playback": {
+        "player_id": "player-b9cf5c2ead664349",
+        "player_context_duration_seconds": 634.44,
+        "player_context_duration_display": "10:34",
+        "duration_meaning": "duration of the linked player element; NOT the duration of this individual network file/segment",
+        "duration_source": "native_media_element",
+        "duration_note": "player duration may be unavailable for segmented, live, DRM, or non-native players"
+      },
+      "downloadability": {
+        "candidate": true,
+        "method": "direct_media_candidate",
+        "score": 0.55,
+        "confidence": "INFERRED",
+        "status": "WEAK_CANDIDATE",
+        "reasons": [
+          "MEDIA_DATA",
+          "browser_media_resource"
+        ]
+      },
+      "timestamp": "2026-12-05T04:26:58.961506+00:00"
+    }
+  ],
+  "decision_rule": "known player placeholder is excluded from primary video ranking; successful player-linked manifests/media/segments are prioritized."
+}
