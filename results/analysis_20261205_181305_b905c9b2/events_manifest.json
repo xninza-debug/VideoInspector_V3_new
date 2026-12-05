@@ -1,0 +1,147 @@
+{
+  "session_id": "b905c9b269ac42f5a878d8ff18926d88",
+  "lossless_raw_events": true,
+  "aggregation_or_drop_in_raw_stream": false,
+  "chunking_enabled": true,
+  "max_bytes": 614400,
+  "max_events": 0,
+  "chunk_size_policy": "614400 byte limit; max_events disabled by default",
+  "total_chunks": 1,
+  "total_events": 245,
+  "root_event_count": 8,
+  "page_attributed_event_count": 237,
+  "root_stream_contains_page_event_copies": false,
+  "site_page_event_files": {
+    "tvmon1.com": {
+      "kor_movie_35693_406786889__5a9d573075": [
+        "sites\\tvmon1.com\\kor_movie_35693_406786889__5a9d573075\\events_0001.jsonl"
+      ],
+      "kor_movie__f9d897c912": [
+        "sites\\tvmon1.com\\kor_movie__f9d897c912\\events_0001.jsonl"
+      ],
+      "kor_movie__52024b7c77": [
+        "sites\\tvmon1.com\\kor_movie__52024b7c77\\events_0001.jsonl"
+      ],
+      "root__676b71beab": [
+        "sites\\tvmon1.com\\root__676b71beab\\events_0001.jsonl"
+      ]
+    },
+    "new-tab-page": {
+      "root__fa3357e8b4": [
+        "sites\\new-tab-page\\root__fa3357e8b4\\events_0001.jsonl"
+      ]
+    }
+  },
+  "site_page_event_chunks": {
+    "tvmon1.com": {
+      "kor_movie_35693_406786889__5a9d573075": {
+        "page_url": "https://tvmon1.com/kor_movie/35693/406786889",
+        "chunks": [
+          "sites\\tvmon1.com\\kor_movie_35693_406786889__5a9d573075\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\tvmon1.com\\kor_movie_35693_406786889__5a9d573075\\events_0001.jsonl",
+            "first_sequence": 2,
+            "last_sequence": 8,
+            "event_count": 5,
+            "bytes": 2271
+          }
+        ],
+        "total_events": 5,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "kor_movie__f9d897c912": {
+        "page_url": "https://tvmon1.com/kor_movie?&sst=subidx&page=2",
+        "chunks": [
+          "sites\\tvmon1.com\\kor_movie__f9d897c912\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\tvmon1.com\\kor_movie__f9d897c912\\events_0001.jsonl",
+            "first_sequence": 6,
+            "last_sequence": 11,
+            "event_count": 4,
+            "bytes": 3478
+          }
+        ],
+        "total_events": 4,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "kor_movie__52024b7c77": {
+        "page_url": "https://tvmon1.com/kor_movie",
+        "chunks": [
+          "sites\\tvmon1.com\\kor_movie__52024b7c77\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\tvmon1.com\\kor_movie__52024b7c77\\events_0001.jsonl",
+            "first_sequence": 12,
+            "last_sequence": 14,
+            "event_count": 3,
+            "bytes": 2828
+          }
+        ],
+        "total_events": 3,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "root__676b71beab": {
+        "page_url": "https://tvmon1.com/",
+        "chunks": [
+          "sites\\tvmon1.com\\root__676b71beab\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\tvmon1.com\\root__676b71beab\\events_0001.jsonl",
+            "first_sequence": 15,
+            "last_sequence": 22,
+            "event_count": 8,
+            "bytes": 9674
+          }
+        ],
+        "total_events": 8,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      }
+    },
+    "new-tab-page": {
+      "root__fa3357e8b4": {
+        "page_url": "chrome://new-tab-page/",
+        "chunks": [
+          "sites\\new-tab-page\\root__fa3357e8b4\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\new-tab-page\\root__fa3357e8b4\\events_0001.jsonl",
+            "first_sequence": 23,
+            "last_sequence": 239,
+            "event_count": 217,
+            "bytes": 262197
+          }
+        ],
+        "total_events": 217,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      }
+    }
+  },
+  "chunks": [
+    {
+      "file": "events_0001.jsonl",
+      "first_sequence": 1,
+      "last_sequence": 245,
+      "event_count": 8,
+      "bytes": 1915
+    }
+  ],
+  "storage_close_errors": [],
+  "storage_close_verified": true
+}

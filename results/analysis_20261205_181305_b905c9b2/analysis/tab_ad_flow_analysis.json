@@ -1,0 +1,182 @@
+{
+  "tabs": [
+    {
+      "page_id": "page-00001",
+      "page_url": "https://tvmon1.com/kor_movie/35693/406786889",
+      "opener_page_id": null,
+      "created": false,
+      "closed": false,
+      "focus_states": [
+        true,
+        false,
+        true,
+        false,
+        true,
+        false,
+        true,
+        false
+      ],
+      "visibility_states": [
+        "visible"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "sequence": 119,
+      "timestamp": "2026-12-05T09:13:07.416443+00:00",
+      "event_type": "AD_OR_SKIP_UI_OBSERVED",
+      "page_id": "page-00001",
+      "frame_id": "frame-000001",
+      "page_url": "chrome://new-tab-page/",
+      "ui": {
+        "index": 33,
+        "text": "이미지 추가",
+        "aria_label": null,
+        "id": "imageUpload",
+        "class_name": "dropdown-item",
+        "disabled": false,
+        "aria_disabled": null,
+        "visible": false,
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "ad_ui_hint": true,
+        "skip_ui_hint": false
+      }
+    },
+    {
+      "sequence": 119,
+      "timestamp": "2026-12-05T09:13:07.416443+00:00",
+      "event_type": "AD_OR_SKIP_UI_OBSERVED",
+      "page_id": "page-00001",
+      "frame_id": "frame-000001",
+      "page_url": "chrome://new-tab-page/",
+      "ui": {
+        "index": 34,
+        "text": "파일 추가",
+        "aria_label": null,
+        "id": "fileUpload",
+        "class_name": "dropdown-item",
+        "disabled": false,
+        "aria_disabled": null,
+        "visible": false,
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "ad_ui_hint": true,
+        "skip_ui_hint": false
+      }
+    },
+    {
+      "sequence": 157,
+      "timestamp": "2026-12-05T09:13:07.559384+00:00",
+      "event_type": "PAGE_DOMCONTENTLOADED",
+      "data": {
+        "page_id": "page-00001",
+        "page_url": "chrome://new-tab-page/",
+        "title": "새 탭",
+        "page_title": "새 탭",
+        "opener_page_id": null,
+        "opener_url": null
+      }
+    },
+    {
+      "sequence": 158,
+      "timestamp": "2026-12-05T09:13:07.568956+00:00",
+      "event_type": "PAGE_FOCUS_CHANGED",
+      "data": {
+        "page_id": "page-00001",
+        "page_url": "chrome://new-tab-page/",
+        "has_focus": false,
+        "initial": false
+      }
+    },
+    {
+      "sequence": 176,
+      "timestamp": "2026-12-05T09:13:07.583834+00:00",
+      "event_type": "PAGE_LOAD",
+      "data": {
+        "page_id": "page-00001",
+        "page_url": "chrome://new-tab-page/",
+        "title": "새 탭",
+        "page_title": "새 탭",
+        "opener_page_id": null,
+        "opener_url": null
+      }
+    },
+    {
+      "sequence": 224,
+      "timestamp": "2026-12-05T09:13:08.227398+00:00",
+      "event_type": "PAGE_FOCUS_CHANGED",
+      "data": {
+        "page_id": "page-00001",
+        "page_url": "chrome://new-tab-page/",
+        "has_focus": true,
+        "initial": false
+      }
+    },
+    {
+      "sequence": 226,
+      "timestamp": "2026-12-05T09:13:08.233032+00:00",
+      "event_type": "PAGE_FOCUS_CHANGED",
+      "data": {
+        "page_id": "page-00001",
+        "page_url": "chrome://new-tab-page/",
+        "has_focus": false,
+        "initial": false
+      }
+    },
+    {
+      "sequence": 230,
+      "timestamp": "2026-12-05T09:13:10.077399+00:00",
+      "event_type": "PAGE_FOCUS_CHANGED",
+      "data": {
+        "page_id": "page-00001",
+        "page_url": "chrome://new-tab-page/",
+        "has_focus": true,
+        "initial": false
+      }
+    },
+    {
+      "sequence": 232,
+      "timestamp": "2026-12-05T09:13:10.081638+00:00",
+      "event_type": "PAGE_FOCUS_CHANGED",
+      "data": {
+        "page_id": "page-00001",
+        "page_url": "chrome://new-tab-page/",
+        "has_focus": false,
+        "initial": false
+      }
+    },
+    {
+      "sequence": 235,
+      "timestamp": "2026-12-05T09:13:11.165056+00:00",
+      "event_type": "PAGE_FOCUS_CHANGED",
+      "data": {
+        "page_id": "page-00001",
+        "page_url": "chrome://new-tab-page/",
+        "has_focus": true,
+        "initial": false
+      }
+    },
+    {
+      "sequence": 237,
+      "timestamp": "2026-12-05T09:13:11.169422+00:00",
+      "event_type": "PAGE_FOCUS_CHANGED",
+      "data": {
+        "page_id": "page-00001",
+        "page_url": "chrome://new-tab-page/",
+        "has_focus": false,
+        "initial": false
+      }
+    }
+  ],
+  "note": "Opener, 생성/종료, 포커스 및 visibility 이벤트를 보존한다. 브라우저 자동화가 포커스 상태를 놓칠 수 있으므로 TAB_FOREGROUND/BACKGROUND는 관측된 상태에 한해 판정한다."
+}

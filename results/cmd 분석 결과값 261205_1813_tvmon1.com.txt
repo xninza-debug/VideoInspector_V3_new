@@ -1,0 +1,149 @@
+================================================================
+          VideoInspector V3
+ Browser Observation & Collection Audit
+================================================================
+
+CDP endpoint 확인: http://127.0.0.1:9222
+브라우저: Chrome/160.0.8195.7
+
+현재 Chrome Beta 대상:
+  [1] 동거의 목적 다시보기 - 티비몬 | 
+
+연결 및 관찰을 시작했습니다.
+분석할 사이트는 수집기 실행 전에 Chrome Beta에서 열어 두세요.
+이제 영상 재생을 진행하세요. 필수 광고가 있으면 정상적인 재생 흐름도 관찰합니다.
+초기 페이지 접근 전 네트워크 요청은 기록되지 않으며, 현재 페이지/플레이어 상태부터 관찰합니다.
+광고 탭은 자동으로 닫지 않습니다. 필요한 관찰 후 Enter로 수집을 종료하세요.
+수집 중 CMD에 이벤트 수·증가 속도·저장 용량·이벤트 유형이 표시됩니다.
+
+수집 중입니다. Enter를 누르면 현재 세션을 종료합니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:01
+전체 이벤트        : 160
+이벤트 증가 속도   : 91.9 events/sec
+누적 저장 용량     : 199.3 KB
+  페이지 이벤트    : 158 / 198.9 KB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_RESPONSE                          64
+  NETWORK_REQUEST_FINISHED                  64
+  NETWORK_REQUEST                            8
+  FRAME_NAVIGATED                            6
+  FRAME_SEEN                                 2
+  FRAME_DETACHED                             2
+  FRAME_ATTACHED                             2
+  PLAYER_OBSERVATION                         2
+  PLAYER_STATE                               2
+  SESSION_START                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  new-tab-page | 138 events | 181.1 KB
+    chrome://new-tab-page/
+  tvmon1.com | 8 events | 9.4 KB
+    https://tvmon1.com/
+  tvmon1.com | 4 events | 3.4 KB
+    https://tvmon1.com/kor_movie?&sst=subidx&page=2
+  tvmon1.com | 3 events | 2.8 KB
+    https://tvmon1.com/kor_movie
+  tvmon1.com | 5 events | 2.2 KB
+    https://tvmon1.com/kor_movie/35693/406786889
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:03
+전체 이벤트        : 229
+이벤트 증가 속도   : 45.7 events/sec
+누적 저장 용량     : 270.7 KB
+  페이지 이벤트    : 227 / 270.2 KB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_RESPONSE                          66
+  NETWORK_REQUEST_FINISHED                  66
+  NETWORK_REQUEST                           66
+  FRAME_NAVIGATED                            6
+  PLAYER_STATE                               5
+  PLAYER_OBSERVATION                         3
+  PAGE_FOCUS_CHANGED                         3
+  FRAME_SEEN                                 2
+  FRAME_DETACHED                             2
+  FRAME_ATTACHED                             2
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  new-tab-page | 207 events | 252.4 KB
+    chrome://new-tab-page/
+  tvmon1.com | 8 events | 9.4 KB
+    https://tvmon1.com/
+  tvmon1.com | 4 events | 3.4 KB
+    https://tvmon1.com/kor_movie?&sst=subidx&page=2
+  tvmon1.com | 3 events | 2.8 KB
+    https://tvmon1.com/kor_movie
+  tvmon1.com | 5 events | 2.2 KB
+    https://tvmon1.com/kor_movie/35693/406786889
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:04
+전체 이벤트        : 234
+이벤트 증가 속도   : 3.3 events/sec
+누적 저장 용량     : 272.5 KB
+  페이지 이벤트    : 232 / 272.1 KB
+  세션 이벤트      : 2 / 431.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_RESPONSE                          66
+  NETWORK_REQUEST_FINISHED                  66
+  NETWORK_REQUEST                           66
+  PLAYER_STATE                               8
+  FRAME_NAVIGATED                            6
+  PAGE_FOCUS_CHANGED                         5
+  PLAYER_OBSERVATION                         3
+  FRAME_SEEN                                 2
+  FRAME_DETACHED                             2
+  FRAME_ATTACHED                             2
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  new-tab-page | 212 events | 254.2 KB
+    chrome://new-tab-page/
+  tvmon1.com | 8 events | 9.4 KB
+    https://tvmon1.com/
+  tvmon1.com | 4 events | 3.4 KB
+    https://tvmon1.com/kor_movie?&sst=subidx&page=2
+  tvmon1.com | 3 events | 2.8 KB
+    https://tvmon1.com/kor_movie
+  tvmon1.com | 5 events | 2.2 KB
+    https://tvmon1.com/kor_movie/35693/406786889
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+
+[1/6] 세션 종료 요청을 기록했습니다.
+
+---------------- 종료 처리 시작 ----------------
+[2/6] PlayerObserver 종료 완료.
+[3/6] Chrome Beta 브라우저는 종료하지 않고 V3 리스너만 분리합니다.
+[3/6] V3 리스너 분리 완료. (진행 중 callback=0)
+[3/6] 진행 중 네트워크 callback 정리 완료.
+[4/6] Collector 종료 처리 완료.
+Playwright 연결 종료 완료. callback 정리 완료.
+[5/6] 이벤트 flush, manifest.json 및 summary.json 저장 완료.
+[6/6] 수집 결과 오프라인 분석 및 보고서 생성 중...
+[6/6] 분석 완료: G:\VideoInspector_V3\results\analysis_20261205_181305_b905c9b2\analysis
+       HTML 보고서: G:\VideoInspector_V3\results\analysis_20261205_181305_b905c9b2\analysis\report.html
+       Markdown 보고서: G:\VideoInspector_V3\results\analysis_20261205_181305_b905c9b2\analysis\report.md
+       이벤트=245 / 사이트=1 / Player=0 / 미디어 후보=0
+-----------------------------------------------
+분석 종료: 정상
+결과 폴더: G:\VideoInspector_V3\results\analysis_20261205_181305_b905c9b2
