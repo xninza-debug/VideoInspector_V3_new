@@ -1,0 +1,155 @@
+{
+  "schema": "VideoInspector V3 download_test_v37",
+  "session": "analysis_20261206_182335_3a7814ad",
+  "candidate": {
+    "id": "",
+    "category": "MEDIA_DATA",
+    "status": "STRONG_DIRECT_CANDIDATE",
+    "score": null,
+    "http": null,
+    "mime": "video/mp4",
+    "size": null,
+    "range": "",
+    "player": "{'player_id': 'player-66e9bc5599b6d9a5', 'confidence': 'CONFIRMED', 'score': 1.0, 'basis': ['page_id_match', 'frame_id_match', 'temporal_proximity']}",
+    "player_confidence": "CONFIRMED",
+    "url": "https://noonoo-e133.b-cdn.net/261119/2ab773f0edb491bbb9a00c259bae6dde314eecefa3bfb638f79760212daf55fa.mp4",
+    "source_site": "nooo43.tv",
+    "video_title": "",
+    "page_title": "살인범의 기억 다시보기 - 누누티비",
+    "page_url": "https://nooo43.tv/nnnn/program_view.php?id=8864",
+    "player_id": "player-66e9bc5599b6d9a5",
+    "duration_seconds": null,
+    "source_page_urls": [
+      "https://nooo43.tv/nnnn/program_view.php?id=8864"
+    ],
+    "analysis_session": "analysis_20261206_182335_3a7814ad",
+    "analysis_file": "G:\\VideoInspector_V3\\results\\analysis_20261206_182335_3a7814ad\\analysis\\media_analysis.json",
+    "session_refs": [
+      "analysis_20261206_182335_3a7814ad"
+    ]
+  },
+  "source_site": "nooo43.tv",
+  "page_title": "살인범의 기억 다시보기 - 누누티비",
+  "page_url": "https://nooo43.tv/nnnn/program_view.php?id=8864",
+  "test_policy": {
+    "connections": 8,
+    "parallel_range_limit": 8,
+    "range_requests_only_when_advertised_and_verified": true,
+    "retries": 2,
+    "retry_policy": "HTTP 5xx 및 일시적 연결 오류만 지수 대기 후 재시도; 401/403/404/429는 재시도하지 않음",
+    "cookie_sent": false,
+    "authorization_sent": false,
+    "browser_cookie_observed": false,
+    "browser_cookie_names": [],
+    "credential_values_persisted": false,
+    "vpn_control": false,
+    "proxy_control": false
+  },
+  "request": {
+    "url": "https://noonoo-e133.b-cdn.net/261119/2ab773f0edb491bbb9a00c259bae6dde314eecefa3bfb638f79760212daf55fa.mp4",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "Accept": "video/mp4,video/webm,video/*;q=0.9,application/vnd.apple.mpegurl,*/*;q=0.8",
+      "Accept-Language": "ko-KR,ko;q=0.9,en-US;q=0.8,en;q=0.7"
+    },
+    "request_context": {
+      "cookie_present": false,
+      "cookie_count": 0,
+      "cookie_names": [],
+      "cookie_fingerprint_session_scoped": null,
+      "authorization_present": false,
+      "proxy_authorization_present": false,
+      "referer_present": false,
+      "referer": null,
+      "origin_present": false,
+      "origin": null,
+      "user_agent_present": true,
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "accept_present": true,
+      "accept": "video/mp4,video/webm,video/*;q=0.9,application/vnd.apple.mpegurl,*/*;q=0.8",
+      "range": null,
+      "sec_fetch_site": null,
+      "sec_fetch_mode": null,
+      "sec_fetch_dest": null
+    }
+  },
+  "request_context_comparison": {
+    "browser_observed": {},
+    "downloader_request": {
+      "cookie_present": false,
+      "cookie_count": 0,
+      "cookie_names": [],
+      "cookie_fingerprint_session_scoped": null,
+      "authorization_present": false,
+      "proxy_authorization_present": false,
+      "referer_present": false,
+      "referer": null,
+      "origin_present": false,
+      "origin": null,
+      "user_agent_present": true,
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "accept_present": true,
+      "accept": "video/mp4,video/webm,video/*;q=0.9,application/vnd.apple.mpegurl,*/*;q=0.8",
+      "range": null,
+      "sec_fetch_site": null,
+      "sec_fetch_mode": null,
+      "sec_fetch_dest": null
+    },
+    "differences": [
+      {
+        "field": "cookie_present",
+        "browser": null,
+        "downloader": false
+      },
+      {
+        "field": "authorization_present",
+        "browser": null,
+        "downloader": false
+      },
+      {
+        "field": "referer_present",
+        "browser": null,
+        "downloader": false
+      },
+      {
+        "field": "origin_present",
+        "browser": null,
+        "downloader": false
+      },
+      {
+        "field": "user_agent",
+        "browser": null,
+        "downloader": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+      },
+      {
+        "field": "accept",
+        "browser": null,
+        "downloader": "video/mp4,video/webm,video/*;q=0.9,application/vnd.apple.mpegurl,*/*;q=0.8"
+      }
+    ],
+    "cookie_note": "Cookie values are not stored or replayed. Cookie presence/names and a process-scoped fingerprint are diagnostic only.",
+    "interpretation": "Request-context differences are diagnostic clues only; they do not establish the server's denial reason."
+  },
+  "result": {
+    "status": "DOWNLOAD_BLOCKED",
+    "http": 403,
+    "bytes": 0,
+    "elapsed_seconds": 0.522861,
+    "average_bytes_per_second": null,
+    "file_check": null,
+    "validation": null,
+    "whole_file_playback_tested": false,
+    "output_path": "G:\\VideoInspector_V3\\downloads\\analysis_20261206_182335_3a7814ad\\nooo43.tv\\살인범의 기억 다시보기 - 누누티비__003\\살인범의 기억 다시보기 - 누누티비.mp4",
+    "error": "HTTP 403: Forbidden",
+    "failure_class": "ACCESS_FORBIDDEN",
+    "diagnosis": "HTTP 403. 브라우저 요청에서 Cookie/Referer/Origin 등이 관측됐는지와 별도 요청의 차이를 함께 기록했으나, 실제 거부 원인은 서버 정책·URL 만료·세션 조건 등 추가 근거 없이는 확정할 수 없음. 인증정보 값의 추출·재전달은 수행하지 않음.",
+    "possible_context_causes": [
+      "cookie_present",
+      "authorization_present",
+      "referer_present",
+      "origin_present",
+      "user_agent",
+      "accept"
+    ]
+  }
+}

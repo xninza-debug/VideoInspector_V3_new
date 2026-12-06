@@ -1,0 +1,1676 @@
+{
+  "count": 12,
+  "items": [
+    {
+      "request_id": "req-00000262",
+      "url": "https://noonoo-e133.b-cdn.net/250501/fb628ef8c3928d3b70e9ce379913fcb58fab5b6501eba5c6d32919b7b7fee998.mp4",
+      "method": "GET",
+      "resource_type": "media",
+      "page_id": "page-00001",
+      "frame_id": "frame-000007",
+      "page_url_at_event": "https://nooo43.tv/nnnn/program_view.php?id=4833",
+      "page_title_at_event": "인터스텔라 다시보기 - 누누티비",
+      "page_site_at_event": "nooo43.tv",
+      "frame_url_at_event": "https://nn.jooflix.com/stream/getPlayer/33193",
+      "page_title": "인터스텔라 다시보기 - 누누티비",
+      "resource_file_name": "fb628ef8c3928d3b70e9ce379913fcb58fab5b6501eba5c6d32919b7b7fee998.mp4",
+      "file_size_bytes": "11272525447",
+      "file_size_display": "10.50 GB (11,272,525,447 bytes)",
+      "timestamp": "2026-12-06T09:23:52.151525+00:00",
+      "category": "MEDIA_DATA",
+      "signals": [
+        "video-mime",
+        "media-extension",
+        "browser-media-resource",
+        "range-response",
+        "large-response",
+        "MEDIA_DATA_RESPONSE"
+      ],
+      "extension": ".mp4",
+      "content_type": "video/mp4",
+      "status": 206,
+      "request_headers": {
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "https://nn.jooflix.com/",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"160\", \"Google Chrome\";v=\"160\", \"Not)A;Brand\";v=\"99\"",
+        "range": "bytes=0-",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "request_context": {
+        "cookie_present": false,
+        "cookie_count": 0,
+        "cookie_names": [],
+        "cookie_fingerprint_session_scoped": null,
+        "authorization_present": false,
+        "proxy_authorization_present": false,
+        "referer_present": true,
+        "referer": "https://nn.jooflix.com/",
+        "origin_present": false,
+        "origin": null,
+        "user_agent_present": true,
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+        "accept_present": false,
+        "accept": null,
+        "range": "bytes=0-",
+        "sec_fetch_site": null,
+        "sec_fetch_mode": null,
+        "sec_fetch_dest": null
+      },
+      "confidence": "CONFIRMED",
+      "downloadability": {
+        "candidate": true,
+        "method": "direct_media_candidate",
+        "score": 1.0,
+        "confidence": "CONFIRMED",
+        "status": "STRONG_DIRECT_CANDIDATE",
+        "reasons": [
+          "MEDIA_DATA",
+          "successful_http_status",
+          "media_mime",
+          "browser_media_resource",
+          "range_support_or_range_response",
+          "large_response",
+          "content_length"
+        ]
+      },
+      "server_network": {
+        "hostname": "noonoo-e133.b-cdn.net",
+        "resolved_ips": [
+          "169.150.249.162"
+        ],
+        "geo_country": null,
+        "geo_country_confidence": "UNKNOWN",
+        "asn": null,
+        "network": null,
+        "origin_country": null,
+        "note": "IP/ASN/country are not inferred from hostname alone. A resolved IP may belong to a CDN, proxy, Anycast edge, or reverse proxy rather than the origin server."
+      },
+      "response": {
+        "status": 206,
+        "content_type": "video/mp4",
+        "content_length": "11272525447",
+        "content_range": "bytes 0-11272525446/11272525447",
+        "headers": {
+          "cdn-status": "200",
+          "access-control-expose-headers": "Server, x-goog-meta-frames, Content-Length, Content-Type, Range, X-Requested-With, If-Modified-Since, If-None-Match",
+          "cdn-fileserver": "426",
+          "date": "Sun, 06 Dec 2026 09:23:51 GMT",
+          "cdn-storageserver": "NY-1310",
+          "content-type": "video/mp4",
+          "cdn-cachedat": "11/30/2026 07:38:16",
+          "last-modified": "Thu, 01 May 2025 05:50:02 GMT",
+          "cdn-requestpullcode": "206",
+          "access-control-allow-headers": "Server, x-goog-meta-frames, Content-Length, Content-Type, Range, X-Requested-With, If-Modified-Since, If-None-Match",
+          "cdn-cache": "HIT",
+          "cache-control": "public, max-age=2592000",
+          "cdn-requestpullsuccess": "True",
+          "cdn-requesttime": "0",
+          "cdn-requestid": "577ef24d1197d779ae1dba8f85efd313",
+          "content-range": "bytes 0-11272525446/11272525447",
+          "cdn-pullzone": "5845833",
+          "cdn-proxyver": "1.74",
+          "access-control-allow-origin": "*",
+          "content-length": "11272525447",
+          "cdn-edgestorageid": "994",
+          "server": "BunnyCDN-LA1-998",
+          "cdn-requestcountrycode": "KR"
+        },
+        "content_encoding": null
+      },
+      "redirected_from_request_id": null,
+      "player_relation": {
+        "player_id": "player-22e16f123e166bb4",
+        "confidence": "CONFIRMED",
+        "score": 1.0,
+        "basis": [
+          "page_id_match",
+          "frame_id_match",
+          "temporal_proximity"
+        ]
+      },
+      "site_relation": {
+        "page_url": "https://nooo43.tv/nnnn/program_view.php?id=4833",
+        "page_title": "인터스텔라 다시보기 - 누누티비",
+        "page_site": "nooo43.tv",
+        "media_source_host": "noonoo-e133.b-cdn.net",
+        "page_id": "page-00001",
+        "frame_id": "frame-000007",
+        "frame_url": "https://nn.jooflix.com/stream/getPlayer/33193",
+        "event_timestamp": "2026-12-06T09:23:52.151525+00:00",
+        "relation_note": "page_url/page_title/page_site are taken from the network event context at event time when available; media_source_host is the host serving this candidate. Later navigation state is not used to rewrite historical events."
+      },
+      "playback": {
+        "player_id": "player-22e16f123e166bb4",
+        "player_context_duration_seconds": 10144.008875,
+        "player_context_duration_display": "169:04",
+        "duration_meaning": "duration of the linked player element; NOT the duration of this individual network file/segment",
+        "duration_source": "native_media_element",
+        "duration_note": "player duration may be unavailable for segmented, live, DRM, or non-native players"
+      },
+      "ad_review": {
+        "status": "NOT_FLAGGED_BY_MEDIA_SIZE_OR_PLAYER_DURATION",
+        "possible_ad": false,
+        "reasons": [],
+        "file_size_bytes": 11272525447,
+        "small_file_threshold_bytes": 2000000,
+        "player_context_duration_seconds": 10144.008875,
+        "short_duration_threshold_seconds": 60,
+        "applied_only_to_media_payload": true,
+        "warning": "Heuristic only: short legitimate videos and small media payloads/segments can be real content. No observed resource is discarded."
+      }
+    },
+    {
+      "request_id": "req-00000277",
+      "url": "https://noonoo-e133.b-cdn.net/250501/fb628ef8c3928d3b70e9ce379913fcb58fab5b6501eba5c6d32919b7b7fee998.mp4",
+      "method": "GET",
+      "resource_type": "media",
+      "page_id": "page-00001",
+      "frame_id": "frame-000007",
+      "page_url_at_event": "https://nooo43.tv/nnnn/program_view.php?id=4833",
+      "page_title_at_event": "인터스텔라 다시보기 - 누누티비",
+      "page_site_at_event": "nooo43.tv",
+      "frame_url_at_event": "https://nn.jooflix.com/stream/getPlayer/33193",
+      "page_title": "인터스텔라 다시보기 - 누누티비",
+      "resource_file_name": "fb628ef8c3928d3b70e9ce379913fcb58fab5b6501eba5c6d32919b7b7fee998.mp4",
+      "file_size_bytes": "7083655",
+      "file_size_display": "6.76 MB (7,083,655 bytes)",
+      "timestamp": "2026-12-06T09:23:52.315624+00:00",
+      "category": "MEDIA_DATA",
+      "signals": [
+        "video-mime",
+        "media-extension",
+        "browser-media-resource",
+        "range-response",
+        "large-response",
+        "MEDIA_DATA_RESPONSE"
+      ],
+      "extension": ".mp4",
+      "content_type": "video/mp4",
+      "status": 206,
+      "request_headers": {
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "https://nn.jooflix.com/",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"160\", \"Google Chrome\";v=\"160\", \"Not)A;Brand\";v=\"99\"",
+        "range": "bytes=11265441792-",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "request_context": {
+        "cookie_present": false,
+        "cookie_count": 0,
+        "cookie_names": [],
+        "cookie_fingerprint_session_scoped": null,
+        "authorization_present": false,
+        "proxy_authorization_present": false,
+        "referer_present": true,
+        "referer": "https://nn.jooflix.com/",
+        "origin_present": false,
+        "origin": null,
+        "user_agent_present": true,
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+        "accept_present": false,
+        "accept": null,
+        "range": "bytes=11265441792-",
+        "sec_fetch_site": null,
+        "sec_fetch_mode": null,
+        "sec_fetch_dest": null
+      },
+      "confidence": "CONFIRMED",
+      "downloadability": {
+        "candidate": true,
+        "method": "direct_media_candidate",
+        "score": 1.0,
+        "confidence": "CONFIRMED",
+        "status": "STRONG_DIRECT_CANDIDATE",
+        "reasons": [
+          "MEDIA_DATA",
+          "successful_http_status",
+          "media_mime",
+          "browser_media_resource",
+          "range_support_or_range_response",
+          "large_response",
+          "content_length"
+        ]
+      },
+      "server_network": {
+        "hostname": "noonoo-e133.b-cdn.net",
+        "resolved_ips": [
+          "169.150.249.162"
+        ],
+        "geo_country": null,
+        "geo_country_confidence": "UNKNOWN",
+        "asn": null,
+        "network": null,
+        "origin_country": null,
+        "note": "IP/ASN/country are not inferred from hostname alone. A resolved IP may belong to a CDN, proxy, Anycast edge, or reverse proxy rather than the origin server."
+      },
+      "response": {
+        "status": 206,
+        "content_type": "video/mp4",
+        "content_length": "7083655",
+        "content_range": "bytes 11265441792-11272525446/11272525447",
+        "headers": {
+          "cdn-status": "200",
+          "access-control-expose-headers": "Server, x-goog-meta-frames, Content-Length, Content-Type, Range, X-Requested-With, If-Modified-Since, If-None-Match",
+          "cdn-fileserver": "426",
+          "date": "Sun, 06 Dec 2026 09:23:52 GMT",
+          "cdn-storageserver": "NY-1310",
+          "last-modified": "Thu, 01 May 2025 05:50:02 GMT",
+          "cdn-cachedat": "11/30/2026 07:38:16",
+          "cdn-cache": "HIT",
+          "cdn-requestpullcode": "206",
+          "access-control-allow-headers": "Server, x-goog-meta-frames, Content-Length, Content-Type, Range, X-Requested-With, If-Modified-Since, If-None-Match",
+          "content-type": "video/mp4",
+          "cache-control": "public, max-age=2592000",
+          "cdn-requestpullsuccess": "True",
+          "cdn-requesttime": "0",
+          "cdn-requestid": "ae110f03137f0b2155cecfbccca22a19",
+          "content-range": "bytes 11265441792-11272525446/11272525447",
+          "cdn-pullzone": "5845833",
+          "cdn-proxyver": "1.74",
+          "access-control-allow-origin": "*",
+          "content-length": "7083655",
+          "cdn-edgestorageid": "994",
+          "server": "BunnyCDN-LA1-998",
+          "cdn-requestcountrycode": "KR"
+        },
+        "content_encoding": null
+      },
+      "redirected_from_request_id": null,
+      "player_relation": {
+        "player_id": "player-22e16f123e166bb4",
+        "confidence": "CONFIRMED",
+        "score": 1.0,
+        "basis": [
+          "page_id_match",
+          "frame_id_match",
+          "temporal_proximity"
+        ]
+      },
+      "site_relation": {
+        "page_url": "https://nooo43.tv/nnnn/program_view.php?id=4833",
+        "page_title": "인터스텔라 다시보기 - 누누티비",
+        "page_site": "nooo43.tv",
+        "media_source_host": "noonoo-e133.b-cdn.net",
+        "page_id": "page-00001",
+        "frame_id": "frame-000007",
+        "frame_url": "https://nn.jooflix.com/stream/getPlayer/33193",
+        "event_timestamp": "2026-12-06T09:23:52.315624+00:00",
+        "relation_note": "page_url/page_title/page_site are taken from the network event context at event time when available; media_source_host is the host serving this candidate. Later navigation state is not used to rewrite historical events."
+      },
+      "playback": {
+        "player_id": "player-22e16f123e166bb4",
+        "player_context_duration_seconds": 10144.008875,
+        "player_context_duration_display": "169:04",
+        "duration_meaning": "duration of the linked player element; NOT the duration of this individual network file/segment",
+        "duration_source": "native_media_element",
+        "duration_note": "player duration may be unavailable for segmented, live, DRM, or non-native players"
+      },
+      "ad_review": {
+        "status": "NOT_FLAGGED_BY_MEDIA_SIZE_OR_PLAYER_DURATION",
+        "possible_ad": false,
+        "reasons": [],
+        "file_size_bytes": 7083655,
+        "small_file_threshold_bytes": 2000000,
+        "player_context_duration_seconds": 10144.008875,
+        "short_duration_threshold_seconds": 60,
+        "applied_only_to_media_payload": true,
+        "warning": "Heuristic only: short legitimate videos and small media payloads/segments can be real content. No observed resource is discarded."
+      }
+    },
+    {
+      "request_id": "req-00000287",
+      "url": "https://noonoo-e133.b-cdn.net/250501/fb628ef8c3928d3b70e9ce379913fcb58fab5b6501eba5c6d32919b7b7fee998.mp4",
+      "method": "GET",
+      "resource_type": "media",
+      "page_id": "page-00001",
+      "frame_id": "frame-000007",
+      "page_url_at_event": "https://nooo43.tv/nnnn/program_view.php?id=4833",
+      "page_title_at_event": "인터스텔라 다시보기 - 누누티비",
+      "page_site_at_event": "nooo43.tv",
+      "frame_url_at_event": "https://nn.jooflix.com/stream/getPlayer/33193",
+      "page_title": "인터스텔라 다시보기 - 누누티비",
+      "resource_file_name": "fb628ef8c3928d3b70e9ce379913fcb58fab5b6501eba5c6d32919b7b7fee998.mp4",
+      "file_size_bytes": "11272525447",
+      "file_size_display": "10.50 GB (11,272,525,447 bytes)",
+      "timestamp": "2026-12-06T09:24:20.271313+00:00",
+      "category": "MEDIA_DATA",
+      "signals": [
+        "video-mime",
+        "media-extension",
+        "browser-media-resource",
+        "range-response",
+        "large-response",
+        "MEDIA_DATA_RESPONSE"
+      ],
+      "extension": ".mp4",
+      "content_type": "video/mp4",
+      "status": 206,
+      "request_headers": {
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "https://nn.jooflix.com/",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"160\", \"Google Chrome\";v=\"160\", \"Not)A;Brand\";v=\"99\"",
+        "range": "bytes=0-",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "request_context": {
+        "cookie_present": false,
+        "cookie_count": 0,
+        "cookie_names": [],
+        "cookie_fingerprint_session_scoped": null,
+        "authorization_present": false,
+        "proxy_authorization_present": false,
+        "referer_present": true,
+        "referer": "https://nn.jooflix.com/",
+        "origin_present": false,
+        "origin": null,
+        "user_agent_present": true,
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+        "accept_present": false,
+        "accept": null,
+        "range": "bytes=0-",
+        "sec_fetch_site": null,
+        "sec_fetch_mode": null,
+        "sec_fetch_dest": null
+      },
+      "confidence": "CONFIRMED",
+      "downloadability": {
+        "candidate": true,
+        "method": "direct_media_candidate",
+        "score": 1.0,
+        "confidence": "CONFIRMED",
+        "status": "STRONG_DIRECT_CANDIDATE",
+        "reasons": [
+          "MEDIA_DATA",
+          "successful_http_status",
+          "media_mime",
+          "browser_media_resource",
+          "range_support_or_range_response",
+          "large_response",
+          "content_length"
+        ]
+      },
+      "server_network": {
+        "hostname": "noonoo-e133.b-cdn.net",
+        "resolved_ips": [
+          "169.150.249.162"
+        ],
+        "geo_country": null,
+        "geo_country_confidence": "UNKNOWN",
+        "asn": null,
+        "network": null,
+        "origin_country": null,
+        "note": "IP/ASN/country are not inferred from hostname alone. A resolved IP may belong to a CDN, proxy, Anycast edge, or reverse proxy rather than the origin server."
+      },
+      "response": {
+        "status": 206,
+        "content_type": "video/mp4",
+        "content_length": "11272525447",
+        "content_range": "bytes 0-11272525446/11272525447",
+        "headers": {
+          "cdn-status": "304",
+          "access-control-expose-headers": "Server, x-goog-meta-frames, Content-Length, Content-Type, Range, X-Requested-With, If-Modified-Since, If-None-Match",
+          "cdn-fileserver": "426",
+          "date": "Sun, 06 Dec 2026 09:24:20 GMT",
+          "cdn-storageserver": "NY-1310",
+          "last-modified": "Thu, 01 May 2025 05:50:02 GMT",
+          "cdn-cachedat": "11/30/2026 07:38:16",
+          "cdn-cache": "HIT",
+          "cdn-requestpullcode": "206",
+          "access-control-allow-headers": "Server, x-goog-meta-frames, Content-Length, Content-Type, Range, X-Requested-With, If-Modified-Since, If-None-Match",
+          "content-type": "video/mp4",
+          "cache-control": "public, max-age=2592000",
+          "cdn-requestpullsuccess": "True",
+          "cdn-requesttime": "0",
+          "cdn-requestid": "66f525757d1bc6608bbba7d40dd53854",
+          "content-range": "bytes 0-11272525446/11272525447",
+          "cdn-pullzone": "5845833",
+          "cdn-proxyver": "1.74",
+          "access-control-allow-origin": "*",
+          "content-length": "11272525447",
+          "cdn-edgestorageid": "994",
+          "server": "BunnyCDN-LA1-998",
+          "cdn-requestcountrycode": "KR"
+        },
+        "content_encoding": null
+      },
+      "redirected_from_request_id": null,
+      "player_relation": {
+        "player_id": "player-22e16f123e166bb4",
+        "confidence": "CONFIRMED",
+        "score": 1.0,
+        "basis": [
+          "page_id_match",
+          "frame_id_match",
+          "temporal_proximity"
+        ]
+      },
+      "site_relation": {
+        "page_url": "https://nooo43.tv/nnnn/program_view.php?id=4833",
+        "page_title": "인터스텔라 다시보기 - 누누티비",
+        "page_site": "nooo43.tv",
+        "media_source_host": "noonoo-e133.b-cdn.net",
+        "page_id": "page-00001",
+        "frame_id": "frame-000007",
+        "frame_url": "https://nn.jooflix.com/stream/getPlayer/33193",
+        "event_timestamp": "2026-12-06T09:24:20.271313+00:00",
+        "relation_note": "page_url/page_title/page_site are taken from the network event context at event time when available; media_source_host is the host serving this candidate. Later navigation state is not used to rewrite historical events."
+      },
+      "playback": {
+        "player_id": "player-22e16f123e166bb4",
+        "player_context_duration_seconds": 10144.008875,
+        "player_context_duration_display": "169:04",
+        "duration_meaning": "duration of the linked player element; NOT the duration of this individual network file/segment",
+        "duration_source": "native_media_element",
+        "duration_note": "player duration may be unavailable for segmented, live, DRM, or non-native players"
+      },
+      "ad_review": {
+        "status": "NOT_FLAGGED_BY_MEDIA_SIZE_OR_PLAYER_DURATION",
+        "possible_ad": false,
+        "reasons": [],
+        "file_size_bytes": 11272525447,
+        "small_file_threshold_bytes": 2000000,
+        "player_context_duration_seconds": 10144.008875,
+        "short_duration_threshold_seconds": 60,
+        "applied_only_to_media_payload": true,
+        "warning": "Heuristic only: short legitimate videos and small media payloads/segments can be real content. No observed resource is discarded."
+      }
+    },
+    {
+      "request_id": "req-00000292",
+      "url": "https://noonoo-e133.b-cdn.net/250501/fb628ef8c3928d3b70e9ce379913fcb58fab5b6501eba5c6d32919b7b7fee998.mp4",
+      "method": "GET",
+      "resource_type": "media",
+      "page_id": "page-00001",
+      "frame_id": "frame-000007",
+      "page_url_at_event": "https://nooo43.tv/nnnn/program_view.php?id=4833",
+      "page_title_at_event": "인터스텔라 다시보기 - 누누티비",
+      "page_site_at_event": "nooo43.tv",
+      "frame_url_at_event": "https://nn.jooflix.com/stream/getPlayer/33193",
+      "page_title": "인터스텔라 다시보기 - 누누티비",
+      "resource_file_name": "fb628ef8c3928d3b70e9ce379913fcb58fab5b6501eba5c6d32919b7b7fee998.mp4",
+      "file_size_bytes": "9271907975",
+      "file_size_display": "8.64 GB (9,271,907,975 bytes)",
+      "timestamp": "2026-12-06T09:24:37.929372+00:00",
+      "category": "MEDIA_DATA",
+      "signals": [
+        "video-mime",
+        "media-extension",
+        "browser-media-resource",
+        "range-response",
+        "large-response",
+        "MEDIA_DATA_RESPONSE"
+      ],
+      "extension": ".mp4",
+      "content_type": "video/mp4",
+      "status": 206,
+      "request_headers": {
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "https://nn.jooflix.com/",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"160\", \"Google Chrome\";v=\"160\", \"Not)A;Brand\";v=\"99\"",
+        "range": "bytes=2000617472-",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "request_context": {
+        "cookie_present": false,
+        "cookie_count": 0,
+        "cookie_names": [],
+        "cookie_fingerprint_session_scoped": null,
+        "authorization_present": false,
+        "proxy_authorization_present": false,
+        "referer_present": true,
+        "referer": "https://nn.jooflix.com/",
+        "origin_present": false,
+        "origin": null,
+        "user_agent_present": true,
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+        "accept_present": false,
+        "accept": null,
+        "range": "bytes=2000617472-",
+        "sec_fetch_site": null,
+        "sec_fetch_mode": null,
+        "sec_fetch_dest": null
+      },
+      "confidence": "CONFIRMED",
+      "downloadability": {
+        "candidate": true,
+        "method": "direct_media_candidate",
+        "score": 1.0,
+        "confidence": "CONFIRMED",
+        "status": "STRONG_DIRECT_CANDIDATE",
+        "reasons": [
+          "MEDIA_DATA",
+          "successful_http_status",
+          "media_mime",
+          "browser_media_resource",
+          "range_support_or_range_response",
+          "large_response",
+          "content_length"
+        ]
+      },
+      "server_network": {
+        "hostname": "noonoo-e133.b-cdn.net",
+        "resolved_ips": [
+          "169.150.249.162"
+        ],
+        "geo_country": null,
+        "geo_country_confidence": "UNKNOWN",
+        "asn": null,
+        "network": null,
+        "origin_country": null,
+        "note": "IP/ASN/country are not inferred from hostname alone. A resolved IP may belong to a CDN, proxy, Anycast edge, or reverse proxy rather than the origin server."
+      },
+      "response": {
+        "status": 206,
+        "content_type": "video/mp4",
+        "content_length": "9271907975",
+        "content_range": "bytes 2000617472-11272525446/11272525447",
+        "headers": {
+          "cdn-status": "200",
+          "access-control-expose-headers": "Server, x-goog-meta-frames, Content-Length, Content-Type, Range, X-Requested-With, If-Modified-Since, If-None-Match",
+          "cdn-fileserver": "426",
+          "date": "Sun, 06 Dec 2026 09:24:37 GMT",
+          "cdn-storageserver": "NY-1310",
+          "last-modified": "Thu, 01 May 2025 05:50:02 GMT",
+          "cdn-cachedat": "11/30/2026 07:38:16",
+          "cdn-cache": "HIT",
+          "cdn-requestpullcode": "206",
+          "access-control-allow-headers": "Server, x-goog-meta-frames, Content-Length, Content-Type, Range, X-Requested-With, If-Modified-Since, If-None-Match",
+          "content-type": "video/mp4",
+          "cache-control": "public, max-age=2592000",
+          "cdn-requestpullsuccess": "True",
+          "cdn-requesttime": "0",
+          "cdn-requestid": "06c59383e776da1d9480b32e0ed21b46",
+          "content-range": "bytes 2000617472-11272525446/11272525447",
+          "cdn-pullzone": "5845833",
+          "cdn-proxyver": "1.74",
+          "access-control-allow-origin": "*",
+          "content-length": "9271907975",
+          "cdn-edgestorageid": "994",
+          "server": "BunnyCDN-LA1-998",
+          "cdn-requestcountrycode": "KR"
+        },
+        "content_encoding": null
+      },
+      "redirected_from_request_id": null,
+      "player_relation": {
+        "player_id": "player-22e16f123e166bb4",
+        "confidence": "CONFIRMED",
+        "score": 1.0,
+        "basis": [
+          "page_id_match",
+          "frame_id_match",
+          "temporal_proximity"
+        ]
+      },
+      "site_relation": {
+        "page_url": "https://nooo43.tv/nnnn/program_view.php?id=4833",
+        "page_title": "인터스텔라 다시보기 - 누누티비",
+        "page_site": "nooo43.tv",
+        "media_source_host": "noonoo-e133.b-cdn.net",
+        "page_id": "page-00001",
+        "frame_id": "frame-000007",
+        "frame_url": "https://nn.jooflix.com/stream/getPlayer/33193",
+        "event_timestamp": "2026-12-06T09:24:37.929372+00:00",
+        "relation_note": "page_url/page_title/page_site are taken from the network event context at event time when available; media_source_host is the host serving this candidate. Later navigation state is not used to rewrite historical events."
+      },
+      "playback": {
+        "player_id": "player-22e16f123e166bb4",
+        "player_context_duration_seconds": 10144.008875,
+        "player_context_duration_display": "169:04",
+        "duration_meaning": "duration of the linked player element; NOT the duration of this individual network file/segment",
+        "duration_source": "native_media_element",
+        "duration_note": "player duration may be unavailable for segmented, live, DRM, or non-native players"
+      },
+      "ad_review": {
+        "status": "NOT_FLAGGED_BY_MEDIA_SIZE_OR_PLAYER_DURATION",
+        "possible_ad": false,
+        "reasons": [],
+        "file_size_bytes": 9271907975,
+        "small_file_threshold_bytes": 2000000,
+        "player_context_duration_seconds": 10144.008875,
+        "short_duration_threshold_seconds": 60,
+        "applied_only_to_media_payload": true,
+        "warning": "Heuristic only: short legitimate videos and small media payloads/segments can be real content. No observed resource is discarded."
+      }
+    },
+    {
+      "request_id": "req-00000534",
+      "url": "https://noonoo-e133.b-cdn.net/260724/f0e01b114b17eec6530d5459e300dcef0950963614b755f35b79a333e219bb93.mp4",
+      "method": "GET",
+      "resource_type": "media",
+      "page_id": "page-00001",
+      "frame_id": "frame-000008",
+      "page_url_at_event": "https://nooo43.tv/nnnn/program_view.php?id=8245",
+      "page_title_at_event": "군체 다시보기 - 누누티비",
+      "page_site_at_event": "nooo43.tv",
+      "frame_url_at_event": "https://nn.jooflix.com/stream/getPlayer/42413",
+      "page_title": "군체 다시보기 - 누누티비",
+      "resource_file_name": "f0e01b114b17eec6530d5459e300dcef0950963614b755f35b79a333e219bb93.mp4",
+      "file_size_bytes": null,
+      "file_size_display": "UNKNOWN",
+      "timestamp": "2026-12-06T09:24:56.907387+00:00",
+      "category": "MEDIA_FILE",
+      "signals": [
+        "media-extension",
+        "browser-media-resource",
+        "MEDIA_SEGMENT_OR_FILE_CANDIDATE"
+      ],
+      "extension": ".mp4",
+      "content_type": "",
+      "status": null,
+      "request_headers": {
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "https://nn.jooflix.com/",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"160\", \"Google Chrome\";v=\"160\", \"Not)A;Brand\";v=\"99\"",
+        "range": "bytes=0-",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "request_context": {
+        "cookie_present": false,
+        "cookie_count": 0,
+        "cookie_names": [],
+        "cookie_fingerprint_session_scoped": null,
+        "authorization_present": false,
+        "proxy_authorization_present": false,
+        "referer_present": true,
+        "referer": "https://nn.jooflix.com/",
+        "origin_present": false,
+        "origin": null,
+        "user_agent_present": true,
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+        "accept_present": false,
+        "accept": null,
+        "range": "bytes=0-",
+        "sec_fetch_site": null,
+        "sec_fetch_mode": null,
+        "sec_fetch_dest": null
+      },
+      "confidence": "INFERRED",
+      "downloadability": {
+        "candidate": true,
+        "method": "direct_file_candidate",
+        "score": 0.6,
+        "confidence": "PROBABLE",
+        "status": "DIRECT_CANDIDATE",
+        "reasons": [
+          "MEDIA_FILE",
+          "browser_media_resource"
+        ]
+      },
+      "server_network": {
+        "hostname": "noonoo-e133.b-cdn.net",
+        "resolved_ips": [
+          "169.150.249.162"
+        ],
+        "geo_country": null,
+        "geo_country_confidence": "UNKNOWN",
+        "asn": null,
+        "network": null,
+        "origin_country": null,
+        "note": "IP/ASN/country are not inferred from hostname alone. A resolved IP may belong to a CDN, proxy, Anycast edge, or reverse proxy rather than the origin server."
+      },
+      "redirected_from_request_id": null,
+      "player_relation": {
+        "player_id": "player-0c445ab124cb9dd2",
+        "confidence": "CONFIRMED",
+        "score": 1.0,
+        "basis": [
+          "page_id_match",
+          "frame_id_match",
+          "temporal_proximity"
+        ]
+      },
+      "site_relation": {
+        "page_url": "https://nooo43.tv/nnnn/program_view.php?id=8245",
+        "page_title": "군체 다시보기 - 누누티비",
+        "page_site": "nooo43.tv",
+        "media_source_host": "noonoo-e133.b-cdn.net",
+        "page_id": "page-00001",
+        "frame_id": "frame-000008",
+        "frame_url": "https://nn.jooflix.com/stream/getPlayer/42413",
+        "event_timestamp": "2026-12-06T09:24:56.907387+00:00",
+        "relation_note": "page_url/page_title/page_site are taken from the network event context at event time when available; media_source_host is the host serving this candidate. Later navigation state is not used to rewrite historical events."
+      },
+      "playback": {
+        "player_id": "player-0c445ab124cb9dd2",
+        "player_context_duration_seconds": null,
+        "player_context_duration_display": null,
+        "duration_meaning": "duration of the linked player element; NOT the duration of this individual network file/segment",
+        "duration_source": null,
+        "duration_note": "player duration may be unavailable for segmented, live, DRM, or non-native players"
+      },
+      "ad_review": {
+        "status": "NOT_FLAGGED_BY_MEDIA_SIZE_OR_PLAYER_DURATION",
+        "possible_ad": false,
+        "reasons": [],
+        "file_size_bytes": null,
+        "small_file_threshold_bytes": 2000000,
+        "player_context_duration_seconds": null,
+        "short_duration_threshold_seconds": 60,
+        "applied_only_to_media_payload": true,
+        "warning": "Heuristic only: short legitimate videos and small media payloads/segments can be real content. No observed resource is discarded."
+      }
+    },
+    {
+      "request_id": "req-00000553",
+      "url": "https://noonoo-e133.b-cdn.net/260724/f0e01b114b17eec6530d5459e300dcef0950963614b755f35b79a333e219bb93.mp4",
+      "method": "GET",
+      "resource_type": "media",
+      "page_id": "page-00001",
+      "frame_id": "frame-000008",
+      "page_url_at_event": "https://nooo43.tv/nnnn/program_view.php?id=8245",
+      "page_title_at_event": "군체 다시보기 - 누누티비",
+      "page_site_at_event": "nooo43.tv",
+      "frame_url_at_event": "https://nn.jooflix.com/stream/getPlayer/42413",
+      "page_title": "군체 다시보기 - 누누티비",
+      "resource_file_name": "f0e01b114b17eec6530d5459e300dcef0950963614b755f35b79a333e219bb93.mp4",
+      "file_size_bytes": null,
+      "file_size_display": "UNKNOWN",
+      "timestamp": "2026-12-06T09:24:57.613323+00:00",
+      "category": "MEDIA_FILE",
+      "signals": [
+        "media-extension",
+        "browser-media-resource",
+        "MEDIA_SEGMENT_OR_FILE_CANDIDATE"
+      ],
+      "extension": ".mp4",
+      "content_type": "",
+      "status": null,
+      "request_headers": {
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "https://nn.jooflix.com/",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"160\", \"Google Chrome\";v=\"160\", \"Not)A;Brand\";v=\"99\"",
+        "range": "bytes=0-",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "request_context": {
+        "cookie_present": false,
+        "cookie_count": 0,
+        "cookie_names": [],
+        "cookie_fingerprint_session_scoped": null,
+        "authorization_present": false,
+        "proxy_authorization_present": false,
+        "referer_present": true,
+        "referer": "https://nn.jooflix.com/",
+        "origin_present": false,
+        "origin": null,
+        "user_agent_present": true,
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+        "accept_present": false,
+        "accept": null,
+        "range": "bytes=0-",
+        "sec_fetch_site": null,
+        "sec_fetch_mode": null,
+        "sec_fetch_dest": null
+      },
+      "confidence": "INFERRED",
+      "downloadability": {
+        "candidate": true,
+        "method": "direct_file_candidate",
+        "score": 0.6,
+        "confidence": "PROBABLE",
+        "status": "DIRECT_CANDIDATE",
+        "reasons": [
+          "MEDIA_FILE",
+          "browser_media_resource"
+        ]
+      },
+      "server_network": {
+        "hostname": "noonoo-e133.b-cdn.net",
+        "resolved_ips": [
+          "169.150.249.162"
+        ],
+        "geo_country": null,
+        "geo_country_confidence": "UNKNOWN",
+        "asn": null,
+        "network": null,
+        "origin_country": null,
+        "note": "IP/ASN/country are not inferred from hostname alone. A resolved IP may belong to a CDN, proxy, Anycast edge, or reverse proxy rather than the origin server."
+      },
+      "redirected_from_request_id": null,
+      "player_relation": {
+        "player_id": "player-0c445ab124cb9dd2",
+        "confidence": "CONFIRMED",
+        "score": 1.0,
+        "basis": [
+          "page_id_match",
+          "frame_id_match",
+          "temporal_proximity"
+        ]
+      },
+      "site_relation": {
+        "page_url": "https://nooo43.tv/nnnn/program_view.php?id=8245",
+        "page_title": "군체 다시보기 - 누누티비",
+        "page_site": "nooo43.tv",
+        "media_source_host": "noonoo-e133.b-cdn.net",
+        "page_id": "page-00001",
+        "frame_id": "frame-000008",
+        "frame_url": "https://nn.jooflix.com/stream/getPlayer/42413",
+        "event_timestamp": "2026-12-06T09:24:57.613323+00:00",
+        "relation_note": "page_url/page_title/page_site are taken from the network event context at event time when available; media_source_host is the host serving this candidate. Later navigation state is not used to rewrite historical events."
+      },
+      "playback": {
+        "player_id": "player-0c445ab124cb9dd2",
+        "player_context_duration_seconds": null,
+        "player_context_duration_display": null,
+        "duration_meaning": "duration of the linked player element; NOT the duration of this individual network file/segment",
+        "duration_source": null,
+        "duration_note": "player duration may be unavailable for segmented, live, DRM, or non-native players"
+      },
+      "ad_review": {
+        "status": "NOT_FLAGGED_BY_MEDIA_SIZE_OR_PLAYER_DURATION",
+        "possible_ad": false,
+        "reasons": [],
+        "file_size_bytes": null,
+        "small_file_threshold_bytes": 2000000,
+        "player_context_duration_seconds": null,
+        "short_duration_threshold_seconds": 60,
+        "applied_only_to_media_payload": true,
+        "warning": "Heuristic only: short legitimate videos and small media payloads/segments can be real content. No observed resource is discarded."
+      }
+    },
+    {
+      "request_id": "req-00000563",
+      "url": "https://noonoo-e133.b-cdn.net/260724/f0e01b114b17eec6530d5459e300dcef0950963614b755f35b79a333e219bb93.mp4",
+      "method": "GET",
+      "resource_type": "media",
+      "page_id": "page-00001",
+      "frame_id": "frame-000008",
+      "page_url_at_event": "https://nooo43.tv/nnnn/program_view.php?id=8245",
+      "page_title_at_event": "군체 다시보기 - 누누티비",
+      "page_site_at_event": "nooo43.tv",
+      "frame_url_at_event": "https://nn.jooflix.com/stream/getPlayer/42413",
+      "page_title": "군체 다시보기 - 누누티비",
+      "resource_file_name": "f0e01b114b17eec6530d5459e300dcef0950963614b755f35b79a333e219bb93.mp4",
+      "file_size_bytes": null,
+      "file_size_display": "UNKNOWN",
+      "timestamp": "2026-12-06T09:24:59.587779+00:00",
+      "category": "MEDIA_FILE",
+      "signals": [
+        "media-extension",
+        "browser-media-resource",
+        "MEDIA_SEGMENT_OR_FILE_CANDIDATE"
+      ],
+      "extension": ".mp4",
+      "content_type": "",
+      "status": null,
+      "request_headers": {
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "https://nn.jooflix.com/",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"160\", \"Google Chrome\";v=\"160\", \"Not)A;Brand\";v=\"99\"",
+        "range": "bytes=0-",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "request_context": {
+        "cookie_present": false,
+        "cookie_count": 0,
+        "cookie_names": [],
+        "cookie_fingerprint_session_scoped": null,
+        "authorization_present": false,
+        "proxy_authorization_present": false,
+        "referer_present": true,
+        "referer": "https://nn.jooflix.com/",
+        "origin_present": false,
+        "origin": null,
+        "user_agent_present": true,
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+        "accept_present": false,
+        "accept": null,
+        "range": "bytes=0-",
+        "sec_fetch_site": null,
+        "sec_fetch_mode": null,
+        "sec_fetch_dest": null
+      },
+      "confidence": "INFERRED",
+      "downloadability": {
+        "candidate": true,
+        "method": "direct_file_candidate",
+        "score": 0.6,
+        "confidence": "PROBABLE",
+        "status": "DIRECT_CANDIDATE",
+        "reasons": [
+          "MEDIA_FILE",
+          "browser_media_resource"
+        ]
+      },
+      "server_network": {
+        "hostname": "noonoo-e133.b-cdn.net",
+        "resolved_ips": [
+          "169.150.249.162"
+        ],
+        "geo_country": null,
+        "geo_country_confidence": "UNKNOWN",
+        "asn": null,
+        "network": null,
+        "origin_country": null,
+        "note": "IP/ASN/country are not inferred from hostname alone. A resolved IP may belong to a CDN, proxy, Anycast edge, or reverse proxy rather than the origin server."
+      },
+      "redirected_from_request_id": null,
+      "player_relation": {
+        "player_id": "player-0c445ab124cb9dd2",
+        "confidence": "CONFIRMED",
+        "score": 1.0,
+        "basis": [
+          "page_id_match",
+          "frame_id_match",
+          "temporal_proximity"
+        ]
+      },
+      "site_relation": {
+        "page_url": "https://nooo43.tv/nnnn/program_view.php?id=8245",
+        "page_title": "군체 다시보기 - 누누티비",
+        "page_site": "nooo43.tv",
+        "media_source_host": "noonoo-e133.b-cdn.net",
+        "page_id": "page-00001",
+        "frame_id": "frame-000008",
+        "frame_url": "https://nn.jooflix.com/stream/getPlayer/42413",
+        "event_timestamp": "2026-12-06T09:24:59.587779+00:00",
+        "relation_note": "page_url/page_title/page_site are taken from the network event context at event time when available; media_source_host is the host serving this candidate. Later navigation state is not used to rewrite historical events."
+      },
+      "playback": {
+        "player_id": "player-0c445ab124cb9dd2",
+        "player_context_duration_seconds": null,
+        "player_context_duration_display": null,
+        "duration_meaning": "duration of the linked player element; NOT the duration of this individual network file/segment",
+        "duration_source": null,
+        "duration_note": "player duration may be unavailable for segmented, live, DRM, or non-native players"
+      },
+      "ad_review": {
+        "status": "NOT_FLAGGED_BY_MEDIA_SIZE_OR_PLAYER_DURATION",
+        "possible_ad": false,
+        "reasons": [],
+        "file_size_bytes": null,
+        "small_file_threshold_bytes": 2000000,
+        "player_context_duration_seconds": null,
+        "short_duration_threshold_seconds": 60,
+        "applied_only_to_media_payload": true,
+        "warning": "Heuristic only: short legitimate videos and small media payloads/segments can be real content. No observed resource is discarded."
+      }
+    },
+    {
+      "request_id": "req-00000564",
+      "url": "https://noonoo-e133.b-cdn.net/260724/f0e01b114b17eec6530d5459e300dcef0950963614b755f35b79a333e219bb93.mp4",
+      "method": "GET",
+      "resource_type": "media",
+      "page_id": "page-00001",
+      "frame_id": "frame-000008",
+      "page_url_at_event": "https://nooo43.tv/nnnn/program_view.php?id=8245",
+      "page_title_at_event": "군체 다시보기 - 누누티비",
+      "page_site_at_event": "nooo43.tv",
+      "frame_url_at_event": "https://nn.jooflix.com/stream/getPlayer/42413",
+      "page_title": "군체 다시보기 - 누누티비",
+      "resource_file_name": "f0e01b114b17eec6530d5459e300dcef0950963614b755f35b79a333e219bb93.mp4",
+      "file_size_bytes": null,
+      "file_size_display": "UNKNOWN",
+      "timestamp": "2026-12-06T09:25:01.582915+00:00",
+      "category": "MEDIA_FILE",
+      "signals": [
+        "media-extension",
+        "browser-media-resource",
+        "MEDIA_SEGMENT_OR_FILE_CANDIDATE"
+      ],
+      "extension": ".mp4",
+      "content_type": "",
+      "status": null,
+      "request_headers": {
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "https://nn.jooflix.com/",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"160\", \"Google Chrome\";v=\"160\", \"Not)A;Brand\";v=\"99\"",
+        "range": "bytes=0-",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "request_context": {
+        "cookie_present": false,
+        "cookie_count": 0,
+        "cookie_names": [],
+        "cookie_fingerprint_session_scoped": null,
+        "authorization_present": false,
+        "proxy_authorization_present": false,
+        "referer_present": true,
+        "referer": "https://nn.jooflix.com/",
+        "origin_present": false,
+        "origin": null,
+        "user_agent_present": true,
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+        "accept_present": false,
+        "accept": null,
+        "range": "bytes=0-",
+        "sec_fetch_site": null,
+        "sec_fetch_mode": null,
+        "sec_fetch_dest": null
+      },
+      "confidence": "INFERRED",
+      "downloadability": {
+        "candidate": true,
+        "method": "direct_file_candidate",
+        "score": 0.6,
+        "confidence": "PROBABLE",
+        "status": "DIRECT_CANDIDATE",
+        "reasons": [
+          "MEDIA_FILE",
+          "browser_media_resource"
+        ]
+      },
+      "server_network": {
+        "hostname": "noonoo-e133.b-cdn.net",
+        "resolved_ips": [
+          "169.150.249.162"
+        ],
+        "geo_country": null,
+        "geo_country_confidence": "UNKNOWN",
+        "asn": null,
+        "network": null,
+        "origin_country": null,
+        "note": "IP/ASN/country are not inferred from hostname alone. A resolved IP may belong to a CDN, proxy, Anycast edge, or reverse proxy rather than the origin server."
+      },
+      "redirected_from_request_id": null,
+      "player_relation": {
+        "player_id": "player-0c445ab124cb9dd2",
+        "confidence": "CONFIRMED",
+        "score": 0.85,
+        "basis": [
+          "page_id_match",
+          "frame_id_match",
+          "temporal_proximity"
+        ]
+      },
+      "site_relation": {
+        "page_url": "https://nooo43.tv/nnnn/program_view.php?id=8245",
+        "page_title": "군체 다시보기 - 누누티비",
+        "page_site": "nooo43.tv",
+        "media_source_host": "noonoo-e133.b-cdn.net",
+        "page_id": "page-00001",
+        "frame_id": "frame-000008",
+        "frame_url": "https://nn.jooflix.com/stream/getPlayer/42413",
+        "event_timestamp": "2026-12-06T09:25:01.582915+00:00",
+        "relation_note": "page_url/page_title/page_site are taken from the network event context at event time when available; media_source_host is the host serving this candidate. Later navigation state is not used to rewrite historical events."
+      },
+      "playback": {
+        "player_id": "player-0c445ab124cb9dd2",
+        "player_context_duration_seconds": null,
+        "player_context_duration_display": null,
+        "duration_meaning": "duration of the linked player element; NOT the duration of this individual network file/segment",
+        "duration_source": null,
+        "duration_note": "player duration may be unavailable for segmented, live, DRM, or non-native players"
+      },
+      "ad_review": {
+        "status": "NOT_FLAGGED_BY_MEDIA_SIZE_OR_PLAYER_DURATION",
+        "possible_ad": false,
+        "reasons": [],
+        "file_size_bytes": null,
+        "small_file_threshold_bytes": 2000000,
+        "player_context_duration_seconds": null,
+        "short_duration_threshold_seconds": 60,
+        "applied_only_to_media_payload": true,
+        "warning": "Heuristic only: short legitimate videos and small media payloads/segments can be real content. No observed resource is discarded."
+      }
+    },
+    {
+      "request_id": "req-00000565",
+      "url": "https://noonoo-e133.b-cdn.net/260724/f0e01b114b17eec6530d5459e300dcef0950963614b755f35b79a333e219bb93.mp4",
+      "method": "GET",
+      "resource_type": "media",
+      "page_id": "page-00001",
+      "frame_id": "frame-000008",
+      "page_url_at_event": "https://nooo43.tv/nnnn/program_view.php?id=8245",
+      "page_title_at_event": "군체 다시보기 - 누누티비",
+      "page_site_at_event": "nooo43.tv",
+      "frame_url_at_event": "https://nn.jooflix.com/stream/getPlayer/42413",
+      "page_title": "군체 다시보기 - 누누티비",
+      "resource_file_name": "f0e01b114b17eec6530d5459e300dcef0950963614b755f35b79a333e219bb93.mp4",
+      "file_size_bytes": null,
+      "file_size_display": "UNKNOWN",
+      "timestamp": "2026-12-06T09:25:03.578307+00:00",
+      "category": "MEDIA_FILE",
+      "signals": [
+        "media-extension",
+        "browser-media-resource",
+        "MEDIA_SEGMENT_OR_FILE_CANDIDATE"
+      ],
+      "extension": ".mp4",
+      "content_type": "",
+      "status": null,
+      "request_headers": {
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "https://nn.jooflix.com/",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"160\", \"Google Chrome\";v=\"160\", \"Not)A;Brand\";v=\"99\"",
+        "range": "bytes=0-",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "request_context": {
+        "cookie_present": false,
+        "cookie_count": 0,
+        "cookie_names": [],
+        "cookie_fingerprint_session_scoped": null,
+        "authorization_present": false,
+        "proxy_authorization_present": false,
+        "referer_present": true,
+        "referer": "https://nn.jooflix.com/",
+        "origin_present": false,
+        "origin": null,
+        "user_agent_present": true,
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+        "accept_present": false,
+        "accept": null,
+        "range": "bytes=0-",
+        "sec_fetch_site": null,
+        "sec_fetch_mode": null,
+        "sec_fetch_dest": null
+      },
+      "confidence": "INFERRED",
+      "downloadability": {
+        "candidate": true,
+        "method": "direct_file_candidate",
+        "score": 0.6,
+        "confidence": "PROBABLE",
+        "status": "DIRECT_CANDIDATE",
+        "reasons": [
+          "MEDIA_FILE",
+          "browser_media_resource"
+        ]
+      },
+      "server_network": {
+        "hostname": "noonoo-e133.b-cdn.net",
+        "resolved_ips": [
+          "169.150.249.162"
+        ],
+        "geo_country": null,
+        "geo_country_confidence": "UNKNOWN",
+        "asn": null,
+        "network": null,
+        "origin_country": null,
+        "note": "IP/ASN/country are not inferred from hostname alone. A resolved IP may belong to a CDN, proxy, Anycast edge, or reverse proxy rather than the origin server."
+      },
+      "redirected_from_request_id": null,
+      "player_relation": {
+        "player_id": "player-0c445ab124cb9dd2",
+        "confidence": "CONFIRMED",
+        "score": 1.0,
+        "basis": [
+          "page_id_match",
+          "frame_id_match",
+          "temporal_proximity"
+        ]
+      },
+      "site_relation": {
+        "page_url": "https://nooo43.tv/nnnn/program_view.php?id=8245",
+        "page_title": "군체 다시보기 - 누누티비",
+        "page_site": "nooo43.tv",
+        "media_source_host": "noonoo-e133.b-cdn.net",
+        "page_id": "page-00001",
+        "frame_id": "frame-000008",
+        "frame_url": "https://nn.jooflix.com/stream/getPlayer/42413",
+        "event_timestamp": "2026-12-06T09:25:03.578307+00:00",
+        "relation_note": "page_url/page_title/page_site are taken from the network event context at event time when available; media_source_host is the host serving this candidate. Later navigation state is not used to rewrite historical events."
+      },
+      "playback": {
+        "player_id": "player-0c445ab124cb9dd2",
+        "player_context_duration_seconds": null,
+        "player_context_duration_display": null,
+        "duration_meaning": "duration of the linked player element; NOT the duration of this individual network file/segment",
+        "duration_source": null,
+        "duration_note": "player duration may be unavailable for segmented, live, DRM, or non-native players"
+      },
+      "ad_review": {
+        "status": "NOT_FLAGGED_BY_MEDIA_SIZE_OR_PLAYER_DURATION",
+        "possible_ad": false,
+        "reasons": [],
+        "file_size_bytes": null,
+        "small_file_threshold_bytes": 2000000,
+        "player_context_duration_seconds": null,
+        "short_duration_threshold_seconds": 60,
+        "applied_only_to_media_payload": true,
+        "warning": "Heuristic only: short legitimate videos and small media payloads/segments can be real content. No observed resource is discarded."
+      }
+    },
+    {
+      "request_id": "req-00000566",
+      "url": "https://noonoo-e133.b-cdn.net/260724/f0e01b114b17eec6530d5459e300dcef0950963614b755f35b79a333e219bb93.mp4",
+      "method": "GET",
+      "resource_type": "media",
+      "page_id": "page-00001",
+      "frame_id": "frame-000008",
+      "page_url_at_event": "https://nooo43.tv/nnnn/program_view.php?id=8245",
+      "page_title_at_event": "군체 다시보기 - 누누티비",
+      "page_site_at_event": "nooo43.tv",
+      "frame_url_at_event": "https://nn.jooflix.com/stream/getPlayer/42413",
+      "page_title": "군체 다시보기 - 누누티비",
+      "resource_file_name": "f0e01b114b17eec6530d5459e300dcef0950963614b755f35b79a333e219bb93.mp4",
+      "file_size_bytes": null,
+      "file_size_display": "UNKNOWN",
+      "timestamp": "2026-12-06T09:25:05.589357+00:00",
+      "category": "MEDIA_FILE",
+      "signals": [
+        "media-extension",
+        "browser-media-resource",
+        "MEDIA_SEGMENT_OR_FILE_CANDIDATE"
+      ],
+      "extension": ".mp4",
+      "content_type": "",
+      "status": null,
+      "request_headers": {
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "https://nn.jooflix.com/",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"160\", \"Google Chrome\";v=\"160\", \"Not)A;Brand\";v=\"99\"",
+        "range": "bytes=0-",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "request_context": {
+        "cookie_present": false,
+        "cookie_count": 0,
+        "cookie_names": [],
+        "cookie_fingerprint_session_scoped": null,
+        "authorization_present": false,
+        "proxy_authorization_present": false,
+        "referer_present": true,
+        "referer": "https://nn.jooflix.com/",
+        "origin_present": false,
+        "origin": null,
+        "user_agent_present": true,
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+        "accept_present": false,
+        "accept": null,
+        "range": "bytes=0-",
+        "sec_fetch_site": null,
+        "sec_fetch_mode": null,
+        "sec_fetch_dest": null
+      },
+      "confidence": "INFERRED",
+      "downloadability": {
+        "candidate": true,
+        "method": "direct_file_candidate",
+        "score": 0.6,
+        "confidence": "PROBABLE",
+        "status": "DIRECT_CANDIDATE",
+        "reasons": [
+          "MEDIA_FILE",
+          "browser_media_resource"
+        ]
+      },
+      "server_network": {
+        "hostname": "noonoo-e133.b-cdn.net",
+        "resolved_ips": [
+          "169.150.249.162"
+        ],
+        "geo_country": null,
+        "geo_country_confidence": "UNKNOWN",
+        "asn": null,
+        "network": null,
+        "origin_country": null,
+        "note": "IP/ASN/country are not inferred from hostname alone. A resolved IP may belong to a CDN, proxy, Anycast edge, or reverse proxy rather than the origin server."
+      },
+      "redirected_from_request_id": null,
+      "player_relation": {
+        "player_id": "player-0c445ab124cb9dd2",
+        "confidence": "CONFIRMED",
+        "score": 1.0,
+        "basis": [
+          "page_id_match",
+          "frame_id_match",
+          "temporal_proximity"
+        ]
+      },
+      "site_relation": {
+        "page_url": "https://nooo43.tv/nnnn/program_view.php?id=8245",
+        "page_title": "군체 다시보기 - 누누티비",
+        "page_site": "nooo43.tv",
+        "media_source_host": "noonoo-e133.b-cdn.net",
+        "page_id": "page-00001",
+        "frame_id": "frame-000008",
+        "frame_url": "https://nn.jooflix.com/stream/getPlayer/42413",
+        "event_timestamp": "2026-12-06T09:25:05.589357+00:00",
+        "relation_note": "page_url/page_title/page_site are taken from the network event context at event time when available; media_source_host is the host serving this candidate. Later navigation state is not used to rewrite historical events."
+      },
+      "playback": {
+        "player_id": "player-0c445ab124cb9dd2",
+        "player_context_duration_seconds": null,
+        "player_context_duration_display": null,
+        "duration_meaning": "duration of the linked player element; NOT the duration of this individual network file/segment",
+        "duration_source": null,
+        "duration_note": "player duration may be unavailable for segmented, live, DRM, or non-native players"
+      },
+      "ad_review": {
+        "status": "NOT_FLAGGED_BY_MEDIA_SIZE_OR_PLAYER_DURATION",
+        "possible_ad": false,
+        "reasons": [],
+        "file_size_bytes": null,
+        "small_file_threshold_bytes": 2000000,
+        "player_context_duration_seconds": null,
+        "short_duration_threshold_seconds": 60,
+        "applied_only_to_media_payload": true,
+        "warning": "Heuristic only: short legitimate videos and small media payloads/segments can be real content. No observed resource is discarded."
+      }
+    },
+    {
+      "request_id": "req-00000738",
+      "url": "https://noonoo-e133.b-cdn.net/261119/2ab773f0edb491bbb9a00c259bae6dde314eecefa3bfb638f79760212daf55fa.mp4",
+      "method": "GET",
+      "resource_type": "media",
+      "page_id": "page-00001",
+      "frame_id": "frame-000009",
+      "page_url_at_event": "https://nooo43.tv/nnnn/program_view.php?id=8864",
+      "page_title_at_event": "살인범의 기억 다시보기 - 누누티비",
+      "page_site_at_event": "nooo43.tv",
+      "frame_url_at_event": "https://nn.jooflix.com/stream/getPlayer/92326",
+      "page_title": "살인범의 기억 다시보기 - 누누티비",
+      "resource_file_name": "2ab773f0edb491bbb9a00c259bae6dde314eecefa3bfb638f79760212daf55fa.mp4",
+      "file_size_bytes": "650712261",
+      "file_size_display": "620.57 MB (650,712,261 bytes)",
+      "timestamp": "2026-12-06T09:25:29.305379+00:00",
+      "category": "MEDIA_DATA",
+      "signals": [
+        "video-mime",
+        "media-extension",
+        "browser-media-resource",
+        "range-response",
+        "large-response",
+        "MEDIA_DATA_RESPONSE"
+      ],
+      "extension": ".mp4",
+      "content_type": "video/mp4",
+      "status": 206,
+      "request_headers": {
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "https://nn.jooflix.com/",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"160\", \"Google Chrome\";v=\"160\", \"Not)A;Brand\";v=\"99\"",
+        "range": "bytes=0-",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "request_context": {
+        "cookie_present": false,
+        "cookie_count": 0,
+        "cookie_names": [],
+        "cookie_fingerprint_session_scoped": null,
+        "authorization_present": false,
+        "proxy_authorization_present": false,
+        "referer_present": true,
+        "referer": "https://nn.jooflix.com/",
+        "origin_present": false,
+        "origin": null,
+        "user_agent_present": true,
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+        "accept_present": false,
+        "accept": null,
+        "range": "bytes=0-",
+        "sec_fetch_site": null,
+        "sec_fetch_mode": null,
+        "sec_fetch_dest": null
+      },
+      "confidence": "CONFIRMED",
+      "downloadability": {
+        "candidate": true,
+        "method": "direct_media_candidate",
+        "score": 1.0,
+        "confidence": "CONFIRMED",
+        "status": "STRONG_DIRECT_CANDIDATE",
+        "reasons": [
+          "MEDIA_DATA",
+          "successful_http_status",
+          "media_mime",
+          "browser_media_resource",
+          "range_support_or_range_response",
+          "large_response",
+          "content_length"
+        ]
+      },
+      "server_network": {
+        "hostname": "noonoo-e133.b-cdn.net",
+        "resolved_ips": [
+          "169.150.249.162"
+        ],
+        "geo_country": null,
+        "geo_country_confidence": "UNKNOWN",
+        "asn": null,
+        "network": null,
+        "origin_country": null,
+        "note": "IP/ASN/country are not inferred from hostname alone. A resolved IP may belong to a CDN, proxy, Anycast edge, or reverse proxy rather than the origin server."
+      },
+      "response": {
+        "status": 206,
+        "content_type": "video/mp4",
+        "content_length": "650712261",
+        "content_range": "bytes 0-650712260/650712261",
+        "headers": {
+          "cdn-status": "200",
+          "access-control-expose-headers": "Server, x-goog-meta-frames, Content-Length, Content-Type, Range, X-Requested-With, If-Modified-Since, If-None-Match",
+          "cdn-fileserver": "673",
+          "date": "Sun, 06 Dec 2026 09:25:28 GMT",
+          "cdn-storageserver": "NY-1311",
+          "content-type": "video/mp4",
+          "cdn-cachedat": "11/30/2026 07:15:04",
+          "last-modified": "Thu, 19 Nov 2026 06:58:14 GMT",
+          "cdn-requestpullcode": "206",
+          "access-control-allow-headers": "Server, x-goog-meta-frames, Content-Length, Content-Type, Range, X-Requested-With, If-Modified-Since, If-None-Match",
+          "cdn-cache": "HIT",
+          "cache-control": "public, max-age=2592000",
+          "cdn-requestpullsuccess": "True",
+          "cdn-requesttime": "0",
+          "cdn-requestid": "2b250b186efabb7e86918bfb5d43266c",
+          "content-range": "bytes 0-650712260/650712261",
+          "cdn-pullzone": "5845833",
+          "cdn-proxyver": "1.74",
+          "access-control-allow-origin": "*",
+          "content-length": "650712261",
+          "cdn-edgestorageid": "1113",
+          "server": "BunnyCDN-LA1-998",
+          "cdn-requestcountrycode": "KR"
+        },
+        "content_encoding": null
+      },
+      "redirected_from_request_id": null,
+      "player_relation": {
+        "player_id": "player-66e9bc5599b6d9a5",
+        "confidence": "CONFIRMED",
+        "score": 1.0,
+        "basis": [
+          "page_id_match",
+          "frame_id_match",
+          "temporal_proximity"
+        ]
+      },
+      "site_relation": {
+        "page_url": "https://nooo43.tv/nnnn/program_view.php?id=8864",
+        "page_title": "살인범의 기억 다시보기 - 누누티비",
+        "page_site": "nooo43.tv",
+        "media_source_host": "noonoo-e133.b-cdn.net",
+        "page_id": "page-00001",
+        "frame_id": "frame-000009",
+        "frame_url": "https://nn.jooflix.com/stream/getPlayer/92326",
+        "event_timestamp": "2026-12-06T09:25:29.305379+00:00",
+        "relation_note": "page_url/page_title/page_site are taken from the network event context at event time when available; media_source_host is the host serving this candidate. Later navigation state is not used to rewrite historical events."
+      },
+      "playback": {
+        "player_id": "player-66e9bc5599b6d9a5",
+        "player_context_duration_seconds": 5046.101333,
+        "player_context_duration_display": "84:06",
+        "duration_meaning": "duration of the linked player element; NOT the duration of this individual network file/segment",
+        "duration_source": "native_media_element",
+        "duration_note": "player duration may be unavailable for segmented, live, DRM, or non-native players"
+      },
+      "ad_review": {
+        "status": "NOT_FLAGGED_BY_MEDIA_SIZE_OR_PLAYER_DURATION",
+        "possible_ad": false,
+        "reasons": [],
+        "file_size_bytes": 650712261,
+        "small_file_threshold_bytes": 2000000,
+        "player_context_duration_seconds": 5046.101333,
+        "short_duration_threshold_seconds": 60,
+        "applied_only_to_media_payload": true,
+        "warning": "Heuristic only: short legitimate videos and small media payloads/segments can be real content. No observed resource is discarded."
+      }
+    },
+    {
+      "request_id": "req-00000758",
+      "url": "https://noonoo-e133.b-cdn.net/261119/2ab773f0edb491bbb9a00c259bae6dde314eecefa3bfb638f79760212daf55fa.mp4",
+      "method": "GET",
+      "resource_type": "media",
+      "page_id": "page-00001",
+      "frame_id": "frame-000009",
+      "page_url_at_event": "https://nooo43.tv/nnnn/program_view.php?id=8864",
+      "page_title_at_event": "살인범의 기억 다시보기 - 누누티비",
+      "page_site_at_event": "nooo43.tv",
+      "frame_url_at_event": "https://nn.jooflix.com/stream/getPlayer/92326",
+      "page_title": "살인범의 기억 다시보기 - 누누티비",
+      "resource_file_name": "2ab773f0edb491bbb9a00c259bae6dde314eecefa3bfb638f79760212daf55fa.mp4",
+      "file_size_bytes": "642028741",
+      "file_size_display": "612.29 MB (642,028,741 bytes)",
+      "timestamp": "2026-12-06T09:25:53.815216+00:00",
+      "category": "MEDIA_DATA",
+      "signals": [
+        "video-mime",
+        "media-extension",
+        "browser-media-resource",
+        "range-response",
+        "large-response",
+        "MEDIA_DATA_RESPONSE"
+      ],
+      "extension": ".mp4",
+      "content_type": "video/mp4",
+      "status": 206,
+      "request_headers": {
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "https://nn.jooflix.com/",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"160\", \"Google Chrome\";v=\"160\", \"Not)A;Brand\";v=\"99\"",
+        "range": "bytes=8683520-",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "request_context": {
+        "cookie_present": false,
+        "cookie_count": 0,
+        "cookie_names": [],
+        "cookie_fingerprint_session_scoped": null,
+        "authorization_present": false,
+        "proxy_authorization_present": false,
+        "referer_present": true,
+        "referer": "https://nn.jooflix.com/",
+        "origin_present": false,
+        "origin": null,
+        "user_agent_present": true,
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+        "accept_present": false,
+        "accept": null,
+        "range": "bytes=8683520-",
+        "sec_fetch_site": null,
+        "sec_fetch_mode": null,
+        "sec_fetch_dest": null
+      },
+      "confidence": "CONFIRMED",
+      "downloadability": {
+        "candidate": true,
+        "method": "direct_media_candidate",
+        "score": 1.0,
+        "confidence": "CONFIRMED",
+        "status": "STRONG_DIRECT_CANDIDATE",
+        "reasons": [
+          "MEDIA_DATA",
+          "successful_http_status",
+          "media_mime",
+          "browser_media_resource",
+          "range_support_or_range_response",
+          "large_response",
+          "content_length"
+        ]
+      },
+      "server_network": {
+        "hostname": "noonoo-e133.b-cdn.net",
+        "resolved_ips": [
+          "169.150.249.162"
+        ],
+        "geo_country": null,
+        "geo_country_confidence": "UNKNOWN",
+        "asn": null,
+        "network": null,
+        "origin_country": null,
+        "note": "IP/ASN/country are not inferred from hostname alone. A resolved IP may belong to a CDN, proxy, Anycast edge, or reverse proxy rather than the origin server."
+      },
+      "response": {
+        "status": 206,
+        "content_type": "video/mp4",
+        "content_length": "642028741",
+        "content_range": "bytes 8683520-650712260/650712261",
+        "headers": {
+          "cdn-status": "200",
+          "access-control-expose-headers": "Server, x-goog-meta-frames, Content-Length, Content-Type, Range, X-Requested-With, If-Modified-Since, If-None-Match",
+          "cdn-fileserver": "673",
+          "date": "Sun, 06 Dec 2026 09:25:53 GMT",
+          "cdn-storageserver": "NY-1311",
+          "last-modified": "Thu, 19 Nov 2026 06:58:14 GMT",
+          "cdn-cachedat": "11/30/2026 07:15:04",
+          "cdn-cache": "HIT",
+          "cdn-requestpullcode": "206",
+          "access-control-allow-headers": "Server, x-goog-meta-frames, Content-Length, Content-Type, Range, X-Requested-With, If-Modified-Since, If-None-Match",
+          "content-type": "video/mp4",
+          "cache-control": "public, max-age=2592000",
+          "cdn-requestpullsuccess": "True",
+          "cdn-requesttime": "0",
+          "cdn-requestid": "9c43489d3c2cc8d3383565f66ef1dcbd",
+          "content-range": "bytes 8683520-650712260/650712261",
+          "cdn-pullzone": "5845833",
+          "cdn-proxyver": "1.74",
+          "access-control-allow-origin": "*",
+          "content-length": "642028741",
+          "cdn-edgestorageid": "1113",
+          "server": "BunnyCDN-LA1-998",
+          "cdn-requestcountrycode": "KR"
+        },
+        "content_encoding": null
+      },
+      "redirected_from_request_id": null,
+      "player_relation": {
+        "player_id": "player-66e9bc5599b6d9a5",
+        "confidence": "CONFIRMED",
+        "score": 1.0,
+        "basis": [
+          "page_id_match",
+          "frame_id_match",
+          "temporal_proximity"
+        ]
+      },
+      "site_relation": {
+        "page_url": "https://nooo43.tv/nnnn/program_view.php?id=8864",
+        "page_title": "살인범의 기억 다시보기 - 누누티비",
+        "page_site": "nooo43.tv",
+        "media_source_host": "noonoo-e133.b-cdn.net",
+        "page_id": "page-00001",
+        "frame_id": "frame-000009",
+        "frame_url": "https://nn.jooflix.com/stream/getPlayer/92326",
+        "event_timestamp": "2026-12-06T09:25:53.815216+00:00",
+        "relation_note": "page_url/page_title/page_site are taken from the network event context at event time when available; media_source_host is the host serving this candidate. Later navigation state is not used to rewrite historical events."
+      },
+      "playback": {
+        "player_id": "player-66e9bc5599b6d9a5",
+        "player_context_duration_seconds": 5046.101333,
+        "player_context_duration_display": "84:06",
+        "duration_meaning": "duration of the linked player element; NOT the duration of this individual network file/segment",
+        "duration_source": "native_media_element",
+        "duration_note": "player duration may be unavailable for segmented, live, DRM, or non-native players"
+      },
+      "ad_review": {
+        "status": "NOT_FLAGGED_BY_MEDIA_SIZE_OR_PLAYER_DURATION",
+        "possible_ad": false,
+        "reasons": [],
+        "file_size_bytes": 642028741,
+        "small_file_threshold_bytes": 2000000,
+        "player_context_duration_seconds": 5046.101333,
+        "short_duration_threshold_seconds": 60,
+        "applied_only_to_media_payload": true,
+        "warning": "Heuristic only: short legitimate videos and small media payloads/segments can be real content. No observed resource is discarded."
+      }
+    }
+  ],
+  "blob_urls": [],
+  "downloadability_note": "Downloadability is an evidence score only. V3 does not download media in this build.",
+  "server_country_note": "Country is intentionally UNKNOWN unless an external GeoIP database/provider is explicitly configured. DNS IP resolution alone does not prove origin-server country."
+}

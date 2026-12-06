@@ -1,0 +1,557 @@
+{
+  "schema_version": "1.1",
+  "producer": "VideoInspector V3",
+  "build": "v21",
+  "overall_status": "REVIEW_REQUIRED",
+  "source_of_truth": "원본 events_*.jsonl 전체 파일. 이 보고서는 해당 파일을 분석기가 실제로 읽은 범위와 분석 결과를 기록함.",
+  "raw_file_coverage": {
+    "files_found": 13,
+    "files_read": 13,
+    "parsed_events": 2772,
+    "raw_bytes": 4628499,
+    "line_count_including_blank": 2772,
+    "file_details": [
+      {
+        "file": "events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 2371,
+        "line_count_including_blank": 9
+      },
+      {
+        "file": "sites\\nooo43.tv\\all_program_list.php__8ab5e5bde6\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 69462,
+        "line_count_including_blank": 81
+      },
+      {
+        "file": "sites\\nooo43.tv\\nnnn_program_list.php__2e360f5789\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 470694,
+        "line_count_including_blank": 255
+      },
+      {
+        "file": "sites\\nooo43.tv\\nnnn_program_view.php__47ff00dae5\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 614529,
+        "line_count_including_blank": 398
+      },
+      {
+        "file": "sites\\nooo43.tv\\nnnn_program_view.php__47ff00dae5\\events_0002.jsonl",
+        "read_status": "READ",
+        "size_bytes": 214711,
+        "line_count_including_blank": 155
+      },
+      {
+        "file": "sites\\nooo43.tv\\nnnn_program_view.php__751f9c167e\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 603848,
+        "line_count_including_blank": 368
+      },
+      {
+        "file": "sites\\nooo43.tv\\nnnn_program_view.php__751f9c167e\\events_0002.jsonl",
+        "read_status": "READ",
+        "size_bytes": 79039,
+        "line_count_including_blank": 45
+      },
+      {
+        "file": "sites\\nooo43.tv\\nnnn_program_view.php__ebb206266f\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 613337,
+        "line_count_including_blank": 391
+      },
+      {
+        "file": "sites\\nooo43.tv\\nnnn_program_view.php__ebb206266f\\events_0002.jsonl",
+        "read_status": "READ",
+        "size_bytes": 104950,
+        "line_count_including_blank": 66
+      },
+      {
+        "file": "sites\\nooo43.tv\\nnnn_top100.php__13477d9b22\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 614503,
+        "line_count_including_blank": 359
+      },
+      {
+        "file": "sites\\nooo43.tv\\nnnn_top100.php__13477d9b22\\events_0002.jsonl",
+        "read_status": "READ",
+        "size_bytes": 319217,
+        "line_count_including_blank": 158
+      },
+      {
+        "file": "sites\\nooo43.tv\\nnnn_top100.php__aed85aa082\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 612902,
+        "line_count_including_blank": 354
+      },
+      {
+        "file": "sites\\nooo43.tv\\nnnn_top100.php__aed85aa082\\events_0002.jsonl",
+        "read_status": "READ",
+        "size_bytes": 308936,
+        "line_count_including_blank": 133
+      }
+    ],
+    "parse_errors": []
+  },
+  "analysis_items": [
+    {
+      "item": "원본 JSONL 파일 읽기",
+      "status": "COMPLETE",
+      "files_found": 13,
+      "files_read": 13,
+      "events_parsed": 2772,
+      "bytes_read_from_files": 4628499,
+      "line_count_including_blank": 2772
+    },
+    {
+      "item": "JSON 파싱",
+      "status": "COMPLETE",
+      "errors": 0
+    },
+    {
+      "item": "이벤트 순서/중복 검증",
+      "status": "COMPLETE",
+      "sequence_gaps": 0,
+      "duplicate_sequence_values": 0,
+      "events_without_sequence": 0
+    },
+    {
+      "item": "네트워크 요청·응답 상관관계",
+      "status": "PARTIAL",
+      "requests": 759,
+      "responses": 745
+    },
+    {
+      "item": "플레이어 및 Manifest 분석",
+      "status": "COMPLETE",
+      "players": 3,
+      "manifest_count": 0,
+      "parsed_manifests": 0
+    },
+    {
+      "item": "실제 파일 바이트/무결성 검증",
+      "status": "NOT_PERFORMED",
+      "reason": "V19/V20 관찰 데이터에는 미디어 세그먼트 본문 및 완성 파일 바이트 검증이 포함되지 않음"
+    },
+    {
+      "item": "실제 다운로드 실행",
+      "status": "NOT_PERFORMED",
+      "reason": "분석 단계에서는 다운로드 실행 여부를 검증하지 않음"
+    }
+  ],
+  "event_integrity": {
+    "sequence_gaps": [],
+    "duplicate_sequences": [],
+    "events_without_sequence": 0
+  },
+  "media_summary": {
+    "category_counts": {
+      "MEDIA_DATA": 6,
+      "MEDIA_FILE": 6
+    },
+    "direct_file_candidates": 6,
+    "manifest_candidates": 0,
+    "segment_candidates": 0,
+    "media_data_candidates": 6,
+    "actual_download_tests": 0,
+    "video_file_details": [
+      {
+        "title_or_page_title": "인터스텔라 다시보기 - 누누티비",
+        "file_name": "fb628ef8c3928d3b70e9ce379913fcb58fab5b6501eba5c6d32919b7b7fee998.mp4",
+        "url": "https://noonoo-e133.b-cdn.net/250501/fb628ef8c3928d3b70e9ce379913fcb58fab5b6501eba5c6d32919b7b7fee998.mp4",
+        "url_path": "/250501/fb628ef8c3928d3b70e9ce379913fcb58fab5b6501eba5c6d32919b7b7fee998.mp4",
+        "category": "MEDIA_DATA",
+        "extension": ".mp4",
+        "content_type": "video/mp4",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 206,
+        "size_bytes": "11272525447",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-22e16f123e166bb4",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "인터스텔라 다시보기 - 누누티비",
+        "file_name": "fb628ef8c3928d3b70e9ce379913fcb58fab5b6501eba5c6d32919b7b7fee998.mp4",
+        "url": "https://noonoo-e133.b-cdn.net/250501/fb628ef8c3928d3b70e9ce379913fcb58fab5b6501eba5c6d32919b7b7fee998.mp4",
+        "url_path": "/250501/fb628ef8c3928d3b70e9ce379913fcb58fab5b6501eba5c6d32919b7b7fee998.mp4",
+        "category": "MEDIA_DATA",
+        "extension": ".mp4",
+        "content_type": "video/mp4",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 206,
+        "size_bytes": "7083655",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-22e16f123e166bb4",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "인터스텔라 다시보기 - 누누티비",
+        "file_name": "fb628ef8c3928d3b70e9ce379913fcb58fab5b6501eba5c6d32919b7b7fee998.mp4",
+        "url": "https://noonoo-e133.b-cdn.net/250501/fb628ef8c3928d3b70e9ce379913fcb58fab5b6501eba5c6d32919b7b7fee998.mp4",
+        "url_path": "/250501/fb628ef8c3928d3b70e9ce379913fcb58fab5b6501eba5c6d32919b7b7fee998.mp4",
+        "category": "MEDIA_DATA",
+        "extension": ".mp4",
+        "content_type": "video/mp4",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 206,
+        "size_bytes": "11272525447",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-22e16f123e166bb4",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "인터스텔라 다시보기 - 누누티비",
+        "file_name": "fb628ef8c3928d3b70e9ce379913fcb58fab5b6501eba5c6d32919b7b7fee998.mp4",
+        "url": "https://noonoo-e133.b-cdn.net/250501/fb628ef8c3928d3b70e9ce379913fcb58fab5b6501eba5c6d32919b7b7fee998.mp4",
+        "url_path": "/250501/fb628ef8c3928d3b70e9ce379913fcb58fab5b6501eba5c6d32919b7b7fee998.mp4",
+        "category": "MEDIA_DATA",
+        "extension": ".mp4",
+        "content_type": "video/mp4",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 206,
+        "size_bytes": "9271907975",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-22e16f123e166bb4",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "군체 다시보기 - 누누티비",
+        "file_name": "f0e01b114b17eec6530d5459e300dcef0950963614b755f35b79a333e219bb93.mp4",
+        "url": "https://noonoo-e133.b-cdn.net/260724/f0e01b114b17eec6530d5459e300dcef0950963614b755f35b79a333e219bb93.mp4",
+        "url_path": "/260724/f0e01b114b17eec6530d5459e300dcef0950963614b755f35b79a333e219bb93.mp4",
+        "category": "MEDIA_FILE",
+        "extension": ".mp4",
+        "content_type": "",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": null,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-0c445ab124cb9dd2",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "DIRECT_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "군체 다시보기 - 누누티비",
+        "file_name": "f0e01b114b17eec6530d5459e300dcef0950963614b755f35b79a333e219bb93.mp4",
+        "url": "https://noonoo-e133.b-cdn.net/260724/f0e01b114b17eec6530d5459e300dcef0950963614b755f35b79a333e219bb93.mp4",
+        "url_path": "/260724/f0e01b114b17eec6530d5459e300dcef0950963614b755f35b79a333e219bb93.mp4",
+        "category": "MEDIA_FILE",
+        "extension": ".mp4",
+        "content_type": "",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": null,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-0c445ab124cb9dd2",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "DIRECT_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "군체 다시보기 - 누누티비",
+        "file_name": "f0e01b114b17eec6530d5459e300dcef0950963614b755f35b79a333e219bb93.mp4",
+        "url": "https://noonoo-e133.b-cdn.net/260724/f0e01b114b17eec6530d5459e300dcef0950963614b755f35b79a333e219bb93.mp4",
+        "url_path": "/260724/f0e01b114b17eec6530d5459e300dcef0950963614b755f35b79a333e219bb93.mp4",
+        "category": "MEDIA_FILE",
+        "extension": ".mp4",
+        "content_type": "",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": null,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-0c445ab124cb9dd2",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "DIRECT_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "군체 다시보기 - 누누티비",
+        "file_name": "f0e01b114b17eec6530d5459e300dcef0950963614b755f35b79a333e219bb93.mp4",
+        "url": "https://noonoo-e133.b-cdn.net/260724/f0e01b114b17eec6530d5459e300dcef0950963614b755f35b79a333e219bb93.mp4",
+        "url_path": "/260724/f0e01b114b17eec6530d5459e300dcef0950963614b755f35b79a333e219bb93.mp4",
+        "category": "MEDIA_FILE",
+        "extension": ".mp4",
+        "content_type": "",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": null,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-0c445ab124cb9dd2",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "DIRECT_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "군체 다시보기 - 누누티비",
+        "file_name": "f0e01b114b17eec6530d5459e300dcef0950963614b755f35b79a333e219bb93.mp4",
+        "url": "https://noonoo-e133.b-cdn.net/260724/f0e01b114b17eec6530d5459e300dcef0950963614b755f35b79a333e219bb93.mp4",
+        "url_path": "/260724/f0e01b114b17eec6530d5459e300dcef0950963614b755f35b79a333e219bb93.mp4",
+        "category": "MEDIA_FILE",
+        "extension": ".mp4",
+        "content_type": "",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": null,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-0c445ab124cb9dd2",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "DIRECT_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "군체 다시보기 - 누누티비",
+        "file_name": "f0e01b114b17eec6530d5459e300dcef0950963614b755f35b79a333e219bb93.mp4",
+        "url": "https://noonoo-e133.b-cdn.net/260724/f0e01b114b17eec6530d5459e300dcef0950963614b755f35b79a333e219bb93.mp4",
+        "url_path": "/260724/f0e01b114b17eec6530d5459e300dcef0950963614b755f35b79a333e219bb93.mp4",
+        "category": "MEDIA_FILE",
+        "extension": ".mp4",
+        "content_type": "",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": null,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-0c445ab124cb9dd2",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "DIRECT_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "살인범의 기억 다시보기 - 누누티비",
+        "file_name": "2ab773f0edb491bbb9a00c259bae6dde314eecefa3bfb638f79760212daf55fa.mp4",
+        "url": "https://noonoo-e133.b-cdn.net/261119/2ab773f0edb491bbb9a00c259bae6dde314eecefa3bfb638f79760212daf55fa.mp4",
+        "url_path": "/261119/2ab773f0edb491bbb9a00c259bae6dde314eecefa3bfb638f79760212daf55fa.mp4",
+        "category": "MEDIA_DATA",
+        "extension": ".mp4",
+        "content_type": "video/mp4",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 206,
+        "size_bytes": "650712261",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-66e9bc5599b6d9a5",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "살인범의 기억 다시보기 - 누누티비",
+        "file_name": "2ab773f0edb491bbb9a00c259bae6dde314eecefa3bfb638f79760212daf55fa.mp4",
+        "url": "https://noonoo-e133.b-cdn.net/261119/2ab773f0edb491bbb9a00c259bae6dde314eecefa3bfb638f79760212daf55fa.mp4",
+        "url_path": "/261119/2ab773f0edb491bbb9a00c259bae6dde314eecefa3bfb638f79760212daf55fa.mp4",
+        "category": "MEDIA_DATA",
+        "extension": ".mp4",
+        "content_type": "video/mp4",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 206,
+        "size_bytes": "642028741",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-66e9bc5599b6d9a5",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      }
+    ]
+  },
+  "issues_and_errors": [
+    {
+      "severity": "MEDIUM",
+      "issue": "REQUEST_WITHOUT_RESPONSE",
+      "count": 14,
+      "meaning": "요청은 기록됐지만 응답이 연결되지 않음",
+      "next_required": "실패 이벤트, 타임아웃, 탭 종료 및 수집 경계 이벤트 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 835,
+      "url": "https://nn.jooflix.com/css/vendor/jquery/jquery.datepicker.min.css",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 916,
+      "url": "https://noonoo-e133.b-cdn.net/250501/fb628ef8c3928d3b70e9ce379913fcb58fab5b6501eba5c6d32919b7b7fee998.mp4",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 1109,
+      "url": "https://noonoo-e133.b-cdn.net/250501/fb628ef8c3928d3b70e9ce379913fcb58fab5b6501eba5c6d32919b7b7fee998.mp4",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 1821,
+      "url": "https://nn.jooflix.com/css/vendor/jquery/jquery.datepicker.min.css",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 1879,
+      "url": "https://noonoo-e133.b-cdn.net/260724/f0e01b114b17eec6530d5459e300dcef0950963614b755f35b79a333e219bb93.mp4",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 1961,
+      "url": "https://noonoo-e133.b-cdn.net/260724/f0e01b114b17eec6530d5459e300dcef0950963614b755f35b79a333e219bb93.mp4",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 1995,
+      "url": "https://noonoo-e133.b-cdn.net/260724/f0e01b114b17eec6530d5459e300dcef0950963614b755f35b79a333e219bb93.mp4",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 2003,
+      "url": "https://noonoo-e133.b-cdn.net/260724/f0e01b114b17eec6530d5459e300dcef0950963614b755f35b79a333e219bb93.mp4",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 2013,
+      "url": "https://noonoo-e133.b-cdn.net/260724/f0e01b114b17eec6530d5459e300dcef0950963614b755f35b79a333e219bb93.mp4",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 2028,
+      "url": "https://noonoo-e133.b-cdn.net/260724/f0e01b114b17eec6530d5459e300dcef0950963614b755f35b79a333e219bb93.mp4",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 2337,
+      "url": "https://visitor.fiftyt.com/p.gif?ev=sync&bstep=2&p=ey&uid=2csJFZ9MHgy6O0sJOBwZHULSRdng76QHl0kAlMGvE1KA",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 2577,
+      "url": "https://nn.jooflix.com/css/vendor/jquery/jquery.datepicker.min.css",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 2628,
+      "url": "https://static.aroa.io/sync/sync.php?eyeid=2S7cRyNfXZi8adT0yvpjTEJS6AvHpYlSADqp5dV9kIUo",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 2734,
+      "url": "https://noonoo-e133.b-cdn.net/261119/2ab773f0edb491bbb9a00c259bae6dde314eecefa3bfb638f79760212daf55fa.mp4",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    }
+  ],
+  "site_protection_indicators": {
+    "detected": false,
+    "markers": [],
+    "events": []
+  },
+  "analysis_needed": [],
+  "scope_notes": [
+    "다운로드 후보 점수/HTTP 응답 성공은 완전한 파일 다운로드 성공을 의미하지 않음.",
+    "Content-Length는 해당 응답의 크기이며 전체 영상 크기와 동일하다고 단정하지 않음.",
+    "HLS/DASH 세그먼트 크기의 합은 미관측 세그먼트·중복·암호화·컨테이너 오버헤드 때문에 전체 영상 크기와 다를 수 있음.",
+    "코덱·해상도·프레임레이트는 실제 미디어 바이트나 신뢰할 수 있는 메타데이터가 없으면 UNKNOWN으로 둠.",
+    "GOOD 수집 품질은 기본 이벤트 무결성만 뜻하며 모든 미디어 경로의 관측 완전성을 보장하지 않음."
+  ]
+}
