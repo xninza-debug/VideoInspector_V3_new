@@ -1,6 +1,6 @@
 {
-  "test": "TVMON V2.9.4 offline download and HLS self-test",
-  "started_at": "2026-12-06 17:33:44",
+  "test": "TVMON V2.9.5 offline download and HLS self-test",
+  "started_at": "2026-12-06 18:13:04",
   "checks": {
     "http_range": "PASS (206)",
     "http_download": "PASS (200)",
@@ -21,16 +21,20 @@
     "hls_local_tests": {
       "result": "PASS",
       "checks": {
-        "master_variant_relative_urls_query_and_segments": "PASS",
-        "sha256": "PASS",
-        "aes128_detected_and_safely_skipped": "PASS",
-        "byterange_detected_not_corrupted": "PASS",
-        "fmp4_init_map": "PASS"
+        "master_variant_relative_urls_query_and_concat": "PASS",
+        "combined_sha256": "PASS",
+        "aes128_detected_without_key_or_decryption": "PASS",
+        "live_or_incomplete_playlist_guard": "PASS",
+        "fmp4_init_map": "PASS",
+        "separate_audio_rendition_guard": "PASS",
+        "explicit_and_implicit_byte_ranges": "PASS",
+        "variant_http_403_classification": "PASS",
+        "segment_http_403_classification": "PASS"
       }
     }
   },
   "result": "PASS",
   "downloaded_bytes": 40207,
   "sha256": "487ad75095da3d200fe3e156c97e2f14df8738037b615b28b9332eceab5bb623",
-  "finished_at": "2026-12-06 17:33:45"
+  "finished_at": "2026-12-06 18:13:05"
 }
