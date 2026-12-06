@@ -1,0 +1,82 @@
+{
+  "known_player_placeholder_count": 0,
+  "placeholder_items": [],
+  "primary_video_candidate_count": 2,
+  "primary_video_candidates": [
+    {
+      "request_id": "req-00000269",
+      "url": "https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NjU0NzIzNywiZXhwIjoxNzk2NTQ3NTM3LCJpZCI6NDExNjQ4LCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTIvMDUvODk4NTVmMTgtNTllMy00MzNkLWI3NDEtYzY3NGQzYWY2ZGYyL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjAuMC4wLjApIn0.xK2yyBZluqw6IeXdFhm47LioEbrZP4DMojCE7ZB1eDs",
+      "category": "MEDIA_MANIFEST",
+      "content_type": "application/vnd.apple.mpegurl",
+      "http_status": 200,
+      "player_relation": {
+        "player_id": "player-897d5dd4fc25b037",
+        "confidence": "CONFIRMED",
+        "score": 1.0,
+        "basis": [
+          "page_id_match",
+          "frame_id_match",
+          "temporal_proximity"
+        ]
+      },
+      "playback": {
+        "player_id": "player-897d5dd4fc25b037",
+        "player_context_duration_seconds": 6953.125013000008,
+        "player_context_duration_display": "115:53",
+        "duration_meaning": "duration of the linked player element; NOT the duration of this individual network file/segment",
+        "duration_source": "native_media_element",
+        "duration_note": "player duration may be unavailable for segmented, live, DRM, or non-native players"
+      },
+      "downloadability": {
+        "candidate": true,
+        "method": "hls_or_dash_manifest",
+        "score": 0.65,
+        "confidence": "PROBABLE",
+        "status": "MANIFEST_CANDIDATE",
+        "reasons": [
+          "MEDIA_MANIFEST",
+          "successful_http_status"
+        ]
+      },
+      "timestamp": "2026-12-06T08:53:59.369358+00:00"
+    },
+    {
+      "request_id": "req-00000588",
+      "url": "https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NjU0NzI3NiwiZXhwIjoxNzk2NTQ3NTc2LCJpZCI6NDEyMzQ1LCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTIvMDYvNDc2MzI1M2YtMTdiMi00MGUwLWE2YzUtNmNiOTBmMjNlZmRmL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjAuMC4wLjApIn0.7MUMtZitPLuAKIICBlDMOArp4meYjKtN5H5aY8QQ0IQ",
+      "category": "MEDIA_MANIFEST",
+      "content_type": "application/vnd.apple.mpegurl",
+      "http_status": 200,
+      "player_relation": {
+        "player_id": "player-488204b2838ef65c",
+        "confidence": "CONFIRMED",
+        "score": 1.0,
+        "basis": [
+          "page_id_match",
+          "frame_id_match",
+          "temporal_proximity"
+        ]
+      },
+      "playback": {
+        "player_id": "player-488204b2838ef65c",
+        "player_context_duration_seconds": 164.79999999999998,
+        "player_context_duration_display": "2:44",
+        "duration_meaning": "duration of the linked player element; NOT the duration of this individual network file/segment",
+        "duration_source": "native_media_element",
+        "duration_note": "player duration may be unavailable for segmented, live, DRM, or non-native players"
+      },
+      "downloadability": {
+        "candidate": true,
+        "method": "hls_or_dash_manifest",
+        "score": 0.65,
+        "confidence": "PROBABLE",
+        "status": "MANIFEST_CANDIDATE",
+        "reasons": [
+          "MEDIA_MANIFEST",
+          "successful_http_status"
+        ]
+      },
+      "timestamp": "2026-12-06T08:54:37.291857+00:00"
+    }
+  ],
+  "decision_rule": "known player placeholder is excluded from primary video ranking; successful player-linked manifests/media/segments are prioritized."
+}

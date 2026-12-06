@@ -1,0 +1,231 @@
+{
+  "session_id": "496c8977da294fcbb1af7de6bb4fa7ba",
+  "lossless_raw_events": true,
+  "aggregation_or_drop_in_raw_stream": false,
+  "chunking_enabled": true,
+  "max_bytes": 614400,
+  "max_events": 0,
+  "chunk_size_policy": "614400 byte limit; max_events disabled by default",
+  "total_chunks": 1,
+  "total_events": 2251,
+  "root_event_count": 19,
+  "page_attributed_event_count": 2232,
+  "root_stream_contains_page_event_copies": false,
+  "site_page_event_files": {
+    "nooo43.tv": {
+      "all_program_list.php__8ab5e5bde6": [
+        "sites\\nooo43.tv\\all_program_list.php__8ab5e5bde6\\events_0001.jsonl"
+      ],
+      "nnnn_top100.php__aed85aa082": [
+        "sites\\nooo43.tv\\nnnn_top100.php__aed85aa082\\events_0001.jsonl",
+        "sites\\nooo43.tv\\nnnn_top100.php__aed85aa082\\events_0002.jsonl",
+        "sites\\nooo43.tv\\nnnn_top100.php__aed85aa082\\events_0003.jsonl"
+      ],
+      "nnnn_program_view.php__37130d1c91": [
+        "sites\\nooo43.tv\\nnnn_program_view.php__37130d1c91\\events_0001.jsonl",
+        "sites\\nooo43.tv\\nnnn_program_view.php__37130d1c91\\events_0002.jsonl"
+      ],
+      "nnnn_program_view.php__2337f2d24a": [
+        "sites\\nooo43.tv\\nnnn_program_view.php__2337f2d24a\\events_0001.jsonl",
+        "sites\\nooo43.tv\\nnnn_program_view.php__2337f2d24a\\events_0002.jsonl"
+      ]
+    },
+    "nn.jooflix.com": {
+      "stream_getPlayer_20161__b35a4050d9": [
+        "sites\\nn.jooflix.com\\stream_getPlayer_20161__b35a4050d9\\events_0001.jsonl"
+      ],
+      "stream_getPlayer_29033__1b78f3b8fb": [
+        "sites\\nn.jooflix.com\\stream_getPlayer_29033__1b78f3b8fb\\events_0001.jsonl"
+      ]
+    },
+    "new-tab-page": {
+      "root__fa3357e8b4": [
+        "sites\\new-tab-page\\root__fa3357e8b4\\events_0001.jsonl"
+      ]
+    }
+  },
+  "site_page_event_chunks": {
+    "nooo43.tv": {
+      "all_program_list.php__8ab5e5bde6": {
+        "page_url": "https://nooo43.tv/all/program_list.php",
+        "chunks": [
+          "sites\\nooo43.tv\\all_program_list.php__8ab5e5bde6\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\nooo43.tv\\all_program_list.php__8ab5e5bde6\\events_0001.jsonl",
+            "first_sequence": 2,
+            "last_sequence": 928,
+            "event_count": 31,
+            "bytes": 30908
+          }
+        ],
+        "total_events": 31,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "nnnn_top100.php__aed85aa082": {
+        "page_url": "https://nooo43.tv/nnnn/top100.php?section=KR_MOVIE",
+        "chunks": [
+          "sites\\nooo43.tv\\nnnn_top100.php__aed85aa082\\events_0001.jsonl",
+          "sites\\nooo43.tv\\nnnn_top100.php__aed85aa082\\events_0002.jsonl",
+          "sites\\nooo43.tv\\nnnn_top100.php__aed85aa082\\events_0003.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\nooo43.tv\\nnnn_top100.php__aed85aa082\\events_0001.jsonl",
+            "first_sequence": 33,
+            "last_sequence": 416,
+            "event_count": 383,
+            "bytes": 613494
+          },
+          {
+            "file": "sites\\nooo43.tv\\nnnn_top100.php__aed85aa082\\events_0002.jsonl",
+            "first_sequence": 417,
+            "last_sequence": 1284,
+            "event_count": 340,
+            "bytes": 613240
+          },
+          {
+            "file": "sites\\nooo43.tv\\nnnn_top100.php__aed85aa082\\events_0003.jsonl",
+            "first_sequence": 1285,
+            "last_sequence": 1881,
+            "event_count": 175,
+            "bytes": 300174
+          }
+        ],
+        "total_events": 898,
+        "total_chunks": 3,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "nnnn_program_view.php__37130d1c91": {
+        "page_url": "https://nooo43.tv/nnnn/program_view.php?id=7017",
+        "chunks": [
+          "sites\\nooo43.tv\\nnnn_program_view.php__37130d1c91\\events_0001.jsonl",
+          "sites\\nooo43.tv\\nnnn_program_view.php__37130d1c91\\events_0002.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\nooo43.tv\\nnnn_program_view.php__37130d1c91\\events_0001.jsonl",
+            "first_sequence": 488,
+            "last_sequence": 988,
+            "event_count": 425,
+            "bytes": 604967
+          },
+          {
+            "file": "sites\\nooo43.tv\\nnnn_program_view.php__37130d1c91\\events_0002.jsonl",
+            "first_sequence": 989,
+            "last_sequence": 1876,
+            "event_count": 31,
+            "bytes": 83020
+          }
+        ],
+        "total_events": 456,
+        "total_chunks": 2,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "nnnn_program_view.php__2337f2d24a": {
+        "page_url": "https://nooo43.tv/nnnn/program_view.php?id=5951",
+        "chunks": [
+          "sites\\nooo43.tv\\nnnn_program_view.php__2337f2d24a\\events_0001.jsonl",
+          "sites\\nooo43.tv\\nnnn_program_view.php__2337f2d24a\\events_0002.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\nooo43.tv\\nnnn_program_view.php__2337f2d24a\\events_0001.jsonl",
+            "first_sequence": 1457,
+            "last_sequence": 1967,
+            "event_count": 428,
+            "bytes": 614226
+          },
+          {
+            "file": "sites\\nooo43.tv\\nnnn_program_view.php__2337f2d24a\\events_0002.jsonl",
+            "first_sequence": 1968,
+            "last_sequence": 2225,
+            "event_count": 50,
+            "bytes": 54779
+          }
+        ],
+        "total_events": 478,
+        "total_chunks": 2,
+        "max_bytes": 614400,
+        "max_events": 0
+      }
+    },
+    "nn.jooflix.com": {
+      "stream_getPlayer_20161__b35a4050d9": {
+        "page_url": "https://nn.jooflix.com/stream/getPlayer/20161",
+        "chunks": [
+          "sites\\nn.jooflix.com\\stream_getPlayer_20161__b35a4050d9\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\nn.jooflix.com\\stream_getPlayer_20161__b35a4050d9\\events_0001.jsonl",
+            "first_sequence": 765,
+            "last_sequence": 1829,
+            "event_count": 68,
+            "bytes": 85938
+          }
+        ],
+        "total_events": 68,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "stream_getPlayer_29033__1b78f3b8fb": {
+        "page_url": "https://nn.jooflix.com/stream/getPlayer/29033",
+        "chunks": [
+          "sites\\nn.jooflix.com\\stream_getPlayer_29033__1b78f3b8fb\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\nn.jooflix.com\\stream_getPlayer_29033__1b78f3b8fb\\events_0001.jsonl",
+            "first_sequence": 1772,
+            "last_sequence": 2012,
+            "event_count": 78,
+            "bytes": 104049
+          }
+        ],
+        "total_events": 78,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      }
+    },
+    "new-tab-page": {
+      "root__fa3357e8b4": {
+        "page_url": "chrome://new-tab-page/",
+        "chunks": [
+          "sites\\new-tab-page\\root__fa3357e8b4\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\new-tab-page\\root__fa3357e8b4\\events_0001.jsonl",
+            "first_sequence": 2017,
+            "last_sequence": 2245,
+            "event_count": 223,
+            "bytes": 270110
+          }
+        ],
+        "total_events": 223,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      }
+    }
+  },
+  "chunks": [
+    {
+      "file": "events_0001.jsonl",
+      "first_sequence": 1,
+      "last_sequence": 2251,
+      "event_count": 19,
+      "bytes": 11633
+    }
+  ],
+  "storage_close_errors": [],
+  "storage_close_verified": true
+}
