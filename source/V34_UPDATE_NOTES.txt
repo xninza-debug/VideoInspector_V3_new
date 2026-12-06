@@ -1,0 +1,38 @@
+VideoInspector V3 V34 — 보호 판정·후보 연결·예외 처리 보강
+
+V33에서 미완성이었던 부분을 다음과 같이 보강함.
+
+1. 라이선스 요청 후보 연결
+- 원본 JSONL 이벤트의 candidate_id, player_id, page_url_at_event/page_url 메타데이터를 이용해 후보와 연결 근거를 기록.
+- 연결 기준은 명시적 식별자 일치이며, 연결 근거가 없으면 SESSION_LEVEL_OBSERVED / NOT_ESTABLISHED 유지.
+- 페이지/플레이어 컨텍스트가 일치해도 라이선스 페이로드나 암호학적 유효성을 검사하지 않으므로 DRM_EVIDENCE_CORRELATED_NOT_CRYPTOGRAPHICALLY_VERIFIED로 표현.
+- 요청/응답 페이로드, 키 값, 라이선스 본문은 읽거나 저장하지 않음.
+
+2. 공식 다운로드 경로
+- 소스 후보 메타데이터가 official_download_url과 download_path_type=official/authorized/service_provided를 명시한 경우에만 DECLARED_BY_SOURCE_METADATA_NOT_LIVE_VERIFIED로 기록.
+- URL 존재만으로 공식 경로 또는 다운로드 권한을 추정하지 않음.
+- 정책/약관/권리자 허용 여부는 네트워크 이벤트만으로 자동 확정할 수 없으므로 authorization은 NOT_ASSESSED_FROM_NETWORK_EVIDENCE 유지.
+
+3. 사실·추정·자료 부족 구분
+- evidence_quality와 final_verdict.reason_codes 추가.
+- 보호 선언, 후보와 연결된 라이선스형 이벤트, 미디어 응답 메타데이터, 공식 경로 출처의 상태를 별도 기록.
+- 미디어 응답 메타데이터는 전체 파일 다운로드 또는 재생 성공을 의미하지 않음.
+
+4. 예외 처리
+- JSONL 손상 행은 건너뛰고 나머지 행을 계속 분석.
+- 후보별 예외가 전체 배치 분석을 중단시키지 않도록 기존 격리 처리 유지.
+
+5. 제한 및 안전
+- AES-128과 DRM 신호를 별도 분류.
+- 키 추출/재사용, 라이선스 교환, 복호화, DRM/접근통제 우회 기능 없음.
+- 외부 사이트의 실제 약관/다운로드 권한은 자동 판정하지 않음.
+
+실행 모드
+- manual Chrome Beta CDP attach-only 유지.
+- 브라우저 실행/탐색 동작 및 기존 다운로드 흐름은 임의 변경하지 않음.
+
+검증 결과 (빌드 시점)
+- python -m compileall -q . : 통과
+- python -m pytest -q : 18개 통과
+- 별도 실행한 주요 기존 테스트: V27 명령 로그, V27 다중 세션, V28 보호 표시, V28 Range, V30 후보 목록 등 통과
+- 실제 Windows 10 / Chrome Beta / 외부 사이트 테스트: 미실시

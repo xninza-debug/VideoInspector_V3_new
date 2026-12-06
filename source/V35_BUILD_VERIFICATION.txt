@@ -1,0 +1,28 @@
+VideoInspector V3 V35 build verification
+Build date: 2026-12-06
+Source baseline: uploaded VideoInspector_V3_V34(1).zip
+Baseline VERSION.txt: Build v34 (archive top folder was named VideoInspector_V3_V32; version metadata was authoritative)
+
+Checks performed in this environment:
+- compileall: PASS
+- pytest: PASS ([32m[32m[1m20 passed[0m[32m in 1.78s[0m[0m)
+- New quality-center tests: 2 included and passing
+- Existing regression tests: all retained and passing
+- ZIP integrity: checked after packaging
+
+Not performed:
+- Windows 10 / Chrome Beta live CDP run
+- External-site live download test
+- Real 8-part CDN behavior test
+- Real HLS segment transfer test
+- DASH download/merge (not implemented)
+- Interrupted-download resume (not fully implemented)
+- Actual media playback validation
+
+Important known gaps retained explicitly:
+- DASH is analysis-only; downloading/merging is not implemented.
+- Direct-download retry is bounded to transient HTTP 5xx and connection errors; it is not a general retry engine.
+- Partial Range chunk resume across process restarts is not implemented.
+- Browser cookies/Authorization are not automatically transferred.
+- No AES decryption, DRM license/key retrieval, or access-control bypass.
+- Quality pages validate saved analysis artifacts; they do not establish live runtime correctness.

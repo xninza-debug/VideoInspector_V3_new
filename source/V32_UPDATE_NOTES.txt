@@ -1,0 +1,27 @@
+VideoInspector V3 V32
+
+핵심 변경
+1. 영상 후보별 보호 방식 발견과 실제 미디어 응답 확인을 두 단계로 분리.
+2. HLS METHOD=AES-128 + KEYFORMAT=identity는 AES128_CONFIRMED로 표시하고, DRM으로 자동 판정하지 않음.
+3. 비-identity KEYFORMAT, SAMPLE-AES 등은 보호 신호로 표시하되 DRM 확정이 아닌 POSSIBLE_NOT_CONFIRMED로 구분.
+4. DASH ContentProtection은 보호 신호로 표시하되 실제 DRM 재생·라이선스 성공을 확정하지 않음.
+5. 키 요청과 라이선스 요청을 별도 분류. AES 키 요청은 DRM 라이선스 신호로 취급하지 않음.
+6. HLS/DASH 매니페스트 응답과 실제 영상 세그먼트/파일 응답을 분리. 매니페스트만 열렸으면 MEDIA_SEGMENTS_UNVERIFIED.
+7. 직접 영상 후보는 HTTP 2xx와 양수 크기 메타데이터가 모두 있을 때만 MEDIA_RESPONSE_METADATA_CONFIRMED로 표시.
+8. 실제 복호화·파일 처리 검증은 실행하지 않으며 NOT_TESTED로 명시.
+9. CMD 및 보고서 버전 표시를 V32로 갱신.
+
+보고서
+- downloads/_reports/protection_preflight_<timestamp>.json
+- downloads/_reports/protection_preflight_<timestamp>.txt
+
+중요한 제한
+- 키 값이나 라이선스 페이로드를 읽거나 저장하지 않음.
+- 키 추출/재사용, 라이선스 교환, 암호화 해제, DRM/접근통제 우회 기능 없음.
+- 관찰된 요청·응답은 해당 영상과의 연관성이 충분히 입증되지 않을 수 있으므로, 보고서는 관찰 증거와 미확인 상태를 구분함.
+- 매니페스트에서 AES-128 선언을 발견해도 실제 세그먼트 접근이나 복호화 가능성을 의미하지 않음.
+- 직접 MP4 응답 메타데이터가 있어도 전체 파일 다운로드 및 재생 성공을 의미하지 않음.
+
+실행 모드
+- manual Chrome Beta CDP attach-only 유지.
+- main.py의 브라우저 실행/탐색 동작은 변경하지 않음.
