@@ -1,0 +1,27 @@
+[START] 2026-12-06 14:38:10.36 
+{
+  "test": "TVMON V2.9.1 offline download self-test",
+  "started_at": "2026-12-06 14:38:10",
+  "checks": {
+    "http_range": "PASS (206)",
+    "http_download": "PASS (200)",
+    "size": "PASS",
+    "sha256": "PASS",
+    "mp4_structure": {
+      "top_level_boxes": [
+        "ftyp",
+        "moov",
+        "free",
+        "mdat"
+      ],
+      "bytes": 40207,
+      "container": "ISO-BMFF/MP4"
+    },
+    "ffprobe": "SKIPPED (ffprobe not installed)",
+    "ffprobe_note": "Internal ISO-BMFF structure check used instead; install FFmpeg only if ffprobe duration/decoder validation is desired."
+  },
+  "result": "PASS",
+  "downloaded_bytes": 40207,
+  "sha256": "487ad75095da3d200fe3e156c97e2f14df8738037b615b28b9332eceab5bb623",
+  "finished_at": "2026-12-06 14:38:10"
+}

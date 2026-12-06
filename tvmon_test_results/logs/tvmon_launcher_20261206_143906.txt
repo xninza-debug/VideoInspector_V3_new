@@ -1,0 +1,36 @@
+[START] 2026-12-06 14:39:06.57 
+TVMON automatic media capture diagnostic V2.9
+Observe original TVMON tab; open up to 3 discovered iframe URLs.
+Direct MP4/WebM HTTP 200 responses are queued for background streaming download (no browser credentials replayed).
+No clicking, script injection, request blocking, DRM bypass/decryption, or browser closing.
+CDP: http://127.0.0.1:9222
+Output: G:\TVMON_독립_진단기_V2_9_1\tvmon_v29\tvmon_test_results\tvmon_v2_9_20261206_143907
+CMD transcript: G:\TVMON_독립_진단기_V2_9_1\tvmon_v29\cmd tvmon1 test v2_9 20261206_143907.txt
+[   0.003s] DIAGNOSTIC_STARTED {"cdp_url": "http://127.0.0.1:9222"}
+[   0.436s] CDP_CONNECTED {"browser_version": "160.0.8195.7", "contexts": 1}
+[   0.451s] BROWSER_TARGET_OBSERVER_READY {}
+[   0.451s] PAGE_ATTACHED {"page_id": "P01", "source": "initial_scan", "url": "chrome://new-tab-page/"}
+[   0.543s] DEBUGGER_DOMAIN_READY {"page_id": "P01"}
+[   0.548s] MAIN_FRAME_INITIAL_STATE {"page_id": "P01", "frame_id": "9265F2FFDBDA48B2D1E371D230E1B6BB", "url": "chrome://new-tab-page/"}
+[   0.549s] PAGE_CDP_READY {"page_id": "P01"}
+
+[READY] 이제 같은 Chrome Beta 창에서 테스트 페이지로 이동하고 새 탭에서 영상을 재생하세요.
+일반 MP4/WebM 직접 응답은 별도 백그라운드 작업으로 저장합니다. 브라우저 이벤트 루프에서 본문을 읽지 않습니다.
+단, 브라우저 쿠키/인증 헤더가 필요한 URL은 재요청하지 않으므로 저장 실패로 기록될 수 있습니다.
+자동 이동이 발생하면 5~10초 기다린 뒤 이 CMD 창에서 Ctrl+C 또는 Enter를 누르세요.
+Ctrl+C는 즉시 강제 예외를 던지지 않고 안전 종료 요청으로 처리합니다.
+
+[   0.553s] TARGET_SNAPSHOT_CHANGE {"target": {"targetId": "4C2EB54672FECCFA8426928E1B117E07", "type": "browser_ui", "url": "chrome://omnibox-popup.top-chrome/", "title": "Omnibox Popup", "openerId": null}}
+[   0.553s] TARGET_SNAPSHOT_CHANGE {"target": {"targetId": "9265F2FFDBDA48B2D1E371D230E1B6BB", "type": "page", "url": "chrome://newtab/", "title": "새 탭", "openerId": null}}
+[   0.553s] TARGET_SNAPSHOT_CHANGE {"target": {"targetId": "4A6A07861156D5357C2D69CC9A6340CB", "type": "iframe", "url": "chrome-untrusted://new-tab-page/one-google-bar?paramsencoded=", "title": "chrome-untrusted://new-tab-page/one-google-bar?paramsencoded=", "openerId": null}}
+[   0.553s] TARGET_SNAPSHOT_CHANGE {"target": {"targetId": "5D83B7994D4F588B943125BB539A4F7F", "type": "browser_ui", "url": "chrome://omnibox-popup.top-chrome/omnibox_popup_aim.html", "title": "Omnibox Popup", "openerId": null}}
+[  22.893s] USER_STOPPED {"method": "CTRL_C_SAFE"}
+
+[NOTICE] Ctrl+C received; safe shutdown is in progress.
+[  22.893s] DIAGNOSTIC_FINISHED {"counts": {"events": 13, "pages_attached": 1, "requests": 0, "responses": 0, "failed_requests": 0, "popups": 0, "page_closes": 0, "target_events": 4, "errors": 0, "iframe_candidates": 0, "independent_tabs_opened": 0, "independent_tab_failures": 0, "download_probes": 0, "range_supported": 0, "manifest_bodies": 0}, "duration_s": 22.893, "output_dir": "G:\\TVMON_독립_진단기_V2_9_1\\tvmon_v29\\tvmon_test_results\\tvmon_v2_9_20261206_143907", "first_error": null}
+[CLEANUP_WARNING] page CDP detach: Error('Event loop is closed! Is Playwright already stopped?')
+[CLEANUP_WARNING] browser CDP detach: Error('Event loop is closed! Is Playwright already stopped?')
+
+CMD transcript saved: G:\TVMON_독립_진단기_V2_9_1\tvmon_v29\cmd tvmon1 test v2_9 20261206_143907.txt
+Diagnostic data saved: G:\TVMON_독립_진단기_V2_9_1\tvmon_v29\tvmon_test_results\tvmon_v2_9_20261206_143907
+Chrome Beta remains open.
