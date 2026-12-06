@@ -1,0 +1,36 @@
+{
+  "test": "TVMON V2.9.4 offline download and HLS self-test",
+  "started_at": "2026-12-06 17:33:44",
+  "checks": {
+    "http_range": "PASS (206)",
+    "http_download": "PASS (200)",
+    "size": "PASS",
+    "sha256": "PASS",
+    "mp4_structure": {
+      "top_level_boxes": [
+        "ftyp",
+        "moov",
+        "free",
+        "mdat"
+      ],
+      "bytes": 40207,
+      "container": "ISO-BMFF/MP4"
+    },
+    "ffprobe": "SKIPPED (ffprobe not installed)",
+    "ffprobe_note": "Internal ISO-BMFF structure check used instead; install FFmpeg only if ffprobe duration/decoder validation is desired.",
+    "hls_local_tests": {
+      "result": "PASS",
+      "checks": {
+        "master_variant_relative_urls_query_and_segments": "PASS",
+        "sha256": "PASS",
+        "aes128_detected_and_safely_skipped": "PASS",
+        "byterange_detected_not_corrupted": "PASS",
+        "fmp4_init_map": "PASS"
+      }
+    }
+  },
+  "result": "PASS",
+  "downloaded_bytes": 40207,
+  "sha256": "487ad75095da3d200fe3e156c97e2f14df8738037b615b28b9332eceab5bb623",
+  "finished_at": "2026-12-06 17:33:45"
+}
