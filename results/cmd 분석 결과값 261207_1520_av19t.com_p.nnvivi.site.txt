@@ -1,0 +1,1430 @@
+================================================================
+          VideoInspector V3
+ Build: 2026-12-07-v39-one-pass-downloadability-diagnostic
+ Browser Observation & Collection Audit
+================================================================
+
+CDP endpoint 확인: http://127.0.0.1:9222
+브라우저: Chrome/160.0.8195.7
+
+현재 Chrome Beta 대상:
+  [1] AV19 | 야동 | 
+
+연결 및 관찰을 시작했습니다.
+분석할 사이트는 수집기 실행 전에 Chrome Beta에서 열어 두세요.
+이제 영상 재생을 진행하세요. 필수 광고가 있으면 정상적인 재생 흐름도 관찰합니다.
+초기 페이지 접근 전 네트워크 요청은 기록되지 않으며, 현재 페이지/플레이어 상태부터 관찰합니다.
+광고 탭은 자동으로 닫지 않습니다. 필요한 관찰 후 Enter로 수집을 종료하세요.
+수집 중 CMD에 이벤트 수·증가 속도·저장 용량·이벤트 유형이 표시됩니다.
+독립 영상 탭 분석: 활성화 (영상 iframe 후보 자동 실행, 회차 링크는 수집만)
+
+수집 중입니다. Enter를 누르면 현재 세션을 종료합니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:01
+전체 이벤트        : 11
+이벤트 증가 속도   : 4.4 events/sec
+누적 저장 용량     : 45.6 KB
+  페이지 이벤트    : 8 / 44.7 KB
+  세션 이벤트      : 3 / 869.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_OBSERVATION                         2
+  PLAYER_STATE                               2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+  PAGE_VISIBILITY_OBSERVED                   1
+  PAGE_FOCUS_OBSERVED                        1
+  EPISODE_LINK_CANDIDATE                     1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  av19t.com | 8 events | 44.7 KB
+    https://av19t.com/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:03
+전체 이벤트        : 13
+이벤트 증가 속도   : 1.3 events/sec
+누적 저장 용량     : 67.1 KB
+  페이지 이벤트    : 10 / 66.3 KB
+  세션 이벤트      : 3 / 869.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_OBSERVATION                         3
+  PLAYER_STATE                               3
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+  PAGE_VISIBILITY_OBSERVED                   1
+  PAGE_FOCUS_OBSERVED                        1
+  EPISODE_LINK_CANDIDATE                     1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  av19t.com | 10 events | 66.3 KB
+    https://av19t.com/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:04
+전체 이벤트        : 165
+이벤트 증가 속도   : 93.6 events/sec
+누적 저장 용량     : 295.2 KB
+  페이지 이벤트    : 162 / 294.3 KB
+  세션 이벤트      : 3 / 869.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_RESPONSE                          82
+  NETWORK_REQUEST_FINISHED                  65
+  PLAYER_OBSERVATION                         4
+  PLAYER_STATE                               4
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+  PAGE_VISIBILITY_OBSERVED                   1
+  PAGE_FOCUS_OBSERVED                        1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  av19t.com | 149 events | 223.9 KB
+    https://av19t.com/korea
+  av19t.com | 13 events | 70.5 KB
+    https://av19t.com/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:06
+전체 이벤트        : 278
+이벤트 증가 속도   : 73.0 events/sec
+누적 저장 용량     : 472.6 KB
+  페이지 이벤트    : 275 / 471.7 KB
+  세션 이벤트      : 3 / 869.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           86
+  NETWORK_RESPONSE                          86
+  NETWORK_REQUEST_FINISHED                  85
+  PLAYER_OBSERVATION                         5
+  PLAYER_STATE                               5
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+  PAGE_VISIBILITY_OBSERVED                   1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  av19t.com | 262 events | 401.3 KB
+    https://av19t.com/korea
+  av19t.com | 13 events | 70.5 KB
+    https://av19t.com/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:07
+전체 이벤트        : 286
+이벤트 증가 속도   : 5.2 events/sec
+누적 저장 용량     : 537.7 KB
+  페이지 이벤트    : 283 / 536.8 KB
+  세션 이벤트      : 3 / 869.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           87
+  NETWORK_RESPONSE                          87
+  NETWORK_REQUEST_FINISHED                  87
+  PLAYER_OBSERVATION                         7
+  PLAYER_STATE                               7
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+  PAGE_VISIBILITY_OBSERVED                   1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  av19t.com | 270 events | 466.3 KB
+    https://av19t.com/korea
+  av19t.com | 13 events | 70.5 KB
+    https://av19t.com/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:09
+전체 이벤트        : 447
+이벤트 증가 속도   : 93.1 events/sec
+누적 저장 용량     : 775.9 KB
+  페이지 이벤트    : 444 / 775.0 KB
+  세션 이벤트      : 3 / 869.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_RESPONSE                         158
+  NETWORK_REQUEST_FINISHED                 158
+  NETWORK_REQUEST                           88
+  PLAYER_STATE                              19
+  PLAYER_OBSERVATION                         8
+  FRAME_NAVIGATED                            3
+  PAGE_DOMCONTENTLOADED                      2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  av19t.com | 273 events | 470.9 KB
+    https://av19t.com/korea
+  av19t.com | 158 events | 233.7 KB
+    https://av19t.com/korea/110181
+  av19t.com | 13 events | 70.5 KB
+    https://av19t.com/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:11
+전체 이벤트        : 588
+이벤트 증가 속도   : 89.6 events/sec
+누적 저장 용량     : 1.0 MB
+  페이지 이벤트    : 585 / 1.0 MB
+  세션 이벤트      : 3 / 869.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          171
+  NETWORK_RESPONSE                         170
+  NETWORK_REQUEST_FINISHED                 170
+  PLAYER_STATE                              45
+  PLAYER_OBSERVATION                        12
+  FRAME_NAVIGATED                            3
+  PAGE_FOCUS_CHANGED                         3
+  PAGE_DOMCONTENTLOADED                      2
+  PAGE_LOAD                                  2
+  SESSION_START                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  av19t.com | 299 events | 507.3 KB
+    https://av19t.com/korea/110181
+  av19t.com | 273 events | 470.9 KB
+    https://av19t.com/korea
+  av19t.com | 13 events | 70.5 KB
+    https://av19t.com/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:12
+전체 이벤트        : 626
+이벤트 증가 속도   : 24.6 events/sec
+누적 저장 용량     : 1.2 MB
+  페이지 이벤트    : 623 / 1.2 MB
+  세션 이벤트      : 3 / 869.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          182
+  NETWORK_RESPONSE                         181
+  NETWORK_REQUEST_FINISHED                 180
+  PLAYER_STATE                              46
+  PLAYER_OBSERVATION                        13
+  PAGE_FOCUS_CHANGED                         5
+  FRAME_NAVIGATED                            3
+  PAGE_DOMCONTENTLOADED                      2
+  PAGE_LOAD                                  2
+  NETWORK_REQUEST_FAILED                     2
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  av19t.com | 337 events | 700.4 KB
+    https://av19t.com/korea/110181
+  av19t.com | 273 events | 470.9 KB
+    https://av19t.com/korea
+  av19t.com | 13 events | 70.5 KB
+    https://av19t.com/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:14
+전체 이벤트        : 640
+이벤트 증가 속도   : 8.9 events/sec
+누적 저장 용량     : 1.3 MB
+  페이지 이벤트    : 637 / 1.3 MB
+  세션 이벤트      : 3 / 869.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          185
+  NETWORK_RESPONSE                         184
+  NETWORK_REQUEST_FINISHED                 183
+  PLAYER_STATE                              46
+  PLAYER_OBSERVATION                        15
+  PAGE_FOCUS_CHANGED                         6
+  FRAME_NAVIGATED                            3
+  PAGE_DOMCONTENTLOADED                      2
+  PAGE_LOAD                                  2
+  NETWORK_REQUEST_FAILED                     2
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  av19t.com | 351 events | 739.7 KB
+    https://av19t.com/korea/110181
+  av19t.com | 273 events | 470.9 KB
+    https://av19t.com/korea
+  av19t.com | 13 events | 70.5 KB
+    https://av19t.com/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:15
+전체 이벤트        : 642
+이벤트 증가 속도   : 1.3 events/sec
+누적 저장 용량     : 1.3 MB
+  페이지 이벤트    : 639 / 1.3 MB
+  세션 이벤트      : 3 / 869.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          185
+  NETWORK_RESPONSE                         184
+  NETWORK_REQUEST_FINISHED                 183
+  PLAYER_STATE                              46
+  PLAYER_OBSERVATION                        16
+  PAGE_FOCUS_CHANGED                         6
+  FRAME_NAVIGATED                            3
+  PLAYER_PLAYING                             3
+  PAGE_DOMCONTENTLOADED                      2
+  PAGE_LOAD                                  2
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  av19t.com | 353 events | 750.7 KB
+    https://av19t.com/korea/110181
+  av19t.com | 273 events | 470.9 KB
+    https://av19t.com/korea
+  av19t.com | 13 events | 70.5 KB
+    https://av19t.com/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:17
+전체 이벤트        : 710
+이벤트 증가 속도   : 43.0 events/sec
+누적 저장 용량     : 1.4 MB
+  페이지 이벤트    : 702 / 1.4 MB
+  세션 이벤트      : 8 / 6.3 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          198
+  NETWORK_RESPONSE                         195
+  NETWORK_REQUEST_FINISHED                 194
+  PLAYER_STATE                              47
+  PLAYER_OBSERVATION                        19
+  PAGE_MEDIA_ELEMENT_SOURCE                 12
+  PAGE_FOCUS_CHANGED                         7
+  PLAYER_PLAYING                             5
+  FRAME_NAVIGATED                            4
+  EPISODE_LINK_CANDIDATE                     3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  av19t.com | 376 events | 787.5 KB
+    https://av19t.com/korea/110181
+  av19t.com | 273 events | 470.9 KB
+    https://av19t.com/korea
+  av19t.com | 13 events | 70.5 KB
+    https://av19t.com/
+  p.nnvivi.site | 40 events | 60.7 KB
+    https://p.nnvivi.site/player.php?k=eec7f723686290b188c8a6449900abaf
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:18
+전체 이벤트        : 722
+이벤트 증가 속도   : 7.8 events/sec
+누적 저장 용량     : 1.4 MB
+  페이지 이벤트    : 709 / 1.4 MB
+  세션 이벤트      : 13 / 8.3 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          198
+  NETWORK_RESPONSE                         197
+  NETWORK_REQUEST_FINISHED                 195
+  PLAYER_STATE                              48
+  PLAYER_OBSERVATION                        21
+  PAGE_MEDIA_ELEMENT_SOURCE                 12
+  PAGE_FOCUS_CHANGED                         9
+  PLAYER_PLAYING                             6
+  FRAME_NAVIGATED                            5
+  PAGE_DOMCONTENTLOADED                      4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  av19t.com | 380 events | 799.1 KB
+    https://av19t.com/korea/110181
+  av19t.com | 273 events | 470.9 KB
+    https://av19t.com/korea
+  av19t.com | 13 events | 70.5 KB
+    https://av19t.com/
+  p.nnvivi.site | 43 events | 65.5 KB
+    https://p.nnvivi.site/player.php?k=eec7f723686290b188c8a6449900abaf
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:20
+전체 이벤트        : 733
+이벤트 증가 속도   : 7.2 events/sec
+누적 저장 용량     : 1.4 MB
+  페이지 이벤트    : 718 / 1.4 MB
+  세션 이벤트      : 15 / 9.1 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          198
+  NETWORK_RESPONSE                         197
+  NETWORK_REQUEST_FINISHED                 195
+  PLAYER_STATE                              50
+  PLAYER_OBSERVATION                        23
+  PAGE_FOCUS_CHANGED                        13
+  PAGE_MEDIA_ELEMENT_SOURCE                 12
+  PLAYER_PLAYING                             8
+  FRAME_NAVIGATED                            5
+  PAGE_DOMCONTENTLOADED                      4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  av19t.com | 389 events | 823.4 KB
+    https://av19t.com/korea/110181
+  av19t.com | 273 events | 470.9 KB
+    https://av19t.com/korea
+  av19t.com | 13 events | 70.5 KB
+    https://av19t.com/
+  p.nnvivi.site | 43 events | 65.5 KB
+    https://p.nnvivi.site/player.php?k=eec7f723686290b188c8a6449900abaf
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:21
+전체 이벤트        : 738
+이벤트 증가 속도   : 3.2 events/sec
+누적 저장 용량     : 1.4 MB
+  페이지 이벤트    : 722 / 1.4 MB
+  세션 이벤트      : 16 / 9.5 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          198
+  NETWORK_RESPONSE                         197
+  NETWORK_REQUEST_FINISHED                 195
+  PLAYER_STATE                              51
+  PLAYER_OBSERVATION                        24
+  PAGE_FOCUS_CHANGED                        15
+  PAGE_MEDIA_ELEMENT_SOURCE                 12
+  PLAYER_PLAYING                             9
+  FRAME_NAVIGATED                            5
+  PAGE_DOMCONTENTLOADED                      4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  av19t.com | 393 events | 835.0 KB
+    https://av19t.com/korea/110181
+  av19t.com | 273 events | 470.9 KB
+    https://av19t.com/korea
+  av19t.com | 13 events | 70.5 KB
+    https://av19t.com/
+  p.nnvivi.site | 43 events | 65.5 KB
+    https://p.nnvivi.site/player.php?k=eec7f723686290b188c8a6449900abaf
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:23
+전체 이벤트        : 749
+이벤트 증가 속도   : 7.3 events/sec
+누적 저장 용량     : 1.4 MB
+  페이지 이벤트    : 731 / 1.4 MB
+  세션 이벤트      : 18 / 10.3 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          198
+  NETWORK_RESPONSE                         197
+  NETWORK_REQUEST_FINISHED                 195
+  PLAYER_STATE                              53
+  PLAYER_OBSERVATION                        26
+  PAGE_FOCUS_CHANGED                        19
+  PAGE_MEDIA_ELEMENT_SOURCE                 12
+  PLAYER_PLAYING                            11
+  FRAME_NAVIGATED                            5
+  PAGE_DOMCONTENTLOADED                      4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  av19t.com | 402 events | 859.3 KB
+    https://av19t.com/korea/110181
+  av19t.com | 273 events | 470.9 KB
+    https://av19t.com/korea
+  av19t.com | 13 events | 70.5 KB
+    https://av19t.com/
+  p.nnvivi.site | 43 events | 65.5 KB
+    https://p.nnvivi.site/player.php?k=eec7f723686290b188c8a6449900abaf
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:25
+전체 이벤트        : 762
+이벤트 증가 속도   : 8.3 events/sec
+누적 저장 용량     : 1.5 MB
+  페이지 이벤트    : 743 / 1.5 MB
+  세션 이벤트      : 19 / 10.6 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          201
+  NETWORK_RESPONSE                         200
+  NETWORK_REQUEST_FINISHED                 198
+  PLAYER_STATE                              53
+  PLAYER_OBSERVATION                        27
+  PAGE_FOCUS_CHANGED                        20
+  PLAYER_PLAYING                            12
+  PAGE_MEDIA_ELEMENT_SOURCE                 12
+  FRAME_NAVIGATED                            5
+  PAGE_DOMCONTENTLOADED                      4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  av19t.com | 414 events | 885.8 KB
+    https://av19t.com/korea/110181
+  av19t.com | 273 events | 470.9 KB
+    https://av19t.com/korea
+  av19t.com | 13 events | 70.5 KB
+    https://av19t.com/
+  p.nnvivi.site | 43 events | 65.5 KB
+    https://p.nnvivi.site/player.php?k=eec7f723686290b188c8a6449900abaf
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:26
+전체 이벤트        : 770
+이벤트 증가 속도   : 5.1 events/sec
+누적 저장 용량     : 1.5 MB
+  페이지 이벤트    : 751 / 1.5 MB
+  세션 이벤트      : 19 / 10.6 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          202
+  NETWORK_RESPONSE                         201
+  NETWORK_REQUEST_FINISHED                 199
+  PLAYER_STATE                              53
+  PLAYER_OBSERVATION                        29
+  PAGE_FOCUS_CHANGED                        20
+  PLAYER_PLAYING                            14
+  PAGE_MEDIA_ELEMENT_SOURCE                 12
+  FRAME_NAVIGATED                            5
+  PAGE_DOMCONTENTLOADED                      4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  av19t.com | 422 events | 914.4 KB
+    https://av19t.com/korea/110181
+  av19t.com | 273 events | 470.9 KB
+    https://av19t.com/korea
+  av19t.com | 13 events | 70.5 KB
+    https://av19t.com/
+  p.nnvivi.site | 43 events | 65.5 KB
+    https://p.nnvivi.site/player.php?k=eec7f723686290b188c8a6449900abaf
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:28
+전체 이벤트        : 785
+이벤트 증가 속도   : 9.8 events/sec
+누적 저장 용량     : 1.6 MB
+  페이지 이벤트    : 766 / 1.5 MB
+  세션 이벤트      : 19 / 10.6 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          202
+  NETWORK_RESPONSE                         201
+  NETWORK_REQUEST_FINISHED                 199
+  PLAYER_STATE                              65
+  PLAYER_OBSERVATION                        31
+  PAGE_FOCUS_CHANGED                        20
+  PLAYER_PLAYING                            15
+  PAGE_MEDIA_ELEMENT_SOURCE                 12
+  FRAME_NAVIGATED                            5
+  PAGE_DOMCONTENTLOADED                      4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  av19t.com | 437 events | 971.1 KB
+    https://av19t.com/korea/110181
+  av19t.com | 273 events | 470.9 KB
+    https://av19t.com/korea
+  av19t.com | 13 events | 70.5 KB
+    https://av19t.com/
+  p.nnvivi.site | 43 events | 65.5 KB
+    https://p.nnvivi.site/player.php?k=eec7f723686290b188c8a6449900abaf
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:29
+전체 이벤트        : 791
+이벤트 증가 속도   : 4.0 events/sec
+누적 저장 용량     : 1.6 MB
+  페이지 이벤트    : 772 / 1.6 MB
+  세션 이벤트      : 19 / 10.6 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          202
+  NETWORK_RESPONSE                         201
+  NETWORK_REQUEST_FINISHED                 199
+  PLAYER_STATE                              65
+  PLAYER_OBSERVATION                        34
+  PAGE_FOCUS_CHANGED                        20
+  PLAYER_PLAYING                            17
+  PAGE_MEDIA_ELEMENT_SOURCE                 12
+  FRAME_NAVIGATED                            5
+  SEPARATE_TAB_PLAYBACK_STATUS               5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  av19t.com | 443 events | 1.0 MB
+    https://av19t.com/korea/110181
+  av19t.com | 273 events | 470.9 KB
+    https://av19t.com/korea
+  av19t.com | 13 events | 70.5 KB
+    https://av19t.com/
+  p.nnvivi.site | 43 events | 65.5 KB
+    https://p.nnvivi.site/player.php?k=eec7f723686290b188c8a6449900abaf
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:31
+전체 이벤트        : 806
+이벤트 증가 속도   : 9.8 events/sec
+누적 저장 용량     : 1.7 MB
+  페이지 이벤트    : 787 / 1.7 MB
+  세션 이벤트      : 19 / 10.6 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          202
+  NETWORK_RESPONSE                         201
+  NETWORK_REQUEST_FINISHED                 199
+  PLAYER_STATE                              77
+  PLAYER_OBSERVATION                        36
+  PAGE_FOCUS_CHANGED                        20
+  PLAYER_PLAYING                            18
+  PAGE_MEDIA_ELEMENT_SOURCE                 12
+  FRAME_NAVIGATED                            5
+  SEPARATE_TAB_PLAYBACK_STATUS               5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  av19t.com | 458 events | 1.1 MB
+    https://av19t.com/korea/110181
+  av19t.com | 273 events | 470.9 KB
+    https://av19t.com/korea
+  av19t.com | 13 events | 70.5 KB
+    https://av19t.com/
+  p.nnvivi.site | 43 events | 65.5 KB
+    https://p.nnvivi.site/player.php?k=eec7f723686290b188c8a6449900abaf
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:32
+전체 이벤트        : 818
+이벤트 증가 속도   : 7.8 events/sec
+누적 저장 용량     : 1.7 MB
+  페이지 이벤트    : 799 / 1.7 MB
+  세션 이벤트      : 19 / 10.6 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          204
+  NETWORK_RESPONSE                         203
+  NETWORK_REQUEST_FINISHED                 201
+  PLAYER_STATE                              77
+  PLAYER_OBSERVATION                        39
+  PAGE_FOCUS_CHANGED                        20
+  PLAYER_PLAYING                            20
+  PAGE_MEDIA_ELEMENT_SOURCE                 12
+  SEPARATE_TAB_PLAYBACK_STATUS               6
+  FRAME_NAVIGATED                            5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  av19t.com | 470 events | 1.1 MB
+    https://av19t.com/korea/110181
+  av19t.com | 273 events | 470.9 KB
+    https://av19t.com/korea
+  av19t.com | 13 events | 70.5 KB
+    https://av19t.com/
+  p.nnvivi.site | 43 events | 65.5 KB
+    https://p.nnvivi.site/player.php?k=eec7f723686290b188c8a6449900abaf
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:34
+전체 이벤트        : 824
+이벤트 증가 속도   : 3.9 events/sec
+누적 저장 용량     : 1.7 MB
+  페이지 이벤트    : 805 / 1.7 MB
+  세션 이벤트      : 19 / 10.6 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          205
+  NETWORK_RESPONSE                         204
+  NETWORK_REQUEST_FINISHED                 202
+  PLAYER_STATE                              77
+  PLAYER_OBSERVATION                        40
+  PAGE_FOCUS_CHANGED                        20
+  PLAYER_PLAYING                            20
+  PAGE_MEDIA_ELEMENT_SOURCE                 12
+  SEPARATE_TAB_PLAYBACK_STATUS               6
+  FRAME_NAVIGATED                            5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  av19t.com | 475 events | 1.1 MB
+    https://av19t.com/korea/110181
+  av19t.com | 273 events | 470.9 KB
+    https://av19t.com/korea
+  av19t.com | 13 events | 70.5 KB
+    https://av19t.com/
+  p.nnvivi.site | 44 events | 66.0 KB
+    https://p.nnvivi.site/player.php?k=eec7f723686290b188c8a6449900abaf
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:35
+전체 이벤트        : 829
+이벤트 증가 속도   : 3.2 events/sec
+누적 저장 용량     : 1.8 MB
+  페이지 이벤트    : 810 / 1.8 MB
+  세션 이벤트      : 19 / 10.6 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          205
+  NETWORK_RESPONSE                         204
+  NETWORK_REQUEST_FINISHED                 202
+  PLAYER_STATE                              77
+  PLAYER_OBSERVATION                        42
+  PLAYER_PLAYING                            22
+  PAGE_FOCUS_CHANGED                        20
+  PAGE_MEDIA_ELEMENT_SOURCE                 12
+  SEPARATE_TAB_PLAYBACK_STATUS               7
+  FRAME_NAVIGATED                            5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  av19t.com | 480 events | 1.2 MB
+    https://av19t.com/korea/110181
+  av19t.com | 273 events | 470.9 KB
+    https://av19t.com/korea
+  av19t.com | 13 events | 70.5 KB
+    https://av19t.com/
+  p.nnvivi.site | 44 events | 66.0 KB
+    https://p.nnvivi.site/player.php?k=eec7f723686290b188c8a6449900abaf
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:37
+전체 이벤트        : 831
+이벤트 증가 속도   : 1.3 events/sec
+누적 저장 용량     : 1.8 MB
+  페이지 이벤트    : 812 / 1.8 MB
+  세션 이벤트      : 19 / 10.6 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          205
+  NETWORK_RESPONSE                         204
+  NETWORK_REQUEST_FINISHED                 202
+  PLAYER_STATE                              77
+  PLAYER_OBSERVATION                        43
+  PLAYER_PLAYING                            23
+  PAGE_FOCUS_CHANGED                        20
+  PAGE_MEDIA_ELEMENT_SOURCE                 12
+  SEPARATE_TAB_PLAYBACK_STATUS               7
+  FRAME_NAVIGATED                            5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  av19t.com | 482 events | 1.2 MB
+    https://av19t.com/korea/110181
+  av19t.com | 273 events | 470.9 KB
+    https://av19t.com/korea
+  av19t.com | 13 events | 70.5 KB
+    https://av19t.com/
+  p.nnvivi.site | 44 events | 66.0 KB
+    https://p.nnvivi.site/player.php?k=eec7f723686290b188c8a6449900abaf
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:38
+전체 이벤트        : 839
+이벤트 증가 속도   : 5.0 events/sec
+누적 저장 용량     : 1.8 MB
+  페이지 이벤트    : 820 / 1.8 MB
+  세션 이벤트      : 19 / 10.6 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          206
+  NETWORK_RESPONSE                         205
+  NETWORK_REQUEST_FINISHED                 203
+  PLAYER_STATE                              77
+  PLAYER_OBSERVATION                        45
+  PLAYER_PLAYING                            25
+  PAGE_FOCUS_CHANGED                        20
+  PAGE_MEDIA_ELEMENT_SOURCE                 12
+  SEPARATE_TAB_PLAYBACK_STATUS               8
+  FRAME_NAVIGATED                            5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  av19t.com | 490 events | 1.2 MB
+    https://av19t.com/korea/110181
+  av19t.com | 273 events | 470.9 KB
+    https://av19t.com/korea
+  av19t.com | 13 events | 70.5 KB
+    https://av19t.com/
+  p.nnvivi.site | 44 events | 66.0 KB
+    https://p.nnvivi.site/player.php?k=eec7f723686290b188c8a6449900abaf
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:40
+전체 이벤트        : 842
+이벤트 증가 속도   : 1.9 events/sec
+누적 저장 용량     : 1.8 MB
+  페이지 이벤트    : 823 / 1.8 MB
+  세션 이벤트      : 19 / 10.6 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          207
+  NETWORK_RESPONSE                         205
+  NETWORK_REQUEST_FINISHED                 203
+  PLAYER_STATE                              77
+  PLAYER_OBSERVATION                        46
+  PLAYER_PLAYING                            26
+  PAGE_FOCUS_CHANGED                        20
+  PAGE_MEDIA_ELEMENT_SOURCE                 12
+  SEPARATE_TAB_PLAYBACK_STATUS               8
+  FRAME_NAVIGATED                            5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  av19t.com | 493 events | 1.2 MB
+    https://av19t.com/korea/110181
+  av19t.com | 273 events | 470.9 KB
+    https://av19t.com/korea
+  av19t.com | 13 events | 70.5 KB
+    https://av19t.com/
+  p.nnvivi.site | 44 events | 66.0 KB
+    https://p.nnvivi.site/player.php?k=eec7f723686290b188c8a6449900abaf
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:42
+전체 이벤트        : 847
+이벤트 증가 속도   : 3.2 events/sec
+누적 저장 용량     : 1.8 MB
+  페이지 이벤트    : 828 / 1.8 MB
+  세션 이벤트      : 19 / 10.6 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          207
+  NETWORK_RESPONSE                         206
+  NETWORK_REQUEST_FINISHED                 204
+  PLAYER_STATE                              78
+  PLAYER_OBSERVATION                        47
+  PLAYER_PLAYING                            26
+  PAGE_FOCUS_CHANGED                        20
+  PAGE_MEDIA_ELEMENT_SOURCE                 12
+  SEPARATE_TAB_PLAYBACK_STATUS               9
+  FRAME_NAVIGATED                            5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  av19t.com | 498 events | 1.2 MB
+    https://av19t.com/korea/110181
+  av19t.com | 273 events | 470.9 KB
+    https://av19t.com/korea
+  av19t.com | 13 events | 70.5 KB
+    https://av19t.com/
+  p.nnvivi.site | 44 events | 66.0 KB
+    https://p.nnvivi.site/player.php?k=eec7f723686290b188c8a6449900abaf
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:43
+전체 이벤트        : 860
+이벤트 증가 속도   : 8.5 events/sec
+누적 저장 용량     : 1.9 MB
+  페이지 이벤트    : 841 / 1.9 MB
+  세션 이벤트      : 19 / 10.6 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          207
+  NETWORK_RESPONSE                         206
+  NETWORK_REQUEST_FINISHED                 204
+  PLAYER_STATE                              90
+  PLAYER_OBSERVATION                        48
+  PLAYER_PLAYING                            26
+  PAGE_FOCUS_CHANGED                        20
+  PAGE_MEDIA_ELEMENT_SOURCE                 12
+  SEPARATE_TAB_PLAYBACK_STATUS               9
+  FRAME_NAVIGATED                            5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  av19t.com | 511 events | 1.3 MB
+    https://av19t.com/korea/110181
+  av19t.com | 273 events | 470.9 KB
+    https://av19t.com/korea
+  av19t.com | 13 events | 70.5 KB
+    https://av19t.com/
+  p.nnvivi.site | 44 events | 66.0 KB
+    https://p.nnvivi.site/player.php?k=eec7f723686290b188c8a6449900abaf
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:45
+전체 이벤트        : 981
+이벤트 증가 속도   : 73.8 events/sec
+누적 저장 용량     : 2.0 MB
+  페이지 이벤트    : 962 / 2.0 MB
+  세션 이벤트      : 19 / 10.6 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_RESPONSE                         261
+  NETWORK_REQUEST_FINISHED                 259
+  NETWORK_REQUEST                          209
+  PLAYER_STATE                              92
+  PLAYER_OBSERVATION                        50
+  PLAYER_PLAYING                            26
+  PAGE_FOCUS_CHANGED                        22
+  PAGE_MEDIA_ELEMENT_SOURCE                 12
+  SEPARATE_TAB_PLAYBACK_STATUS              10
+  FRAME_NAVIGATED                            6
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  av19t.com | 521 events | 1.3 MB
+    https://av19t.com/korea/110181
+  av19t.com | 273 events | 470.9 KB
+    https://av19t.com/korea
+  av19t.com | 108 events | 136.8 KB
+    https://av19t.com/bbs/best.php
+  av19t.com | 13 events | 70.5 KB
+    https://av19t.com/
+  p.nnvivi.site | 44 events | 66.0 KB
+    https://p.nnvivi.site/player.php?k=eec7f723686290b188c8a6449900abaf
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:46
+전체 이벤트        : 1,114
+이벤트 증가 속도   : 86.3 events/sec
+누적 저장 용량     : 2.3 MB
+  페이지 이벤트    : 1,095 / 2.3 MB
+  세션 이벤트      : 19 / 10.6 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          287
+  NETWORK_RESPONSE                         286
+  NETWORK_REQUEST_FINISHED                 284
+  PLAYER_STATE                              93
+  PLAYER_OBSERVATION                        51
+  PLAYER_PLAYING                            26
+  PAGE_FOCUS_CHANGED                        22
+  PAGE_MEDIA_ELEMENT_SOURCE                 12
+  SEPARATE_TAB_PLAYBACK_STATUS              10
+  FRAME_NAVIGATED                            7
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  av19t.com | 521 events | 1.3 MB
+    https://av19t.com/korea/110181
+  av19t.com | 273 events | 470.9 KB
+    https://av19t.com/korea
+  av19t.com | 103 events | 200.2 KB
+    https://av19t.com/bbs/best.php?onetable=&period=7d&page=1&rows=24
+  av19t.com | 141 events | 183.0 KB
+    https://av19t.com/bbs/best.php
+  av19t.com | 13 events | 70.5 KB
+    https://av19t.com/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:48
+전체 이벤트        : 1,119
+이벤트 증가 속도   : 3.2 events/sec
+누적 저장 용량     : 2.3 MB
+  페이지 이벤트    : 1,100 / 2.3 MB
+  세션 이벤트      : 19 / 10.6 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          288
+  NETWORK_RESPONSE                         286
+  NETWORK_REQUEST_FINISHED                 284
+  PLAYER_STATE                              95
+  PLAYER_OBSERVATION                        52
+  PLAYER_PLAYING                            26
+  PAGE_FOCUS_CHANGED                        22
+  PAGE_MEDIA_ELEMENT_SOURCE                 12
+  SEPARATE_TAB_PLAYBACK_STATUS              11
+  FRAME_NAVIGATED                            7
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  av19t.com | 522 events | 1.3 MB
+    https://av19t.com/korea/110181
+  av19t.com | 273 events | 470.9 KB
+    https://av19t.com/korea
+  av19t.com | 107 events | 223.2 KB
+    https://av19t.com/bbs/best.php?onetable=&period=7d&page=1&rows=24
+  av19t.com | 141 events | 183.0 KB
+    https://av19t.com/bbs/best.php
+  av19t.com | 13 events | 70.5 KB
+    https://av19t.com/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:50
+전체 이벤트        : 1,454
+이벤트 증가 속도   : 152.3 events/sec
+누적 저장 용량     : 2.8 MB
+  페이지 이벤트    : 1,430 / 2.8 MB
+  세션 이벤트      : 24 / 16.0 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          393
+  NETWORK_RESPONSE                         387
+  NETWORK_REQUEST_FINISHED                 383
+  PLAYER_STATE                              95
+  PLAYER_OBSERVATION                        52
+  PLAYER_PLAYING                            26
+  PAGE_MEDIA_ELEMENT_SOURCE                 24
+  PAGE_FOCUS_CHANGED                        22
+  SEPARATE_TAB_PLAYBACK_STATUS              12
+  FRAME_NAVIGATED                           10
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  av19t.com | 522 events | 1.3 MB
+    https://av19t.com/korea/110181
+  av19t.com | 273 events | 470.9 KB
+    https://av19t.com/korea
+  av19t.com | 293 events | 456.6 KB
+    https://av19t.com/korea/109784
+  av19t.com | 108 events | 225.5 KB
+    https://av19t.com/bbs/best.php?onetable=&period=7d&page=1&rows=24
+  av19t.com | 141 events | 183.0 KB
+    https://av19t.com/bbs/best.php
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:52
+전체 이벤트        : 1,499
+이벤트 증가 속도   : 28.7 events/sec
+누적 저장 용량     : 2.9 MB
+  페이지 이벤트    : 1,470 / 2.9 MB
+  세션 이벤트      : 29 / 18.0 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          396
+  NETWORK_RESPONSE                         393
+  NETWORK_REQUEST_FINISHED                 389
+  PLAYER_STATE                             111
+  PLAYER_OBSERVATION                        57
+  PLAYER_PLAYING                            26
+  PAGE_FOCUS_CHANGED                        25
+  PAGE_MEDIA_ELEMENT_SOURCE                 24
+  SEPARATE_TAB_PLAYBACK_STATUS              13
+  FRAME_NAVIGATED                           11
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  av19t.com | 523 events | 1.3 MB
+    https://av19t.com/korea/110181
+  av19t.com | 325 events | 556.4 KB
+    https://av19t.com/korea/109784
+  av19t.com | 273 events | 470.9 KB
+    https://av19t.com/korea
+  av19t.com | 108 events | 225.5 KB
+    https://av19t.com/bbs/best.php?onetable=&period=7d&page=1&rows=24
+  av19t.com | 141 events | 183.0 KB
+    https://av19t.com/bbs/best.php
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:53
+전체 이벤트        : 1,505
+이벤트 증가 속도   : 3.9 events/sec
+누적 저장 용량     : 2.9 MB
+  페이지 이벤트    : 1,475 / 2.9 MB
+  세션 이벤트      : 30 / 18.3 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          396
+  NETWORK_RESPONSE                         394
+  NETWORK_REQUEST_FINISHED                 390
+  PLAYER_STATE                             111
+  PLAYER_OBSERVATION                        57
+  PAGE_FOCUS_CHANGED                        27
+  PLAYER_PLAYING                            26
+  PAGE_MEDIA_ELEMENT_SOURCE                 24
+  SEPARATE_TAB_PLAYBACK_STATUS              14
+  FRAME_NAVIGATED                           11
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  av19t.com | 523 events | 1.3 MB
+    https://av19t.com/korea/110181
+  av19t.com | 330 events | 560.3 KB
+    https://av19t.com/korea/109784
+  av19t.com | 273 events | 470.9 KB
+    https://av19t.com/korea
+  av19t.com | 108 events | 225.5 KB
+    https://av19t.com/bbs/best.php?onetable=&period=7d&page=1&rows=24
+  av19t.com | 141 events | 183.0 KB
+    https://av19t.com/bbs/best.php
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:55
+전체 이벤트        : 1,514
+이벤트 증가 속도   : 5.7 events/sec
+누적 저장 용량     : 2.9 MB
+  페이지 이벤트    : 1,484 / 2.9 MB
+  세션 이벤트      : 30 / 18.3 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          397
+  NETWORK_RESPONSE                         395
+  NETWORK_REQUEST_FINISHED                 391
+  PLAYER_STATE                             111
+  PLAYER_OBSERVATION                        59
+  PAGE_FOCUS_CHANGED                        28
+  PLAYER_PLAYING                            28
+  PAGE_MEDIA_ELEMENT_SOURCE                 24
+  SEPARATE_TAB_PLAYBACK_STATUS              15
+  FRAME_NAVIGATED                           11
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  av19t.com | 524 events | 1.3 MB
+    https://av19t.com/korea/110181
+  av19t.com | 338 events | 588.9 KB
+    https://av19t.com/korea/109784
+  av19t.com | 273 events | 470.9 KB
+    https://av19t.com/korea
+  av19t.com | 108 events | 225.5 KB
+    https://av19t.com/bbs/best.php?onetable=&period=7d&page=1&rows=24
+  av19t.com | 141 events | 183.0 KB
+    https://av19t.com/bbs/best.php
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:56
+전체 이벤트        : 1,532
+이벤트 증가 속도   : 11.6 events/sec
+누적 저장 용량     : 3.0 MB
+  페이지 이벤트    : 1,502 / 3.0 MB
+  세션 이벤트      : 30 / 18.3 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          402
+  NETWORK_RESPONSE                         400
+  NETWORK_REQUEST_FINISHED                 393
+  PLAYER_STATE                             111
+  PLAYER_OBSERVATION                        60
+  PLAYER_PLAYING                            29
+  PAGE_FOCUS_CHANGED                        28
+  PAGE_MEDIA_ELEMENT_SOURCE                 24
+  SEPARATE_TAB_PLAYBACK_STATUS              16
+  FRAME_NAVIGATED                           11
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  av19t.com | 524 events | 1.3 MB
+    https://av19t.com/korea/110181
+  av19t.com | 356 events | 625.9 KB
+    https://av19t.com/korea/109784
+  av19t.com | 273 events | 470.9 KB
+    https://av19t.com/korea
+  av19t.com | 108 events | 225.5 KB
+    https://av19t.com/bbs/best.php?onetable=&period=7d&page=1&rows=24
+  av19t.com | 141 events | 183.0 KB
+    https://av19t.com/bbs/best.php
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:58
+전체 이벤트        : 1,548
+이벤트 증가 속도   : 10.1 events/sec
+누적 저장 용량     : 3.0 MB
+  페이지 이벤트    : 1,518 / 3.0 MB
+  세션 이벤트      : 30 / 18.3 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          406
+  NETWORK_RESPONSE                         404
+  NETWORK_REQUEST_FINISHED                 393
+  PLAYER_STATE                             111
+  PLAYER_OBSERVATION                        62
+  PLAYER_PLAYING                            31
+  PAGE_FOCUS_CHANGED                        28
+  PAGE_MEDIA_ELEMENT_SOURCE                 24
+  SEPARATE_TAB_PLAYBACK_STATUS              17
+  FRAME_NAVIGATED                           11
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  av19t.com | 525 events | 1.3 MB
+    https://av19t.com/korea/110181
+  av19t.com | 371 events | 668.5 KB
+    https://av19t.com/korea/109784
+  av19t.com | 273 events | 470.9 KB
+    https://av19t.com/korea
+  av19t.com | 108 events | 225.5 KB
+    https://av19t.com/bbs/best.php?onetable=&period=7d&page=1&rows=24
+  av19t.com | 141 events | 183.0 KB
+    https://av19t.com/bbs/best.php
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:59
+전체 이벤트        : 1,558
+이벤트 증가 속도   : 6.5 events/sec
+누적 저장 용량     : 3.0 MB
+  페이지 이벤트    : 1,528 / 3.0 MB
+  세션 이벤트      : 30 / 18.3 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          408
+  NETWORK_RESPONSE                         406
+  NETWORK_REQUEST_FINISHED                 394
+  PLAYER_STATE                             111
+  PLAYER_OBSERVATION                        63
+  PLAYER_PLAYING                            32
+  PAGE_FOCUS_CHANGED                        28
+  PAGE_MEDIA_ELEMENT_SOURCE                 24
+  SEPARATE_TAB_PLAYBACK_STATUS              18
+  NETWORK_REQUEST_FAILED                    12
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  av19t.com | 525 events | 1.3 MB
+    https://av19t.com/korea/110181
+  av19t.com | 381 events | 691.9 KB
+    https://av19t.com/korea/109784
+  av19t.com | 273 events | 470.9 KB
+    https://av19t.com/korea
+  av19t.com | 108 events | 225.5 KB
+    https://av19t.com/bbs/best.php?onetable=&period=7d&page=1&rows=24
+  av19t.com | 141 events | 183.0 KB
+    https://av19t.com/bbs/best.php
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:01
+전체 이벤트        : 1,561
+이벤트 증가 속도   : 1.9 events/sec
+누적 저장 용량     : 3.1 MB
+  페이지 이벤트    : 1,531 / 3.0 MB
+  세션 이벤트      : 30 / 18.3 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          408
+  NETWORK_RESPONSE                         406
+  NETWORK_REQUEST_FINISHED                 394
+  PLAYER_STATE                             112
+  PLAYER_OBSERVATION                        64
+  PLAYER_PLAYING                            32
+  PAGE_FOCUS_CHANGED                        28
+  PAGE_MEDIA_ELEMENT_SOURCE                 24
+  SEPARATE_TAB_PLAYBACK_STATUS              19
+  NETWORK_REQUEST_FAILED                    12
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  av19t.com | 526 events | 1.3 MB
+    https://av19t.com/korea/110181
+  av19t.com | 383 events | 703.3 KB
+    https://av19t.com/korea/109784
+  av19t.com | 273 events | 470.9 KB
+    https://av19t.com/korea
+  av19t.com | 108 events | 225.5 KB
+    https://av19t.com/bbs/best.php?onetable=&period=7d&page=1&rows=24
+  av19t.com | 141 events | 183.0 KB
+    https://av19t.com/bbs/best.php
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:03
+전체 이벤트        : 1,565
+이벤트 증가 속도   : 2.6 events/sec
+누적 저장 용량     : 3.1 MB
+  페이지 이벤트    : 1,535 / 3.0 MB
+  세션 이벤트      : 30 / 18.3 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          408
+  NETWORK_RESPONSE                         406
+  NETWORK_REQUEST_FINISHED                 394
+  PLAYER_STATE                             113
+  PLAYER_OBSERVATION                        65
+  PLAYER_PLAYING                            32
+  PAGE_FOCUS_CHANGED                        29
+  PAGE_MEDIA_ELEMENT_SOURCE                 24
+  SEPARATE_TAB_PLAYBACK_STATUS              20
+  NETWORK_REQUEST_FAILED                    12
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  av19t.com | 526 events | 1.3 MB
+    https://av19t.com/korea/110181
+  av19t.com | 387 events | 715.9 KB
+    https://av19t.com/korea/109784
+  av19t.com | 273 events | 470.9 KB
+    https://av19t.com/korea
+  av19t.com | 108 events | 225.5 KB
+    https://av19t.com/bbs/best.php?onetable=&period=7d&page=1&rows=24
+  av19t.com | 141 events | 183.0 KB
+    https://av19t.com/bbs/best.php
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+
+[1/6] 세션 종료 요청을 기록했습니다.
+
+---------------- 종료 처리 시작 ----------------
+[2/6] PlayerObserver 종료 완료.
+[3/6] Chrome Beta 브라우저는 종료하지 않고 V3 리스너만 분리합니다.
+[3/6] V3 리스너 분리 완료. (진행 중 callback=0)
+[3/6] 진행 중 네트워크 callback 정리 완료.
+[4/6] Collector 종료 처리 완료.
+Playwright 연결 종료 완료. callback 정리 완료.
+[5/6] 이벤트 flush, manifest.json 및 summary.json 저장 완료.
+[6/6] 수집 결과 오프라인 분석 및 보고서 생성 중...
+V37 품질 검증: 16개 항목 / 검토 2개
+검증 페이지: G:\VideoInspector_V3\results\analysis_20261207_152001_c7b33955\analysis\quality_dashboard.html
+[6/6] 분석 완료: G:\VideoInspector_V3\results\analysis_20261207_152001_c7b33955\analysis
+       HTML 보고서: G:\VideoInspector_V3\results\analysis_20261207_152001_c7b33955\analysis\report.html
+       Markdown 보고서: G:\VideoInspector_V3\results\analysis_20261207_152001_c7b33955\analysis\report.md
+       이벤트=1574 / 사이트=2 / Player=16 / 미디어 후보=7
+-----------------------------------------------
+분석 종료: 정상
+결과 폴더: G:\VideoInspector_V3\results\analysis_20261207_152001_c7b33955
