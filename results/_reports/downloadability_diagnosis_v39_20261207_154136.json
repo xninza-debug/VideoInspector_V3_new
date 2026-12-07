@@ -1,0 +1,5392 @@
+{
+  "schema": "VideoInspector V3 one-pass downloadability diagnosis v39",
+  "build": "2026-12-07-one-pass-downloadability-diagnostic",
+  "started_at": "2026-12-07T06:41:07.824784+00:00",
+  "policy": {
+    "one_pass_per_candidate": true,
+    "max_candidates": 30,
+    "protection_check_before_transfer": true,
+    "credential_values_extracted": false,
+    "credential_values_replayed": false,
+    "drm_decryption": false,
+    "license_or_key_retrieval": false,
+    "access_control_bypass": false
+  },
+  "sessions_scanned": [
+    "analysis_20261207_153538_02262317"
+  ],
+  "sessions_with_candidates": [
+    "analysis_20261207_153538_02262317"
+  ],
+  "skipped_sessions": [],
+  "candidate_count_total": 8,
+  "candidate_count_tested": 7,
+  "candidate_count_deferred": 0,
+  "items": [
+    {
+      "index": 1,
+      "candidate_id": "",
+      "kind": "HLS_MANIFEST",
+      "site": "av19t.com",
+      "page_title": "윤서준",
+      "page_url": "https://av19t.com/korea/109665",
+      "media_host": "k.vdnext.com",
+      "media_url": "https://k.vdnext.com/cast2/d0f7e7d8e8c3f4c6f4f94b8ca8268dc9/v.html?[query-redacted]",
+      "request_context": {
+        "cookie_present": false,
+        "cookie_count": 0,
+        "cookie_names": [],
+        "cookie_fingerprint_session_scoped": null,
+        "authorization_present": false,
+        "proxy_authorization_present": false,
+        "referer_present": true,
+        "referer": "https://p.nnvivi.site/player.php?k=1100ce45dc5405f82d1a804cc977df7f",
+        "origin_present": false,
+        "origin": null,
+        "user_agent_present": true,
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+        "accept_present": false,
+        "accept": null,
+        "range": null,
+        "sec_fetch_site": null,
+        "sec_fetch_mode": null,
+        "sec_fetch_dest": null
+      },
+      "protection": {
+        "schema": "VideoInspector V3 protection preflight v38",
+        "site": "av19t.com",
+        "page_title": "윤서준",
+        "media_host": "k.vdnext.com",
+        "candidate_kind": "HLS_MANIFEST",
+        "protection_discovery_status": "AES128_CONFIRMED",
+        "encryption": "AES128_CONFIRMED",
+        "method": [
+          "AES-128"
+        ],
+        "key_uri_declared": true,
+        "key_formats": [
+          "identity"
+        ],
+        "drm_systems_declared": [],
+        "key_request_observed": false,
+        "key_response_observed": false,
+        "key_http_statuses": [],
+        "license_request_observed": false,
+        "license_response_observed": false,
+        "drm_signal_observed": false,
+        "drm_required": "NOT_INDICATED_BY_HLS_KEYFORMAT",
+        "license_signal_scope": "NOT_OBSERVED",
+        "license_candidate_correlation": "NOT_ESTABLISHED",
+        "drm_classification": "NOT_INDICATED_BY_HLS_AES128_DECLARATION",
+        "official_download_path": "NOT_CHECKED",
+        "manifest_access_status": "MANIFEST_RESPONSE_RECEIVED",
+        "media_access_status": "SEGMENT_RESPONSE_METADATA_CONFIRMED",
+        "actual_media_data_observed": true,
+        "processing_verification_status": "NOT_TESTED",
+        "download_assessment": "PROTECTION_AND_MEDIA_EVIDENCE_PARTIAL",
+        "evidence": [],
+        "limitations": [],
+        "media_response_evidence": [
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0001.jsonl",
+            "line": 300,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0001.jsonl",
+            "line": 302,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0002.jsonl",
+            "line": 4,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0002.jsonl",
+            "line": 5,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0002.jsonl",
+            "line": 11,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0002.jsonl",
+            "line": 13,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0002.jsonl",
+            "line": 23,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0002.jsonl",
+            "line": 24,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0002.jsonl",
+            "line": 25,
+            "http_status": 200,
+            "response_size_bytes": 939072,
+            "response_success": true,
+            "positive_size_observed": true
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0002.jsonl",
+            "line": 26,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0002.jsonl",
+            "line": 27,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0002.jsonl",
+            "line": 28,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0002.jsonl",
+            "line": 29,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0002.jsonl",
+            "line": 30,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0002.jsonl",
+            "line": 31,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 32,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 35,
+            "http_status": 206,
+            "response_size_bytes": 384000,
+            "response_success": true,
+            "positive_size_observed": true
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 36,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 46,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 47,
+            "http_status": 206,
+            "response_size_bytes": 448000,
+            "response_success": true,
+            "positive_size_observed": true
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 48,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 49,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 50,
+            "http_status": 206,
+            "response_size_bytes": 384000,
+            "response_success": true,
+            "positive_size_observed": true
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 51,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 56,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 57,
+            "http_status": 206,
+            "response_size_bytes": 576000,
+            "response_success": true,
+            "positive_size_observed": true
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 58,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 59,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 60,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 71,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 72,
+            "http_status": 206,
+            "response_size_bytes": 384000,
+            "response_success": true,
+            "positive_size_observed": true
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 73,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 74,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 75,
+            "http_status": 206,
+            "response_size_bytes": 320000,
+            "response_success": true,
+            "positive_size_observed": true
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 76,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 77,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 78,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 79,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 80,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 81,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 85,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 86,
+            "http_status": 206,
+            "response_size_bytes": 320000,
+            "response_success": true,
+            "positive_size_observed": true
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 87,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 90,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 91,
+            "http_status": 206,
+            "response_size_bytes": 256000,
+            "response_success": true,
+            "positive_size_observed": true
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 92,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 93,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 94,
+            "http_status": 206,
+            "response_size_bytes": 384000,
+            "response_success": true,
+            "positive_size_observed": true
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 95,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 96,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 97,
+            "http_status": 206,
+            "response_size_bytes": 64000,
+            "response_success": true,
+            "positive_size_observed": true
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 98,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "analysis\\issues\\issues.jsonl",
+            "line": 606,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "analysis\\issues\\issues.jsonl",
+            "line": 648,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "analysis\\issues\\issues.jsonl",
+            "line": 656,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "analysis\\issues\\issues.jsonl",
+            "line": 657,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "analysis\\issues\\issues.jsonl",
+            "line": 658,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "analysis\\issues\\issues.jsonl",
+            "line": 665,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "analysis\\issues\\issues.jsonl",
+            "line": 666,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "analysis\\issues\\issues.jsonl",
+            "line": 667,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "analysis\\issues\\issues.jsonl",
+            "line": 668,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "analysis\\issues\\issues.jsonl",
+            "line": 669,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "analysis\\issues\\issues.jsonl",
+            "line": 670,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          }
+        ],
+        "authorization_status": "NOT_ASSESSED_FROM_NETWORK_EVIDENCE",
+        "evidence_quality": {
+          "candidate_identity": "PAGE_AND_PLAYER_CONTEXT_AVAILABLE",
+          "manifest": "MANIFEST_RESPONSE_RECEIVED",
+          "media_response": "SEGMENT_RESPONSE_METADATA_CONFIRMED",
+          "license_correlation": "NOT_ESTABLISHED",
+          "authorization_source": "NO_AUTHORIZATION_SOURCE"
+        },
+        "final_verdict": {
+          "protection": "AES128_CONFIRMED",
+          "drm": "NOT_INDICATED_BY_HLS_AES128_DECLARATION",
+          "media_access": "SEGMENT_RESPONSE_METADATA_CONFIRMED",
+          "downloadability": "NOT_ESTABLISHED_BY_PREFLIGHT",
+          "authorization": "NOT_ASSESSED_FROM_NETWORK_EVIDENCE",
+          "official_download_path": "NOT_CHECKED",
+          "reason_codes": [
+            "HLS_AES128_DECLARATION_FOUND",
+            "NO_LICENSE_LIKE_EVENT_OBSERVED_IN_AVAILABLE_LOGS",
+            "MEDIA_RESPONSE_METADATA_OBSERVED_NOT_FULL_FILE_VERIFIED",
+            "OFFICIAL_DOWNLOAD_PATH_NOT_VERIFIED",
+            "DOWNLOAD_AUTHORIZATION_NOT_ASSESSED"
+          ],
+          "reason": "네트워크 관찰은 기술적 보호·접근 증거만 제공하며, 서비스 정책/권리자의 다운로드 허용 여부를 단독으로 증명하지 않음"
+        }
+      },
+      "download": {
+        "schema": "VideoInspector V3 HLS download v38",
+        "manifest_url": "https://k.vdnext.com/cast2/d0f7e7d8e8c3f4c6f4f94b8ca8268dc9/v.html?tok=XH9a7Uiu02Arf6fOWvIsog&exp=1796625697",
+        "source": {
+          "site": "av19t.com",
+          "page_title": "윤서준",
+          "page_url": "https://av19t.com/korea/109665",
+          "player_id": "player-fa53800feae8f39a",
+          "player_confidence": "CONFIRMED",
+          "request_context": {
+            "cookie_present": false,
+            "cookie_count": 0,
+            "cookie_names": [],
+            "cookie_fingerprint_session_scoped": null,
+            "authorization_present": false,
+            "proxy_authorization_present": false,
+            "referer_present": true,
+            "referer": "https://p.nnvivi.site/player.php?k=1100ce45dc5405f82d1a804cc977df7f",
+            "origin_present": false,
+            "origin": null,
+            "user_agent_present": true,
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+            "accept_present": false,
+            "accept": null,
+            "range": null,
+            "sec_fetch_site": null,
+            "sec_fetch_mode": null,
+            "sec_fetch_dest": null
+          }
+        },
+        "policy": {
+          "browser_cookies_sent": false,
+          "authorization_sent": false,
+          "credential_values_persisted": false,
+          "credential_extraction": false,
+          "drm_bypass": false,
+          "retries": 2
+        },
+        "request_context_diagnostics": {
+          "browser_observed": {
+            "cookie_present": false,
+            "cookie_count": 0,
+            "cookie_names": [],
+            "cookie_fingerprint_session_scoped": null,
+            "authorization_present": false,
+            "proxy_authorization_present": false,
+            "referer_present": true,
+            "referer": "https://p.nnvivi.site/player.php?k=1100ce45dc5405f82d1a804cc977df7f",
+            "origin_present": false,
+            "origin": null,
+            "user_agent_present": true,
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+            "accept_present": false,
+            "accept": null,
+            "range": null,
+            "sec_fetch_site": null,
+            "sec_fetch_mode": null,
+            "sec_fetch_dest": null
+          },
+          "downloader_request": {
+            "cookie_present": false,
+            "authorization_present": false,
+            "referer_present": false,
+            "origin_present": false
+          },
+          "note": "브라우저 요청 맥락과 비교하기 위한 진단. 쿠키/인증 값은 저장하거나 재전달하지 않음."
+        },
+        "result": {
+          "status": "ENCRYPTED_OR_KEYED_STREAM",
+          "segments_total": 0,
+          "segments_downloaded": 0,
+          "bytes": 0,
+          "output_path": null,
+          "error": "RuntimeError: Playlist declares encryption/key signaling; diagnostic recorded. No key retrieval, license exchange, or decryption is performed.",
+          "validation": null,
+          "segment_log": [],
+          "master_playlist_depth": 0,
+          "separate_audio_playlist": null,
+          "protection_diagnostics": {
+            "detected": true,
+            "mechanisms": [
+              {
+                "method": "AES-128",
+                "keyformat": "identity",
+                "key_uri_present": true,
+                "iv_present": false,
+                "keyformatversions": null
+              },
+              {
+                "method": "AES-128",
+                "keyformat": "identity",
+                "key_uri_present": true,
+                "iv_present": false,
+                "keyformatversions": null
+              },
+              {
+                "method": "AES-128",
+                "keyformat": "identity",
+                "key_uri_present": true,
+                "iv_present": false,
+                "keyformatversions": null
+              },
+              {
+                "method": "AES-128",
+                "keyformat": "identity",
+                "key_uri_present": true,
+                "iv_present": false,
+                "keyformatversions": null
+              },
+              {
+                "method": "AES-128",
+                "keyformat": "identity",
+                "key_uri_present": true,
+                "iv_present": false,
+                "keyformatversions": null
+              },
+              {
+                "method": "AES-128",
+                "keyformat": "identity",
+                "key_uri_present": true,
+                "iv_present": false,
+                "keyformatversions": null
+              },
+              {
+                "method": "AES-128",
+                "keyformat": "identity",
+                "key_uri_present": true,
+                "iv_present": false,
+                "keyformatversions": null
+              },
+              {
+                "method": "AES-128",
+                "keyformat": "identity",
+                "key_uri_present": true,
+                "iv_present": false,
+                "keyformatversions": null
+              }
+            ],
+            "key_material_fetched": false,
+            "decryption_attempted": false,
+            "interpretation": "Playlist declares encryption/key signaling. This is a diagnostic classification, not proof of a particular DRM vendor."
+          },
+          "elapsed_seconds": 0.968
+        }
+      },
+      "verdict": "PROTECTED_OR_ENCRYPTED_REVIEW"
+    },
+    {
+      "index": 2,
+      "candidate_id": "",
+      "kind": "HLS_MANIFEST",
+      "site": "av19t.com",
+      "page_title": "우리 둘만 보자던 놈",
+      "page_url": "https://av19t.com/korea/109837",
+      "media_host": "k.vdnext.com",
+      "media_url": "https://k.vdnext.com/cast2/6ff25351c6f12cdbab7141db0500b0a5/v.html?[query-redacted]",
+      "request_context": {
+        "cookie_present": false,
+        "cookie_count": 0,
+        "cookie_names": [],
+        "cookie_fingerprint_session_scoped": null,
+        "authorization_present": false,
+        "proxy_authorization_present": false,
+        "referer_present": true,
+        "referer": "https://p.nnvivi.site/player.php?k=2ff3353b38124466d6af3ea153347cad",
+        "origin_present": false,
+        "origin": null,
+        "user_agent_present": true,
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+        "accept_present": false,
+        "accept": null,
+        "range": null,
+        "sec_fetch_site": null,
+        "sec_fetch_mode": null,
+        "sec_fetch_dest": null
+      },
+      "protection": {
+        "schema": "VideoInspector V3 protection preflight v38",
+        "site": "av19t.com",
+        "page_title": "우리 둘만 보자던 놈",
+        "media_host": "k.vdnext.com",
+        "candidate_kind": "HLS_MANIFEST",
+        "protection_discovery_status": "AES128_CONFIRMED",
+        "encryption": "AES128_CONFIRMED",
+        "method": [
+          "AES-128"
+        ],
+        "key_uri_declared": true,
+        "key_formats": [
+          "identity"
+        ],
+        "drm_systems_declared": [],
+        "key_request_observed": false,
+        "key_response_observed": false,
+        "key_http_statuses": [],
+        "license_request_observed": false,
+        "license_response_observed": false,
+        "drm_signal_observed": false,
+        "drm_required": "NOT_INDICATED_BY_HLS_KEYFORMAT",
+        "license_signal_scope": "NOT_OBSERVED",
+        "license_candidate_correlation": "NOT_ESTABLISHED",
+        "drm_classification": "NOT_INDICATED_BY_HLS_AES128_DECLARATION",
+        "official_download_path": "NOT_CHECKED",
+        "manifest_access_status": "MANIFEST_RESPONSE_RECEIVED",
+        "media_access_status": "SEGMENT_RESPONSE_METADATA_CONFIRMED",
+        "actual_media_data_observed": true,
+        "processing_verification_status": "NOT_TESTED",
+        "download_assessment": "PROTECTION_AND_MEDIA_EVIDENCE_PARTIAL",
+        "evidence": [],
+        "limitations": [],
+        "media_response_evidence": [
+          {
+            "file": "events_0001.jsonl",
+            "line": 42,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "events_0001.jsonl",
+            "line": 43,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "events_0001.jsonl",
+            "line": 53,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "events_0001.jsonl",
+            "line": 54,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 274,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 275,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 277,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 281,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 282,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 283,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 285,
+            "http_status": 200,
+            "response_size_bytes": 509680,
+            "response_success": true,
+            "positive_size_observed": true
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 286,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 287,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 288,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 289,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 290,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 291,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 292,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 301,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 329,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 330,
+            "http_status": 206,
+            "response_size_bytes": 320000,
+            "response_success": true,
+            "positive_size_observed": true
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 331,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 332,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 333,
+            "http_status": 206,
+            "response_size_bytes": 320000,
+            "response_success": true,
+            "positive_size_observed": true
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 334,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 335,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 336,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 337,
+            "http_status": 206,
+            "response_size_bytes": 320000,
+            "response_success": true,
+            "positive_size_observed": true
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 338,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 339,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 340,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 341,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0002.jsonl",
+            "line": 8,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0002.jsonl",
+            "line": 9,
+            "http_status": 206,
+            "response_size_bytes": 320000,
+            "response_success": true,
+            "positive_size_observed": true
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0002.jsonl",
+            "line": 10,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0002.jsonl",
+            "line": 13,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0002.jsonl",
+            "line": 14,
+            "http_status": 206,
+            "response_size_bytes": 384000,
+            "response_success": true,
+            "positive_size_observed": true
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0002.jsonl",
+            "line": 15,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0002.jsonl",
+            "line": 16,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0002.jsonl",
+            "line": 17,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0002.jsonl",
+            "line": 18,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0002.jsonl",
+            "line": 19,
+            "http_status": 206,
+            "response_size_bytes": 384000,
+            "response_success": true,
+            "positive_size_observed": true
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0002.jsonl",
+            "line": 20,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0002.jsonl",
+            "line": 21,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0002.jsonl",
+            "line": 22,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0002.jsonl",
+            "line": 23,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0002.jsonl",
+            "line": 24,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0003.jsonl",
+            "line": 1,
+            "http_status": 206,
+            "response_size_bytes": 384000,
+            "response_success": true,
+            "positive_size_observed": true
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0004.jsonl",
+            "line": 3,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0004.jsonl",
+            "line": 4,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "analysis\\issues\\issues.jsonl",
+            "line": 712,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "analysis\\issues\\issues.jsonl",
+            "line": 716,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "analysis\\issues\\issues.jsonl",
+            "line": 717,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "analysis\\issues\\issues.jsonl",
+            "line": 718,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "analysis\\issues\\issues.jsonl",
+            "line": 719,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "analysis\\issues\\issues.jsonl",
+            "line": 720,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "analysis\\issues\\issues.jsonl",
+            "line": 721,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "analysis\\issues\\issues.jsonl",
+            "line": 722,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          }
+        ],
+        "authorization_status": "NOT_ASSESSED_FROM_NETWORK_EVIDENCE",
+        "evidence_quality": {
+          "candidate_identity": "PAGE_AND_PLAYER_CONTEXT_AVAILABLE",
+          "manifest": "MANIFEST_RESPONSE_RECEIVED",
+          "media_response": "SEGMENT_RESPONSE_METADATA_CONFIRMED",
+          "license_correlation": "NOT_ESTABLISHED",
+          "authorization_source": "NO_AUTHORIZATION_SOURCE"
+        },
+        "final_verdict": {
+          "protection": "AES128_CONFIRMED",
+          "drm": "NOT_INDICATED_BY_HLS_AES128_DECLARATION",
+          "media_access": "SEGMENT_RESPONSE_METADATA_CONFIRMED",
+          "downloadability": "NOT_ESTABLISHED_BY_PREFLIGHT",
+          "authorization": "NOT_ASSESSED_FROM_NETWORK_EVIDENCE",
+          "official_download_path": "NOT_CHECKED",
+          "reason_codes": [
+            "HLS_AES128_DECLARATION_FOUND",
+            "NO_LICENSE_LIKE_EVENT_OBSERVED_IN_AVAILABLE_LOGS",
+            "MEDIA_RESPONSE_METADATA_OBSERVED_NOT_FULL_FILE_VERIFIED",
+            "OFFICIAL_DOWNLOAD_PATH_NOT_VERIFIED",
+            "DOWNLOAD_AUTHORIZATION_NOT_ASSESSED"
+          ],
+          "reason": "네트워크 관찰은 기술적 보호·접근 증거만 제공하며, 서비스 정책/권리자의 다운로드 허용 여부를 단독으로 증명하지 않음"
+        }
+      },
+      "download": {
+        "schema": "VideoInspector V3 HLS download v38",
+        "manifest_url": "https://k.vdnext.com/cast2/6ff25351c6f12cdbab7141db0500b0a5/v.html?tok=6UCLLC5JHx0mlBe33s8NYg&exp=1796625749",
+        "source": {
+          "site": "av19t.com",
+          "page_title": "우리 둘만 보자던 놈",
+          "page_url": "https://av19t.com/korea/109837",
+          "player_id": "player-1bae09640f9070a7",
+          "player_confidence": "CONFIRMED",
+          "request_context": {
+            "cookie_present": false,
+            "cookie_count": 0,
+            "cookie_names": [],
+            "cookie_fingerprint_session_scoped": null,
+            "authorization_present": false,
+            "proxy_authorization_present": false,
+            "referer_present": true,
+            "referer": "https://p.nnvivi.site/player.php?k=2ff3353b38124466d6af3ea153347cad",
+            "origin_present": false,
+            "origin": null,
+            "user_agent_present": true,
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+            "accept_present": false,
+            "accept": null,
+            "range": null,
+            "sec_fetch_site": null,
+            "sec_fetch_mode": null,
+            "sec_fetch_dest": null
+          }
+        },
+        "policy": {
+          "browser_cookies_sent": false,
+          "authorization_sent": false,
+          "credential_values_persisted": false,
+          "credential_extraction": false,
+          "drm_bypass": false,
+          "retries": 2
+        },
+        "request_context_diagnostics": {
+          "browser_observed": {
+            "cookie_present": false,
+            "cookie_count": 0,
+            "cookie_names": [],
+            "cookie_fingerprint_session_scoped": null,
+            "authorization_present": false,
+            "proxy_authorization_present": false,
+            "referer_present": true,
+            "referer": "https://p.nnvivi.site/player.php?k=2ff3353b38124466d6af3ea153347cad",
+            "origin_present": false,
+            "origin": null,
+            "user_agent_present": true,
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+            "accept_present": false,
+            "accept": null,
+            "range": null,
+            "sec_fetch_site": null,
+            "sec_fetch_mode": null,
+            "sec_fetch_dest": null
+          },
+          "downloader_request": {
+            "cookie_present": false,
+            "authorization_present": false,
+            "referer_present": false,
+            "origin_present": false
+          },
+          "note": "브라우저 요청 맥락과 비교하기 위한 진단. 쿠키/인증 값은 저장하거나 재전달하지 않음."
+        },
+        "result": {
+          "status": "ENCRYPTED_OR_KEYED_STREAM",
+          "segments_total": 0,
+          "segments_downloaded": 0,
+          "bytes": 0,
+          "output_path": null,
+          "error": "RuntimeError: Playlist declares encryption/key signaling; diagnostic recorded. No key retrieval, license exchange, or decryption is performed.",
+          "validation": null,
+          "segment_log": [],
+          "master_playlist_depth": 0,
+          "separate_audio_playlist": null,
+          "protection_diagnostics": {
+            "detected": true,
+            "mechanisms": [
+              {
+                "method": "AES-128",
+                "keyformat": "identity",
+                "key_uri_present": true,
+                "iv_present": false,
+                "keyformatversions": null
+              },
+              {
+                "method": "AES-128",
+                "keyformat": "identity",
+                "key_uri_present": true,
+                "iv_present": false,
+                "keyformatversions": null
+              },
+              {
+                "method": "AES-128",
+                "keyformat": "identity",
+                "key_uri_present": true,
+                "iv_present": false,
+                "keyformatversions": null
+              }
+            ],
+            "key_material_fetched": false,
+            "decryption_attempted": false,
+            "interpretation": "Playlist declares encryption/key signaling. This is a diagnostic classification, not proof of a particular DRM vendor."
+          },
+          "elapsed_seconds": 0.608
+        }
+      },
+      "verdict": "PROTECTED_OR_ENCRYPTED_REVIEW"
+    },
+    {
+      "index": 3,
+      "candidate_id": "",
+      "kind": "HLS_MANIFEST",
+      "site": "p.nnvivi.site",
+      "page_title": "우리 둘만 보자던 놈",
+      "page_url": "https://p.nnvivi.site/player.php?k=2ff3353b38124466d6af3ea153347cad",
+      "media_host": "k.vdnext.com",
+      "media_url": "https://k.vdnext.com/cast2/6ff25351c6f12cdbab7141db0500b0a5/v.html?[query-redacted]",
+      "request_context": {
+        "cookie_present": false,
+        "cookie_count": 0,
+        "cookie_names": [],
+        "cookie_fingerprint_session_scoped": null,
+        "authorization_present": false,
+        "proxy_authorization_present": false,
+        "referer_present": true,
+        "referer": "https://p.nnvivi.site/player.php?k=2ff3353b38124466d6af3ea153347cad",
+        "origin_present": false,
+        "origin": null,
+        "user_agent_present": true,
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+        "accept_present": false,
+        "accept": null,
+        "range": null,
+        "sec_fetch_site": null,
+        "sec_fetch_mode": null,
+        "sec_fetch_dest": null
+      },
+      "protection": {
+        "schema": "VideoInspector V3 protection preflight v38",
+        "site": "p.nnvivi.site",
+        "page_title": "우리 둘만 보자던 놈",
+        "media_host": "k.vdnext.com",
+        "candidate_kind": "HLS_MANIFEST",
+        "protection_discovery_status": "AES128_CONFIRMED",
+        "encryption": "AES128_CONFIRMED",
+        "method": [
+          "AES-128"
+        ],
+        "key_uri_declared": true,
+        "key_formats": [
+          "identity"
+        ],
+        "drm_systems_declared": [],
+        "key_request_observed": false,
+        "key_response_observed": false,
+        "key_http_statuses": [],
+        "license_request_observed": false,
+        "license_response_observed": false,
+        "drm_signal_observed": false,
+        "drm_required": "NOT_INDICATED_BY_HLS_KEYFORMAT",
+        "license_signal_scope": "NOT_OBSERVED",
+        "license_candidate_correlation": "NOT_ESTABLISHED",
+        "drm_classification": "NOT_INDICATED_BY_HLS_AES128_DECLARATION",
+        "official_download_path": "NOT_CHECKED",
+        "manifest_access_status": "MANIFEST_RESPONSE_RECEIVED",
+        "media_access_status": "SEGMENT_RESPONSE_METADATA_CONFIRMED",
+        "actual_media_data_observed": true,
+        "processing_verification_status": "NOT_TESTED",
+        "download_assessment": "PROTECTION_AND_MEDIA_EVIDENCE_PARTIAL",
+        "evidence": [],
+        "limitations": [],
+        "media_response_evidence": [
+          {
+            "file": "events_0001.jsonl",
+            "line": 42,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "events_0001.jsonl",
+            "line": 43,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "events_0001.jsonl",
+            "line": 53,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "events_0001.jsonl",
+            "line": 54,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 274,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 275,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 277,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 281,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 282,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 283,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 285,
+            "http_status": 200,
+            "response_size_bytes": 509680,
+            "response_success": true,
+            "positive_size_observed": true
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 286,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 287,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 288,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 289,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 290,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 291,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 292,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 301,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 329,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 330,
+            "http_status": 206,
+            "response_size_bytes": 320000,
+            "response_success": true,
+            "positive_size_observed": true
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 331,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 332,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 333,
+            "http_status": 206,
+            "response_size_bytes": 320000,
+            "response_success": true,
+            "positive_size_observed": true
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 334,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 335,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 336,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 337,
+            "http_status": 206,
+            "response_size_bytes": 320000,
+            "response_success": true,
+            "positive_size_observed": true
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 338,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 339,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 340,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0001.jsonl",
+            "line": 341,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0002.jsonl",
+            "line": 8,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0002.jsonl",
+            "line": 9,
+            "http_status": 206,
+            "response_size_bytes": 320000,
+            "response_success": true,
+            "positive_size_observed": true
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0002.jsonl",
+            "line": 10,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0002.jsonl",
+            "line": 13,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0002.jsonl",
+            "line": 14,
+            "http_status": 206,
+            "response_size_bytes": 384000,
+            "response_success": true,
+            "positive_size_observed": true
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0002.jsonl",
+            "line": 15,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0002.jsonl",
+            "line": 16,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0002.jsonl",
+            "line": 17,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0002.jsonl",
+            "line": 18,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0002.jsonl",
+            "line": 19,
+            "http_status": 206,
+            "response_size_bytes": 384000,
+            "response_success": true,
+            "positive_size_observed": true
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0002.jsonl",
+            "line": 20,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0002.jsonl",
+            "line": 21,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0002.jsonl",
+            "line": 22,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0002.jsonl",
+            "line": 23,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0002.jsonl",
+            "line": 24,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0003.jsonl",
+            "line": 1,
+            "http_status": 206,
+            "response_size_bytes": 384000,
+            "response_success": true,
+            "positive_size_observed": true
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0004.jsonl",
+            "line": 3,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109837__f452ac0a1d\\events_0004.jsonl",
+            "line": 4,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "analysis\\issues\\issues.jsonl",
+            "line": 712,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "analysis\\issues\\issues.jsonl",
+            "line": 716,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "analysis\\issues\\issues.jsonl",
+            "line": 717,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "analysis\\issues\\issues.jsonl",
+            "line": 718,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "analysis\\issues\\issues.jsonl",
+            "line": 719,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "analysis\\issues\\issues.jsonl",
+            "line": 720,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "analysis\\issues\\issues.jsonl",
+            "line": 721,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "analysis\\issues\\issues.jsonl",
+            "line": 722,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          }
+        ],
+        "authorization_status": "NOT_ASSESSED_FROM_NETWORK_EVIDENCE",
+        "evidence_quality": {
+          "candidate_identity": "PAGE_AND_PLAYER_CONTEXT_AVAILABLE",
+          "manifest": "MANIFEST_RESPONSE_RECEIVED",
+          "media_response": "SEGMENT_RESPONSE_METADATA_CONFIRMED",
+          "license_correlation": "NOT_ESTABLISHED",
+          "authorization_source": "NO_AUTHORIZATION_SOURCE"
+        },
+        "final_verdict": {
+          "protection": "AES128_CONFIRMED",
+          "drm": "NOT_INDICATED_BY_HLS_AES128_DECLARATION",
+          "media_access": "SEGMENT_RESPONSE_METADATA_CONFIRMED",
+          "downloadability": "NOT_ESTABLISHED_BY_PREFLIGHT",
+          "authorization": "NOT_ASSESSED_FROM_NETWORK_EVIDENCE",
+          "official_download_path": "NOT_CHECKED",
+          "reason_codes": [
+            "HLS_AES128_DECLARATION_FOUND",
+            "NO_LICENSE_LIKE_EVENT_OBSERVED_IN_AVAILABLE_LOGS",
+            "MEDIA_RESPONSE_METADATA_OBSERVED_NOT_FULL_FILE_VERIFIED",
+            "OFFICIAL_DOWNLOAD_PATH_NOT_VERIFIED",
+            "DOWNLOAD_AUTHORIZATION_NOT_ASSESSED"
+          ],
+          "reason": "네트워크 관찰은 기술적 보호·접근 증거만 제공하며, 서비스 정책/권리자의 다운로드 허용 여부를 단독으로 증명하지 않음"
+        }
+      },
+      "download": {
+        "schema": "VideoInspector V3 HLS download v38",
+        "manifest_url": "https://k.vdnext.com/cast2/6ff25351c6f12cdbab7141db0500b0a5/v.html?tok=avlBW7pHdp9VRKnCoLy06Q&exp=1796625756",
+        "source": {
+          "site": "p.nnvivi.site",
+          "page_title": "우리 둘만 보자던 놈",
+          "page_url": "https://p.nnvivi.site/player.php?k=2ff3353b38124466d6af3ea153347cad",
+          "player_id": "player-24c73ac8d3bbaf95",
+          "player_confidence": "CONFIRMED",
+          "request_context": {
+            "cookie_present": false,
+            "cookie_count": 0,
+            "cookie_names": [],
+            "cookie_fingerprint_session_scoped": null,
+            "authorization_present": false,
+            "proxy_authorization_present": false,
+            "referer_present": true,
+            "referer": "https://p.nnvivi.site/player.php?k=2ff3353b38124466d6af3ea153347cad",
+            "origin_present": false,
+            "origin": null,
+            "user_agent_present": true,
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+            "accept_present": false,
+            "accept": null,
+            "range": null,
+            "sec_fetch_site": null,
+            "sec_fetch_mode": null,
+            "sec_fetch_dest": null
+          }
+        },
+        "policy": {
+          "browser_cookies_sent": false,
+          "authorization_sent": false,
+          "credential_values_persisted": false,
+          "credential_extraction": false,
+          "drm_bypass": false,
+          "retries": 2
+        },
+        "request_context_diagnostics": {
+          "browser_observed": {
+            "cookie_present": false,
+            "cookie_count": 0,
+            "cookie_names": [],
+            "cookie_fingerprint_session_scoped": null,
+            "authorization_present": false,
+            "proxy_authorization_present": false,
+            "referer_present": true,
+            "referer": "https://p.nnvivi.site/player.php?k=2ff3353b38124466d6af3ea153347cad",
+            "origin_present": false,
+            "origin": null,
+            "user_agent_present": true,
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+            "accept_present": false,
+            "accept": null,
+            "range": null,
+            "sec_fetch_site": null,
+            "sec_fetch_mode": null,
+            "sec_fetch_dest": null
+          },
+          "downloader_request": {
+            "cookie_present": false,
+            "authorization_present": false,
+            "referer_present": false,
+            "origin_present": false
+          },
+          "note": "브라우저 요청 맥락과 비교하기 위한 진단. 쿠키/인증 값은 저장하거나 재전달하지 않음."
+        },
+        "result": {
+          "status": "ENCRYPTED_OR_KEYED_STREAM",
+          "segments_total": 0,
+          "segments_downloaded": 0,
+          "bytes": 0,
+          "output_path": null,
+          "error": "RuntimeError: Playlist declares encryption/key signaling; diagnostic recorded. No key retrieval, license exchange, or decryption is performed.",
+          "validation": null,
+          "segment_log": [],
+          "master_playlist_depth": 0,
+          "separate_audio_playlist": null,
+          "protection_diagnostics": {
+            "detected": true,
+            "mechanisms": [
+              {
+                "method": "AES-128",
+                "keyformat": "identity",
+                "key_uri_present": true,
+                "iv_present": false,
+                "keyformatversions": null
+              },
+              {
+                "method": "AES-128",
+                "keyformat": "identity",
+                "key_uri_present": true,
+                "iv_present": false,
+                "keyformatversions": null
+              },
+              {
+                "method": "AES-128",
+                "keyformat": "identity",
+                "key_uri_present": true,
+                "iv_present": false,
+                "keyformatversions": null
+              }
+            ],
+            "key_material_fetched": false,
+            "decryption_attempted": false,
+            "interpretation": "Playlist declares encryption/key signaling. This is a diagnostic classification, not proof of a particular DRM vendor."
+          },
+          "elapsed_seconds": 0.595
+        }
+      },
+      "verdict": "PROTECTED_OR_ENCRYPTED_REVIEW"
+    },
+    {
+      "index": 4,
+      "candidate_id": "",
+      "kind": "HLS_MANIFEST",
+      "site": "av19t.com",
+      "page_title": "온동네방네 여자들을 후리고 다니는 카사노바 남-276",
+      "page_url": "https://av19t.com/korea/54134",
+      "media_host": "k.vdnext.com",
+      "media_url": "https://k.vdnext.com/n6/vod/ab9501484e9508a65c5ea97ab63efa73/ming.html?[query-redacted]",
+      "request_context": {
+        "cookie_present": false,
+        "cookie_count": 0,
+        "cookie_names": [],
+        "cookie_fingerprint_session_scoped": null,
+        "authorization_present": false,
+        "proxy_authorization_present": false,
+        "referer_present": true,
+        "referer": "https://p.nnvivi.site/",
+        "origin_present": false,
+        "origin": null,
+        "user_agent_present": true,
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+        "accept_present": false,
+        "accept": null,
+        "range": null,
+        "sec_fetch_site": null,
+        "sec_fetch_mode": null,
+        "sec_fetch_dest": null
+      },
+      "protection": {
+        "schema": "VideoInspector V3 protection preflight v38",
+        "site": "av19t.com",
+        "page_title": "온동네방네 여자들을 후리고 다니는 카사노바 남-276",
+        "media_host": "k.vdnext.com",
+        "candidate_kind": "HLS_MANIFEST",
+        "protection_discovery_status": "NO_HLS_KEY_TAG_DETECTED",
+        "encryption": "NO_HLS_KEY_TAG_DETECTED",
+        "method": [],
+        "key_uri_declared": false,
+        "key_formats": [],
+        "drm_systems_declared": [],
+        "key_request_observed": false,
+        "key_response_observed": false,
+        "key_http_statuses": [],
+        "license_request_observed": false,
+        "license_response_observed": false,
+        "drm_signal_observed": false,
+        "drm_required": "NOT_INDICATED_BY_HLS_KEYFORMAT",
+        "license_signal_scope": "NOT_OBSERVED",
+        "license_candidate_correlation": "NOT_ESTABLISHED",
+        "drm_classification": "NO_DRM_SIGNAL_IN_INSPECTED_MANIFEST",
+        "official_download_path": "NOT_CHECKED",
+        "manifest_access_status": "MANIFEST_RESPONSE_RECEIVED",
+        "media_access_status": "SEGMENT_RESPONSE_METADATA_CONFIRMED",
+        "actual_media_data_observed": true,
+        "processing_verification_status": "NOT_TESTED",
+        "download_assessment": "PROTECTION_AND_MEDIA_EVIDENCE_PARTIAL",
+        "evidence": [],
+        "limitations": [],
+        "media_response_evidence": [
+          {
+            "file": "sites\\p.nnvivi.site\\player.php__f170720a9e\\events_0001.jsonl",
+            "line": 53,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\p.nnvivi.site\\player.php__f170720a9e\\events_0001.jsonl",
+            "line": 57,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_54134__9d78b052cc\\events_0001.jsonl",
+            "line": 283,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_54134__9d78b052cc\\events_0001.jsonl",
+            "line": 289,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_54134__9d78b052cc\\events_0001.jsonl",
+            "line": 305,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_54134__9d78b052cc\\events_0001.jsonl",
+            "line": 331,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_54134__9d78b052cc\\events_0001.jsonl",
+            "line": 332,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_54134__9d78b052cc\\events_0001.jsonl",
+            "line": 333,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_54134__9d78b052cc\\events_0001.jsonl",
+            "line": 334,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_54134__9d78b052cc\\events_0001.jsonl",
+            "line": 335,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_54134__9d78b052cc\\events_0001.jsonl",
+            "line": 336,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_54134__9d78b052cc\\events_0001.jsonl",
+            "line": 339,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_54134__9d78b052cc\\events_0001.jsonl",
+            "line": 340,
+            "http_status": 200,
+            "response_size_bytes": 330880,
+            "response_success": true,
+            "positive_size_observed": true
+          },
+          {
+            "file": "sites\\av19t.com\\korea_54134__9d78b052cc\\events_0001.jsonl",
+            "line": 341,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_54134__9d78b052cc\\events_0001.jsonl",
+            "line": 342,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_54134__9d78b052cc\\events_0001.jsonl",
+            "line": 343,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_54134__9d78b052cc\\events_0001.jsonl",
+            "line": 344,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_54134__9d78b052cc\\events_0002.jsonl",
+            "line": 3,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_54134__9d78b052cc\\events_0002.jsonl",
+            "line": 4,
+            "http_status": 200,
+            "response_size_bytes": 327684,
+            "response_success": true,
+            "positive_size_observed": true
+          },
+          {
+            "file": "sites\\av19t.com\\korea_54134__9d78b052cc\\events_0002.jsonl",
+            "line": 5,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "analysis\\issues\\issues.jsonl",
+            "line": 808,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          }
+        ],
+        "authorization_status": "NOT_ASSESSED_FROM_NETWORK_EVIDENCE",
+        "evidence_quality": {
+          "candidate_identity": "PAGE_AND_PLAYER_CONTEXT_AVAILABLE",
+          "manifest": "MANIFEST_RESPONSE_RECEIVED",
+          "media_response": "SEGMENT_RESPONSE_METADATA_CONFIRMED",
+          "license_correlation": "NOT_ESTABLISHED",
+          "authorization_source": "NO_AUTHORIZATION_SOURCE"
+        },
+        "final_verdict": {
+          "protection": "NO_HLS_KEY_TAG_DETECTED",
+          "drm": "NO_DRM_SIGNAL_IN_INSPECTED_MANIFEST",
+          "media_access": "SEGMENT_RESPONSE_METADATA_CONFIRMED",
+          "downloadability": "NOT_ESTABLISHED_BY_PREFLIGHT",
+          "authorization": "NOT_ASSESSED_FROM_NETWORK_EVIDENCE",
+          "official_download_path": "NOT_CHECKED",
+          "reason_codes": [
+            "NO_PROTECTION_TAG_IN_INSPECTED_MANIFEST_ONLY",
+            "NO_LICENSE_LIKE_EVENT_OBSERVED_IN_AVAILABLE_LOGS",
+            "MEDIA_RESPONSE_METADATA_OBSERVED_NOT_FULL_FILE_VERIFIED",
+            "OFFICIAL_DOWNLOAD_PATH_NOT_VERIFIED",
+            "DOWNLOAD_AUTHORIZATION_NOT_ASSESSED"
+          ],
+          "reason": "네트워크 관찰은 기술적 보호·접근 증거만 제공하며, 서비스 정책/권리자의 다운로드 허용 여부를 단독으로 증명하지 않음"
+        }
+      },
+      "download": {
+        "schema": "VideoInspector V3 HLS download v38",
+        "manifest_url": "https://k.vdnext.com/n6/vod/ab9501484e9508a65c5ea97ab63efa73/ming.html?tok=LFngrXIdWgZ2rwpXuatg8g&exp=1796639890",
+        "source": {
+          "site": "av19t.com",
+          "page_title": "온동네방네 여자들을 후리고 다니는 카사노바 남-276",
+          "page_url": "https://av19t.com/korea/54134",
+          "player_id": "player-c65b4c6f414c788a",
+          "player_confidence": "CONFIRMED",
+          "request_context": {
+            "cookie_present": false,
+            "cookie_count": 0,
+            "cookie_names": [],
+            "cookie_fingerprint_session_scoped": null,
+            "authorization_present": false,
+            "proxy_authorization_present": false,
+            "referer_present": true,
+            "referer": "https://p.nnvivi.site/",
+            "origin_present": false,
+            "origin": null,
+            "user_agent_present": true,
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+            "accept_present": false,
+            "accept": null,
+            "range": null,
+            "sec_fetch_site": null,
+            "sec_fetch_mode": null,
+            "sec_fetch_dest": null
+          }
+        },
+        "policy": {
+          "browser_cookies_sent": false,
+          "authorization_sent": false,
+          "credential_values_persisted": false,
+          "credential_extraction": false,
+          "drm_bypass": false,
+          "retries": 2
+        },
+        "request_context_diagnostics": {
+          "browser_observed": {
+            "cookie_present": false,
+            "cookie_count": 0,
+            "cookie_names": [],
+            "cookie_fingerprint_session_scoped": null,
+            "authorization_present": false,
+            "proxy_authorization_present": false,
+            "referer_present": true,
+            "referer": "https://p.nnvivi.site/",
+            "origin_present": false,
+            "origin": null,
+            "user_agent_present": true,
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+            "accept_present": false,
+            "accept": null,
+            "range": null,
+            "sec_fetch_site": null,
+            "sec_fetch_mode": null,
+            "sec_fetch_dest": null
+          },
+          "downloader_request": {
+            "cookie_present": false,
+            "authorization_present": false,
+            "referer_present": false,
+            "origin_present": false
+          },
+          "note": "브라우저 요청 맥락과 비교하기 위한 진단. 쿠키/인증 값은 저장하거나 재전달하지 않음."
+        },
+        "result": {
+          "status": "DOWNLOAD_SUCCESS",
+          "segments_total": 63,
+          "segments_downloaded": 63,
+          "bytes": 21529196,
+          "output_path": "G:\\VideoInspector_V3\\downloads\\analysis_20261207_153538_02262317\\av19t.com\\온동네방네 여자들을 후리고 다니는 카사노바 남-276__004\\온동네방네 여자들을 후리고 다니는 카사노바 남-276.ts",
+          "error": null,
+          "validation": "MPEG-TS sync-byte pattern verified",
+          "segment_log": [
+            {
+              "index": 1,
+              "duration_seconds": 10.0,
+              "bytes": 278052,
+              "http_status": 200
+            },
+            {
+              "index": 2,
+              "duration_seconds": 10.0,
+              "bytes": 305876,
+              "http_status": 200
+            },
+            {
+              "index": 3,
+              "duration_seconds": 10.0,
+              "bytes": 302680,
+              "http_status": 200
+            },
+            {
+              "index": 4,
+              "duration_seconds": 10.0,
+              "bytes": 279556,
+              "http_status": 200
+            },
+            {
+              "index": 5,
+              "duration_seconds": 10.0,
+              "bytes": 288768,
+              "http_status": 200
+            },
+            {
+              "index": 6,
+              "duration_seconds": 10.0,
+              "bytes": 318472,
+              "http_status": 200
+            },
+            {
+              "index": 7,
+              "duration_seconds": 10.0,
+              "bytes": 366412,
+              "http_status": 200
+            },
+            {
+              "index": 8,
+              "duration_seconds": 10.0,
+              "bytes": 342724,
+              "http_status": 200
+            },
+            {
+              "index": 9,
+              "duration_seconds": 10.0,
+              "bytes": 335204,
+              "http_status": 200
+            },
+            {
+              "index": 10,
+              "duration_seconds": 10.0,
+              "bytes": 392732,
+              "http_status": 200
+            },
+            {
+              "index": 11,
+              "duration_seconds": 10.0,
+              "bytes": 394612,
+              "http_status": 200
+            },
+            {
+              "index": 12,
+              "duration_seconds": 10.0,
+              "bytes": 346296,
+              "http_status": 200
+            },
+            {
+              "index": 13,
+              "duration_seconds": 10.0,
+              "bytes": 370360,
+              "http_status": 200
+            },
+            {
+              "index": 14,
+              "duration_seconds": 10.0,
+              "bytes": 387280,
+              "http_status": 200
+            },
+            {
+              "index": 15,
+              "duration_seconds": 10.0,
+              "bytes": 359644,
+              "http_status": 200
+            },
+            {
+              "index": 16,
+              "duration_seconds": 10.0,
+              "bytes": 361900,
+              "http_status": 200
+            },
+            {
+              "index": 17,
+              "duration_seconds": 10.0,
+              "bytes": 358892,
+              "http_status": 200
+            },
+            {
+              "index": 18,
+              "duration_seconds": 10.0,
+              "bytes": 278804,
+              "http_status": 200
+            },
+            {
+              "index": 19,
+              "duration_seconds": 10.0,
+              "bytes": 272224,
+              "http_status": 200
+            },
+            {
+              "index": 20,
+              "duration_seconds": 10.0,
+              "bytes": 319976,
+              "http_status": 200
+            },
+            {
+              "index": 21,
+              "duration_seconds": 10.0,
+              "bytes": 343100,
+              "http_status": 200
+            },
+            {
+              "index": 22,
+              "duration_seconds": 10.0,
+              "bytes": 358140,
+              "http_status": 200
+            },
+            {
+              "index": 23,
+              "duration_seconds": 10.0,
+              "bytes": 365096,
+              "http_status": 200
+            },
+            {
+              "index": 24,
+              "duration_seconds": 10.0,
+              "bytes": 317156,
+              "http_status": 200
+            },
+            {
+              "index": 25,
+              "duration_seconds": 10.0,
+              "bytes": 350808,
+              "http_status": 200
+            },
+            {
+              "index": 26,
+              "duration_seconds": 10.0,
+              "bytes": 401756,
+              "http_status": 200
+            },
+            {
+              "index": 27,
+              "duration_seconds": 10.0,
+              "bytes": 377128,
+              "http_status": 200
+            },
+            {
+              "index": 28,
+              "duration_seconds": 10.0,
+              "bytes": 394612,
+              "http_status": 200
+            },
+            {
+              "index": 29,
+              "duration_seconds": 10.0,
+              "bytes": 471316,
+              "http_status": 200
+            },
+            {
+              "index": 30,
+              "duration_seconds": 10.0,
+              "bytes": 346860,
+              "http_status": 200
+            },
+            {
+              "index": 31,
+              "duration_seconds": 10.0,
+              "bytes": 384272,
+              "http_status": 200
+            },
+            {
+              "index": 32,
+              "duration_seconds": 15.32,
+              "bytes": 645780,
+              "http_status": 200
+            },
+            {
+              "index": 33,
+              "duration_seconds": 10.0,
+              "bytes": 392732,
+              "http_status": 200
+            },
+            {
+              "index": 34,
+              "duration_seconds": 10.0,
+              "bytes": 365660,
+              "http_status": 200
+            },
+            {
+              "index": 35,
+              "duration_seconds": 10.0,
+              "bytes": 302492,
+              "http_status": 200
+            },
+            {
+              "index": 36,
+              "duration_seconds": 10.0,
+              "bytes": 330880,
+              "http_status": 200
+            },
+            {
+              "index": 37,
+              "duration_seconds": 10.0,
+              "bytes": 322420,
+              "http_status": 200
+            },
+            {
+              "index": 38,
+              "duration_seconds": 10.0,
+              "bytes": 356824,
+              "http_status": 200
+            },
+            {
+              "index": 39,
+              "duration_seconds": 10.0,
+              "bytes": 435784,
+              "http_status": 200
+            },
+            {
+              "index": 40,
+              "duration_seconds": 10.0,
+              "bytes": 306252,
+              "http_status": 200
+            },
+            {
+              "index": 41,
+              "duration_seconds": 10.0,
+              "bytes": 296288,
+              "http_status": 200
+            },
+            {
+              "index": 42,
+              "duration_seconds": 10.0,
+              "bytes": 334264,
+              "http_status": 200
+            },
+            {
+              "index": 43,
+              "duration_seconds": 10.0,
+              "bytes": 358704,
+              "http_status": 200
+            },
+            {
+              "index": 44,
+              "duration_seconds": 10.0,
+              "bytes": 372992,
+              "http_status": 200
+            },
+            {
+              "index": 45,
+              "duration_seconds": 10.0,
+              "bytes": 362088,
+              "http_status": 200
+            },
+            {
+              "index": 46,
+              "duration_seconds": 10.0,
+              "bytes": 275608,
+              "http_status": 200
+            },
+            {
+              "index": 47,
+              "duration_seconds": 10.0,
+              "bytes": 279180,
+              "http_status": 200
+            },
+            {
+              "index": 48,
+              "duration_seconds": 10.0,
+              "bytes": 289896,
+              "http_status": 200
+            },
+            {
+              "index": 49,
+              "duration_seconds": 10.0,
+              "bytes": 296476,
+              "http_status": 200
+            },
+            {
+              "index": 50,
+              "duration_seconds": 10.0,
+              "bytes": 327684,
+              "http_status": 200
+            },
+            {
+              "index": 51,
+              "duration_seconds": 10.0,
+              "bytes": 332572,
+              "http_status": 200
+            },
+            {
+              "index": 52,
+              "duration_seconds": 10.0,
+              "bytes": 275608,
+              "http_status": 200
+            },
+            {
+              "index": 53,
+              "duration_seconds": 10.0,
+              "bytes": 266960,
+              "http_status": 200
+            },
+            {
+              "index": 54,
+              "duration_seconds": 10.0,
+              "bytes": 435784,
+              "http_status": 200
+            },
+            {
+              "index": 55,
+              "duration_seconds": 10.0,
+              "bytes": 346484,
+              "http_status": 200
+            },
+            {
+              "index": 56,
+              "duration_seconds": 10.0,
+              "bytes": 326368,
+              "http_status": 200
+            },
+            {
+              "index": 57,
+              "duration_seconds": 10.0,
+              "bytes": 308508,
+              "http_status": 200
+            },
+            {
+              "index": 58,
+              "duration_seconds": 10.0,
+              "bytes": 251356,
+              "http_status": 200
+            },
+            {
+              "index": 59,
+              "duration_seconds": 10.0,
+              "bytes": 300988,
+              "http_status": 200
+            },
+            {
+              "index": 60,
+              "duration_seconds": 9.88,
+              "bytes": 241956,
+              "http_status": 200
+            },
+            {
+              "index": 61,
+              "duration_seconds": 8.88,
+              "bytes": 265268,
+              "http_status": 200
+            },
+            {
+              "index": 62,
+              "duration_seconds": 9.96,
+              "bytes": 470752,
+              "http_status": 200
+            },
+            {
+              "index": 63,
+              "duration_seconds": 6.48,
+              "bytes": 283880,
+              "http_status": 200
+            }
+          ],
+          "master_playlist_depth": 0,
+          "separate_audio_playlist": null,
+          "init_segment_present": false,
+          "parallel_segment_limit": 8,
+          "segment_transfer_mode": "parallel-up-to-8",
+          "whole_file_playback_tested": false,
+          "elapsed_seconds": 5.071
+        }
+      },
+      "verdict": "DOWNLOAD_POSSIBLE"
+    },
+    {
+      "index": 5,
+      "candidate_id": "",
+      "kind": "HLS_MANIFEST",
+      "site": "av19t.com",
+      "page_title": "온동네방네 여자들을 후리고 다니는 카사노바 남-362",
+      "page_url": "https://av19t.com/korea/17492",
+      "media_host": "k.vdnext.com",
+      "media_url": "https://k.vdnext.com/n6/jm/v/cf0313e0eagogo/script.html?[query-redacted]",
+      "request_context": {
+        "cookie_present": false,
+        "cookie_count": 0,
+        "cookie_names": [],
+        "cookie_fingerprint_session_scoped": null,
+        "authorization_present": false,
+        "proxy_authorization_present": false,
+        "referer_present": true,
+        "referer": "https://p.nnvivi.site/",
+        "origin_present": false,
+        "origin": null,
+        "user_agent_present": true,
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+        "accept_present": false,
+        "accept": null,
+        "range": null,
+        "sec_fetch_site": null,
+        "sec_fetch_mode": null,
+        "sec_fetch_dest": null
+      },
+      "protection": {
+        "schema": "VideoInspector V3 protection preflight v38",
+        "site": "av19t.com",
+        "page_title": "온동네방네 여자들을 후리고 다니는 카사노바 남-362",
+        "media_host": "k.vdnext.com",
+        "candidate_kind": "HLS_MANIFEST",
+        "protection_discovery_status": "NO_HLS_KEY_TAG_DETECTED",
+        "encryption": "NO_HLS_KEY_TAG_DETECTED",
+        "method": [],
+        "key_uri_declared": false,
+        "key_formats": [],
+        "drm_systems_declared": [],
+        "key_request_observed": false,
+        "key_response_observed": false,
+        "key_http_statuses": [],
+        "license_request_observed": false,
+        "license_response_observed": false,
+        "drm_signal_observed": false,
+        "drm_required": "NOT_INDICATED_BY_HLS_KEYFORMAT",
+        "license_signal_scope": "NOT_OBSERVED",
+        "license_candidate_correlation": "NOT_ESTABLISHED",
+        "drm_classification": "NO_DRM_SIGNAL_IN_INSPECTED_MANIFEST",
+        "official_download_path": "NOT_CHECKED",
+        "manifest_access_status": "MANIFEST_RESPONSE_RECEIVED",
+        "media_access_status": "SEGMENT_RESPONSE_METADATA_CONFIRMED",
+        "actual_media_data_observed": true,
+        "processing_verification_status": "NOT_TESTED",
+        "download_assessment": "PROTECTION_AND_MEDIA_EVIDENCE_PARTIAL",
+        "evidence": [],
+        "limitations": [],
+        "media_response_evidence": [
+          {
+            "file": "sites\\p.nnvivi.site\\player.php__647931b311\\events_0001.jsonl",
+            "line": 55,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\p.nnvivi.site\\player.php__647931b311\\events_0001.jsonl",
+            "line": 58,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\p.nnvivi.site\\player.php__647931b311\\events_0001.jsonl",
+            "line": 60,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_17492__c3acb00cb3\\events_0001.jsonl",
+            "line": 269,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_17492__c3acb00cb3\\events_0001.jsonl",
+            "line": 272,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_17492__c3acb00cb3\\events_0001.jsonl",
+            "line": 287,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_17492__c3acb00cb3\\events_0002.jsonl",
+            "line": 5,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_17492__c3acb00cb3\\events_0002.jsonl",
+            "line": 6,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_17492__c3acb00cb3\\events_0002.jsonl",
+            "line": 7,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_17492__c3acb00cb3\\events_0002.jsonl",
+            "line": 11,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_17492__c3acb00cb3\\events_0002.jsonl",
+            "line": 14,
+            "http_status": 200,
+            "response_size_bytes": 451388,
+            "response_success": true,
+            "positive_size_observed": true
+          },
+          {
+            "file": "sites\\av19t.com\\korea_17492__c3acb00cb3\\events_0002.jsonl",
+            "line": 15,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_17492__c3acb00cb3\\events_0002.jsonl",
+            "line": 16,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_17492__c3acb00cb3\\events_0002.jsonl",
+            "line": 17,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_17492__c3acb00cb3\\events_0002.jsonl",
+            "line": 18,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_17492__c3acb00cb3\\events_0002.jsonl",
+            "line": 21,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_17492__c3acb00cb3\\events_0002.jsonl",
+            "line": 22,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_17492__c3acb00cb3\\events_0002.jsonl",
+            "line": 23,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_17492__c3acb00cb3\\events_0002.jsonl",
+            "line": 26,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_17492__c3acb00cb3\\events_0002.jsonl",
+            "line": 28,
+            "http_status": 200,
+            "response_size_bytes": 647660,
+            "response_success": true,
+            "positive_size_observed": true
+          },
+          {
+            "file": "sites\\av19t.com\\korea_17492__c3acb00cb3\\events_0002.jsonl",
+            "line": 29,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "analysis\\issues\\issues.jsonl",
+            "line": 765,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "analysis\\issues\\issues.jsonl",
+            "line": 766,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          }
+        ],
+        "authorization_status": "NOT_ASSESSED_FROM_NETWORK_EVIDENCE",
+        "evidence_quality": {
+          "candidate_identity": "PAGE_AND_PLAYER_CONTEXT_AVAILABLE",
+          "manifest": "MANIFEST_RESPONSE_RECEIVED",
+          "media_response": "SEGMENT_RESPONSE_METADATA_CONFIRMED",
+          "license_correlation": "NOT_ESTABLISHED",
+          "authorization_source": "NO_AUTHORIZATION_SOURCE"
+        },
+        "final_verdict": {
+          "protection": "NO_HLS_KEY_TAG_DETECTED",
+          "drm": "NO_DRM_SIGNAL_IN_INSPECTED_MANIFEST",
+          "media_access": "SEGMENT_RESPONSE_METADATA_CONFIRMED",
+          "downloadability": "NOT_ESTABLISHED_BY_PREFLIGHT",
+          "authorization": "NOT_ASSESSED_FROM_NETWORK_EVIDENCE",
+          "official_download_path": "NOT_CHECKED",
+          "reason_codes": [
+            "NO_PROTECTION_TAG_IN_INSPECTED_MANIFEST_ONLY",
+            "NO_LICENSE_LIKE_EVENT_OBSERVED_IN_AVAILABLE_LOGS",
+            "MEDIA_RESPONSE_METADATA_OBSERVED_NOT_FULL_FILE_VERIFIED",
+            "OFFICIAL_DOWNLOAD_PATH_NOT_VERIFIED",
+            "DOWNLOAD_AUTHORIZATION_NOT_ASSESSED"
+          ],
+          "reason": "네트워크 관찰은 기술적 보호·접근 증거만 제공하며, 서비스 정책/권리자의 다운로드 허용 여부를 단독으로 증명하지 않음"
+        }
+      },
+      "download": {
+        "schema": "VideoInspector V3 HLS download v38",
+        "manifest_url": "https://k.vdnext.com/n6/jm/v/cf0313e0eagogo/script.html?tok=zdcPoBksI4yZYpShujeX4A&exp=1796639937",
+        "source": {
+          "site": "av19t.com",
+          "page_title": "온동네방네 여자들을 후리고 다니는 카사노바 남-362",
+          "page_url": "https://av19t.com/korea/17492",
+          "player_id": "player-f269edc4dd1be911",
+          "player_confidence": "CONFIRMED",
+          "request_context": {
+            "cookie_present": false,
+            "cookie_count": 0,
+            "cookie_names": [],
+            "cookie_fingerprint_session_scoped": null,
+            "authorization_present": false,
+            "proxy_authorization_present": false,
+            "referer_present": true,
+            "referer": "https://p.nnvivi.site/",
+            "origin_present": false,
+            "origin": null,
+            "user_agent_present": true,
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+            "accept_present": false,
+            "accept": null,
+            "range": null,
+            "sec_fetch_site": null,
+            "sec_fetch_mode": null,
+            "sec_fetch_dest": null
+          }
+        },
+        "policy": {
+          "browser_cookies_sent": false,
+          "authorization_sent": false,
+          "credential_values_persisted": false,
+          "credential_extraction": false,
+          "drm_bypass": false,
+          "retries": 2
+        },
+        "request_context_diagnostics": {
+          "browser_observed": {
+            "cookie_present": false,
+            "cookie_count": 0,
+            "cookie_names": [],
+            "cookie_fingerprint_session_scoped": null,
+            "authorization_present": false,
+            "proxy_authorization_present": false,
+            "referer_present": true,
+            "referer": "https://p.nnvivi.site/",
+            "origin_present": false,
+            "origin": null,
+            "user_agent_present": true,
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+            "accept_present": false,
+            "accept": null,
+            "range": null,
+            "sec_fetch_site": null,
+            "sec_fetch_mode": null,
+            "sec_fetch_dest": null
+          },
+          "downloader_request": {
+            "cookie_present": false,
+            "authorization_present": false,
+            "referer_present": false,
+            "origin_present": false
+          },
+          "note": "브라우저 요청 맥락과 비교하기 위한 진단. 쿠키/인증 값은 저장하거나 재전달하지 않음."
+        },
+        "result": {
+          "status": "DOWNLOAD_SUCCESS",
+          "segments_total": 91,
+          "segments_downloaded": 91,
+          "bytes": 41478252,
+          "output_path": "G:\\VideoInspector_V3\\downloads\\analysis_20261207_153538_02262317\\av19t.com\\온동네방네 여자들을 후리고 다니는 카사노바 남-362__005\\온동네방네 여자들을 후리고 다니는 카사노바 남-362.ts",
+          "error": null,
+          "validation": "MPEG-TS sync-byte pattern verified",
+          "segment_log": [
+            {
+              "index": 1,
+              "duration_seconds": 10.416667,
+              "bytes": 310012,
+              "http_status": 200
+            },
+            {
+              "index": 2,
+              "duration_seconds": 10.416667,
+              "bytes": 321292,
+              "http_status": 200
+            },
+            {
+              "index": 3,
+              "duration_seconds": 10.416667,
+              "bytes": 327684,
+              "http_status": 200
+            },
+            {
+              "index": 4,
+              "duration_seconds": 10.416667,
+              "bytes": 482972,
+              "http_status": 200
+            },
+            {
+              "index": 5,
+              "duration_seconds": 10.416667,
+              "bytes": 466616,
+              "http_status": 200
+            },
+            {
+              "index": 6,
+              "duration_seconds": 10.416667,
+              "bytes": 546328,
+              "http_status": 200
+            },
+            {
+              "index": 7,
+              "duration_seconds": 10.416667,
+              "bytes": 444432,
+              "http_status": 200
+            },
+            {
+              "index": 8,
+              "duration_seconds": 10.416667,
+              "bytes": 432588,
+              "http_status": 200
+            },
+            {
+              "index": 9,
+              "duration_seconds": 10.416667,
+              "bytes": 399312,
+              "http_status": 200
+            },
+            {
+              "index": 10,
+              "duration_seconds": 10.416667,
+              "bytes": 400064,
+              "http_status": 200
+            },
+            {
+              "index": 11,
+              "duration_seconds": 10.416667,
+              "bytes": 306064,
+              "http_status": 200
+            },
+            {
+              "index": 12,
+              "duration_seconds": 10.416667,
+              "bytes": 339340,
+              "http_status": 200
+            },
+            {
+              "index": 13,
+              "duration_seconds": 10.416667,
+              "bytes": 388596,
+              "http_status": 200
+            },
+            {
+              "index": 14,
+              "duration_seconds": 10.416667,
+              "bytes": 379196,
+              "http_status": 200
+            },
+            {
+              "index": 15,
+              "duration_seconds": 10.416667,
+              "bytes": 363216,
+              "http_status": 200
+            },
+            {
+              "index": 16,
+              "duration_seconds": 10.416667,
+              "bytes": 610624,
+              "http_status": 200
+            },
+            {
+              "index": 17,
+              "duration_seconds": 10.416667,
+              "bytes": 379948,
+              "http_status": 200
+            },
+            {
+              "index": 18,
+              "duration_seconds": 10.416667,
+              "bytes": 379572,
+              "http_status": 200
+            },
+            {
+              "index": 19,
+              "duration_seconds": 10.416667,
+              "bytes": 396492,
+              "http_status": 200
+            },
+            {
+              "index": 20,
+              "duration_seconds": 10.416667,
+              "bytes": 368668,
+              "http_status": 200
+            },
+            {
+              "index": 21,
+              "duration_seconds": 10.416667,
+              "bytes": 341408,
+              "http_status": 200
+            },
+            {
+              "index": 22,
+              "duration_seconds": 10.416667,
+              "bytes": 366788,
+              "http_status": 200
+            },
+            {
+              "index": 23,
+              "duration_seconds": 10.416667,
+              "bytes": 367352,
+              "http_status": 200
+            },
+            {
+              "index": 24,
+              "duration_seconds": 10.416667,
+              "bytes": 360584,
+              "http_status": 200
+            },
+            {
+              "index": 25,
+              "duration_seconds": 10.416667,
+              "bytes": 345544,
+              "http_status": 200
+            },
+            {
+              "index": 26,
+              "duration_seconds": 10.416667,
+              "bytes": 375624,
+              "http_status": 200
+            },
+            {
+              "index": 27,
+              "duration_seconds": 10.416667,
+              "bytes": 498388,
+              "http_status": 200
+            },
+            {
+              "index": 28,
+              "duration_seconds": 10.416667,
+              "bytes": 457028,
+              "http_status": 200
+            },
+            {
+              "index": 29,
+              "duration_seconds": 10.416667,
+              "bytes": 451388,
+              "http_status": 200
+            },
+            {
+              "index": 30,
+              "duration_seconds": 10.416667,
+              "bytes": 492748,
+              "http_status": 200
+            },
+            {
+              "index": 31,
+              "duration_seconds": 10.416667,
+              "bytes": 415668,
+              "http_status": 200
+            },
+            {
+              "index": 32,
+              "duration_seconds": 10.416667,
+              "bytes": 385588,
+              "http_status": 200
+            },
+            {
+              "index": 33,
+              "duration_seconds": 10.416667,
+              "bytes": 390476,
+              "http_status": 200
+            },
+            {
+              "index": 34,
+              "duration_seconds": 10.416667,
+              "bytes": 402132,
+              "http_status": 200
+            },
+            {
+              "index": 35,
+              "duration_seconds": 10.416667,
+              "bytes": 364908,
+              "http_status": 200
+            },
+            {
+              "index": 36,
+              "duration_seconds": 10.416667,
+              "bytes": 395928,
+              "http_status": 200
+            },
+            {
+              "index": 37,
+              "duration_seconds": 10.416667,
+              "bytes": 482596,
+              "http_status": 200
+            },
+            {
+              "index": 38,
+              "duration_seconds": 10.416667,
+              "bytes": 420180,
+              "http_status": 200
+            },
+            {
+              "index": 39,
+              "duration_seconds": 10.416667,
+              "bytes": 422436,
+              "http_status": 200
+            },
+            {
+              "index": 40,
+              "duration_seconds": 10.416667,
+              "bytes": 539560,
+              "http_status": 200
+            },
+            {
+              "index": 41,
+              "duration_seconds": 10.416667,
+              "bytes": 541816,
+              "http_status": 200
+            },
+            {
+              "index": 42,
+              "duration_seconds": 10.416667,
+              "bytes": 503276,
+              "http_status": 200
+            },
+            {
+              "index": 43,
+              "duration_seconds": 10.416667,
+              "bytes": 433152,
+              "http_status": 200
+            },
+            {
+              "index": 44,
+              "duration_seconds": 10.416667,
+              "bytes": 591072,
+              "http_status": 200
+            },
+            {
+              "index": 45,
+              "duration_seconds": 10.416667,
+              "bytes": 556292,
+              "http_status": 200
+            },
+            {
+              "index": 46,
+              "duration_seconds": 10.416667,
+              "bytes": 445560,
+              "http_status": 200
+            },
+            {
+              "index": 47,
+              "duration_seconds": 10.416667,
+              "bytes": 443868,
+              "http_status": 200
+            },
+            {
+              "index": 48,
+              "duration_seconds": 10.416667,
+              "bytes": 540500,
+              "http_status": 200
+            },
+            {
+              "index": 49,
+              "duration_seconds": 10.416667,
+              "bytes": 516624,
+              "http_status": 200
+            },
+            {
+              "index": 50,
+              "duration_seconds": 10.416667,
+              "bytes": 549148,
+              "http_status": 200
+            },
+            {
+              "index": 51,
+              "duration_seconds": 10.416667,
+              "bytes": 443680,
+              "http_status": 200
+            },
+            {
+              "index": 52,
+              "duration_seconds": 10.416667,
+              "bytes": 546140,
+              "http_status": 200
+            },
+            {
+              "index": 53,
+              "duration_seconds": 10.416667,
+              "bytes": 476956,
+              "http_status": 200
+            },
+            {
+              "index": 54,
+              "duration_seconds": 10.416667,
+              "bytes": 467368,
+              "http_status": 200
+            },
+            {
+              "index": 55,
+              "duration_seconds": 10.416667,
+              "bytes": 467556,
+              "http_status": 200
+            },
+            {
+              "index": 56,
+              "duration_seconds": 10.416667,
+              "bytes": 400252,
+              "http_status": 200
+            },
+            {
+              "index": 57,
+              "duration_seconds": 10.416667,
+              "bytes": 384084,
+              "http_status": 200
+            },
+            {
+              "index": 58,
+              "duration_seconds": 10.416667,
+              "bytes": 473384,
+              "http_status": 200
+            },
+            {
+              "index": 59,
+              "duration_seconds": 10.416667,
+              "bytes": 498576,
+              "http_status": 200
+            },
+            {
+              "index": 60,
+              "duration_seconds": 10.416667,
+              "bytes": 486732,
+              "http_status": 200
+            },
+            {
+              "index": 61,
+              "duration_seconds": 10.416667,
+              "bytes": 417924,
+              "http_status": 200
+            },
+            {
+              "index": 62,
+              "duration_seconds": 10.416667,
+              "bytes": 496132,
+              "http_status": 200
+            },
+            {
+              "index": 63,
+              "duration_seconds": 10.416667,
+              "bytes": 483536,
+              "http_status": 200
+            },
+            {
+              "index": 64,
+              "duration_seconds": 10.416667,
+              "bytes": 647660,
+              "http_status": 200
+            },
+            {
+              "index": 65,
+              "duration_seconds": 10.416667,
+              "bytes": 581484,
+              "http_status": 200
+            },
+            {
+              "index": 66,
+              "duration_seconds": 10.416667,
+              "bytes": 528656,
+              "http_status": 200
+            },
+            {
+              "index": 67,
+              "duration_seconds": 10.416667,
+              "bytes": 497260,
+              "http_status": 200
+            },
+            {
+              "index": 68,
+              "duration_seconds": 10.416667,
+              "bytes": 528844,
+              "http_status": 200
+            },
+            {
+              "index": 69,
+              "duration_seconds": 10.416667,
+              "bytes": 493124,
+              "http_status": 200
+            },
+            {
+              "index": 70,
+              "duration_seconds": 10.416667,
+              "bytes": 456088,
+              "http_status": 200
+            },
+            {
+              "index": 71,
+              "duration_seconds": 10.416667,
+              "bytes": 504028,
+              "http_status": 200
+            },
+            {
+              "index": 72,
+              "duration_seconds": 10.416667,
+              "bytes": 509292,
+              "http_status": 200
+            },
+            {
+              "index": 73,
+              "duration_seconds": 10.416667,
+              "bytes": 466428,
+              "http_status": 200
+            },
+            {
+              "index": 74,
+              "duration_seconds": 10.416667,
+              "bytes": 457404,
+              "http_status": 200
+            },
+            {
+              "index": 75,
+              "duration_seconds": 10.416667,
+              "bytes": 459096,
+              "http_status": 200
+            },
+            {
+              "index": 76,
+              "duration_seconds": 10.416667,
+              "bytes": 500268,
+              "http_status": 200
+            },
+            {
+              "index": 77,
+              "duration_seconds": 10.416667,
+              "bytes": 507976,
+              "http_status": 200
+            },
+            {
+              "index": 78,
+              "duration_seconds": 10.416667,
+              "bytes": 436724,
+              "http_status": 200
+            },
+            {
+              "index": 79,
+              "duration_seconds": 10.416667,
+              "bytes": 520948,
+              "http_status": 200
+            },
+            {
+              "index": 80,
+              "duration_seconds": 10.416667,
+              "bytes": 683192,
+              "http_status": 200
+            },
+            {
+              "index": 81,
+              "duration_seconds": 10.416667,
+              "bytes": 712144,
+              "http_status": 200
+            },
+            {
+              "index": 82,
+              "duration_seconds": 10.416667,
+              "bytes": 653676,
+              "http_status": 200
+            },
+            {
+              "index": 83,
+              "duration_seconds": 10.416667,
+              "bytes": 439732,
+              "http_status": 200
+            },
+            {
+              "index": 84,
+              "duration_seconds": 10.416667,
+              "bytes": 613256,
+              "http_status": 200
+            },
+            {
+              "index": 85,
+              "duration_seconds": 10.416667,
+              "bytes": 535800,
+              "http_status": 200
+            },
+            {
+              "index": 86,
+              "duration_seconds": 10.416667,
+              "bytes": 499704,
+              "http_status": 200
+            },
+            {
+              "index": 87,
+              "duration_seconds": 10.416667,
+              "bytes": 454960,
+              "http_status": 200
+            },
+            {
+              "index": 88,
+              "duration_seconds": 10.416667,
+              "bytes": 287640,
+              "http_status": 200
+            },
+            {
+              "index": 89,
+              "duration_seconds": 10.416667,
+              "bytes": 341032,
+              "http_status": 200
+            },
+            {
+              "index": 90,
+              "duration_seconds": 10.416667,
+              "bytes": 391980,
+              "http_status": 200
+            },
+            {
+              "index": 91,
+              "duration_seconds": 4.166667,
+              "bytes": 286888,
+              "http_status": 200
+            }
+          ],
+          "master_playlist_depth": 0,
+          "separate_audio_playlist": null,
+          "init_segment_present": false,
+          "parallel_segment_limit": 8,
+          "segment_transfer_mode": "parallel-up-to-8",
+          "whole_file_playback_tested": false,
+          "elapsed_seconds": 5.636
+        }
+      },
+      "verdict": "DOWNLOAD_POSSIBLE"
+    },
+    {
+      "index": 6,
+      "candidate_id": "",
+      "kind": "HLS_MANIFEST",
+      "site": "p.nnvivi.site",
+      "page_title": "온동네방네 여자들을 후리고 다니는 카사노바 남-362",
+      "page_url": "https://p.nnvivi.site/player.php?k=35961361ae9f3130329e0e0d6ad3d698",
+      "media_host": "k.vdnext.com",
+      "media_url": "https://k.vdnext.com/n6/jm/v/cf0313e0eagogo/script.html?[query-redacted]",
+      "request_context": {
+        "cookie_present": false,
+        "cookie_count": 0,
+        "cookie_names": [],
+        "cookie_fingerprint_session_scoped": null,
+        "authorization_present": false,
+        "proxy_authorization_present": false,
+        "referer_present": true,
+        "referer": "https://p.nnvivi.site/",
+        "origin_present": false,
+        "origin": null,
+        "user_agent_present": true,
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+        "accept_present": false,
+        "accept": null,
+        "range": null,
+        "sec_fetch_site": null,
+        "sec_fetch_mode": null,
+        "sec_fetch_dest": null
+      },
+      "protection": {
+        "schema": "VideoInspector V3 protection preflight v38",
+        "site": "p.nnvivi.site",
+        "page_title": "온동네방네 여자들을 후리고 다니는 카사노바 남-362",
+        "media_host": "k.vdnext.com",
+        "candidate_kind": "HLS_MANIFEST",
+        "protection_discovery_status": "NO_HLS_KEY_TAG_DETECTED",
+        "encryption": "NO_HLS_KEY_TAG_DETECTED",
+        "method": [],
+        "key_uri_declared": false,
+        "key_formats": [],
+        "drm_systems_declared": [],
+        "key_request_observed": false,
+        "key_response_observed": false,
+        "key_http_statuses": [],
+        "license_request_observed": false,
+        "license_response_observed": false,
+        "drm_signal_observed": false,
+        "drm_required": "NOT_INDICATED_BY_HLS_KEYFORMAT",
+        "license_signal_scope": "NOT_OBSERVED",
+        "license_candidate_correlation": "NOT_ESTABLISHED",
+        "drm_classification": "NO_DRM_SIGNAL_IN_INSPECTED_MANIFEST",
+        "official_download_path": "NOT_CHECKED",
+        "manifest_access_status": "MANIFEST_RESPONSE_RECEIVED",
+        "media_access_status": "SEGMENT_RESPONSE_METADATA_CONFIRMED",
+        "actual_media_data_observed": true,
+        "processing_verification_status": "NOT_TESTED",
+        "download_assessment": "PROTECTION_AND_MEDIA_EVIDENCE_PARTIAL",
+        "evidence": [],
+        "limitations": [],
+        "media_response_evidence": [
+          {
+            "file": "sites\\p.nnvivi.site\\player.php__647931b311\\events_0001.jsonl",
+            "line": 55,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\p.nnvivi.site\\player.php__647931b311\\events_0001.jsonl",
+            "line": 58,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\p.nnvivi.site\\player.php__647931b311\\events_0001.jsonl",
+            "line": 60,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_17492__c3acb00cb3\\events_0001.jsonl",
+            "line": 269,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_17492__c3acb00cb3\\events_0001.jsonl",
+            "line": 272,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_17492__c3acb00cb3\\events_0001.jsonl",
+            "line": 287,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_17492__c3acb00cb3\\events_0002.jsonl",
+            "line": 5,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_17492__c3acb00cb3\\events_0002.jsonl",
+            "line": 6,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_17492__c3acb00cb3\\events_0002.jsonl",
+            "line": 7,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_17492__c3acb00cb3\\events_0002.jsonl",
+            "line": 11,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_17492__c3acb00cb3\\events_0002.jsonl",
+            "line": 14,
+            "http_status": 200,
+            "response_size_bytes": 451388,
+            "response_success": true,
+            "positive_size_observed": true
+          },
+          {
+            "file": "sites\\av19t.com\\korea_17492__c3acb00cb3\\events_0002.jsonl",
+            "line": 15,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_17492__c3acb00cb3\\events_0002.jsonl",
+            "line": 16,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_17492__c3acb00cb3\\events_0002.jsonl",
+            "line": 17,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_17492__c3acb00cb3\\events_0002.jsonl",
+            "line": 18,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_17492__c3acb00cb3\\events_0002.jsonl",
+            "line": 21,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_17492__c3acb00cb3\\events_0002.jsonl",
+            "line": 22,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_17492__c3acb00cb3\\events_0002.jsonl",
+            "line": 23,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_17492__c3acb00cb3\\events_0002.jsonl",
+            "line": 26,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_17492__c3acb00cb3\\events_0002.jsonl",
+            "line": 28,
+            "http_status": 200,
+            "response_size_bytes": 647660,
+            "response_success": true,
+            "positive_size_observed": true
+          },
+          {
+            "file": "sites\\av19t.com\\korea_17492__c3acb00cb3\\events_0002.jsonl",
+            "line": 29,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "analysis\\issues\\issues.jsonl",
+            "line": 765,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "analysis\\issues\\issues.jsonl",
+            "line": 766,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          }
+        ],
+        "authorization_status": "NOT_ASSESSED_FROM_NETWORK_EVIDENCE",
+        "evidence_quality": {
+          "candidate_identity": "PAGE_AND_PLAYER_CONTEXT_AVAILABLE",
+          "manifest": "MANIFEST_RESPONSE_RECEIVED",
+          "media_response": "SEGMENT_RESPONSE_METADATA_CONFIRMED",
+          "license_correlation": "NOT_ESTABLISHED",
+          "authorization_source": "NO_AUTHORIZATION_SOURCE"
+        },
+        "final_verdict": {
+          "protection": "NO_HLS_KEY_TAG_DETECTED",
+          "drm": "NO_DRM_SIGNAL_IN_INSPECTED_MANIFEST",
+          "media_access": "SEGMENT_RESPONSE_METADATA_CONFIRMED",
+          "downloadability": "NOT_ESTABLISHED_BY_PREFLIGHT",
+          "authorization": "NOT_ASSESSED_FROM_NETWORK_EVIDENCE",
+          "official_download_path": "NOT_CHECKED",
+          "reason_codes": [
+            "NO_PROTECTION_TAG_IN_INSPECTED_MANIFEST_ONLY",
+            "NO_LICENSE_LIKE_EVENT_OBSERVED_IN_AVAILABLE_LOGS",
+            "MEDIA_RESPONSE_METADATA_OBSERVED_NOT_FULL_FILE_VERIFIED",
+            "OFFICIAL_DOWNLOAD_PATH_NOT_VERIFIED",
+            "DOWNLOAD_AUTHORIZATION_NOT_ASSESSED"
+          ],
+          "reason": "네트워크 관찰은 기술적 보호·접근 증거만 제공하며, 서비스 정책/권리자의 다운로드 허용 여부를 단독으로 증명하지 않음"
+        }
+      },
+      "download": {
+        "schema": "VideoInspector V3 HLS download v38",
+        "manifest_url": "https://k.vdnext.com/n6/jm/v/cf0313e0eagogo/script.html?tok=6B5FOpPQk7toN0e0VKtgnQ&exp=1796639938",
+        "source": {
+          "site": "p.nnvivi.site",
+          "page_title": "온동네방네 여자들을 후리고 다니는 카사노바 남-362",
+          "page_url": "https://p.nnvivi.site/player.php?k=35961361ae9f3130329e0e0d6ad3d698",
+          "player_id": "player-4741fe01cd0241cd",
+          "player_confidence": "CONFIRMED",
+          "request_context": {
+            "cookie_present": false,
+            "cookie_count": 0,
+            "cookie_names": [],
+            "cookie_fingerprint_session_scoped": null,
+            "authorization_present": false,
+            "proxy_authorization_present": false,
+            "referer_present": true,
+            "referer": "https://p.nnvivi.site/",
+            "origin_present": false,
+            "origin": null,
+            "user_agent_present": true,
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+            "accept_present": false,
+            "accept": null,
+            "range": null,
+            "sec_fetch_site": null,
+            "sec_fetch_mode": null,
+            "sec_fetch_dest": null
+          }
+        },
+        "policy": {
+          "browser_cookies_sent": false,
+          "authorization_sent": false,
+          "credential_values_persisted": false,
+          "credential_extraction": false,
+          "drm_bypass": false,
+          "retries": 2
+        },
+        "request_context_diagnostics": {
+          "browser_observed": {
+            "cookie_present": false,
+            "cookie_count": 0,
+            "cookie_names": [],
+            "cookie_fingerprint_session_scoped": null,
+            "authorization_present": false,
+            "proxy_authorization_present": false,
+            "referer_present": true,
+            "referer": "https://p.nnvivi.site/",
+            "origin_present": false,
+            "origin": null,
+            "user_agent_present": true,
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+            "accept_present": false,
+            "accept": null,
+            "range": null,
+            "sec_fetch_site": null,
+            "sec_fetch_mode": null,
+            "sec_fetch_dest": null
+          },
+          "downloader_request": {
+            "cookie_present": false,
+            "authorization_present": false,
+            "referer_present": false,
+            "origin_present": false
+          },
+          "note": "브라우저 요청 맥락과 비교하기 위한 진단. 쿠키/인증 값은 저장하거나 재전달하지 않음."
+        },
+        "result": {
+          "status": "DOWNLOAD_SUCCESS",
+          "segments_total": 91,
+          "segments_downloaded": 91,
+          "bytes": 41478252,
+          "output_path": "G:\\VideoInspector_V3\\downloads\\analysis_20261207_153538_02262317\\p.nnvivi.site\\온동네방네 여자들을 후리고 다니는 카사노바 남-362__006\\온동네방네 여자들을 후리고 다니는 카사노바 남-362.ts",
+          "error": null,
+          "validation": "MPEG-TS sync-byte pattern verified",
+          "segment_log": [
+            {
+              "index": 1,
+              "duration_seconds": 10.416667,
+              "bytes": 310012,
+              "http_status": 200
+            },
+            {
+              "index": 2,
+              "duration_seconds": 10.416667,
+              "bytes": 321292,
+              "http_status": 200
+            },
+            {
+              "index": 3,
+              "duration_seconds": 10.416667,
+              "bytes": 327684,
+              "http_status": 200
+            },
+            {
+              "index": 4,
+              "duration_seconds": 10.416667,
+              "bytes": 482972,
+              "http_status": 200
+            },
+            {
+              "index": 5,
+              "duration_seconds": 10.416667,
+              "bytes": 466616,
+              "http_status": 200
+            },
+            {
+              "index": 6,
+              "duration_seconds": 10.416667,
+              "bytes": 546328,
+              "http_status": 200
+            },
+            {
+              "index": 7,
+              "duration_seconds": 10.416667,
+              "bytes": 444432,
+              "http_status": 200
+            },
+            {
+              "index": 8,
+              "duration_seconds": 10.416667,
+              "bytes": 432588,
+              "http_status": 200
+            },
+            {
+              "index": 9,
+              "duration_seconds": 10.416667,
+              "bytes": 399312,
+              "http_status": 200
+            },
+            {
+              "index": 10,
+              "duration_seconds": 10.416667,
+              "bytes": 400064,
+              "http_status": 200
+            },
+            {
+              "index": 11,
+              "duration_seconds": 10.416667,
+              "bytes": 306064,
+              "http_status": 200
+            },
+            {
+              "index": 12,
+              "duration_seconds": 10.416667,
+              "bytes": 339340,
+              "http_status": 200
+            },
+            {
+              "index": 13,
+              "duration_seconds": 10.416667,
+              "bytes": 388596,
+              "http_status": 200
+            },
+            {
+              "index": 14,
+              "duration_seconds": 10.416667,
+              "bytes": 379196,
+              "http_status": 200
+            },
+            {
+              "index": 15,
+              "duration_seconds": 10.416667,
+              "bytes": 363216,
+              "http_status": 200
+            },
+            {
+              "index": 16,
+              "duration_seconds": 10.416667,
+              "bytes": 610624,
+              "http_status": 200
+            },
+            {
+              "index": 17,
+              "duration_seconds": 10.416667,
+              "bytes": 379948,
+              "http_status": 200
+            },
+            {
+              "index": 18,
+              "duration_seconds": 10.416667,
+              "bytes": 379572,
+              "http_status": 200
+            },
+            {
+              "index": 19,
+              "duration_seconds": 10.416667,
+              "bytes": 396492,
+              "http_status": 200
+            },
+            {
+              "index": 20,
+              "duration_seconds": 10.416667,
+              "bytes": 368668,
+              "http_status": 200
+            },
+            {
+              "index": 21,
+              "duration_seconds": 10.416667,
+              "bytes": 341408,
+              "http_status": 200
+            },
+            {
+              "index": 22,
+              "duration_seconds": 10.416667,
+              "bytes": 366788,
+              "http_status": 200
+            },
+            {
+              "index": 23,
+              "duration_seconds": 10.416667,
+              "bytes": 367352,
+              "http_status": 200
+            },
+            {
+              "index": 24,
+              "duration_seconds": 10.416667,
+              "bytes": 360584,
+              "http_status": 200
+            },
+            {
+              "index": 25,
+              "duration_seconds": 10.416667,
+              "bytes": 345544,
+              "http_status": 200
+            },
+            {
+              "index": 26,
+              "duration_seconds": 10.416667,
+              "bytes": 375624,
+              "http_status": 200
+            },
+            {
+              "index": 27,
+              "duration_seconds": 10.416667,
+              "bytes": 498388,
+              "http_status": 200
+            },
+            {
+              "index": 28,
+              "duration_seconds": 10.416667,
+              "bytes": 457028,
+              "http_status": 200
+            },
+            {
+              "index": 29,
+              "duration_seconds": 10.416667,
+              "bytes": 451388,
+              "http_status": 200
+            },
+            {
+              "index": 30,
+              "duration_seconds": 10.416667,
+              "bytes": 492748,
+              "http_status": 200
+            },
+            {
+              "index": 31,
+              "duration_seconds": 10.416667,
+              "bytes": 415668,
+              "http_status": 200
+            },
+            {
+              "index": 32,
+              "duration_seconds": 10.416667,
+              "bytes": 385588,
+              "http_status": 200
+            },
+            {
+              "index": 33,
+              "duration_seconds": 10.416667,
+              "bytes": 390476,
+              "http_status": 200
+            },
+            {
+              "index": 34,
+              "duration_seconds": 10.416667,
+              "bytes": 402132,
+              "http_status": 200
+            },
+            {
+              "index": 35,
+              "duration_seconds": 10.416667,
+              "bytes": 364908,
+              "http_status": 200
+            },
+            {
+              "index": 36,
+              "duration_seconds": 10.416667,
+              "bytes": 395928,
+              "http_status": 200
+            },
+            {
+              "index": 37,
+              "duration_seconds": 10.416667,
+              "bytes": 482596,
+              "http_status": 200
+            },
+            {
+              "index": 38,
+              "duration_seconds": 10.416667,
+              "bytes": 420180,
+              "http_status": 200
+            },
+            {
+              "index": 39,
+              "duration_seconds": 10.416667,
+              "bytes": 422436,
+              "http_status": 200
+            },
+            {
+              "index": 40,
+              "duration_seconds": 10.416667,
+              "bytes": 539560,
+              "http_status": 200
+            },
+            {
+              "index": 41,
+              "duration_seconds": 10.416667,
+              "bytes": 541816,
+              "http_status": 200
+            },
+            {
+              "index": 42,
+              "duration_seconds": 10.416667,
+              "bytes": 503276,
+              "http_status": 200
+            },
+            {
+              "index": 43,
+              "duration_seconds": 10.416667,
+              "bytes": 433152,
+              "http_status": 200
+            },
+            {
+              "index": 44,
+              "duration_seconds": 10.416667,
+              "bytes": 591072,
+              "http_status": 200
+            },
+            {
+              "index": 45,
+              "duration_seconds": 10.416667,
+              "bytes": 556292,
+              "http_status": 200
+            },
+            {
+              "index": 46,
+              "duration_seconds": 10.416667,
+              "bytes": 445560,
+              "http_status": 200
+            },
+            {
+              "index": 47,
+              "duration_seconds": 10.416667,
+              "bytes": 443868,
+              "http_status": 200
+            },
+            {
+              "index": 48,
+              "duration_seconds": 10.416667,
+              "bytes": 540500,
+              "http_status": 200
+            },
+            {
+              "index": 49,
+              "duration_seconds": 10.416667,
+              "bytes": 516624,
+              "http_status": 200
+            },
+            {
+              "index": 50,
+              "duration_seconds": 10.416667,
+              "bytes": 549148,
+              "http_status": 200
+            },
+            {
+              "index": 51,
+              "duration_seconds": 10.416667,
+              "bytes": 443680,
+              "http_status": 200
+            },
+            {
+              "index": 52,
+              "duration_seconds": 10.416667,
+              "bytes": 546140,
+              "http_status": 200
+            },
+            {
+              "index": 53,
+              "duration_seconds": 10.416667,
+              "bytes": 476956,
+              "http_status": 200
+            },
+            {
+              "index": 54,
+              "duration_seconds": 10.416667,
+              "bytes": 467368,
+              "http_status": 200
+            },
+            {
+              "index": 55,
+              "duration_seconds": 10.416667,
+              "bytes": 467556,
+              "http_status": 200
+            },
+            {
+              "index": 56,
+              "duration_seconds": 10.416667,
+              "bytes": 400252,
+              "http_status": 200
+            },
+            {
+              "index": 57,
+              "duration_seconds": 10.416667,
+              "bytes": 384084,
+              "http_status": 200
+            },
+            {
+              "index": 58,
+              "duration_seconds": 10.416667,
+              "bytes": 473384,
+              "http_status": 200
+            },
+            {
+              "index": 59,
+              "duration_seconds": 10.416667,
+              "bytes": 498576,
+              "http_status": 200
+            },
+            {
+              "index": 60,
+              "duration_seconds": 10.416667,
+              "bytes": 486732,
+              "http_status": 200
+            },
+            {
+              "index": 61,
+              "duration_seconds": 10.416667,
+              "bytes": 417924,
+              "http_status": 200
+            },
+            {
+              "index": 62,
+              "duration_seconds": 10.416667,
+              "bytes": 496132,
+              "http_status": 200
+            },
+            {
+              "index": 63,
+              "duration_seconds": 10.416667,
+              "bytes": 483536,
+              "http_status": 200
+            },
+            {
+              "index": 64,
+              "duration_seconds": 10.416667,
+              "bytes": 647660,
+              "http_status": 200
+            },
+            {
+              "index": 65,
+              "duration_seconds": 10.416667,
+              "bytes": 581484,
+              "http_status": 200
+            },
+            {
+              "index": 66,
+              "duration_seconds": 10.416667,
+              "bytes": 528656,
+              "http_status": 200
+            },
+            {
+              "index": 67,
+              "duration_seconds": 10.416667,
+              "bytes": 497260,
+              "http_status": 200
+            },
+            {
+              "index": 68,
+              "duration_seconds": 10.416667,
+              "bytes": 528844,
+              "http_status": 200
+            },
+            {
+              "index": 69,
+              "duration_seconds": 10.416667,
+              "bytes": 493124,
+              "http_status": 200
+            },
+            {
+              "index": 70,
+              "duration_seconds": 10.416667,
+              "bytes": 456088,
+              "http_status": 200
+            },
+            {
+              "index": 71,
+              "duration_seconds": 10.416667,
+              "bytes": 504028,
+              "http_status": 200
+            },
+            {
+              "index": 72,
+              "duration_seconds": 10.416667,
+              "bytes": 509292,
+              "http_status": 200
+            },
+            {
+              "index": 73,
+              "duration_seconds": 10.416667,
+              "bytes": 466428,
+              "http_status": 200
+            },
+            {
+              "index": 74,
+              "duration_seconds": 10.416667,
+              "bytes": 457404,
+              "http_status": 200
+            },
+            {
+              "index": 75,
+              "duration_seconds": 10.416667,
+              "bytes": 459096,
+              "http_status": 200
+            },
+            {
+              "index": 76,
+              "duration_seconds": 10.416667,
+              "bytes": 500268,
+              "http_status": 200
+            },
+            {
+              "index": 77,
+              "duration_seconds": 10.416667,
+              "bytes": 507976,
+              "http_status": 200
+            },
+            {
+              "index": 78,
+              "duration_seconds": 10.416667,
+              "bytes": 436724,
+              "http_status": 200
+            },
+            {
+              "index": 79,
+              "duration_seconds": 10.416667,
+              "bytes": 520948,
+              "http_status": 200
+            },
+            {
+              "index": 80,
+              "duration_seconds": 10.416667,
+              "bytes": 683192,
+              "http_status": 200
+            },
+            {
+              "index": 81,
+              "duration_seconds": 10.416667,
+              "bytes": 712144,
+              "http_status": 200
+            },
+            {
+              "index": 82,
+              "duration_seconds": 10.416667,
+              "bytes": 653676,
+              "http_status": 200
+            },
+            {
+              "index": 83,
+              "duration_seconds": 10.416667,
+              "bytes": 439732,
+              "http_status": 200
+            },
+            {
+              "index": 84,
+              "duration_seconds": 10.416667,
+              "bytes": 613256,
+              "http_status": 200
+            },
+            {
+              "index": 85,
+              "duration_seconds": 10.416667,
+              "bytes": 535800,
+              "http_status": 200
+            },
+            {
+              "index": 86,
+              "duration_seconds": 10.416667,
+              "bytes": 499704,
+              "http_status": 200
+            },
+            {
+              "index": 87,
+              "duration_seconds": 10.416667,
+              "bytes": 454960,
+              "http_status": 200
+            },
+            {
+              "index": 88,
+              "duration_seconds": 10.416667,
+              "bytes": 287640,
+              "http_status": 200
+            },
+            {
+              "index": 89,
+              "duration_seconds": 10.416667,
+              "bytes": 341032,
+              "http_status": 200
+            },
+            {
+              "index": 90,
+              "duration_seconds": 10.416667,
+              "bytes": 391980,
+              "http_status": 200
+            },
+            {
+              "index": 91,
+              "duration_seconds": 4.166667,
+              "bytes": 286888,
+              "http_status": 200
+            }
+          ],
+          "master_playlist_depth": 0,
+          "separate_audio_playlist": null,
+          "init_segment_present": false,
+          "parallel_segment_limit": 8,
+          "segment_transfer_mode": "parallel-up-to-8",
+          "whole_file_playback_tested": false,
+          "elapsed_seconds": 5.63
+        }
+      },
+      "verdict": "DOWNLOAD_POSSIBLE"
+    },
+    {
+      "index": 7,
+      "candidate_id": "",
+      "kind": "HLS_MANIFEST",
+      "site": "p.nnvivi.site",
+      "page_title": "윤서준",
+      "page_url": "https://p.nnvivi.site/player.php?k=1100ce45dc5405f82d1a804cc977df7f",
+      "media_host": "k.vdnext.com",
+      "media_url": "https://k.vdnext.com/cast2/d0f7e7d8e8c3f4c6f4f94b8ca8268dc9/v.html?[query-redacted]",
+      "request_context": {
+        "cookie_present": false,
+        "cookie_count": 0,
+        "cookie_names": [],
+        "cookie_fingerprint_session_scoped": null,
+        "authorization_present": false,
+        "proxy_authorization_present": false,
+        "referer_present": true,
+        "referer": "https://p.nnvivi.site/player.php?k=1100ce45dc5405f82d1a804cc977df7f",
+        "origin_present": false,
+        "origin": null,
+        "user_agent_present": true,
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+        "accept_present": false,
+        "accept": null,
+        "range": null,
+        "sec_fetch_site": null,
+        "sec_fetch_mode": null,
+        "sec_fetch_dest": null
+      },
+      "protection": {
+        "schema": "VideoInspector V3 protection preflight v38",
+        "site": "p.nnvivi.site",
+        "page_title": "윤서준",
+        "media_host": "k.vdnext.com",
+        "candidate_kind": "HLS_MANIFEST",
+        "protection_discovery_status": "AES128_CONFIRMED",
+        "encryption": "AES128_CONFIRMED",
+        "method": [
+          "AES-128"
+        ],
+        "key_uri_declared": true,
+        "key_formats": [
+          "identity"
+        ],
+        "drm_systems_declared": [],
+        "key_request_observed": false,
+        "key_response_observed": false,
+        "key_http_statuses": [],
+        "license_request_observed": false,
+        "license_response_observed": false,
+        "drm_signal_observed": false,
+        "drm_required": "NOT_INDICATED_BY_HLS_KEYFORMAT",
+        "license_signal_scope": "NOT_OBSERVED",
+        "license_candidate_correlation": "NOT_ESTABLISHED",
+        "drm_classification": "NOT_INDICATED_BY_HLS_AES128_DECLARATION",
+        "official_download_path": "NOT_CHECKED",
+        "manifest_access_status": "MANIFEST_RESPONSE_RECEIVED",
+        "media_access_status": "SEGMENT_RESPONSE_METADATA_CONFIRMED",
+        "actual_media_data_observed": true,
+        "processing_verification_status": "NOT_TESTED",
+        "download_assessment": "PROTECTION_AND_MEDIA_EVIDENCE_PARTIAL",
+        "evidence": [],
+        "limitations": [],
+        "media_response_evidence": [
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0001.jsonl",
+            "line": 300,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0001.jsonl",
+            "line": 302,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0002.jsonl",
+            "line": 4,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0002.jsonl",
+            "line": 5,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0002.jsonl",
+            "line": 11,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0002.jsonl",
+            "line": 13,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0002.jsonl",
+            "line": 23,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0002.jsonl",
+            "line": 24,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0002.jsonl",
+            "line": 25,
+            "http_status": 200,
+            "response_size_bytes": 939072,
+            "response_success": true,
+            "positive_size_observed": true
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0002.jsonl",
+            "line": 26,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0002.jsonl",
+            "line": 27,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0002.jsonl",
+            "line": 28,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0002.jsonl",
+            "line": 29,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0002.jsonl",
+            "line": 30,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0002.jsonl",
+            "line": 31,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 32,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 35,
+            "http_status": 206,
+            "response_size_bytes": 384000,
+            "response_success": true,
+            "positive_size_observed": true
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 36,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 46,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 47,
+            "http_status": 206,
+            "response_size_bytes": 448000,
+            "response_success": true,
+            "positive_size_observed": true
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 48,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 49,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 50,
+            "http_status": 206,
+            "response_size_bytes": 384000,
+            "response_success": true,
+            "positive_size_observed": true
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 51,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 56,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 57,
+            "http_status": 206,
+            "response_size_bytes": 576000,
+            "response_success": true,
+            "positive_size_observed": true
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 58,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 59,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 60,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 71,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 72,
+            "http_status": 206,
+            "response_size_bytes": 384000,
+            "response_success": true,
+            "positive_size_observed": true
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 73,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 74,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 75,
+            "http_status": 206,
+            "response_size_bytes": 320000,
+            "response_success": true,
+            "positive_size_observed": true
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 76,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 77,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 78,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 79,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 80,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 81,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 85,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 86,
+            "http_status": 206,
+            "response_size_bytes": 320000,
+            "response_success": true,
+            "positive_size_observed": true
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 87,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 90,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 91,
+            "http_status": 206,
+            "response_size_bytes": 256000,
+            "response_success": true,
+            "positive_size_observed": true
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 92,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 93,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 94,
+            "http_status": 206,
+            "response_size_bytes": 384000,
+            "response_success": true,
+            "positive_size_observed": true
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 95,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 96,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 97,
+            "http_status": 206,
+            "response_size_bytes": 64000,
+            "response_success": true,
+            "positive_size_observed": true
+          },
+          {
+            "file": "sites\\av19t.com\\korea_109665__de3e6c9dbc\\events_0003.jsonl",
+            "line": 98,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "analysis\\issues\\issues.jsonl",
+            "line": 606,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "analysis\\issues\\issues.jsonl",
+            "line": 648,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "analysis\\issues\\issues.jsonl",
+            "line": 656,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "analysis\\issues\\issues.jsonl",
+            "line": 657,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "analysis\\issues\\issues.jsonl",
+            "line": 658,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "analysis\\issues\\issues.jsonl",
+            "line": 665,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "analysis\\issues\\issues.jsonl",
+            "line": 666,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "analysis\\issues\\issues.jsonl",
+            "line": 667,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "analysis\\issues\\issues.jsonl",
+            "line": 668,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "analysis\\issues\\issues.jsonl",
+            "line": 669,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "analysis\\issues\\issues.jsonl",
+            "line": 670,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          }
+        ],
+        "authorization_status": "NOT_ASSESSED_FROM_NETWORK_EVIDENCE",
+        "evidence_quality": {
+          "candidate_identity": "PAGE_AND_PLAYER_CONTEXT_AVAILABLE",
+          "manifest": "MANIFEST_RESPONSE_RECEIVED",
+          "media_response": "SEGMENT_RESPONSE_METADATA_CONFIRMED",
+          "license_correlation": "NOT_ESTABLISHED",
+          "authorization_source": "NO_AUTHORIZATION_SOURCE"
+        },
+        "final_verdict": {
+          "protection": "AES128_CONFIRMED",
+          "drm": "NOT_INDICATED_BY_HLS_AES128_DECLARATION",
+          "media_access": "SEGMENT_RESPONSE_METADATA_CONFIRMED",
+          "downloadability": "NOT_ESTABLISHED_BY_PREFLIGHT",
+          "authorization": "NOT_ASSESSED_FROM_NETWORK_EVIDENCE",
+          "official_download_path": "NOT_CHECKED",
+          "reason_codes": [
+            "HLS_AES128_DECLARATION_FOUND",
+            "NO_LICENSE_LIKE_EVENT_OBSERVED_IN_AVAILABLE_LOGS",
+            "MEDIA_RESPONSE_METADATA_OBSERVED_NOT_FULL_FILE_VERIFIED",
+            "OFFICIAL_DOWNLOAD_PATH_NOT_VERIFIED",
+            "DOWNLOAD_AUTHORIZATION_NOT_ASSESSED"
+          ],
+          "reason": "네트워크 관찰은 기술적 보호·접근 증거만 제공하며, 서비스 정책/권리자의 다운로드 허용 여부를 단독으로 증명하지 않음"
+        }
+      },
+      "download": {
+        "schema": "VideoInspector V3 HLS download v38",
+        "manifest_url": "https://k.vdnext.com/cast2/d0f7e7d8e8c3f4c6f4f94b8ca8268dc9/v.html?tok=WhFyltloPqrYAGZRkiz8gg&exp=1796625700",
+        "source": {
+          "site": "p.nnvivi.site",
+          "page_title": "윤서준",
+          "page_url": "https://p.nnvivi.site/player.php?k=1100ce45dc5405f82d1a804cc977df7f",
+          "player_id": "",
+          "player_confidence": "UNKNOWN",
+          "request_context": {
+            "cookie_present": false,
+            "cookie_count": 0,
+            "cookie_names": [],
+            "cookie_fingerprint_session_scoped": null,
+            "authorization_present": false,
+            "proxy_authorization_present": false,
+            "referer_present": true,
+            "referer": "https://p.nnvivi.site/player.php?k=1100ce45dc5405f82d1a804cc977df7f",
+            "origin_present": false,
+            "origin": null,
+            "user_agent_present": true,
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+            "accept_present": false,
+            "accept": null,
+            "range": null,
+            "sec_fetch_site": null,
+            "sec_fetch_mode": null,
+            "sec_fetch_dest": null
+          }
+        },
+        "policy": {
+          "browser_cookies_sent": false,
+          "authorization_sent": false,
+          "credential_values_persisted": false,
+          "credential_extraction": false,
+          "drm_bypass": false,
+          "retries": 2
+        },
+        "request_context_diagnostics": {
+          "browser_observed": {
+            "cookie_present": false,
+            "cookie_count": 0,
+            "cookie_names": [],
+            "cookie_fingerprint_session_scoped": null,
+            "authorization_present": false,
+            "proxy_authorization_present": false,
+            "referer_present": true,
+            "referer": "https://p.nnvivi.site/player.php?k=1100ce45dc5405f82d1a804cc977df7f",
+            "origin_present": false,
+            "origin": null,
+            "user_agent_present": true,
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+            "accept_present": false,
+            "accept": null,
+            "range": null,
+            "sec_fetch_site": null,
+            "sec_fetch_mode": null,
+            "sec_fetch_dest": null
+          },
+          "downloader_request": {
+            "cookie_present": false,
+            "authorization_present": false,
+            "referer_present": false,
+            "origin_present": false
+          },
+          "note": "브라우저 요청 맥락과 비교하기 위한 진단. 쿠키/인증 값은 저장하거나 재전달하지 않음."
+        },
+        "result": {
+          "status": "ENCRYPTED_OR_KEYED_STREAM",
+          "segments_total": 0,
+          "segments_downloaded": 0,
+          "bytes": 0,
+          "output_path": null,
+          "error": "RuntimeError: Playlist declares encryption/key signaling; diagnostic recorded. No key retrieval, license exchange, or decryption is performed.",
+          "validation": null,
+          "segment_log": [],
+          "master_playlist_depth": 0,
+          "separate_audio_playlist": null,
+          "protection_diagnostics": {
+            "detected": true,
+            "mechanisms": [
+              {
+                "method": "AES-128",
+                "keyformat": "identity",
+                "key_uri_present": true,
+                "iv_present": false,
+                "keyformatversions": null
+              },
+              {
+                "method": "AES-128",
+                "keyformat": "identity",
+                "key_uri_present": true,
+                "iv_present": false,
+                "keyformatversions": null
+              },
+              {
+                "method": "AES-128",
+                "keyformat": "identity",
+                "key_uri_present": true,
+                "iv_present": false,
+                "keyformatversions": null
+              },
+              {
+                "method": "AES-128",
+                "keyformat": "identity",
+                "key_uri_present": true,
+                "iv_present": false,
+                "keyformatversions": null
+              },
+              {
+                "method": "AES-128",
+                "keyformat": "identity",
+                "key_uri_present": true,
+                "iv_present": false,
+                "keyformatversions": null
+              },
+              {
+                "method": "AES-128",
+                "keyformat": "identity",
+                "key_uri_present": true,
+                "iv_present": false,
+                "keyformatversions": null
+              },
+              {
+                "method": "AES-128",
+                "keyformat": "identity",
+                "key_uri_present": true,
+                "iv_present": false,
+                "keyformatversions": null
+              },
+              {
+                "method": "AES-128",
+                "keyformat": "identity",
+                "key_uri_present": true,
+                "iv_present": false,
+                "keyformatversions": null
+              }
+            ],
+            "key_material_fetched": false,
+            "decryption_attempted": false,
+            "interpretation": "Playlist declares encryption/key signaling. This is a diagnostic classification, not proof of a particular DRM vendor."
+          },
+          "elapsed_seconds": 0.719
+        }
+      },
+      "verdict": "PROTECTED_OR_ENCRYPTED_REVIEW"
+    }
+  ],
+  "separate_player_evidence": {
+    "analysis_20261207_153538_02262317": {
+      "report_present": true,
+      "video_frame_candidates": 4,
+      "tabs_opened": 4,
+      "playback_observations": 116,
+      "playing_observations": 0,
+      "event_counts": {
+        "EPISODE_LINK_CANDIDATE": 24,
+        "VIDEO_FRAME_CANDIDATE": 4,
+        "SEPARATE_TAB_OPEN_REQUESTED": 4,
+        "SEPARATE_TAB_OPEN_RESULT": 4,
+        "PAGE_MEDIA_ELEMENT_SOURCE": 48,
+        "SEPARATE_TAB_PLAYBACK_STATUS": 116
+      }
+    }
+  },
+  "verdict_counts": {
+    "PROTECTED_OR_ENCRYPTED_REVIEW": 4,
+    "DOWNLOAD_POSSIBLE": 3
+  },
+  "elapsed_seconds": 28.353,
+  "completed_at": "2026-12-07T06:41:36.169736+00:00"
+}

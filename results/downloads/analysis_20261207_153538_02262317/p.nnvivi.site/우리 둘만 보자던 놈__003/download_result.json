@@ -1,0 +1,110 @@
+{
+  "schema": "VideoInspector V3 HLS download v38",
+  "manifest_url": "https://k.vdnext.com/cast2/6ff25351c6f12cdbab7141db0500b0a5/v.html?tok=avlBW7pHdp9VRKnCoLy06Q&exp=1796625756",
+  "source": {
+    "site": "p.nnvivi.site",
+    "page_title": "우리 둘만 보자던 놈",
+    "page_url": "https://p.nnvivi.site/player.php?k=2ff3353b38124466d6af3ea153347cad",
+    "player_id": "player-24c73ac8d3bbaf95",
+    "player_confidence": "CONFIRMED",
+    "request_context": {
+      "cookie_present": false,
+      "cookie_count": 0,
+      "cookie_names": [],
+      "cookie_fingerprint_session_scoped": null,
+      "authorization_present": false,
+      "proxy_authorization_present": false,
+      "referer_present": true,
+      "referer": "https://p.nnvivi.site/player.php?k=2ff3353b38124466d6af3ea153347cad",
+      "origin_present": false,
+      "origin": null,
+      "user_agent_present": true,
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+      "accept_present": false,
+      "accept": null,
+      "range": null,
+      "sec_fetch_site": null,
+      "sec_fetch_mode": null,
+      "sec_fetch_dest": null
+    }
+  },
+  "policy": {
+    "browser_cookies_sent": false,
+    "authorization_sent": false,
+    "credential_values_persisted": false,
+    "credential_extraction": false,
+    "drm_bypass": false,
+    "retries": 2
+  },
+  "request_context_diagnostics": {
+    "browser_observed": {
+      "cookie_present": false,
+      "cookie_count": 0,
+      "cookie_names": [],
+      "cookie_fingerprint_session_scoped": null,
+      "authorization_present": false,
+      "proxy_authorization_present": false,
+      "referer_present": true,
+      "referer": "https://p.nnvivi.site/player.php?k=2ff3353b38124466d6af3ea153347cad",
+      "origin_present": false,
+      "origin": null,
+      "user_agent_present": true,
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+      "accept_present": false,
+      "accept": null,
+      "range": null,
+      "sec_fetch_site": null,
+      "sec_fetch_mode": null,
+      "sec_fetch_dest": null
+    },
+    "downloader_request": {
+      "cookie_present": false,
+      "authorization_present": false,
+      "referer_present": false,
+      "origin_present": false
+    },
+    "note": "브라우저 요청 맥락과 비교하기 위한 진단. 쿠키/인증 값은 저장하거나 재전달하지 않음."
+  },
+  "result": {
+    "status": "ENCRYPTED_OR_KEYED_STREAM",
+    "segments_total": 0,
+    "segments_downloaded": 0,
+    "bytes": 0,
+    "output_path": null,
+    "error": "RuntimeError: Playlist declares encryption/key signaling; diagnostic recorded. No key retrieval, license exchange, or decryption is performed.",
+    "validation": null,
+    "segment_log": [],
+    "master_playlist_depth": 0,
+    "separate_audio_playlist": null,
+    "protection_diagnostics": {
+      "detected": true,
+      "mechanisms": [
+        {
+          "method": "AES-128",
+          "keyformat": "identity",
+          "key_uri_present": true,
+          "iv_present": false,
+          "keyformatversions": null
+        },
+        {
+          "method": "AES-128",
+          "keyformat": "identity",
+          "key_uri_present": true,
+          "iv_present": false,
+          "keyformatversions": null
+        },
+        {
+          "method": "AES-128",
+          "keyformat": "identity",
+          "key_uri_present": true,
+          "iv_present": false,
+          "keyformatversions": null
+        }
+      ],
+      "key_material_fetched": false,
+      "decryption_attempted": false,
+      "interpretation": "Playlist declares encryption/key signaling. This is a diagnostic classification, not proof of a particular DRM vendor."
+    },
+    "elapsed_seconds": 0.595
+  }
+}
