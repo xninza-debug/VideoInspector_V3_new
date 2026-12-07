@@ -1,0 +1,1553 @@
+================================================================
+          VideoInspector V3
+ Build: 2026-12-06-v37-request-context-and-playback-verification
+ Browser Observation & Collection Audit
+================================================================
+
+CDP endpoint 확인: http://127.0.0.1:9222
+브라우저: Chrome/160.0.8195.7
+
+현재 Chrome Beta 대상:
+  [1] 누누티비 - 티비 다시보기, 영화 다시보기, 드라마 다시보기 | 
+
+연결 및 관찰을 시작했습니다.
+분석할 사이트는 수집기 실행 전에 Chrome Beta에서 열어 두세요.
+이제 영상 재생을 진행하세요. 필수 광고가 있으면 정상적인 재생 흐름도 관찰합니다.
+초기 페이지 접근 전 네트워크 요청은 기록되지 않으며, 현재 페이지/플레이어 상태부터 관찰합니다.
+광고 탭은 자동으로 닫지 않습니다. 필요한 관찰 후 Enter로 수집을 종료하세요.
+수집 중 CMD에 이벤트 수·증가 속도·저장 용량·이벤트 유형이 표시됩니다.
+독립 영상 탭 분석: 활성화 (영상 iframe 후보 자동 실행, 회차 링크는 수집만)
+
+수집 중입니다. Enter를 누르면 현재 세션을 종료합니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:01
+전체 이벤트        : 18
+이벤트 증가 속도   : 8.6 events/sec
+누적 저장 용량     : 19.2 KB
+  페이지 이벤트    : 15 / 18.4 KB
+  세션 이벤트      : 3 / 869.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                               4
+  PAGE_FOCUS_CHANGED                         3
+  PLAYER_OBSERVATION                         2
+  SEPARATE_TAB_SCAN_FAILED                   2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+  BROWSER_CONNECTED                          1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+  PAGE_VISIBILITY_OBSERVED                   1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 15 events | 18.4 KB
+    https://nooo43.tv/all/program_list.php
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:03
+전체 이벤트        : 25
+이벤트 증가 속도   : 4.1 events/sec
+누적 저장 용량     : 27.1 KB
+  페이지 이벤트    : 22 / 26.2 KB
+  세션 이벤트      : 3 / 869.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                               6
+  PAGE_FOCUS_CHANGED                         5
+  PLAYER_OBSERVATION                         2
+  SEPARATE_TAB_SCAN_FAILED                   2
+  NETWORK_REQUEST                            2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+  BROWSER_CONNECTED                          1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 22 events | 26.2 KB
+    https://nooo43.tv/all/program_list.php
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:04
+전체 이벤트        : 280
+이벤트 증가 속도   : 163.4 events/sec
+누적 저장 용량     : 536.7 KB
+  페이지 이벤트    : 277 / 535.9 KB
+  세션 이벤트      : 3 / 869.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          128
+  NETWORK_RESPONSE                          67
+  NETWORK_REQUEST_FINISHED                  55
+  PLAYER_STATE                               8
+  PAGE_FOCUS_CHANGED                         6
+  PLAYER_OBSERVATION                         4
+  SEPARATE_TAB_SCAN_FAILED                   2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 254 events | 509.2 KB
+    https://nooo43.tv/nnnn/top100.php?section=KR_MOVIE
+  nooo43.tv | 23 events | 26.7 KB
+    https://nooo43.tv/all/program_list.php
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:06
+전체 이벤트        : 415
+이벤트 증가 속도   : 90.0 events/sec
+누적 저장 용량     : 763.1 KB
+  페이지 이벤트    : 412 / 762.2 KB
+  세션 이벤트      : 3 / 869.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          129
+  NETWORK_RESPONSE                         127
+  NETWORK_REQUEST_FINISHED                 127
+  PLAYER_STATE                               9
+  PAGE_FOCUS_CHANGED                         6
+  PLAYER_OBSERVATION                         5
+  SEPARATE_TAB_SCAN_FAILED                   2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 389 events | 735.5 KB
+    https://nooo43.tv/nnnn/top100.php?section=KR_MOVIE
+  nooo43.tv | 23 events | 26.7 KB
+    https://nooo43.tv/all/program_list.php
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:08
+전체 이벤트        : 625
+이벤트 증가 속도   : 79.6 events/sec
+누적 저장 용량     : 1.1 MB
+  페이지 이벤트    : 622 / 1.1 MB
+  세션 이벤트      : 3 / 869.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          214
+  NETWORK_RESPONSE                         194
+  NETWORK_REQUEST_FINISHED                 176
+  PLAYER_STATE                              11
+  PLAYER_OBSERVATION                         7
+  PAGE_FOCUS_CHANGED                         6
+  SEPARATE_TAB_SCAN_FAILED                   4
+  FRAME_NAVIGATED                            2
+  PAGE_DOMCONTENTLOADED                      2
+  SESSION_START                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 429 events | 837.7 KB
+    https://nooo43.tv/nnnn/top100.php?section=KR_MOVIE
+  nooo43.tv | 170 events | 291.9 KB
+    https://nooo43.tv/nnnn/program_view.php?id=6594
+  nooo43.tv | 23 events | 26.7 KB
+    https://nooo43.tv/all/program_list.php
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:10
+전체 이벤트        : 768
+이벤트 증가 속도   : 95.2 events/sec
+누적 저장 용량     : 1.3 MB
+  페이지 이벤트    : 765 / 1.3 MB
+  세션 이벤트      : 3 / 869.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          242
+  NETWORK_RESPONSE                         236
+  NETWORK_REQUEST_FINISHED                 235
+  PLAYER_STATE                              14
+  PLAYER_OBSERVATION                        11
+  PAGE_FOCUS_CHANGED                         9
+  SEPARATE_TAB_SCAN_FAILED                   4
+  FRAME_NAVIGATED                            3
+  PAGE_DOMCONTENTLOADED                      2
+  NETWORK_REQUEST_FAILED                     2
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 429 events | 837.7 KB
+    https://nooo43.tv/nnnn/top100.php?section=KR_MOVIE
+  nooo43.tv | 313 events | 514.7 KB
+    https://nooo43.tv/nnnn/program_view.php?id=6594
+  nooo43.tv | 23 events | 26.7 KB
+    https://nooo43.tv/all/program_list.php
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:11
+전체 이벤트        : 776
+이벤트 증가 속도   : 5.3 events/sec
+누적 저장 용량     : 1.4 MB
+  페이지 이벤트    : 773 / 1.4 MB
+  세션 이벤트      : 3 / 869.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          243
+  NETWORK_RESPONSE                         236
+  NETWORK_REQUEST_FINISHED                 235
+  PLAYER_STATE                              16
+  PLAYER_OBSERVATION                        13
+  PAGE_FOCUS_CHANGED                        11
+  SEPARATE_TAB_SCAN_FAILED                   4
+  FRAME_NAVIGATED                            3
+  NETWORK_REQUEST_FAILED                     3
+  PAGE_DOMCONTENTLOADED                      2
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 429 events | 837.7 KB
+    https://nooo43.tv/nnnn/top100.php?section=KR_MOVIE
+  nooo43.tv | 321 events | 536.3 KB
+    https://nooo43.tv/nnnn/program_view.php?id=6594
+  nooo43.tv | 23 events | 26.7 KB
+    https://nooo43.tv/all/program_list.php
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:13
+전체 이벤트        : 789
+이벤트 증가 속도   : 8.4 events/sec
+누적 저장 용량     : 1.4 MB
+  페이지 이벤트    : 786 / 1.4 MB
+  세션 이벤트      : 3 / 869.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          245
+  NETWORK_RESPONSE                         236
+  NETWORK_REQUEST_FINISHED                 235
+  PLAYER_STATE                              19
+  PLAYER_OBSERVATION                        15
+  PAGE_FOCUS_CHANGED                        15
+  NETWORK_REQUEST_FAILED                     5
+  SEPARATE_TAB_SCAN_FAILED                   4
+  FRAME_NAVIGATED                            3
+  PAGE_DOMCONTENTLOADED                      2
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 429 events | 837.7 KB
+    https://nooo43.tv/nnnn/top100.php?section=KR_MOVIE
+  nooo43.tv | 334 events | 561.8 KB
+    https://nooo43.tv/nnnn/program_view.php?id=6594
+  nooo43.tv | 23 events | 26.7 KB
+    https://nooo43.tv/all/program_list.php
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:14
+전체 이벤트        : 796
+이벤트 증가 속도   : 4.6 events/sec
+누적 저장 용량     : 1.4 MB
+  페이지 이벤트    : 793 / 1.4 MB
+  세션 이벤트      : 3 / 869.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          246
+  NETWORK_RESPONSE                         236
+  NETWORK_REQUEST_FINISHED                 235
+  PLAYER_STATE                              21
+  PAGE_FOCUS_CHANGED                        17
+  PLAYER_OBSERVATION                        16
+  NETWORK_REQUEST_FAILED                     6
+  SEPARATE_TAB_SCAN_FAILED                   4
+  FRAME_NAVIGATED                            3
+  PAGE_DOMCONTENTLOADED                      2
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 429 events | 837.7 KB
+    https://nooo43.tv/nnnn/top100.php?section=KR_MOVIE
+  nooo43.tv | 341 events | 569.3 KB
+    https://nooo43.tv/nnnn/program_view.php?id=6594
+  nooo43.tv | 23 events | 26.7 KB
+    https://nooo43.tv/all/program_list.php
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:16
+전체 이벤트        : 805
+이벤트 증가 속도   : 5.9 events/sec
+누적 저장 용량     : 1.4 MB
+  페이지 이벤트    : 802 / 1.4 MB
+  세션 이벤트      : 3 / 869.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          247
+  NETWORK_RESPONSE                         236
+  NETWORK_REQUEST_FINISHED                 235
+  PLAYER_STATE                              23
+  PAGE_FOCUS_CHANGED                        19
+  PLAYER_OBSERVATION                        17
+  NETWORK_REQUEST_FAILED                     7
+  SEPARATE_TAB_SCAN_FAILED                   6
+  FRAME_NAVIGATED                            3
+  PAGE_DOMCONTENTLOADED                      2
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 429 events | 837.7 KB
+    https://nooo43.tv/nnnn/top100.php?section=KR_MOVIE
+  nooo43.tv | 350 events | 578.3 KB
+    https://nooo43.tv/nnnn/program_view.php?id=6594
+  nooo43.tv | 23 events | 26.7 KB
+    https://nooo43.tv/all/program_list.php
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:18
+전체 이벤트        : 814
+이벤트 증가 속도   : 5.8 events/sec
+누적 저장 용량     : 1.4 MB
+  페이지 이벤트    : 811 / 1.4 MB
+  세션 이벤트      : 3 / 869.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          247
+  NETWORK_RESPONSE                         236
+  NETWORK_REQUEST_FINISHED                 235
+  PLAYER_STATE                              27
+  PAGE_FOCUS_CHANGED                        22
+  PLAYER_OBSERVATION                        19
+  NETWORK_REQUEST_FAILED                     7
+  SEPARATE_TAB_SCAN_FAILED                   6
+  FRAME_NAVIGATED                            3
+  PAGE_DOMCONTENTLOADED                      2
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 429 events | 837.7 KB
+    https://nooo43.tv/nnnn/top100.php?section=KR_MOVIE
+  nooo43.tv | 359 events | 587.4 KB
+    https://nooo43.tv/nnnn/program_view.php?id=6594
+  nooo43.tv | 23 events | 26.7 KB
+    https://nooo43.tv/all/program_list.php
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:19
+전체 이벤트        : 818
+이벤트 증가 속도   : 2.6 events/sec
+누적 저장 용량     : 1.4 MB
+  페이지 이벤트    : 815 / 1.4 MB
+  세션 이벤트      : 3 / 869.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          247
+  NETWORK_RESPONSE                         236
+  NETWORK_REQUEST_FINISHED                 235
+  PLAYER_STATE                              29
+  PAGE_FOCUS_CHANGED                        22
+  PLAYER_OBSERVATION                        20
+  NETWORK_REQUEST_FAILED                     7
+  SEPARATE_TAB_SCAN_FAILED                   6
+  FRAME_NAVIGATED                            3
+  PAGE_DOMCONTENTLOADED                      2
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 429 events | 837.7 KB
+    https://nooo43.tv/nnnn/top100.php?section=KR_MOVIE
+  nooo43.tv | 362 events | 591.4 KB
+    https://nooo43.tv/nnnn/program_view.php?id=6594
+  nooo43.tv | 24 events | 27.2 KB
+    https://nooo43.tv/all/program_list.php
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:21
+전체 이벤트        : 822
+이벤트 증가 속도   : 2.6 events/sec
+누적 저장 용량     : 1.4 MB
+  페이지 이벤트    : 819 / 1.4 MB
+  세션 이벤트      : 3 / 869.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          247
+  NETWORK_RESPONSE                         236
+  NETWORK_REQUEST_FINISHED                 235
+  PLAYER_STATE                              32
+  PAGE_FOCUS_CHANGED                        22
+  PLAYER_OBSERVATION                        21
+  NETWORK_REQUEST_FAILED                     7
+  SEPARATE_TAB_SCAN_FAILED                   6
+  FRAME_NAVIGATED                            3
+  PAGE_DOMCONTENTLOADED                      2
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 429 events | 837.7 KB
+    https://nooo43.tv/nnnn/top100.php?section=KR_MOVIE
+  nooo43.tv | 366 events | 596.0 KB
+    https://nooo43.tv/nnnn/program_view.php?id=6594
+  nooo43.tv | 24 events | 27.2 KB
+    https://nooo43.tv/all/program_list.php
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:22
+전체 이벤트        : 826
+이벤트 증가 속도   : 2.6 events/sec
+누적 저장 용량     : 1.4 MB
+  페이지 이벤트    : 823 / 1.4 MB
+  세션 이벤트      : 3 / 869.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          247
+  NETWORK_RESPONSE                         236
+  NETWORK_REQUEST_FINISHED                 235
+  PLAYER_STATE                              34
+  PLAYER_OBSERVATION                        23
+  PAGE_FOCUS_CHANGED                        22
+  NETWORK_REQUEST_FAILED                     7
+  SEPARATE_TAB_SCAN_FAILED                   6
+  FRAME_NAVIGATED                            3
+  PAGE_DOMCONTENTLOADED                      2
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 429 events | 837.7 KB
+    https://nooo43.tv/nnnn/top100.php?section=KR_MOVIE
+  nooo43.tv | 370 events | 614.3 KB
+    https://nooo43.tv/nnnn/program_view.php?id=6594
+  nooo43.tv | 24 events | 27.2 KB
+    https://nooo43.tv/all/program_list.php
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:24
+전체 이벤트        : 834
+이벤트 증가 속도   : 5.3 events/sec
+누적 저장 용량     : 1.5 MB
+  페이지 이벤트    : 831 / 1.5 MB
+  세션 이벤트      : 3 / 869.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          247
+  NETWORK_RESPONSE                         236
+  NETWORK_REQUEST_FINISHED                 235
+  PLAYER_STATE                              36
+  PLAYER_OBSERVATION                        25
+  PAGE_FOCUS_CHANGED                        22
+  NETWORK_REQUEST_FAILED                     7
+  SEPARATE_TAB_SCAN_FAILED                   6
+  NETWORK_REQUEST_STALLED                    5
+  FRAME_NAVIGATED                            3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 433 events | 840.1 KB
+    https://nooo43.tv/nnnn/top100.php?section=KR_MOVIE
+  nooo43.tv | 374 events | 632.5 KB
+    https://nooo43.tv/nnnn/program_view.php?id=6594
+  nooo43.tv | 24 events | 27.2 KB
+    https://nooo43.tv/all/program_list.php
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:25
+전체 이벤트        : 840
+이벤트 증가 속도   : 3.8 events/sec
+누적 저장 용량     : 1.5 MB
+  페이지 이벤트    : 837 / 1.5 MB
+  세션 이벤트      : 3 / 869.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          247
+  NETWORK_RESPONSE                         236
+  NETWORK_REQUEST_FINISHED                 235
+  PLAYER_STATE                              39
+  PLAYER_OBSERVATION                        26
+  PAGE_FOCUS_CHANGED                        22
+  SEPARATE_TAB_SCAN_FAILED                   8
+  NETWORK_REQUEST_FAILED                     7
+  NETWORK_REQUEST_STALLED                    5
+  FRAME_NAVIGATED                            3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 433 events | 840.1 KB
+    https://nooo43.tv/nnnn/top100.php?section=KR_MOVIE
+  nooo43.tv | 380 events | 638.5 KB
+    https://nooo43.tv/nnnn/program_view.php?id=6594
+  nooo43.tv | 24 events | 27.2 KB
+    https://nooo43.tv/all/program_list.php
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:27
+전체 이벤트        : 923
+이벤트 증가 속도   : 48.0 events/sec
+누적 저장 용량     : 1.6 MB
+  페이지 이벤트    : 920 / 1.6 MB
+  세션 이벤트      : 3 / 869.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_RESPONSE                         281
+  NETWORK_REQUEST_FINISHED                 267
+  NETWORK_REQUEST                          249
+  PLAYER_STATE                              40
+  PLAYER_OBSERVATION                        27
+  PAGE_FOCUS_CHANGED                        22
+  SEPARATE_TAB_SCAN_FAILED                   8
+  NETWORK_REQUEST_FAILED                     7
+  NETWORK_REQUEST_STALLED                    5
+  FRAME_NAVIGATED                            4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 433 events | 840.1 KB
+    https://nooo43.tv/nnnn/top100.php?section=KR_MOVIE
+  nooo43.tv | 384 events | 645.7 KB
+    https://nooo43.tv/nnnn/program_view.php?id=6594
+  nooo43.tv | 79 events | 138.7 KB
+    https://nooo43.tv/nnnn/program_list.php?section=en_movie
+  nooo43.tv | 24 events | 27.2 KB
+    https://nooo43.tv/all/program_list.php
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:28
+전체 이벤트        : 1,052
+이벤트 증가 속도   : 83.6 events/sec
+누적 저장 용량     : 1.9 MB
+  페이지 이벤트    : 1,049 / 1.9 MB
+  세션 이벤트      : 3 / 869.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          320
+  NETWORK_RESPONSE                         301
+  NETWORK_REQUEST_FINISHED                 300
+  PLAYER_STATE                              42
+  PLAYER_OBSERVATION                        29
+  PAGE_FOCUS_CHANGED                        22
+  SEPARATE_TAB_SCAN_FAILED                   8
+  NETWORK_REQUEST_FAILED                     7
+  NETWORK_REQUEST_STALLED                    5
+  FRAME_NAVIGATED                            4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 433 events | 840.1 KB
+    https://nooo43.tv/nnnn/top100.php?section=KR_MOVIE
+  nooo43.tv | 384 events | 645.7 KB
+    https://nooo43.tv/nnnn/program_view.php?id=6594
+  nooo43.tv | 208 events | 387.2 KB
+    https://nooo43.tv/nnnn/program_list.php?section=en_movie
+  nooo43.tv | 24 events | 27.2 KB
+    https://nooo43.tv/all/program_list.php
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:30
+전체 이벤트        : 1,338
+이벤트 증가 속도   : 174.9 events/sec
+누적 저장 용량     : 2.3 MB
+  페이지 이벤트    : 1,335 / 2.3 MB
+  세션 이벤트      : 3 / 869.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_RESPONSE                         400
+  NETWORK_REQUEST                          398
+  NETWORK_REQUEST_FINISHED                 398
+  PLAYER_STATE                              44
+  PLAYER_OBSERVATION                        31
+  PAGE_FOCUS_CHANGED                        23
+  NETWORK_REQUEST_FAILED                     9
+  SEPARATE_TAB_SCAN_FAILED                   8
+  FRAME_NAVIGATED                            6
+  NETWORK_REQUEST_STALLED                    5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 433 events | 840.1 KB
+    https://nooo43.tv/nnnn/top100.php?section=KR_MOVIE
+  nooo43.tv | 384 events | 645.7 KB
+    https://nooo43.tv/nnnn/program_view.php?id=6594
+  nooo43.tv | 285 events | 429.7 KB
+    https://nooo43.tv/nnnn/program_view.php?id=8942
+  nooo43.tv | 209 events | 389.8 KB
+    https://nooo43.tv/nnnn/program_list.php?section=en_movie
+  nooo43.tv | 24 events | 27.2 KB
+    https://nooo43.tv/all/program_list.php
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:32
+전체 이벤트        : 1,393
+이벤트 증가 속도   : 36.3 events/sec
+누적 저장 용량     : 2.4 MB
+  페이지 이벤트    : 1,390 / 2.4 MB
+  세션 이벤트      : 3 / 869.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          429
+  NETWORK_RESPONSE                         408
+  NETWORK_REQUEST_FINISHED                 406
+  PLAYER_STATE                              46
+  PLAYER_OBSERVATION                        33
+  PAGE_FOCUS_CHANGED                        25
+  NETWORK_REQUEST_FAILED                    10
+  SEPARATE_TAB_SCAN_FAILED                   8
+  FRAME_NAVIGATED                            6
+  NETWORK_REQUEST_STALLED                    5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 433 events | 840.1 KB
+    https://nooo43.tv/nnnn/top100.php?section=KR_MOVIE
+  nooo43.tv | 384 events | 645.7 KB
+    https://nooo43.tv/nnnn/program_view.php?id=6594
+  nooo43.tv | 340 events | 536.1 KB
+    https://nooo43.tv/nnnn/program_view.php?id=8942
+  nooo43.tv | 209 events | 389.8 KB
+    https://nooo43.tv/nnnn/program_list.php?section=en_movie
+  nooo43.tv | 24 events | 27.2 KB
+    https://nooo43.tv/all/program_list.php
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:33
+전체 이벤트        : 1,408
+이벤트 증가 속도   : 9.6 events/sec
+누적 저장 용량     : 2.4 MB
+  페이지 이벤트    : 1,405 / 2.4 MB
+  세션 이벤트      : 3 / 869.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          430
+  NETWORK_RESPONSE                         408
+  NETWORK_REQUEST_FINISHED                 406
+  PLAYER_STATE                              50
+  PLAYER_OBSERVATION                        36
+  PAGE_FOCUS_CHANGED                        29
+  NETWORK_REQUEST_FAILED                    11
+  SEPARATE_TAB_SCAN_FAILED                  10
+  FRAME_NAVIGATED                            6
+  NETWORK_REQUEST_STALLED                    5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 433 events | 840.1 KB
+    https://nooo43.tv/nnnn/top100.php?section=KR_MOVIE
+  nooo43.tv | 384 events | 645.7 KB
+    https://nooo43.tv/nnnn/program_view.php?id=6594
+  nooo43.tv | 355 events | 568.2 KB
+    https://nooo43.tv/nnnn/program_view.php?id=8942
+  nooo43.tv | 209 events | 389.8 KB
+    https://nooo43.tv/nnnn/program_list.php?section=en_movie
+  nooo43.tv | 24 events | 27.2 KB
+    https://nooo43.tv/all/program_list.php
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:35
+전체 이벤트        : 1,416
+이벤트 증가 속도   : 5.3 events/sec
+누적 저장 용량     : 2.4 MB
+  페이지 이벤트    : 1,413 / 2.4 MB
+  세션 이벤트      : 3 / 869.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          431
+  NETWORK_RESPONSE                         408
+  NETWORK_REQUEST_FINISHED                 406
+  PLAYER_STATE                              52
+  PLAYER_OBSERVATION                        37
+  PAGE_FOCUS_CHANGED                        31
+  NETWORK_REQUEST_FAILED                    13
+  SEPARATE_TAB_SCAN_FAILED                  10
+  FRAME_NAVIGATED                            6
+  NETWORK_REQUEST_STALLED                    5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 433 events | 840.1 KB
+    https://nooo43.tv/nnnn/top100.php?section=KR_MOVIE
+  nooo43.tv | 384 events | 645.7 KB
+    https://nooo43.tv/nnnn/program_view.php?id=6594
+  nooo43.tv | 363 events | 576.9 KB
+    https://nooo43.tv/nnnn/program_view.php?id=8942
+  nooo43.tv | 209 events | 389.8 KB
+    https://nooo43.tv/nnnn/program_list.php?section=en_movie
+  nooo43.tv | 24 events | 27.2 KB
+    https://nooo43.tv/all/program_list.php
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:36
+전체 이벤트        : 1,426
+이벤트 증가 속도   : 6.5 events/sec
+누적 저장 용량     : 2.4 MB
+  페이지 이벤트    : 1,423 / 2.4 MB
+  세션 이벤트      : 3 / 869.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          432
+  NETWORK_RESPONSE                         408
+  NETWORK_REQUEST_FINISHED                 406
+  PLAYER_STATE                              55
+  PLAYER_OBSERVATION                        38
+  PAGE_FOCUS_CHANGED                        35
+  NETWORK_REQUEST_FAILED                    14
+  SEPARATE_TAB_SCAN_FAILED                  10
+  FRAME_NAVIGATED                            6
+  NETWORK_REQUEST_STALLED                    5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 433 events | 840.1 KB
+    https://nooo43.tv/nnnn/top100.php?section=KR_MOVIE
+  nooo43.tv | 384 events | 645.7 KB
+    https://nooo43.tv/nnnn/program_view.php?id=6594
+  nooo43.tv | 373 events | 585.9 KB
+    https://nooo43.tv/nnnn/program_view.php?id=8942
+  nooo43.tv | 209 events | 389.8 KB
+    https://nooo43.tv/nnnn/program_list.php?section=en_movie
+  nooo43.tv | 24 events | 27.2 KB
+    https://nooo43.tv/all/program_list.php
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:38
+전체 이벤트        : 1,429
+이벤트 증가 속도   : 2.0 events/sec
+누적 저장 용량     : 2.4 MB
+  페이지 이벤트    : 1,426 / 2.4 MB
+  세션 이벤트      : 3 / 869.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          432
+  NETWORK_RESPONSE                         408
+  NETWORK_REQUEST_FINISHED                 406
+  PLAYER_STATE                              56
+  PLAYER_OBSERVATION                        38
+  PAGE_FOCUS_CHANGED                        37
+  NETWORK_REQUEST_FAILED                    14
+  SEPARATE_TAB_SCAN_FAILED                  10
+  FRAME_NAVIGATED                            6
+  NETWORK_REQUEST_STALLED                    5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 433 events | 840.1 KB
+    https://nooo43.tv/nnnn/top100.php?section=KR_MOVIE
+  nooo43.tv | 384 events | 645.7 KB
+    https://nooo43.tv/nnnn/program_view.php?id=6594
+  nooo43.tv | 376 events | 586.9 KB
+    https://nooo43.tv/nnnn/program_view.php?id=8942
+  nooo43.tv | 209 events | 389.8 KB
+    https://nooo43.tv/nnnn/program_list.php?section=en_movie
+  nooo43.tv | 24 events | 27.2 KB
+    https://nooo43.tv/all/program_list.php
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:39
+전체 이벤트        : 1,433
+이벤트 증가 속도   : 2.6 events/sec
+누적 저장 용량     : 2.4 MB
+  페이지 이벤트    : 1,430 / 2.4 MB
+  세션 이벤트      : 3 / 869.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          432
+  NETWORK_RESPONSE                         408
+  NETWORK_REQUEST_FINISHED                 406
+  PLAYER_STATE                              58
+  PLAYER_OBSERVATION                        39
+  PAGE_FOCUS_CHANGED                        38
+  NETWORK_REQUEST_FAILED                    14
+  SEPARATE_TAB_SCAN_FAILED                  10
+  FRAME_NAVIGATED                            6
+  NETWORK_REQUEST_STALLED                    5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 433 events | 840.1 KB
+    https://nooo43.tv/nnnn/top100.php?section=KR_MOVIE
+  nooo43.tv | 384 events | 645.7 KB
+    https://nooo43.tv/nnnn/program_view.php?id=6594
+  nooo43.tv | 380 events | 591.8 KB
+    https://nooo43.tv/nnnn/program_view.php?id=8942
+  nooo43.tv | 209 events | 389.8 KB
+    https://nooo43.tv/nnnn/program_list.php?section=en_movie
+  nooo43.tv | 24 events | 27.2 KB
+    https://nooo43.tv/all/program_list.php
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:41
+전체 이벤트        : 1,442
+이벤트 증가 속도   : 5.8 events/sec
+누적 저장 용량     : 2.5 MB
+  페이지 이벤트    : 1,439 / 2.5 MB
+  세션 이벤트      : 3 / 869.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          432
+  NETWORK_RESPONSE                         408
+  NETWORK_REQUEST_FINISHED                 406
+  PLAYER_STATE                              62
+  PLAYER_OBSERVATION                        42
+  PAGE_FOCUS_CHANGED                        38
+  NETWORK_REQUEST_FAILED                    14
+  SEPARATE_TAB_SCAN_FAILED                  12
+  FRAME_NAVIGATED                            6
+  NETWORK_REQUEST_STALLED                    5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 433 events | 840.1 KB
+    https://nooo43.tv/nnnn/top100.php?section=KR_MOVIE
+  nooo43.tv | 384 events | 645.7 KB
+    https://nooo43.tv/nnnn/program_view.php?id=6594
+  nooo43.tv | 389 events | 619.9 KB
+    https://nooo43.tv/nnnn/program_view.php?id=8942
+  nooo43.tv | 209 events | 389.8 KB
+    https://nooo43.tv/nnnn/program_list.php?section=en_movie
+  nooo43.tv | 24 events | 27.2 KB
+    https://nooo43.tv/all/program_list.php
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:42
+전체 이벤트        : 1,445
+이벤트 증가 속도   : 2.0 events/sec
+누적 저장 용량     : 2.5 MB
+  페이지 이벤트    : 1,442 / 2.5 MB
+  세션 이벤트      : 3 / 869.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          432
+  NETWORK_RESPONSE                         408
+  NETWORK_REQUEST_FINISHED                 406
+  PLAYER_STATE                              63
+  PLAYER_OBSERVATION                        43
+  PAGE_FOCUS_CHANGED                        38
+  NETWORK_REQUEST_FAILED                    14
+  SEPARATE_TAB_SCAN_FAILED                  12
+  FRAME_NAVIGATED                            6
+  NETWORK_REQUEST_STALLED                    6
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 433 events | 840.1 KB
+    https://nooo43.tv/nnnn/top100.php?section=KR_MOVIE
+  nooo43.tv | 385 events | 646.2 KB
+    https://nooo43.tv/nnnn/program_view.php?id=6594
+  nooo43.tv | 391 events | 638.0 KB
+    https://nooo43.tv/nnnn/program_view.php?id=8942
+  nooo43.tv | 209 events | 389.8 KB
+    https://nooo43.tv/nnnn/program_list.php?section=en_movie
+  nooo43.tv | 24 events | 27.2 KB
+    https://nooo43.tv/all/program_list.php
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:44
+전체 이벤트        : 1,456
+이벤트 증가 속도   : 7.1 events/sec
+누적 저장 용량     : 2.5 MB
+  페이지 이벤트    : 1,453 / 2.5 MB
+  세션 이벤트      : 3 / 869.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          432
+  NETWORK_RESPONSE                         408
+  NETWORK_REQUEST_FINISHED                 406
+  PLAYER_STATE                              66
+  PLAYER_OBSERVATION                        45
+  PAGE_FOCUS_CHANGED                        38
+  NETWORK_REQUEST_FAILED                    14
+  SEPARATE_TAB_SCAN_FAILED                  12
+  NETWORK_REQUEST_STALLED                   12
+  FRAME_NAVIGATED                            6
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 433 events | 840.1 KB
+    https://nooo43.tv/nnnn/top100.php?section=KR_MOVIE
+  nooo43.tv | 396 events | 660.7 KB
+    https://nooo43.tv/nnnn/program_view.php?id=8942
+  nooo43.tv | 385 events | 646.2 KB
+    https://nooo43.tv/nnnn/program_view.php?id=6594
+  nooo43.tv | 215 events | 395.6 KB
+    https://nooo43.tv/nnnn/program_list.php?section=en_movie
+  nooo43.tv | 24 events | 27.2 KB
+    https://nooo43.tv/all/program_list.php
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:45
+전체 이벤트        : 1,457
+이벤트 증가 속도   : 0.7 events/sec
+누적 저장 용량     : 2.5 MB
+  페이지 이벤트    : 1,454 / 2.5 MB
+  세션 이벤트      : 3 / 869.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          432
+  NETWORK_RESPONSE                         408
+  NETWORK_REQUEST_FINISHED                 406
+  PLAYER_STATE                              67
+  PLAYER_OBSERVATION                        45
+  PAGE_FOCUS_CHANGED                        38
+  NETWORK_REQUEST_FAILED                    14
+  SEPARATE_TAB_SCAN_FAILED                  12
+  NETWORK_REQUEST_STALLED                   12
+  FRAME_NAVIGATED                            6
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 433 events | 840.1 KB
+    https://nooo43.tv/nnnn/top100.php?section=KR_MOVIE
+  nooo43.tv | 397 events | 661.2 KB
+    https://nooo43.tv/nnnn/program_view.php?id=8942
+  nooo43.tv | 385 events | 646.2 KB
+    https://nooo43.tv/nnnn/program_view.php?id=6594
+  nooo43.tv | 215 events | 395.6 KB
+    https://nooo43.tv/nnnn/program_list.php?section=en_movie
+  nooo43.tv | 24 events | 27.2 KB
+    https://nooo43.tv/all/program_list.php
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:47
+전체 이벤트        : 1,458
+이벤트 증가 속도   : 0.7 events/sec
+누적 저장 용량     : 2.5 MB
+  페이지 이벤트    : 1,455 / 2.5 MB
+  세션 이벤트      : 3 / 869.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          432
+  NETWORK_RESPONSE                         408
+  NETWORK_REQUEST_FINISHED                 406
+  PLAYER_STATE                              68
+  PLAYER_OBSERVATION                        45
+  PAGE_FOCUS_CHANGED                        38
+  NETWORK_REQUEST_FAILED                    14
+  SEPARATE_TAB_SCAN_FAILED                  12
+  NETWORK_REQUEST_STALLED                   12
+  FRAME_NAVIGATED                            6
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 433 events | 840.1 KB
+    https://nooo43.tv/nnnn/top100.php?section=KR_MOVIE
+  nooo43.tv | 398 events | 661.7 KB
+    https://nooo43.tv/nnnn/program_view.php?id=8942
+  nooo43.tv | 385 events | 646.2 KB
+    https://nooo43.tv/nnnn/program_view.php?id=6594
+  nooo43.tv | 215 events | 395.6 KB
+    https://nooo43.tv/nnnn/program_list.php?section=en_movie
+  nooo43.tv | 24 events | 27.2 KB
+    https://nooo43.tv/all/program_list.php
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:48
+전체 이벤트        : 1,464
+이벤트 증가 속도   : 3.8 events/sec
+누적 저장 용량     : 2.5 MB
+  페이지 이벤트    : 1,461 / 2.5 MB
+  세션 이벤트      : 3 / 869.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          432
+  NETWORK_RESPONSE                         408
+  NETWORK_REQUEST_FINISHED                 406
+  PLAYER_STATE                              71
+  PLAYER_OBSERVATION                        46
+  PAGE_FOCUS_CHANGED                        38
+  SEPARATE_TAB_SCAN_FAILED                  14
+  NETWORK_REQUEST_FAILED                    14
+  NETWORK_REQUEST_STALLED                   12
+  FRAME_NAVIGATED                            6
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 433 events | 840.1 KB
+    https://nooo43.tv/nnnn/top100.php?section=KR_MOVIE
+  nooo43.tv | 404 events | 668.1 KB
+    https://nooo43.tv/nnnn/program_view.php?id=8942
+  nooo43.tv | 385 events | 646.2 KB
+    https://nooo43.tv/nnnn/program_view.php?id=6594
+  nooo43.tv | 215 events | 395.6 KB
+    https://nooo43.tv/nnnn/program_list.php?section=en_movie
+  nooo43.tv | 24 events | 27.2 KB
+    https://nooo43.tv/all/program_list.php
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:50
+전체 이벤트        : 1,477
+이벤트 증가 속도   : 8.6 events/sec
+누적 저장 용량     : 2.5 MB
+  페이지 이벤트    : 1,474 / 2.5 MB
+  세션 이벤트      : 3 / 869.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          436
+  NETWORK_RESPONSE                         412
+  NETWORK_REQUEST_FINISHED                 410
+  PLAYER_STATE                              72
+  PLAYER_OBSERVATION                        46
+  PAGE_FOCUS_CHANGED                        38
+  SEPARATE_TAB_SCAN_FAILED                  14
+  NETWORK_REQUEST_FAILED                    14
+  NETWORK_REQUEST_STALLED                   12
+  FRAME_NAVIGATED                            6
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 433 events | 840.1 KB
+    https://nooo43.tv/nnnn/top100.php?section=KR_MOVIE
+  nooo43.tv | 417 events | 685.0 KB
+    https://nooo43.tv/nnnn/program_view.php?id=8942
+  nooo43.tv | 385 events | 646.2 KB
+    https://nooo43.tv/nnnn/program_view.php?id=6594
+  nooo43.tv | 215 events | 395.6 KB
+    https://nooo43.tv/nnnn/program_list.php?section=en_movie
+  nooo43.tv | 24 events | 27.2 KB
+    https://nooo43.tv/all/program_list.php
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:52
+전체 이벤트        : 1,483
+이벤트 증가 속도   : 3.9 events/sec
+누적 저장 용량     : 2.5 MB
+  페이지 이벤트    : 1,480 / 2.5 MB
+  세션 이벤트      : 3 / 869.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          436
+  NETWORK_RESPONSE                         412
+  NETWORK_REQUEST_FINISHED                 410
+  PLAYER_STATE                              76
+  PLAYER_OBSERVATION                        48
+  PAGE_FOCUS_CHANGED                        38
+  SEPARATE_TAB_SCAN_FAILED                  14
+  NETWORK_REQUEST_FAILED                    14
+  NETWORK_REQUEST_STALLED                   12
+  FRAME_NAVIGATED                            6
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 433 events | 840.1 KB
+    https://nooo43.tv/nnnn/top100.php?section=KR_MOVIE
+  nooo43.tv | 423 events | 694.1 KB
+    https://nooo43.tv/nnnn/program_view.php?id=8942
+  nooo43.tv | 385 events | 646.2 KB
+    https://nooo43.tv/nnnn/program_view.php?id=6594
+  nooo43.tv | 215 events | 395.6 KB
+    https://nooo43.tv/nnnn/program_list.php?section=en_movie
+  nooo43.tv | 24 events | 27.2 KB
+    https://nooo43.tv/all/program_list.php
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:53
+전체 이벤트        : 1,484
+이벤트 증가 속도   : 0.7 events/sec
+누적 저장 용량     : 2.5 MB
+  페이지 이벤트    : 1,481 / 2.5 MB
+  세션 이벤트      : 3 / 869.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          436
+  NETWORK_RESPONSE                         412
+  NETWORK_REQUEST_FINISHED                 410
+  PLAYER_STATE                              77
+  PLAYER_OBSERVATION                        48
+  PAGE_FOCUS_CHANGED                        38
+  SEPARATE_TAB_SCAN_FAILED                  14
+  NETWORK_REQUEST_FAILED                    14
+  NETWORK_REQUEST_STALLED                   12
+  FRAME_NAVIGATED                            6
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 433 events | 840.1 KB
+    https://nooo43.tv/nnnn/top100.php?section=KR_MOVIE
+  nooo43.tv | 424 events | 694.5 KB
+    https://nooo43.tv/nnnn/program_view.php?id=8942
+  nooo43.tv | 385 events | 646.2 KB
+    https://nooo43.tv/nnnn/program_view.php?id=6594
+  nooo43.tv | 215 events | 395.6 KB
+    https://nooo43.tv/nnnn/program_list.php?section=en_movie
+  nooo43.tv | 24 events | 27.2 KB
+    https://nooo43.tv/all/program_list.php
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:55
+전체 이벤트        : 1,755
+이벤트 증가 속도   : 128.1 events/sec
+누적 저장 용량     : 2.9 MB
+  페이지 이벤트    : 1,752 / 2.9 MB
+  세션 이벤트      : 3 / 869.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          512
+  NETWORK_RESPONSE                         504
+  NETWORK_REQUEST_FINISHED                 501
+  PLAYER_STATE                              80
+  PLAYER_OBSERVATION                        50
+  PAGE_FOCUS_CHANGED                        39
+  NETWORK_REQUEST_FAILED                    15
+  SEPARATE_TAB_SCAN_FAILED                  14
+  NETWORK_REQUEST_STALLED                   12
+  FRAME_NAVIGATED                            8
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 695 events | 1.1 MB
+    https://nooo43.tv/nnnn/program_view.php?id=8942
+  nooo43.tv | 433 events | 840.1 KB
+    https://nooo43.tv/nnnn/top100.php?section=KR_MOVIE
+  nooo43.tv | 385 events | 646.2 KB
+    https://nooo43.tv/nnnn/program_view.php?id=6594
+  nooo43.tv | 215 events | 395.6 KB
+    https://nooo43.tv/nnnn/program_list.php?section=en_movie
+  nooo43.tv | 24 events | 27.2 KB
+    https://nooo43.tv/all/program_list.php
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:57
+전체 이벤트        : 1,815
+이벤트 증가 속도   : 39.2 events/sec
+누적 저장 용량     : 3.0 MB
+  페이지 이벤트    : 1,812 / 3.0 MB
+  세션 이벤트      : 3 / 869.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          544
+  NETWORK_RESPONSE                         513
+  NETWORK_REQUEST_FINISHED                 510
+  PLAYER_STATE                              82
+  PLAYER_OBSERVATION                        52
+  PAGE_FOCUS_CHANGED                        41
+  NETWORK_REQUEST_FAILED                    17
+  SEPARATE_TAB_SCAN_FAILED                  16
+  NETWORK_REQUEST_STALLED                   12
+  FRAME_NAVIGATED                            8
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 755 events | 1.2 MB
+    https://nooo43.tv/nnnn/program_view.php?id=8942
+  nooo43.tv | 433 events | 840.1 KB
+    https://nooo43.tv/nnnn/top100.php?section=KR_MOVIE
+  nooo43.tv | 385 events | 646.2 KB
+    https://nooo43.tv/nnnn/program_view.php?id=6594
+  nooo43.tv | 215 events | 395.6 KB
+    https://nooo43.tv/nnnn/program_list.php?section=en_movie
+  nooo43.tv | 24 events | 27.2 KB
+    https://nooo43.tv/all/program_list.php
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:58
+전체 이벤트        : 1,851
+이벤트 증가 속도   : 23.3 events/sec
+누적 저장 용량     : 3.1 MB
+  페이지 이벤트    : 1,848 / 3.1 MB
+  세션 이벤트      : 3 / 869.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          550
+  NETWORK_RESPONSE                         522
+  NETWORK_REQUEST_FINISHED                 519
+  PLAYER_STATE                              85
+  PLAYER_OBSERVATION                        55
+  PAGE_FOCUS_CHANGED                        45
+  NETWORK_REQUEST_FAILED                    18
+  SEPARATE_TAB_SCAN_FAILED                  16
+  NETWORK_REQUEST_STALLED                   12
+  FRAME_NAVIGATED                            8
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 791 events | 1.3 MB
+    https://nooo43.tv/nnnn/program_view.php?id=8942
+  nooo43.tv | 433 events | 840.1 KB
+    https://nooo43.tv/nnnn/top100.php?section=KR_MOVIE
+  nooo43.tv | 385 events | 646.2 KB
+    https://nooo43.tv/nnnn/program_view.php?id=6594
+  nooo43.tv | 215 events | 395.6 KB
+    https://nooo43.tv/nnnn/program_list.php?section=en_movie
+  nooo43.tv | 24 events | 27.2 KB
+    https://nooo43.tv/all/program_list.php
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:00
+전체 이벤트        : 1,858
+이벤트 증가 속도   : 4.6 events/sec
+누적 저장 용량     : 3.1 MB
+  페이지 이벤트    : 1,855 / 3.1 MB
+  세션 이벤트      : 3 / 869.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          552
+  NETWORK_RESPONSE                         522
+  NETWORK_REQUEST_FINISHED                 519
+  PLAYER_STATE                              86
+  PLAYER_OBSERVATION                        55
+  PAGE_FOCUS_CHANGED                        47
+  NETWORK_REQUEST_FAILED                    20
+  SEPARATE_TAB_SCAN_FAILED                  16
+  NETWORK_REQUEST_STALLED                   12
+  FRAME_NAVIGATED                            8
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 798 events | 1.3 MB
+    https://nooo43.tv/nnnn/program_view.php?id=8942
+  nooo43.tv | 433 events | 840.1 KB
+    https://nooo43.tv/nnnn/top100.php?section=KR_MOVIE
+  nooo43.tv | 385 events | 646.2 KB
+    https://nooo43.tv/nnnn/program_view.php?id=6594
+  nooo43.tv | 215 events | 395.6 KB
+    https://nooo43.tv/nnnn/program_list.php?section=en_movie
+  nooo43.tv | 24 events | 27.2 KB
+    https://nooo43.tv/all/program_list.php
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:01
+전체 이벤트        : 1,867
+이벤트 증가 속도   : 5.8 events/sec
+누적 저장 용량     : 3.1 MB
+  페이지 이벤트    : 1,864 / 3.1 MB
+  세션 이벤트      : 3 / 869.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          553
+  NETWORK_RESPONSE                         522
+  NETWORK_REQUEST_FINISHED                 519
+  PLAYER_STATE                              89
+  PLAYER_OBSERVATION                        56
+  PAGE_FOCUS_CHANGED                        50
+  NETWORK_REQUEST_FAILED                    21
+  SEPARATE_TAB_SCAN_FAILED                  16
+  NETWORK_REQUEST_STALLED                   12
+  FRAME_NAVIGATED                            8
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 807 events | 1.3 MB
+    https://nooo43.tv/nnnn/program_view.php?id=8942
+  nooo43.tv | 433 events | 840.1 KB
+    https://nooo43.tv/nnnn/top100.php?section=KR_MOVIE
+  nooo43.tv | 385 events | 646.2 KB
+    https://nooo43.tv/nnnn/program_view.php?id=6594
+  nooo43.tv | 215 events | 395.6 KB
+    https://nooo43.tv/nnnn/program_list.php?section=en_movie
+  nooo43.tv | 24 events | 27.2 KB
+    https://nooo43.tv/all/program_list.php
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:03
+전체 이벤트        : 1,868
+이벤트 증가 속도   : 0.7 events/sec
+누적 저장 용량     : 3.1 MB
+  페이지 이벤트    : 1,865 / 3.1 MB
+  세션 이벤트      : 3 / 869.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          553
+  NETWORK_RESPONSE                         522
+  NETWORK_REQUEST_FINISHED                 519
+  PLAYER_STATE                              90
+  PLAYER_OBSERVATION                        56
+  PAGE_FOCUS_CHANGED                        50
+  NETWORK_REQUEST_FAILED                    21
+  SEPARATE_TAB_SCAN_FAILED                  16
+  NETWORK_REQUEST_STALLED                   12
+  FRAME_NAVIGATED                            8
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 808 events | 1.3 MB
+    https://nooo43.tv/nnnn/program_view.php?id=8942
+  nooo43.tv | 433 events | 840.1 KB
+    https://nooo43.tv/nnnn/top100.php?section=KR_MOVIE
+  nooo43.tv | 385 events | 646.2 KB
+    https://nooo43.tv/nnnn/program_view.php?id=6594
+  nooo43.tv | 215 events | 395.6 KB
+    https://nooo43.tv/nnnn/program_list.php?section=en_movie
+  nooo43.tv | 24 events | 27.2 KB
+    https://nooo43.tv/all/program_list.php
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:04
+전체 이벤트        : 1,872
+이벤트 증가 속도   : 2.6 events/sec
+누적 저장 용량     : 3.2 MB
+  페이지 이벤트    : 1,869 / 3.2 MB
+  세션 이벤트      : 3 / 869.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          553
+  NETWORK_RESPONSE                         522
+  NETWORK_REQUEST_FINISHED                 519
+  PLAYER_STATE                              91
+  PLAYER_OBSERVATION                        57
+  PAGE_FOCUS_CHANGED                        50
+  NETWORK_REQUEST_FAILED                    21
+  SEPARATE_TAB_SCAN_FAILED                  18
+  NETWORK_REQUEST_STALLED                   12
+  FRAME_NAVIGATED                            8
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 812 events | 1.3 MB
+    https://nooo43.tv/nnnn/program_view.php?id=8942
+  nooo43.tv | 433 events | 840.1 KB
+    https://nooo43.tv/nnnn/top100.php?section=KR_MOVIE
+  nooo43.tv | 385 events | 646.2 KB
+    https://nooo43.tv/nnnn/program_view.php?id=6594
+  nooo43.tv | 215 events | 395.6 KB
+    https://nooo43.tv/nnnn/program_list.php?section=en_movie
+  nooo43.tv | 24 events | 27.2 KB
+    https://nooo43.tv/all/program_list.php
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:06
+전체 이벤트        : 1,880
+이벤트 증가 속도   : 5.2 events/sec
+누적 저장 용량     : 3.2 MB
+  페이지 이벤트    : 1,877 / 3.2 MB
+  세션 이벤트      : 3 / 869.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          553
+  NETWORK_RESPONSE                         522
+  NETWORK_REQUEST_FINISHED                 519
+  PLAYER_STATE                              95
+  PLAYER_OBSERVATION                        61
+  PAGE_FOCUS_CHANGED                        50
+  NETWORK_REQUEST_FAILED                    21
+  SEPARATE_TAB_SCAN_FAILED                  18
+  NETWORK_REQUEST_STALLED                   12
+  FRAME_NAVIGATED                            8
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 820 events | 1.3 MB
+    https://nooo43.tv/nnnn/program_view.php?id=8942
+  nooo43.tv | 433 events | 840.1 KB
+    https://nooo43.tv/nnnn/top100.php?section=KR_MOVIE
+  nooo43.tv | 385 events | 646.2 KB
+    https://nooo43.tv/nnnn/program_view.php?id=6594
+  nooo43.tv | 215 events | 395.6 KB
+    https://nooo43.tv/nnnn/program_list.php?section=en_movie
+  nooo43.tv | 24 events | 27.2 KB
+    https://nooo43.tv/all/program_list.php
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:07
+전체 이벤트        : 1,883
+이벤트 증가 속도   : 2.0 events/sec
+누적 저장 용량     : 3.2 MB
+  페이지 이벤트    : 1,880 / 3.2 MB
+  세션 이벤트      : 3 / 869.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          553
+  NETWORK_RESPONSE                         522
+  NETWORK_REQUEST_FINISHED                 519
+  PLAYER_STATE                              97
+  PLAYER_OBSERVATION                        62
+  PAGE_FOCUS_CHANGED                        50
+  NETWORK_REQUEST_FAILED                    21
+  SEPARATE_TAB_SCAN_FAILED                  18
+  NETWORK_REQUEST_STALLED                   12
+  FRAME_NAVIGATED                            8
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  nooo43.tv | 823 events | 1.3 MB
+    https://nooo43.tv/nnnn/program_view.php?id=8942
+  nooo43.tv | 433 events | 840.1 KB
+    https://nooo43.tv/nnnn/top100.php?section=KR_MOVIE
+  nooo43.tv | 385 events | 646.2 KB
+    https://nooo43.tv/nnnn/program_view.php?id=6594
+  nooo43.tv | 215 events | 395.6 KB
+    https://nooo43.tv/nnnn/program_list.php?section=en_movie
+  nooo43.tv | 24 events | 27.2 KB
+    https://nooo43.tv/all/program_list.php
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+
+[1/6] 세션 종료 요청을 기록했습니다.
+
+---------------- 종료 처리 시작 ----------------
+[2/6] PlayerObserver 종료 완료.
+[3/6] Chrome Beta 브라우저는 종료하지 않고 V3 리스너만 분리합니다.
+[3/6] V3 리스너 분리 완료. (진행 중 callback=0)
+[3/6] 진행 중 네트워크 callback 정리 완료.
+[4/6] Collector 종료 처리 완료.
+Playwright 연결 종료 완료. callback 정리 완료.
+[5/6] 이벤트 flush, manifest.json 및 summary.json 저장 완료.
+[6/6] 수집 결과 오프라인 분석 및 보고서 생성 중...
+V37 품질 검증: 14개 항목 / 검토 1개
+검증 페이지: G:\VideoInspector_V3\results\analysis_20261207_134138_6dcfbbf3\analysis\quality_dashboard.html
+[6/6] 분석 완료: G:\VideoInspector_V3\results\analysis_20261207_134138_6dcfbbf3\analysis
+       HTML 보고서: G:\VideoInspector_V3\results\analysis_20261207_134138_6dcfbbf3\analysis\report.html
+       Markdown 보고서: G:\VideoInspector_V3\results\analysis_20261207_134138_6dcfbbf3\analysis\report.md
+       이벤트=1896 / 사이트=1 / Player=3 / 미디어 후보=18
+-----------------------------------------------
+분석 종료: 정상
+결과 폴더: G:\VideoInspector_V3\results\analysis_20261207_134138_6dcfbbf3

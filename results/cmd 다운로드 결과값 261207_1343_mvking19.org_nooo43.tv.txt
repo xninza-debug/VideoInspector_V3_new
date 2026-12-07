@@ -1,0 +1,136 @@
+==============================================================================
+          VideoInspector V3 - Download Manager V37
+       Two-stage protection/media evidence preflight + conservative download test
+==============================================================================
+
+검색한 분석 세션 : 2개
+후보가 있는 세션 : 2개
+통합 다운로드 후보: 4개
+
+
+==============================================================================
+VideoInspector V3 V34 - 사이트/영상별 다운로드 목록
+==============================================================================
+다운로드 후보 : 4개
+------------------------------------------------------------------------------
+[1] 사이트      : nooo43.tv
+    영상 제목   : 친절한 금자씨 다시보기 - 누누티비
+    미디어 서버 : noonoo-e133.b-cdn.net
+
+[2] 사이트      : nooo43.tv
+    영상 제목   : 오디세이 다시보기 - 누누티비
+    미디어 서버 : noonoo-e133.b-cdn.net
+
+[3] 사이트      : mvking19.org
+    영상 제목   : 아메리칸 비치 하우스 (2015) - 본편 - 무비킹
+    미디어 서버 : player.pongping.top
+
+[4] 사이트      : mvking19.org
+    영상 제목   : 아메리칸 슬라이스 (2012) - 본편 - 무비킹
+    미디어 서버 : player.pongping.top
+
+보호 방식 사전진단 JSON: G:\VideoInspector_V3\downloads\_reports\protection_preflight_20261207_134301.json
+보호 방식 사전진단 TXT : G:\VideoInspector_V3\downloads\_reports\protection_preflight_20261207_134301.txt
+상세 후보 정보 저장: G:\VideoInspector_V3\downloads\_reports\download_candidate_details_261207_134304.json
+상세 텍스트 기록 저장: G:\VideoInspector_V3\downloads\_reports\download_candidate_details_261207_134304.txt
+
+[보호 방식 사전진단 요약]
+[1] nooo43.tv | 친절한 금자씨 다시보기 - 누누티비 | UNKNOWN | UNKNOWN_NEEDS_MORE_EVIDENCE
+[2] nooo43.tv | 오디세이 다시보기 - 누누티비 | UNKNOWN | UNKNOWN_NEEDS_MORE_EVIDENCE
+[3] mvking19.org | 아메리칸 비치 하우스 (2015) - 본편 - 무비킹 | AES128_CONFIRMED | PROTECTION_FOUND_MEDIA_UNCONFIRMED
+[4] mvking19.org | 아메리칸 슬라이스 (2012) - 본편 - 무비킹 | AES128_CONFIRMED | PROTECTION_FOUND_MEDIA_UNCONFIRMED
+다운로드 방식을 선택하세요.
+  [1] 후보 하나 선택 다운로드
+  [2] 전체 다운로드 가능 후보 순차 다운로드 (4개)
+  [Q] 종료
+선택: 
+==============================================================================
+다운로드 진행: 1/4
+분석 출처 세션: analysis_20261207_134138_6dcfbbf3
+==============================================================================
+
+---------------- 다운로드 테스트 시작 ----------------
+사이트    : nooo43.tv
+영상 제목 : 친절한 금자씨 다시보기 - 누누티비
+원본 페이지: https://nooo43.tv/nnnn/program_view.php?id=6594
+Candidate : UNKNOWN_CANDIDATE
+Type      : ★★★ 실제 MP4 후보
+URL       : https://noonoo-e133.b-cdn.net/251001/9e885c1dac17f8fba5ad8a7a4efeb923218d4fdde266e0e37c2ced278499a470.mp4
+병렬 구간 : 최대 8개 (서버 Range 지원 확인 시)
+재시도    : 일시적 연결 오류 및 HTTP 5xx 최대 2회
+Cookie    : 실제 값 저장/재전달 안 함 (브라우저 관측 여부만 진단)
+Authorization: 실제 값 저장/재전달 안 함
+403/429   : 자동 재시도하지 않고 요청 맥락 차이 기록
+500/502/503/504: 최대 2회 재시도
+저장 위치: G:\VideoInspector_V3\downloads\analysis_20261207_134138_6dcfbbf3\nooo43.tv\친절한 금자씨 다시보기 - 누누티비__001\친절한 금자씨 다시보기 - 누누티비.mp4
+
+---------------- 테스트 완료 ----------------
+최종 결과 : DOWNLOAD_BLOCKED
+HTTP       : 403
+받은 크기  : 0 bytes
+파일 검사  : None
+결과 JSON  : G:\VideoInspector_V3\downloads\analysis_20261207_134138_6dcfbbf3\nooo43.tv\친절한 금자씨 다시보기 - 누누티비__001\download_result.json
+
+후보 결과: DOWNLOAD_BLOCKED
+
+==============================================================================
+다운로드 진행: 2/4
+분석 출처 세션: analysis_20261207_134138_6dcfbbf3
+==============================================================================
+
+---------------- 다운로드 테스트 시작 ----------------
+사이트    : nooo43.tv
+영상 제목 : 오디세이 다시보기 - 누누티비
+원본 페이지: https://nooo43.tv/nnnn/program_view.php?id=8942
+Candidate : UNKNOWN_CANDIDATE
+Type      : ★★★ 실제 MP4 후보
+URL       : https://noonoo-e133.b-cdn.net/261206/9162ddd0da05ac74a46de60eefe06f050e68bdc07f8f50f06f3d7a636a97f09b.mp4
+병렬 구간 : 최대 8개 (서버 Range 지원 확인 시)
+재시도    : 일시적 연결 오류 및 HTTP 5xx 최대 2회
+Cookie    : 실제 값 저장/재전달 안 함 (브라우저 관측 여부만 진단)
+Authorization: 실제 값 저장/재전달 안 함
+403/429   : 자동 재시도하지 않고 요청 맥락 차이 기록
+500/502/503/504: 최대 2회 재시도
+저장 위치: G:\VideoInspector_V3\downloads\analysis_20261207_134138_6dcfbbf3\nooo43.tv\오디세이 다시보기 - 누누티비__002\오디세이 다시보기 - 누누티비.mp4
+
+---------------- 테스트 완료 ----------------
+최종 결과 : DOWNLOAD_BLOCKED
+HTTP       : 403
+받은 크기  : 0 bytes
+파일 검사  : None
+결과 JSON  : G:\VideoInspector_V3\downloads\analysis_20261207_134138_6dcfbbf3\nooo43.tv\오디세이 다시보기 - 누누티비__002\download_result.json
+
+후보 결과: DOWNLOAD_BLOCKED
+
+==============================================================================
+다운로드 진행: 3/4
+분석 출처 세션: analysis_20261207_134005_7a8fda09
+==============================================================================
+\nHLS 결과: ENCRYPTED_OR_KEYED_STREAM
+세그먼트: 0/0
+받은 크기: 0 bytes
+검증: 미확인
+오류: RuntimeError: Playlist declares encryption/key signaling; diagnostic recorded. No key retrieval, license exchange, or decryption is performed.
+결과 JSON: G:\VideoInspector_V3\downloads\analysis_20261207_134005_7a8fda09\mvking19.org\아메리칸 비치 하우스 (2015) - 본편 - 무비킹__003\download_result.json
+후보 결과: ENCRYPTED_OR_KEYED_STREAM
+
+==============================================================================
+다운로드 진행: 4/4
+분석 출처 세션: analysis_20261207_134005_7a8fda09
+==============================================================================
+\nHLS 결과: ENCRYPTED_OR_KEYED_STREAM
+세그먼트: 0/0
+받은 크기: 0 bytes
+검증: 미확인
+오류: RuntimeError: Playlist declares encryption/key signaling; diagnostic recorded. No key retrieval, license exchange, or decryption is performed.
+결과 JSON: G:\VideoInspector_V3\downloads\analysis_20261207_134005_7a8fda09\mvking19.org\아메리칸 슬라이스 (2012) - 본편 - 무비킹__004\download_result.json
+후보 결과: ENCRYPTED_OR_KEYED_STREAM
+
+==============================================================================
+전체 다운로드 처리 완료: 4개 | 성공: 0개 | 기타/실패: 4개
+일괄 결과 요약: G:\VideoInspector_V3\downloads\_batches\download_batch_261207_134309.json
+품질 검증 페이지 갱신:
+  - {'session': 'analysis_20261207_134005_7a8fda09', 'review_count': 0, 'download_failure_count': 2}
+  - {'session': 'analysis_20261207_134138_6dcfbbf3', 'review_count': 0, 'download_failure_count': 2}
+저장 위치: G:\VideoInspector_V3\downloads
+==============================================================================

@@ -1,0 +1,179 @@
+{
+  "session_id": "6dcfbbf396f9494e8931a08c7ec76942",
+  "lossless_raw_events": true,
+  "aggregation_or_drop_in_raw_stream": false,
+  "chunking_enabled": true,
+  "max_bytes": 614400,
+  "max_events": 0,
+  "chunk_size_policy": "614400 byte limit; max_events disabled by default",
+  "total_chunks": 1,
+  "total_events": 1896,
+  "root_event_count": 9,
+  "page_attributed_event_count": 1887,
+  "root_stream_contains_page_event_copies": false,
+  "site_page_event_files": {
+    "nooo43.tv": {
+      "all_program_list.php__8ab5e5bde6": [
+        "sites\\nooo43.tv\\all_program_list.php__8ab5e5bde6\\events_0001.jsonl"
+      ],
+      "nnnn_top100.php__aed85aa082": [
+        "sites\\nooo43.tv\\nnnn_top100.php__aed85aa082\\events_0001.jsonl",
+        "sites\\nooo43.tv\\nnnn_top100.php__aed85aa082\\events_0002.jsonl"
+      ],
+      "nnnn_program_view.php__23387c00ef": [
+        "sites\\nooo43.tv\\nnnn_program_view.php__23387c00ef\\events_0001.jsonl",
+        "sites\\nooo43.tv\\nnnn_program_view.php__23387c00ef\\events_0002.jsonl"
+      ],
+      "nnnn_program_list.php__c4f29ee579": [
+        "sites\\nooo43.tv\\nnnn_program_list.php__c4f29ee579\\events_0001.jsonl"
+      ],
+      "nnnn_program_view.php__cb30d5dd1a": [
+        "sites\\nooo43.tv\\nnnn_program_view.php__cb30d5dd1a\\events_0001.jsonl",
+        "sites\\nooo43.tv\\nnnn_program_view.php__cb30d5dd1a\\events_0002.jsonl",
+        "sites\\nooo43.tv\\nnnn_program_view.php__cb30d5dd1a\\events_0003.jsonl"
+      ]
+    }
+  },
+  "site_page_event_chunks": {
+    "nooo43.tv": {
+      "all_program_list.php__8ab5e5bde6": {
+        "page_url": "https://nooo43.tv/all/program_list.php",
+        "chunks": [
+          "sites\\nooo43.tv\\all_program_list.php__8ab5e5bde6\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\nooo43.tv\\all_program_list.php__8ab5e5bde6\\events_0001.jsonl",
+            "first_sequence": 2,
+            "last_sequence": 818,
+            "event_count": 24,
+            "bytes": 27894
+          }
+        ],
+        "total_events": 24,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "nnnn_top100.php__aed85aa082": {
+        "page_url": "https://nooo43.tv/nnnn/top100.php?section=KR_MOVIE",
+        "chunks": [
+          "sites\\nooo43.tv\\nnnn_top100.php__aed85aa082\\events_0001.jsonl",
+          "sites\\nooo43.tv\\nnnn_top100.php__aed85aa082\\events_0002.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\nooo43.tv\\nnnn_top100.php__aed85aa082\\events_0001.jsonl",
+            "first_sequence": 27,
+            "last_sequence": 323,
+            "event_count": 297,
+            "bytes": 612098
+          },
+          {
+            "file": "sites\\nooo43.tv\\nnnn_top100.php__aed85aa082\\events_0002.jsonl",
+            "first_sequence": 324,
+            "last_sequence": 834,
+            "event_count": 136,
+            "bytes": 248167
+          }
+        ],
+        "total_events": 433,
+        "total_chunks": 2,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "nnnn_program_view.php__23387c00ef": {
+        "page_url": "https://nooo43.tv/nnnn/program_view.php?id=6594",
+        "chunks": [
+          "sites\\nooo43.tv\\nnnn_program_view.php__23387c00ef\\events_0001.jsonl",
+          "sites\\nooo43.tv\\nnnn_program_view.php__23387c00ef\\events_0002.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\nooo43.tv\\nnnn_program_view.php__23387c00ef\\events_0001.jsonl",
+            "first_sequence": 456,
+            "last_sequence": 822,
+            "event_count": 366,
+            "bytes": 610320
+          },
+          {
+            "file": "sites\\nooo43.tv\\nnnn_program_view.php__23387c00ef\\events_0002.jsonl",
+            "first_sequence": 823,
+            "last_sequence": 1445,
+            "event_count": 19,
+            "bytes": 51436
+          }
+        ],
+        "total_events": 385,
+        "total_chunks": 2,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "nnnn_program_list.php__c4f29ee579": {
+        "page_url": "https://nooo43.tv/nnnn/program_list.php?section=en_movie",
+        "chunks": [
+          "sites\\nooo43.tv\\nnnn_program_list.php__c4f29ee579\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\nooo43.tv\\nnnn_program_list.php__c4f29ee579\\events_0001.jsonl",
+            "first_sequence": 845,
+            "last_sequence": 1455,
+            "event_count": 215,
+            "bytes": 405057
+          }
+        ],
+        "total_events": 215,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "nnnn_program_view.php__cb30d5dd1a": {
+        "page_url": "https://nooo43.tv/nnnn/program_view.php?id=8942",
+        "chunks": [
+          "sites\\nooo43.tv\\nnnn_program_view.php__cb30d5dd1a\\events_0001.jsonl",
+          "sites\\nooo43.tv\\nnnn_program_view.php__cb30d5dd1a\\events_0002.jsonl",
+          "sites\\nooo43.tv\\nnnn_program_view.php__cb30d5dd1a\\events_0003.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\nooo43.tv\\nnnn_program_view.php__cb30d5dd1a\\events_0001.jsonl",
+            "first_sequence": 1054,
+            "last_sequence": 1438,
+            "event_count": 385,
+            "bytes": 612118
+          },
+          {
+            "file": "sites\\nooo43.tv\\nnnn_program_view.php__cb30d5dd1a\\events_0002.jsonl",
+            "first_sequence": 1439,
+            "last_sequence": 1806,
+            "event_count": 361,
+            "bytes": 613830
+          },
+          {
+            "file": "sites\\nooo43.tv\\nnnn_program_view.php__cb30d5dd1a\\events_0003.jsonl",
+            "first_sequence": 1807,
+            "last_sequence": 1890,
+            "event_count": 84,
+            "bytes": 185931
+          }
+        ],
+        "total_events": 830,
+        "total_chunks": 3,
+        "max_bytes": 614400,
+        "max_events": 0
+      }
+    }
+  },
+  "chunks": [
+    {
+      "file": "events_0001.jsonl",
+      "first_sequence": 1,
+      "last_sequence": 1896,
+      "event_count": 9,
+      "bytes": 2362
+    }
+  ],
+  "storage_close_errors": [],
+  "storage_close_verified": true
+}
