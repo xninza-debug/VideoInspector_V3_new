@@ -1,0 +1,2414 @@
+{
+  "schema_version": "23.0",
+  "media_candidate_count": 123,
+  "items": [
+    {
+      "request_id": "req-00000001",
+      "url": "blob:https://cokcok33.com/e09f4a11-1c83-4a13-8d2b-79bb4cb81983",
+      "page_title": "콕콕티비: 영화, 드라마, 예능, 애니 무료 다시보기 사이트",
+      "category": "SCRIPT",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "BLOB_SOURCE_UNRESOLVED",
+      "download_confirmed": false,
+      "reasons": [
+        "Blob URL은 브라우저 내부 참조이며 원본 네트워크 미디어 주소를 대신하지 않음"
+      ],
+      "required_next_checks": [
+        "동일 페이지·프레임·재생 시간대의 HLS/DASH/MP4 요청과 연결",
+        "MediaSource/SourceBuffer 및 세그먼트 관계 확인"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000002",
+      "url": "blob:https://cokcok33.com/b22918fe-c176-4f7a-9637-a287cf9a503f",
+      "page_title": "콕콕티비: 영화, 드라마, 예능, 애니 무료 다시보기 사이트",
+      "category": "SCRIPT",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "BLOB_SOURCE_UNRESOLVED",
+      "download_confirmed": false,
+      "reasons": [
+        "Blob URL은 브라우저 내부 참조이며 원본 네트워크 미디어 주소를 대신하지 않음"
+      ],
+      "required_next_checks": [
+        "동일 페이지·프레임·재생 시간대의 HLS/DASH/MP4 요청과 연결",
+        "MediaSource/SourceBuffer 및 세그먼트 관계 확인"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000003",
+      "url": "https://edge-hls.growcdnssedge.com/hls/79182041/master/79182041_240p.m3u8",
+      "page_title": "콕콕티비: 영화, 드라마, 예능, 애니 무료 다시보기 사이트",
+      "category": "MEDIA_MANIFEST",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "STREAM_CANDIDATE_VALIDATION_REQUIRED",
+      "download_confirmed": false,
+      "reasons": [
+        "HLS/DASH 매니페스트 응답이 확인됨"
+      ],
+      "required_next_checks": [
+        "매니페스트의 변형 스트림·세그먼트·초기화 세그먼트·자막 참조를 확인",
+        "필요한 쿠키·헤더·토큰 및 만료 조건 확인",
+        "모든 필수 세그먼트 접근과 재생/병합 가능성 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000004",
+      "url": "https://edge-hls.growcdnssedge.com/hls/228410114/master/228410114_240p.m3u8",
+      "page_title": "콕콕티비: 영화, 드라마, 예능, 애니 무료 다시보기 사이트",
+      "category": "MEDIA_MANIFEST",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "STREAM_CANDIDATE_VALIDATION_REQUIRED",
+      "download_confirmed": false,
+      "reasons": [
+        "HLS/DASH 매니페스트 응답이 확인됨"
+      ],
+      "required_next_checks": [
+        "매니페스트의 변형 스트림·세그먼트·초기화 세그먼트·자막 참조를 확인",
+        "필요한 쿠키·헤더·토큰 및 만료 조건 확인",
+        "모든 필수 세그먼트 접근과 재생/병합 가능성 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000005",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-33/79182041/79182041_240p.m3u8?playlistType=standard&preferredVideoCodec=h264",
+      "page_title": "콕콕티비: 영화, 드라마, 예능, 애니 무료 다시보기 사이트",
+      "category": "MEDIA_MANIFEST",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "STREAM_CANDIDATE_VALIDATION_REQUIRED",
+      "download_confirmed": false,
+      "reasons": [
+        "HLS/DASH 매니페스트 응답이 확인됨"
+      ],
+      "required_next_checks": [
+        "매니페스트의 변형 스트림·세그먼트·초기화 세그먼트·자막 참조를 확인",
+        "필요한 쿠키·헤더·토큰 및 만료 조건 확인",
+        "모든 필수 세그먼트 접근과 재생/병합 가능성 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000006",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-31/228410114/228410114_240p.m3u8?playlistType=standard&preferredVideoCodec=h264",
+      "page_title": "콕콕티비: 영화, 드라마, 예능, 애니 무료 다시보기 사이트",
+      "category": "MEDIA_MANIFEST",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "STREAM_CANDIDATE_VALIDATION_REQUIRED",
+      "download_confirmed": false,
+      "reasons": [
+        "HLS/DASH 매니페스트 응답이 확인됨"
+      ],
+      "required_next_checks": [
+        "매니페스트의 변형 스트림·세그먼트·초기화 세그먼트·자막 참조를 확인",
+        "필요한 쿠키·헤더·토큰 및 만료 조건 확인",
+        "모든 필수 세그먼트 접근과 재생/병합 가능성 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000007",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-31/228410114/228410114_240p_h264_init_vsH6M5HHI3ndFX4c.mp4",
+      "page_title": "콕콕티비: 영화, 드라마, 예능, 애니 무료 다시보기 사이트",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000008",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-31/228410114/228410114_240p_h264_1687_0oZU5TmotemTbf1a_1796699058.mp4",
+      "page_title": "콕콕티비: 영화, 드라마, 예능, 애니 무료 다시보기 사이트",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000009",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-31/228410114/228410114_240p_h264_1688_MWsZkgNlBSA1UuqZ_1796699060.mp4",
+      "page_title": "콕콕티비: 영화, 드라마, 예능, 애니 무료 다시보기 사이트",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000010",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-31/228410114/228410114_240p_h264_1689_kXihlPUor4kJiOf9_1796699062.mp4",
+      "page_title": "콕콕티비: 영화, 드라마, 예능, 애니 무료 다시보기 사이트",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000011",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-33/79182041/79182041_240p_h264_init_S5XbwQtDsqdV1K4j.mp4",
+      "page_title": "콕콕티비: 영화, 드라마, 예능, 애니 무료 다시보기 사이트",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000012",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-33/79182041/79182041_240p_h264_75_SYVW0FoBjtlURDWt_1796699059.mp4",
+      "page_title": "콕콕티비: 영화, 드라마, 예능, 애니 무료 다시보기 사이트",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000013",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-33/79182041/79182041_240p_h264_76_c6pt8Qn90R0iWHwS_1796699061.mp4",
+      "page_title": "콕콕티비: 영화, 드라마, 예능, 애니 무료 다시보기 사이트",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000014",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-33/79182041/79182041_240p_h264_77_ZwwTytngXX9DUmsl_1796699063.mp4",
+      "page_title": "콕콕티비: 영화, 드라마, 예능, 애니 무료 다시보기 사이트",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000015",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-31/228410114/228410114_240p.m3u8?playlistType=standard&preferredVideoCodec=h264",
+      "page_title": "콕콕티비: 영화, 드라마, 예능, 애니 무료 다시보기 사이트",
+      "category": "MEDIA_MANIFEST",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "STREAM_CANDIDATE_VALIDATION_REQUIRED",
+      "download_confirmed": false,
+      "reasons": [
+        "HLS/DASH 매니페스트 응답이 확인됨"
+      ],
+      "required_next_checks": [
+        "매니페스트의 변형 스트림·세그먼트·초기화 세그먼트·자막 참조를 확인",
+        "필요한 쿠키·헤더·토큰 및 만료 조건 확인",
+        "모든 필수 세그먼트 접근과 재생/병합 가능성 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000016",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-31/228410114/228410114_240p_h264_1690_qxOYgcxS8ddvmzVT_1796699064.mp4",
+      "page_title": "콕콕티비: 영화, 드라마, 예능, 애니 무료 다시보기 사이트",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000017",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-33/79182041/79182041_240p.m3u8?playlistType=standard&preferredVideoCodec=h264",
+      "page_title": "콕콕티비: 영화, 드라마, 예능, 애니 무료 다시보기 사이트",
+      "category": "MEDIA_MANIFEST",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "STREAM_CANDIDATE_VALIDATION_REQUIRED",
+      "download_confirmed": false,
+      "reasons": [
+        "HLS/DASH 매니페스트 응답이 확인됨"
+      ],
+      "required_next_checks": [
+        "매니페스트의 변형 스트림·세그먼트·초기화 세그먼트·자막 참조를 확인",
+        "필요한 쿠키·헤더·토큰 및 만료 조건 확인",
+        "모든 필수 세그먼트 접근과 재생/병합 가능성 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000018",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-33/79182041/79182041_240p_h264_78_Wf4s3PG4RnvWI5sc_1796699065.mp4",
+      "page_title": "콕콕티비: 영화, 드라마, 예능, 애니 무료 다시보기 사이트",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000019",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-31/228410114/228410114_240p.m3u8?playlistType=standard&preferredVideoCodec=h264",
+      "page_title": "콕콕티비: 영화, 드라마, 예능, 애니 무료 다시보기 사이트",
+      "category": "MEDIA_MANIFEST",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "STREAM_CANDIDATE_VALIDATION_REQUIRED",
+      "download_confirmed": false,
+      "reasons": [
+        "HLS/DASH 매니페스트 응답이 확인됨"
+      ],
+      "required_next_checks": [
+        "매니페스트의 변형 스트림·세그먼트·초기화 세그먼트·자막 참조를 확인",
+        "필요한 쿠키·헤더·토큰 및 만료 조건 확인",
+        "모든 필수 세그먼트 접근과 재생/병합 가능성 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000020",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-31/228410114/228410114_240p_h264_1691_zekJubxppNjx0sTJ_1796699066.mp4",
+      "page_title": "콕콕티비: 영화, 드라마, 예능, 애니 무료 다시보기 사이트",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000021",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-33/79182041/79182041_240p.m3u8?playlistType=standard&preferredVideoCodec=h264",
+      "page_title": "콕콕티비: 영화, 드라마, 예능, 애니 무료 다시보기 사이트",
+      "category": "MEDIA_MANIFEST",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "STREAM_CANDIDATE_VALIDATION_REQUIRED",
+      "download_confirmed": false,
+      "reasons": [
+        "HLS/DASH 매니페스트 응답이 확인됨"
+      ],
+      "required_next_checks": [
+        "매니페스트의 변형 스트림·세그먼트·초기화 세그먼트·자막 참조를 확인",
+        "필요한 쿠키·헤더·토큰 및 만료 조건 확인",
+        "모든 필수 세그먼트 접근과 재생/병합 가능성 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000022",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-33/79182041/79182041_240p_h264_79_JNsx7vigRcX0Sh39_1796699067.mp4",
+      "page_title": "콕콕티비: 영화, 드라마, 예능, 애니 무료 다시보기 사이트",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000023",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-31/228410114/228410114_240p.m3u8?playlistType=standard&preferredVideoCodec=h264",
+      "page_title": "콕콕티비: 영화, 드라마, 예능, 애니 무료 다시보기 사이트",
+      "category": "MEDIA_MANIFEST",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "STREAM_CANDIDATE_VALIDATION_REQUIRED",
+      "download_confirmed": false,
+      "reasons": [
+        "HLS/DASH 매니페스트 응답이 확인됨"
+      ],
+      "required_next_checks": [
+        "매니페스트의 변형 스트림·세그먼트·초기화 세그먼트·자막 참조를 확인",
+        "필요한 쿠키·헤더·토큰 및 만료 조건 확인",
+        "모든 필수 세그먼트 접근과 재생/병합 가능성 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000024",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-31/228410114/228410114_240p_h264_1692_5dWz13XFeMH9P3IE_1796699068.mp4",
+      "page_title": "콕콕티비: 영화, 드라마, 예능, 애니 무료 다시보기 사이트",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000025",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-33/79182041/79182041_240p.m3u8?playlistType=standard&preferredVideoCodec=h264",
+      "page_title": "콕콕티비: 영화, 드라마, 예능, 애니 무료 다시보기 사이트",
+      "category": "MEDIA_MANIFEST",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "STREAM_CANDIDATE_VALIDATION_REQUIRED",
+      "download_confirmed": false,
+      "reasons": [
+        "HLS/DASH 매니페스트 응답이 확인됨"
+      ],
+      "required_next_checks": [
+        "매니페스트의 변형 스트림·세그먼트·초기화 세그먼트·자막 참조를 확인",
+        "필요한 쿠키·헤더·토큰 및 만료 조건 확인",
+        "모든 필수 세그먼트 접근과 재생/병합 가능성 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000026",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-33/79182041/79182041_240p_h264_80_Ml3ZAh6xiJBHUOh6_1796699069.mp4",
+      "page_title": "콕콕티비: 영화, 드라마, 예능, 애니 무료 다시보기 사이트",
+      "category": "MEDIA_FILE",
+      "http_status": null,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "INSUFFICIENT_MEDIA_EVIDENCE",
+      "download_confirmed": false,
+      "reasons": [
+        "현재 기록만으로 다운로드 대상 본 영상임을 입증하지 못함",
+        "성공한 2xx 응답이 확인되지 않았거나 응답 상태가 없음"
+      ],
+      "required_next_checks": [
+        "실제 재생 시점의 네트워크 요청·응답 추가 관찰",
+        "광고/미리보기와 본 영상 전환 이벤트 및 플레이어 연결 확인",
+        "요청 실패 원인, 리다이렉트, 접근 제한 및 인증 상태 확인"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000111",
+      "url": "blob:https://cokcok33.com/a4bcdc8c-edbc-4c31-a1f2-23a911852177",
+      "page_title": "한국영화 다시보기 - 콕콕티비",
+      "category": "SCRIPT",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "BLOB_SOURCE_UNRESOLVED",
+      "download_confirmed": false,
+      "reasons": [
+        "Blob URL은 브라우저 내부 참조이며 원본 네트워크 미디어 주소를 대신하지 않음"
+      ],
+      "required_next_checks": [
+        "동일 페이지·프레임·재생 시간대의 HLS/DASH/MP4 요청과 연결",
+        "MediaSource/SourceBuffer 및 세그먼트 관계 확인"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000118",
+      "url": "blob:https://cokcok33.com/08eb7a95-6d3e-4436-9873-5257f63371c6",
+      "page_title": "한국영화 다시보기 - 콕콕티비",
+      "category": "SCRIPT",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "BLOB_SOURCE_UNRESOLVED",
+      "download_confirmed": false,
+      "reasons": [
+        "Blob URL은 브라우저 내부 참조이며 원본 네트워크 미디어 주소를 대신하지 않음"
+      ],
+      "required_next_checks": [
+        "동일 페이지·프레임·재생 시간대의 HLS/DASH/MP4 요청과 연결",
+        "MediaSource/SourceBuffer 및 세그먼트 관계 확인"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000119",
+      "url": "blob:https://cokcok33.com/f13c6f77-3585-4d88-9213-32234037e1f6",
+      "page_title": "한국영화 다시보기 - 콕콕티비",
+      "category": "SCRIPT",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "BLOB_SOURCE_UNRESOLVED",
+      "download_confirmed": false,
+      "reasons": [
+        "Blob URL은 브라우저 내부 참조이며 원본 네트워크 미디어 주소를 대신하지 않음"
+      ],
+      "required_next_checks": [
+        "동일 페이지·프레임·재생 시간대의 HLS/DASH/MP4 요청과 연결",
+        "MediaSource/SourceBuffer 및 세그먼트 관계 확인"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000120",
+      "url": "https://edge-hls.growcdnssedge.com/hls/79182041/master/79182041_240p.m3u8",
+      "page_title": "한국영화 다시보기 - 콕콕티비",
+      "category": "MEDIA_MANIFEST",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "STREAM_CANDIDATE_VALIDATION_REQUIRED",
+      "download_confirmed": false,
+      "reasons": [
+        "HLS/DASH 매니페스트 응답이 확인됨"
+      ],
+      "required_next_checks": [
+        "매니페스트의 변형 스트림·세그먼트·초기화 세그먼트·자막 참조를 확인",
+        "필요한 쿠키·헤더·토큰 및 만료 조건 확인",
+        "모든 필수 세그먼트 접근과 재생/병합 가능성 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000121",
+      "url": "https://edge-hls.growcdnssedge.com/hls/228410114/master/228410114_240p.m3u8",
+      "page_title": "한국영화 다시보기 - 콕콕티비",
+      "category": "MEDIA_MANIFEST",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "STREAM_CANDIDATE_VALIDATION_REQUIRED",
+      "download_confirmed": false,
+      "reasons": [
+        "HLS/DASH 매니페스트 응답이 확인됨"
+      ],
+      "required_next_checks": [
+        "매니페스트의 변형 스트림·세그먼트·초기화 세그먼트·자막 참조를 확인",
+        "필요한 쿠키·헤더·토큰 및 만료 조건 확인",
+        "모든 필수 세그먼트 접근과 재생/병합 가능성 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000122",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-33/79182041/79182041_240p.m3u8?playlistType=standard&preferredVideoCodec=h264",
+      "page_title": "한국영화 다시보기 - 콕콕티비",
+      "category": "MEDIA_MANIFEST",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "STREAM_CANDIDATE_VALIDATION_REQUIRED",
+      "download_confirmed": false,
+      "reasons": [
+        "HLS/DASH 매니페스트 응답이 확인됨"
+      ],
+      "required_next_checks": [
+        "매니페스트의 변형 스트림·세그먼트·초기화 세그먼트·자막 참조를 확인",
+        "필요한 쿠키·헤더·토큰 및 만료 조건 확인",
+        "모든 필수 세그먼트 접근과 재생/병합 가능성 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000123",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-31/228410114/228410114_240p.m3u8?playlistType=standard&preferredVideoCodec=h264",
+      "page_title": "한국영화 다시보기 - 콕콕티비",
+      "category": "MEDIA_MANIFEST",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "STREAM_CANDIDATE_VALIDATION_REQUIRED",
+      "download_confirmed": false,
+      "reasons": [
+        "HLS/DASH 매니페스트 응답이 확인됨"
+      ],
+      "required_next_checks": [
+        "매니페스트의 변형 스트림·세그먼트·초기화 세그먼트·자막 참조를 확인",
+        "필요한 쿠키·헤더·토큰 및 만료 조건 확인",
+        "모든 필수 세그먼트 접근과 재생/병합 가능성 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000124",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-33/79182041/79182041_240p_h264_init_S5XbwQtDsqdV1K4j.mp4",
+      "page_title": "한국영화 다시보기 - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000125",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-33/79182041/79182041_240p_h264_79_JNsx7vigRcX0Sh39_1796699067.mp4",
+      "page_title": "한국영화 다시보기 - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000126",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-33/79182041/79182041_240p_h264_80_Ml3ZAh6xiJBHUOh6_1796699069.mp4",
+      "page_title": "한국영화 다시보기 - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000127",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-33/79182041/79182041_240p_h264_81_2BEfuuER4ypIihMf_1796699071.mp4",
+      "page_title": "한국영화 다시보기 - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000128",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-31/228410114/228410114_240p_h264_init_vsH6M5HHI3ndFX4c.mp4",
+      "page_title": "한국영화 다시보기 - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000129",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-31/228410114/228410114_240p_h264_1692_5dWz13XFeMH9P3IE_1796699068.mp4",
+      "page_title": "한국영화 다시보기 - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000130",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-31/228410114/228410114_240p_h264_1693_ssRG3LEK4JbTpSBf_1796699070.mp4",
+      "page_title": "한국영화 다시보기 - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000131",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-31/228410114/228410114_240p_h264_1694_yeXxvqbqCbkxIPKR_1796699072.mp4",
+      "page_title": "한국영화 다시보기 - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000132",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-33/79182041/79182041_240p.m3u8?playlistType=standard&preferredVideoCodec=h264",
+      "page_title": "한국영화 다시보기 - 콕콕티비",
+      "category": "MEDIA_MANIFEST",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "STREAM_CANDIDATE_VALIDATION_REQUIRED",
+      "download_confirmed": false,
+      "reasons": [
+        "HLS/DASH 매니페스트 응답이 확인됨"
+      ],
+      "required_next_checks": [
+        "매니페스트의 변형 스트림·세그먼트·초기화 세그먼트·자막 참조를 확인",
+        "필요한 쿠키·헤더·토큰 및 만료 조건 확인",
+        "모든 필수 세그먼트 접근과 재생/병합 가능성 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000133",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-31/228410114/228410114_240p.m3u8?playlistType=standard&preferredVideoCodec=h264",
+      "page_title": "한국영화 다시보기 - 콕콕티비",
+      "category": "MEDIA_MANIFEST",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "STREAM_CANDIDATE_VALIDATION_REQUIRED",
+      "download_confirmed": false,
+      "reasons": [
+        "HLS/DASH 매니페스트 응답이 확인됨"
+      ],
+      "required_next_checks": [
+        "매니페스트의 변형 스트림·세그먼트·초기화 세그먼트·자막 참조를 확인",
+        "필요한 쿠키·헤더·토큰 및 만료 조건 확인",
+        "모든 필수 세그먼트 접근과 재생/병합 가능성 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000134",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-33/79182041/79182041_240p_h264_82_QvW60TEzRnoHt8Vt_1796699073.mp4",
+      "page_title": "한국영화 다시보기 - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000135",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-31/228410114/228410114_240p_h264_1695_uOTz787j987xRrzZ_1796699074.mp4",
+      "page_title": "한국영화 다시보기 - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000210",
+      "url": "blob:https://cokcok33.com/670c661d-02f9-4055-87b7-bb65365c7584",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "SCRIPT",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "BLOB_SOURCE_UNRESOLVED",
+      "download_confirmed": false,
+      "reasons": [
+        "Blob URL은 브라우저 내부 참조이며 원본 네트워크 미디어 주소를 대신하지 않음"
+      ],
+      "required_next_checks": [
+        "동일 페이지·프레임·재생 시간대의 HLS/DASH/MP4 요청과 연결",
+        "MediaSource/SourceBuffer 및 세그먼트 관계 확인"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000223",
+      "url": "blob:https://cokcok33.com/e02171ef-6e54-4874-bea4-027b72ff5ff6",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "SCRIPT",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "BLOB_SOURCE_UNRESOLVED",
+      "download_confirmed": false,
+      "reasons": [
+        "Blob URL은 브라우저 내부 참조이며 원본 네트워크 미디어 주소를 대신하지 않음"
+      ],
+      "required_next_checks": [
+        "동일 페이지·프레임·재생 시간대의 HLS/DASH/MP4 요청과 연결",
+        "MediaSource/SourceBuffer 및 세그먼트 관계 확인"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000224",
+      "url": "https://edge-hls.growcdnssedge.com/hls/79182041/master/79182041_240p.m3u8",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_MANIFEST",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "STREAM_CANDIDATE_VALIDATION_REQUIRED",
+      "download_confirmed": false,
+      "reasons": [
+        "HLS/DASH 매니페스트 응답이 확인됨"
+      ],
+      "required_next_checks": [
+        "매니페스트의 변형 스트림·세그먼트·초기화 세그먼트·자막 참조를 확인",
+        "필요한 쿠키·헤더·토큰 및 만료 조건 확인",
+        "모든 필수 세그먼트 접근과 재생/병합 가능성 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000225",
+      "url": "blob:https://cokcok33.com/f543194d-4351-4dda-a800-70d825a1c043",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "SCRIPT",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "BLOB_SOURCE_UNRESOLVED",
+      "download_confirmed": false,
+      "reasons": [
+        "Blob URL은 브라우저 내부 참조이며 원본 네트워크 미디어 주소를 대신하지 않음"
+      ],
+      "required_next_checks": [
+        "동일 페이지·프레임·재생 시간대의 HLS/DASH/MP4 요청과 연결",
+        "MediaSource/SourceBuffer 및 세그먼트 관계 확인"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000226",
+      "url": "https://edge-hls.growcdnssedge.com/hls/228410114/master/228410114_240p.m3u8",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_MANIFEST",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "STREAM_CANDIDATE_VALIDATION_REQUIRED",
+      "download_confirmed": false,
+      "reasons": [
+        "HLS/DASH 매니페스트 응답이 확인됨"
+      ],
+      "required_next_checks": [
+        "매니페스트의 변형 스트림·세그먼트·초기화 세그먼트·자막 참조를 확인",
+        "필요한 쿠키·헤더·토큰 및 만료 조건 확인",
+        "모든 필수 세그먼트 접근과 재생/병합 가능성 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000227",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-33/79182041/79182041_240p.m3u8?playlistType=standard&preferredVideoCodec=h264",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_MANIFEST",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "STREAM_CANDIDATE_VALIDATION_REQUIRED",
+      "download_confirmed": false,
+      "reasons": [
+        "HLS/DASH 매니페스트 응답이 확인됨"
+      ],
+      "required_next_checks": [
+        "매니페스트의 변형 스트림·세그먼트·초기화 세그먼트·자막 참조를 확인",
+        "필요한 쿠키·헤더·토큰 및 만료 조건 확인",
+        "모든 필수 세그먼트 접근과 재생/병합 가능성 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000228",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-31/228410114/228410114_240p.m3u8?playlistType=standard&preferredVideoCodec=h264",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_MANIFEST",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "STREAM_CANDIDATE_VALIDATION_REQUIRED",
+      "download_confirmed": false,
+      "reasons": [
+        "HLS/DASH 매니페스트 응답이 확인됨"
+      ],
+      "required_next_checks": [
+        "매니페스트의 변형 스트림·세그먼트·초기화 세그먼트·자막 참조를 확인",
+        "필요한 쿠키·헤더·토큰 및 만료 조건 확인",
+        "모든 필수 세그먼트 접근과 재생/병합 가능성 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000229",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-33/79182041/79182041_240p_h264_init_S5XbwQtDsqdV1K4j.mp4",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000230",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-33/79182041/79182041_240p_h264_82_QvW60TEzRnoHt8Vt_1796699073.mp4",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000231",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-33/79182041/79182041_240p_h264_83_bgxYhaiDDwojK9NS_1796699075.mp4",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000232",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-33/79182041/79182041_240p_h264_84_Dp3LHYASKIsSnkYr_1796699077.mp4",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000233",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-31/228410114/228410114_240p_h264_init_vsH6M5HHI3ndFX4c.mp4",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000234",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-31/228410114/228410114_240p_h264_1695_uOTz787j987xRrzZ_1796699074.mp4",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000235",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-31/228410114/228410114_240p_h264_1696_Aehuw9OqYe1XrnyT_1796699076.mp4",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000236",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-31/228410114/228410114_240p_h264_1697_VCcjfN10rnMd5Qr5_1796699078.mp4",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000237",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-33/79182041/79182041_240p.m3u8?playlistType=standard&preferredVideoCodec=h264",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_MANIFEST",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "STREAM_CANDIDATE_VALIDATION_REQUIRED",
+      "download_confirmed": false,
+      "reasons": [
+        "HLS/DASH 매니페스트 응답이 확인됨"
+      ],
+      "required_next_checks": [
+        "매니페스트의 변형 스트림·세그먼트·초기화 세그먼트·자막 참조를 확인",
+        "필요한 쿠키·헤더·토큰 및 만료 조건 확인",
+        "모든 필수 세그먼트 접근과 재생/병합 가능성 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000238",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-31/228410114/228410114_240p.m3u8?playlistType=standard&preferredVideoCodec=h264",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_MANIFEST",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "STREAM_CANDIDATE_VALIDATION_REQUIRED",
+      "download_confirmed": false,
+      "reasons": [
+        "HLS/DASH 매니페스트 응답이 확인됨"
+      ],
+      "required_next_checks": [
+        "매니페스트의 변형 스트림·세그먼트·초기화 세그먼트·자막 참조를 확인",
+        "필요한 쿠키·헤더·토큰 및 만료 조건 확인",
+        "모든 필수 세그먼트 접근과 재생/병합 가능성 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000239",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-33/79182041/79182041_240p_h264_85_AMkdWIdzKu4pVoWQ_1796699079.mp4",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000240",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-31/228410114/228410114_240p_h264_1698_xA9AfvBPyKuN6r5u_1796699080.mp4",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000249",
+      "url": "https://cdn1.cokcok.vip/assets/videos/htmp.mp4",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 206,
+      "player_relation_confidence": "UNKNOWN",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님",
+        "플레이어와 미디어 요청의 연결 신뢰도가 낮거나 확인되지 않음"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증",
+        "페이지·프레임·플레이어 ID와 요청 시각을 대조해 연결 근거 확보"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000252",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-33/79182041/79182041_240p.m3u8?playlistType=standard&preferredVideoCodec=h264",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_MANIFEST",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "STREAM_CANDIDATE_VALIDATION_REQUIRED",
+      "download_confirmed": false,
+      "reasons": [
+        "HLS/DASH 매니페스트 응답이 확인됨"
+      ],
+      "required_next_checks": [
+        "매니페스트의 변형 스트림·세그먼트·초기화 세그먼트·자막 참조를 확인",
+        "필요한 쿠키·헤더·토큰 및 만료 조건 확인",
+        "모든 필수 세그먼트 접근과 재생/병합 가능성 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000253",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-31/228410114/228410114_240p.m3u8?playlistType=standard&preferredVideoCodec=h264",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_MANIFEST",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "STREAM_CANDIDATE_VALIDATION_REQUIRED",
+      "download_confirmed": false,
+      "reasons": [
+        "HLS/DASH 매니페스트 응답이 확인됨"
+      ],
+      "required_next_checks": [
+        "매니페스트의 변형 스트림·세그먼트·초기화 세그먼트·자막 참조를 확인",
+        "필요한 쿠키·헤더·토큰 및 만료 조건 확인",
+        "모든 필수 세그먼트 접근과 재생/병합 가능성 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000254",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-33/79182041/79182041_240p_h264_86_kMPTPTekjgn5udfW_1796699081.mp4",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000255",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-31/228410114/228410114_240p_h264_1699_v8s0hZWmCRXoeE6h_1796699082.mp4",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000256",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-33/79182041/79182041_240p.m3u8?playlistType=standard&preferredVideoCodec=h264",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_MANIFEST",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "STREAM_CANDIDATE_VALIDATION_REQUIRED",
+      "download_confirmed": false,
+      "reasons": [
+        "HLS/DASH 매니페스트 응답이 확인됨"
+      ],
+      "required_next_checks": [
+        "매니페스트의 변형 스트림·세그먼트·초기화 세그먼트·자막 참조를 확인",
+        "필요한 쿠키·헤더·토큰 및 만료 조건 확인",
+        "모든 필수 세그먼트 접근과 재생/병합 가능성 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000257",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-31/228410114/228410114_240p.m3u8?playlistType=standard&preferredVideoCodec=h264",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_MANIFEST",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "STREAM_CANDIDATE_VALIDATION_REQUIRED",
+      "download_confirmed": false,
+      "reasons": [
+        "HLS/DASH 매니페스트 응답이 확인됨"
+      ],
+      "required_next_checks": [
+        "매니페스트의 변형 스트림·세그먼트·초기화 세그먼트·자막 참조를 확인",
+        "필요한 쿠키·헤더·토큰 및 만료 조건 확인",
+        "모든 필수 세그먼트 접근과 재생/병합 가능성 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000258",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-33/79182041/79182041_240p_h264_87_UQowJHKKUP4G1cb5_1796699083.mp4",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000259",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-31/228410114/228410114_240p_h264_1700_FcuMYGPtXb8OLzkn_1796699084.mp4",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000260",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-33/79182041/79182041_240p.m3u8?playlistType=standard&preferredVideoCodec=h264",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_MANIFEST",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "STREAM_CANDIDATE_VALIDATION_REQUIRED",
+      "download_confirmed": false,
+      "reasons": [
+        "HLS/DASH 매니페스트 응답이 확인됨"
+      ],
+      "required_next_checks": [
+        "매니페스트의 변형 스트림·세그먼트·초기화 세그먼트·자막 참조를 확인",
+        "필요한 쿠키·헤더·토큰 및 만료 조건 확인",
+        "모든 필수 세그먼트 접근과 재생/병합 가능성 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000261",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-31/228410114/228410114_240p.m3u8?playlistType=standard&preferredVideoCodec=h264",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_MANIFEST",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "STREAM_CANDIDATE_VALIDATION_REQUIRED",
+      "download_confirmed": false,
+      "reasons": [
+        "HLS/DASH 매니페스트 응답이 확인됨"
+      ],
+      "required_next_checks": [
+        "매니페스트의 변형 스트림·세그먼트·초기화 세그먼트·자막 참조를 확인",
+        "필요한 쿠키·헤더·토큰 및 만료 조건 확인",
+        "모든 필수 세그먼트 접근과 재생/병합 가능성 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000262",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-33/79182041/79182041_240p_h264_88_Akp0wBHplrPKGtrc_1796699085.mp4",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000263",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-31/228410114/228410114_240p_h264_1701_OfOINTAUN3HVM2S6_1796699086.mp4",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "CONFIRMED",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000264",
+      "url": "https://pangcdn6.xyz/5cfc24b5-f026-457a-a2f0-105112503232/playlist.txt",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_MANIFEST",
+      "http_status": 200,
+      "player_relation_confidence": "UNKNOWN",
+      "verdict": "STREAM_CANDIDATE_VALIDATION_REQUIRED",
+      "download_confirmed": false,
+      "reasons": [
+        "HLS/DASH 매니페스트 응답이 확인됨",
+        "플레이어와 미디어 요청의 연결 신뢰도가 낮거나 확인되지 않음"
+      ],
+      "required_next_checks": [
+        "매니페스트의 변형 스트림·세그먼트·초기화 세그먼트·자막 참조를 확인",
+        "필요한 쿠키·헤더·토큰 및 만료 조건 확인",
+        "모든 필수 세그먼트 접근과 재생/병합 가능성 검증",
+        "페이지·프레임·플레이어 ID와 요청 시각을 대조해 연결 근거 확보"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000266",
+      "url": "https://pangcdn6.xyz/5cfc24b5-f026-457a-a2f0-105112503232/1280x720/video.txt",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_MANIFEST",
+      "http_status": 200,
+      "player_relation_confidence": "UNKNOWN",
+      "verdict": "STREAM_CANDIDATE_VALIDATION_REQUIRED",
+      "download_confirmed": false,
+      "reasons": [
+        "HLS/DASH 매니페스트 응답이 확인됨",
+        "플레이어와 미디어 요청의 연결 신뢰도가 낮거나 확인되지 않음"
+      ],
+      "required_next_checks": [
+        "매니페스트의 변형 스트림·세그먼트·초기화 세그먼트·자막 참조를 확인",
+        "필요한 쿠키·헤더·토큰 및 만료 조건 확인",
+        "모든 필수 세그먼트 접근과 재생/병합 가능성 검증",
+        "페이지·프레임·플레이어 ID와 요청 시각을 대조해 연결 근거 확보"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000267",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-33/79182041/79182041_240p.m3u8?playlistType=standard&preferredVideoCodec=h264",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_MANIFEST",
+      "http_status": 200,
+      "player_relation_confidence": "PROBABLE",
+      "verdict": "STREAM_CANDIDATE_VALIDATION_REQUIRED",
+      "download_confirmed": false,
+      "reasons": [
+        "HLS/DASH 매니페스트 응답이 확인됨"
+      ],
+      "required_next_checks": [
+        "매니페스트의 변형 스트림·세그먼트·초기화 세그먼트·자막 참조를 확인",
+        "필요한 쿠키·헤더·토큰 및 만료 조건 확인",
+        "모든 필수 세그먼트 접근과 재생/병합 가능성 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000268",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-31/228410114/228410114_240p.m3u8?playlistType=standard&preferredVideoCodec=h264",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_MANIFEST",
+      "http_status": 200,
+      "player_relation_confidence": "PROBABLE",
+      "verdict": "STREAM_CANDIDATE_VALIDATION_REQUIRED",
+      "download_confirmed": false,
+      "reasons": [
+        "HLS/DASH 매니페스트 응답이 확인됨"
+      ],
+      "required_next_checks": [
+        "매니페스트의 변형 스트림·세그먼트·초기화 세그먼트·자막 참조를 확인",
+        "필요한 쿠키·헤더·토큰 및 만료 조건 확인",
+        "모든 필수 세그먼트 접근과 재생/병합 가능성 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000269",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-33/79182041/79182041_240p_h264_89_qFSLm5gQSRuwCfwT_1796699087.mp4",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "PROBABLE",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000270",
+      "url": "https://pangcdn6.xyz/5cfc24b5-f026-457a-a2f0-105112503232/1280x720/video0.bin",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "UNKNOWN",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님",
+        "플레이어와 미디어 요청의 연결 신뢰도가 낮거나 확인되지 않음"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증",
+        "페이지·프레임·플레이어 ID와 요청 시각을 대조해 연결 근거 확보"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000271",
+      "url": "https://pangcdn6.xyz/5cfc24b5-f026-457a-a2f0-105112503232/1280x720/video1.bin",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "UNKNOWN",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님",
+        "플레이어와 미디어 요청의 연결 신뢰도가 낮거나 확인되지 않음"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증",
+        "페이지·프레임·플레이어 ID와 요청 시각을 대조해 연결 근거 확보"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000272",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-31/228410114/228410114_240p_h264_1702_lAXNFRqfWv15nxNy_1796699088.mp4",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "PROBABLE",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000273",
+      "url": "https://pangcdn6.xyz/5cfc24b5-f026-457a-a2f0-105112503232/1280x720/video2.bin",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "UNKNOWN",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님",
+        "플레이어와 미디어 요청의 연결 신뢰도가 낮거나 확인되지 않음"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증",
+        "페이지·프레임·플레이어 ID와 요청 시각을 대조해 연결 근거 확보"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000274",
+      "url": "blob:https://cokcok.stream/e23c9b07-8af5-45f2-b83e-22d3eddbdff8",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "SCRIPT",
+      "http_status": 200,
+      "player_relation_confidence": "UNKNOWN",
+      "verdict": "BLOB_SOURCE_UNRESOLVED",
+      "download_confirmed": false,
+      "reasons": [
+        "Blob URL은 브라우저 내부 참조이며 원본 네트워크 미디어 주소를 대신하지 않음",
+        "플레이어와 미디어 요청의 연결 신뢰도가 낮거나 확인되지 않음"
+      ],
+      "required_next_checks": [
+        "동일 페이지·프레임·재생 시간대의 HLS/DASH/MP4 요청과 연결",
+        "MediaSource/SourceBuffer 및 세그먼트 관계 확인",
+        "페이지·프레임·플레이어 ID와 요청 시각을 대조해 연결 근거 확보"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000275",
+      "url": "https://pangcdn6.xyz/5cfc24b5-f026-457a-a2f0-105112503232/1280x720/video3.bin",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "UNKNOWN",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님",
+        "플레이어와 미디어 요청의 연결 신뢰도가 낮거나 확인되지 않음"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증",
+        "페이지·프레임·플레이어 ID와 요청 시각을 대조해 연결 근거 확보"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000276",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-33/79182041/79182041_240p.m3u8?playlistType=standard&preferredVideoCodec=h264",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_MANIFEST",
+      "http_status": 200,
+      "player_relation_confidence": "PROBABLE",
+      "verdict": "STREAM_CANDIDATE_VALIDATION_REQUIRED",
+      "download_confirmed": false,
+      "reasons": [
+        "HLS/DASH 매니페스트 응답이 확인됨"
+      ],
+      "required_next_checks": [
+        "매니페스트의 변형 스트림·세그먼트·초기화 세그먼트·자막 참조를 확인",
+        "필요한 쿠키·헤더·토큰 및 만료 조건 확인",
+        "모든 필수 세그먼트 접근과 재생/병합 가능성 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000277",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-31/228410114/228410114_240p.m3u8?playlistType=standard&preferredVideoCodec=h264",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_MANIFEST",
+      "http_status": 200,
+      "player_relation_confidence": "PROBABLE",
+      "verdict": "STREAM_CANDIDATE_VALIDATION_REQUIRED",
+      "download_confirmed": false,
+      "reasons": [
+        "HLS/DASH 매니페스트 응답이 확인됨"
+      ],
+      "required_next_checks": [
+        "매니페스트의 변형 스트림·세그먼트·초기화 세그먼트·자막 참조를 확인",
+        "필요한 쿠키·헤더·토큰 및 만료 조건 확인",
+        "모든 필수 세그먼트 접근과 재생/병합 가능성 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000278",
+      "url": "https://pangcdn6.xyz/5cfc24b5-f026-457a-a2f0-105112503232/1280x720/video8.bin",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "UNKNOWN",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님",
+        "플레이어와 미디어 요청의 연결 신뢰도가 낮거나 확인되지 않음"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증",
+        "페이지·프레임·플레이어 ID와 요청 시각을 대조해 연결 근거 확보"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000279",
+      "url": "https://pangcdn6.xyz/5cfc24b5-f026-457a-a2f0-105112503232/1280x720/video5.bin",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "UNKNOWN",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님",
+        "플레이어와 미디어 요청의 연결 신뢰도가 낮거나 확인되지 않음"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증",
+        "페이지·프레임·플레이어 ID와 요청 시각을 대조해 연결 근거 확보"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000280",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-33/79182041/79182041_240p_h264_90_yrNpVlLBsNjnAz6V_1796699089.mp4",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "PROBABLE",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000281",
+      "url": "https://media-hls.growcdnssedge.com/b-hls-31/228410114/228410114_240p_h264_1703_Cj0nD5T4whoOH4Az_1796699090.mp4",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "PROBABLE",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000284",
+      "url": "https://pangcdn6.xyz/5cfc24b5-f026-457a-a2f0-105112503232/1280x720/video145.bin",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "UNKNOWN",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님",
+        "플레이어와 미디어 요청의 연결 신뢰도가 낮거나 확인되지 않음"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증",
+        "페이지·프레임·플레이어 ID와 요청 시각을 대조해 연결 근거 확보"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000285",
+      "url": "https://pangcdn6.xyz/5cfc24b5-f026-457a-a2f0-105112503232/1280x720/video146.bin",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "UNKNOWN",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님",
+        "플레이어와 미디어 요청의 연결 신뢰도가 낮거나 확인되지 않음"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증",
+        "페이지·프레임·플레이어 ID와 요청 시각을 대조해 연결 근거 확보"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000286",
+      "url": "https://pangcdn6.xyz/5cfc24b5-f026-457a-a2f0-105112503232/1280x720/video147.bin",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 206,
+      "player_relation_confidence": "UNKNOWN",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님",
+        "플레이어와 미디어 요청의 연결 신뢰도가 낮거나 확인되지 않음"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증",
+        "페이지·프레임·플레이어 ID와 요청 시각을 대조해 연결 근거 확보"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000287",
+      "url": "https://pangcdn6.xyz/5cfc24b5-f026-457a-a2f0-105112503232/1280x720/video148.bin",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "UNKNOWN",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님",
+        "플레이어와 미디어 요청의 연결 신뢰도가 낮거나 확인되지 않음"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증",
+        "페이지·프레임·플레이어 ID와 요청 시각을 대조해 연결 근거 확보"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000288",
+      "url": "https://pangcdn6.xyz/5cfc24b5-f026-457a-a2f0-105112503232/1280x720/video149.bin",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 206,
+      "player_relation_confidence": "UNKNOWN",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님",
+        "플레이어와 미디어 요청의 연결 신뢰도가 낮거나 확인되지 않음"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증",
+        "페이지·프레임·플레이어 ID와 요청 시각을 대조해 연결 근거 확보"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000289",
+      "url": "https://pangcdn6.xyz/5cfc24b5-f026-457a-a2f0-105112503232/1280x720/video474.bin",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "UNKNOWN",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님",
+        "플레이어와 미디어 요청의 연결 신뢰도가 낮거나 확인되지 않음"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증",
+        "페이지·프레임·플레이어 ID와 요청 시각을 대조해 연결 근거 확보"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000290",
+      "url": "https://pangcdn6.xyz/5cfc24b5-f026-457a-a2f0-105112503232/1280x720/video475.bin",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "UNKNOWN",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님",
+        "플레이어와 미디어 요청의 연결 신뢰도가 낮거나 확인되지 않음"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증",
+        "페이지·프레임·플레이어 ID와 요청 시각을 대조해 연결 근거 확보"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000291",
+      "url": "https://pangcdn6.xyz/5cfc24b5-f026-457a-a2f0-105112503232/1280x720/video477.bin",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "UNKNOWN",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님",
+        "플레이어와 미디어 요청의 연결 신뢰도가 낮거나 확인되지 않음"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증",
+        "페이지·프레임·플레이어 ID와 요청 시각을 대조해 연결 근거 확보"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000292",
+      "url": "https://pangcdn6.xyz/5cfc24b5-f026-457a-a2f0-105112503232/1280x720/video478.bin",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 206,
+      "player_relation_confidence": "UNKNOWN",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님",
+        "플레이어와 미디어 요청의 연결 신뢰도가 낮거나 확인되지 않음"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증",
+        "페이지·프레임·플레이어 ID와 요청 시각을 대조해 연결 근거 확보"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000293",
+      "url": "https://pangcdn6.xyz/5cfc24b5-f026-457a-a2f0-105112503232/1280x720/video959.bin",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "UNKNOWN",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님",
+        "플레이어와 미디어 요청의 연결 신뢰도가 낮거나 확인되지 않음"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증",
+        "페이지·프레임·플레이어 ID와 요청 시각을 대조해 연결 근거 확보"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000294",
+      "url": "https://pangcdn6.xyz/5cfc24b5-f026-457a-a2f0-105112503232/1280x720/video960.bin",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "UNKNOWN",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님",
+        "플레이어와 미디어 요청의 연결 신뢰도가 낮거나 확인되지 않음"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증",
+        "페이지·프레임·플레이어 ID와 요청 시각을 대조해 연결 근거 확보"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000295",
+      "url": "https://pangcdn6.xyz/5cfc24b5-f026-457a-a2f0-105112503232/1280x720/video961.bin",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 206,
+      "player_relation_confidence": "UNKNOWN",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님",
+        "플레이어와 미디어 요청의 연결 신뢰도가 낮거나 확인되지 않음"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증",
+        "페이지·프레임·플레이어 ID와 요청 시각을 대조해 연결 근거 확보"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000296",
+      "url": "https://pangcdn6.xyz/5cfc24b5-f026-457a-a2f0-105112503232/1280x720/video962.bin",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "UNKNOWN",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님",
+        "플레이어와 미디어 요청의 연결 신뢰도가 낮거나 확인되지 않음"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증",
+        "페이지·프레임·플레이어 ID와 요청 시각을 대조해 연결 근거 확보"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000297",
+      "url": "https://pangcdn6.xyz/5cfc24b5-f026-457a-a2f0-105112503232/1280x720/video963.bin",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 206,
+      "player_relation_confidence": "UNKNOWN",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님",
+        "플레이어와 미디어 요청의 연결 신뢰도가 낮거나 확인되지 않음"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증",
+        "페이지·프레임·플레이어 ID와 요청 시각을 대조해 연결 근거 확보"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000298",
+      "url": "https://pangcdn6.xyz/5cfc24b5-f026-457a-a2f0-105112503232/1280x720/video1226.bin",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "UNKNOWN",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님",
+        "플레이어와 미디어 요청의 연결 신뢰도가 낮거나 확인되지 않음"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증",
+        "페이지·프레임·플레이어 ID와 요청 시각을 대조해 연결 근거 확보"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000299",
+      "url": "https://pangcdn6.xyz/5cfc24b5-f026-457a-a2f0-105112503232/1280x720/video1227.bin",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "UNKNOWN",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님",
+        "플레이어와 미디어 요청의 연결 신뢰도가 낮거나 확인되지 않음"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증",
+        "페이지·프레임·플레이어 ID와 요청 시각을 대조해 연결 근거 확보"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000300",
+      "url": "https://pangcdn6.xyz/5cfc24b5-f026-457a-a2f0-105112503232/1280x720/video1228.bin",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "UNKNOWN",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님",
+        "플레이어와 미디어 요청의 연결 신뢰도가 낮거나 확인되지 않음"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증",
+        "페이지·프레임·플레이어 ID와 요청 시각을 대조해 연결 근거 확보"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000301",
+      "url": "https://pangcdn6.xyz/5cfc24b5-f026-457a-a2f0-105112503232/1280x720/video1229.bin",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 206,
+      "player_relation_confidence": "UNKNOWN",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님",
+        "플레이어와 미디어 요청의 연결 신뢰도가 낮거나 확인되지 않음"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증",
+        "페이지·프레임·플레이어 ID와 요청 시각을 대조해 연결 근거 확보"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000302",
+      "url": "https://pangcdn6.xyz/5cfc24b5-f026-457a-a2f0-105112503232/1280x720/video1230.bin",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "UNKNOWN",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님",
+        "플레이어와 미디어 요청의 연결 신뢰도가 낮거나 확인되지 않음"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증",
+        "페이지·프레임·플레이어 ID와 요청 시각을 대조해 연결 근거 확보"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000303",
+      "url": "https://pangcdn6.xyz/5cfc24b5-f026-457a-a2f0-105112503232/1280x720/video1590.bin",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "UNKNOWN",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님",
+        "플레이어와 미디어 요청의 연결 신뢰도가 낮거나 확인되지 않음"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증",
+        "페이지·프레임·플레이어 ID와 요청 시각을 대조해 연결 근거 확보"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000304",
+      "url": "https://pangcdn6.xyz/5cfc24b5-f026-457a-a2f0-105112503232/1280x720/video1591.bin",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "UNKNOWN",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님",
+        "플레이어와 미디어 요청의 연결 신뢰도가 낮거나 확인되지 않음"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증",
+        "페이지·프레임·플레이어 ID와 요청 시각을 대조해 연결 근거 확보"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000305",
+      "url": "https://pangcdn6.xyz/5cfc24b5-f026-457a-a2f0-105112503232/1280x720/video1592.bin",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "UNKNOWN",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님",
+        "플레이어와 미디어 요청의 연결 신뢰도가 낮거나 확인되지 않음"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증",
+        "페이지·프레임·플레이어 ID와 요청 시각을 대조해 연결 근거 확보"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000306",
+      "url": "https://pangcdn6.xyz/5cfc24b5-f026-457a-a2f0-105112503232/1280x720/video1593.bin",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "UNKNOWN",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님",
+        "플레이어와 미디어 요청의 연결 신뢰도가 낮거나 확인되지 않음"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증",
+        "페이지·프레임·플레이어 ID와 요청 시각을 대조해 연결 근거 확보"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000307",
+      "url": "https://pangcdn6.xyz/5cfc24b5-f026-457a-a2f0-105112503232/1280x720/video1890.bin",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "UNKNOWN",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님",
+        "플레이어와 미디어 요청의 연결 신뢰도가 낮거나 확인되지 않음"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증",
+        "페이지·프레임·플레이어 ID와 요청 시각을 대조해 연결 근거 확보"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000308",
+      "url": "https://pangcdn6.xyz/5cfc24b5-f026-457a-a2f0-105112503232/1280x720/video1891.bin",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "UNKNOWN",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님",
+        "플레이어와 미디어 요청의 연결 신뢰도가 낮거나 확인되지 않음"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증",
+        "페이지·프레임·플레이어 ID와 요청 시각을 대조해 연결 근거 확보"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000309",
+      "url": "https://pangcdn6.xyz/5cfc24b5-f026-457a-a2f0-105112503232/1280x720/video1892.bin",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "UNKNOWN",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님",
+        "플레이어와 미디어 요청의 연결 신뢰도가 낮거나 확인되지 않음"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증",
+        "페이지·프레임·플레이어 ID와 요청 시각을 대조해 연결 근거 확보"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000310",
+      "url": "https://pangcdn6.xyz/5cfc24b5-f026-457a-a2f0-105112503232/1280x720/video1893.bin",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "UNKNOWN",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님",
+        "플레이어와 미디어 요청의 연결 신뢰도가 낮거나 확인되지 않음"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증",
+        "페이지·프레임·플레이어 ID와 요청 시각을 대조해 연결 근거 확보"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000311",
+      "url": "https://pangcdn6.xyz/5cfc24b5-f026-457a-a2f0-105112503232/1280x720/video1894.bin",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 200,
+      "player_relation_confidence": "UNKNOWN",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님",
+        "플레이어와 미디어 요청의 연결 신뢰도가 낮거나 확인되지 않음"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증",
+        "페이지·프레임·플레이어 ID와 요청 시각을 대조해 연결 근거 확보"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    },
+    {
+      "request_id": "req-00000312",
+      "url": "https://pangcdn6.xyz/5cfc24b5-f026-457a-a2f0-105112503232/1280x720/video1895.bin",
+      "page_title": "우상 다시보기 (초고화질) - 콕콕티비",
+      "category": "MEDIA_DATA",
+      "http_status": 206,
+      "player_relation_confidence": "UNKNOWN",
+      "verdict": "MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE",
+      "download_confirmed": false,
+      "reasons": [
+        "미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님",
+        "플레이어와 미디어 요청의 연결 신뢰도가 낮거나 확인되지 않음"
+      ],
+      "required_next_checks": [
+        "해당 요청이 본 영상 플레이어와 연결되는지 확인",
+        "Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인",
+        "인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증",
+        "페이지·프레임·플레이어 ID와 요청 시각을 대조해 연결 근거 확보"
+      ],
+      "important_limit": "네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요."
+    }
+  ],
+  "overall_rule": "실제 다운로드 테스트와 파일 무결성/재생 검증 전에는 다운로드 성공으로 판정하지 않음."
+}
