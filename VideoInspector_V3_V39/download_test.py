@@ -1,0 +1,1800 @@
+from __future__ import annotations
+
+import json
+import mimetypes
+from concurrent.futures import ThreadPoolExecutor, as_completed
+import re
+import sys
+import shutil
+import subprocess
+import time
+import urllib.error
+import urllib.request
+from pathlib import Path
+from urllib.parse import urlparse, unquote, urlsplit, urlunsplit
+
+from command_log import CommandLog
+from request_context_audit import summarize_headers, compare_context_summaries
+
+
+# ============================================================
+# VideoInspector V3 - Download Test V7
+#
+# Current project layout:
+#   G:\VideoInspector_V3
+#     ├─ download_test.py
+#     └─ results\
+#
+# This program is intentionally separate from main.py.
+# It uses the latest analysis/media_analysis.json and performs
+# a conservative real-download test for one user-selected URL.
+#
+# No Cookie / Authorization is sent.
+# No VPN/proxy control is performed.
+# No automatic retry is performed.
+# ============================================================
+
+PROJECT_ROOT = Path(__file__).resolve().parent
+RESULTS_ROOT = PROJECT_ROOT / "results"
+DOWNLOADS_ROOT = PROJECT_ROOT / "downloads"
+
+DIRECT_STATUSES = {
+    "STRONG_DIRECT_CANDIDATE",
+    "DIRECT_CANDIDATE",
+}
+
+MEDIA_CATEGORIES = {
+    "MEDIA_FILE",
+    "MEDIA_DATA",
+    "MEDIA_MANIFEST",
+    "MEDIA_SEGMENT",
+}
+
+VIDEO_MIME_PREFIXES = (
+    "video/",
+)
+
+HLS_MIMES = {
+    "application/vnd.apple.mpegurl",
+    "application/x-mpegurl",
+    "audio/mpegurl",
+    "audio/x-mpegurl",
+}
+
+PLAYER_ASSET_HOSTS = {
+    "cdn.plyr.io",
+}
+
+PLAYER_ASSET_NAMES = {
+    "blank.mp4",
+}
+
+MAX_DISPLAY_CANDIDATES = 200
+MAX_PARALLEL_RANGES = 8
+DOWNLOAD_CHUNK_SIZE = 1024 * 1024
+
+
+def safe_text(value, default=""):
+    if value is None:
+        return default
+    return str(value).strip()
+
+
+def safe_int(value, default=None):
+    try:
+        return int(value)
+    except (TypeError, ValueError):
+        return default
+
+
+def is_http_url(value):
+    return isinstance(value, str) and value.lower().startswith(("http://", "https://"))
+
+
+def host_from_url(url):
+    try:
+        return (urlparse(url).hostname or "").lower()
+    except Exception:
+        return ""
+
+
+def filename_from_url(url):
+    try:
+        name = Path(unquote(urlparse(url).path)).name
+        return name or "download.bin"
+    except Exception:
+        return "download.bin"
+
+
+def normalize_mime(value):
+    return safe_text(value).split(";", 1)[0].strip().lower()
+
+
+def get_extension(url, mime):
+    mime = normalize_mime(mime)
+    mapping = {
+        "video/mp4": "mp4",
+        "video/webm": "webm",
+        "video/x-matroska": "mkv",
+        "video/mpeg": "mpeg",
+        "video/mp2t": "ts",
+        "application/vnd.apple.mpegurl": "m3u8",
+        "application/x-mpegurl": "m3u8",
+        "audio/mpegurl": "m3u8",
+        "audio/x-mpegurl": "m3u8",
+    }
+    if mime in mapping:
+        return mapping[mime]
+    try:
+        suffix = Path(unquote(urlparse(url).path)).suffix.lower().lstrip(".")
+        if suffix and len(suffix) <= 8:
+            return suffix
+    except Exception:
+        pass
+    return "bin"
+
+
+def is_hls_candidate(candidate):
+    mime = normalize_mime(candidate.get("mime"))
+    url = safe_text(candidate.get("url")).lower()
+    return mime in HLS_MIMES or ".m3u8" in url
+
+
+def is_ts_candidate(candidate):
+    mime = normalize_mime(candidate.get("mime"))
+    url = safe_text(candidate.get("url")).lower()
+    return mime == "video/mp2t" or re.search(r"\.ts(?:$|[?#])", url) is not None
+
+
+def is_mp4_candidate(candidate):
+    mime = normalize_mime(candidate.get("mime"))
+    url = safe_text(candidate.get("url")).lower()
+    return mime == "video/mp4" or re.search(r"\.mp4(?:$|[?#])", url) is not None
+
+
+def is_player_asset(candidate):
+    url = safe_text(candidate.get("url"))
+    host = host_from_url(url)
+    name = filename_from_url(url).lower()
+
+    if host in PLAYER_ASSET_HOSTS:
+        return True
+    if name in PLAYER_ASSET_NAMES:
+        return True
+    if "blank.mp4" in url.lower():
+        return True
+    return False
+
+
+def candidate_kind(candidate):
+    if is_player_asset(candidate):
+        return "PLAYER_ASSET"
+    if "dash+xml" in normalize_mime(candidate.get("mime")) or ".mpd" in safe_text(candidate.get("url")).lower():
+        return "DASH_MANIFEST"
+    if is_hls_candidate(candidate):
+        return "HLS_MANIFEST"
+    if is_ts_candidate(candidate):
+        return "HLS_SEGMENT"
+    if is_mp4_candidate(candidate):
+        return "DIRECT_MP4"
+    mime = normalize_mime(candidate.get("mime"))
+    if mime.startswith("video/"):
+        return "OTHER_VIDEO"
+    return "OTHER_MEDIA"
+
+
+def kind_label(kind):
+    return {
+        "DIRECT_MP4": "★★★ 실제 MP4 후보",
+        "HLS_MANIFEST": "★★ HLS 원본 후보",
+        "DASH_MANIFEST": "DASH 매니페스트 (세그먼트 분석/다운로드 지원)",
+        "HLS_SEGMENT": "HLS 세그먼트",
+        "OTHER_VIDEO": "★ 기타 영상",
+        "PLAYER_ASSET": "플레이어 자산",
+        "OTHER_MEDIA": "기타 미디어",
+    }.get(kind, kind)
+
+
+def candidate_priority(candidate):
+    kind = candidate_kind(candidate)
+    status = safe_text(candidate.get("status"))
+    confidence = safe_text(candidate.get("player_confidence")).upper()
+    linked = confidence in {"CONFIRMED", "PROBABLE"}
+    # A player-linked stream is more useful than an unrelated large media file.
+    if kind == "PLAYER_ASSET":
+        priority = 99
+    elif linked and kind == "DIRECT_MP4":
+        priority = 0
+    elif linked and kind == "HLS_MANIFEST":
+        priority = 1
+    elif linked and kind == "DASH_MANIFEST":
+        priority = 2
+    elif linked and kind == "OTHER_VIDEO":
+        priority = 2
+    elif kind == "DIRECT_MP4" and status == "STRONG_DIRECT_CANDIDATE":
+        priority = 3
+    elif kind == "DIRECT_MP4":
+        priority = 4
+    elif kind == "HLS_MANIFEST":
+        priority = 5
+    elif kind == "DASH_MANIFEST":
+        priority = 6
+    elif kind == "OTHER_VIDEO":
+        priority = 7
+    elif kind == "HLS_SEGMENT":
+        priority = 8
+    else:
+        priority = 8
+
+    size = safe_int(candidate.get("size"), 0) or 0
+    score = candidate.get("score")
+    try:
+        score_value = float(score)
+    except (TypeError, ValueError):
+        score_value = 0.0
+    return (priority, -score_value, -size, candidate.get("id", ""))
+
+
+def all_session_dirs():
+    """Return every analysis session that contains a readable media analysis."""
+    if not RESULTS_ROOT.exists():
+        raise FileNotFoundError(f"결과 폴더가 없습니다: {RESULTS_ROOT}")
+    sessions = [p for p in RESULTS_ROOT.glob("analysis_*") if p.is_dir()]
+    sessions.sort(key=lambda p: (p.stat().st_mtime, p.name))
+    return sessions
+
+
+def latest_session_dir():
+    sessions = all_session_dirs()
+    if not sessions:
+        raise FileNotFoundError(f"분석 세션 폴더가 없습니다: {RESULTS_ROOT}")
+    return sessions[-1]
+
+
+def load_analysis(session_dir):
+    analysis_dir = session_dir / "analysis"
+    candidates = [
+        analysis_dir / "media_analysis.json",
+        session_dir / "media_analysis.json",
+    ]
+
+    analysis_file = next((p for p in candidates if p.exists()), None)
+
+    if analysis_file is None:
+        raise FileNotFoundError(
+            "media_analysis.json을 찾지 못했습니다.\n"
+            f"검색 위치: {analysis_dir}"
+        )
+
+    with analysis_file.open("r", encoding="utf-8") as f:
+        data = json.load(f)
+
+    return analysis_file, data
+
+
+def looks_like_candidate(obj):
+    if not isinstance(obj, dict):
+        return False
+
+    url = (
+        obj.get("url")
+        or obj.get("media_url")
+        or obj.get("request_url")
+        or obj.get("source_url")
+    )
+
+    category = safe_text(obj.get("category"))
+    status = safe_text(
+        obj.get("downloadability")
+        or obj.get("download_status")
+        or obj.get("status")
+    )
+
+    mime = normalize_mime(
+        obj.get("mime") or obj.get("mime_type") or obj.get("content_type")
+    )
+    return (
+        is_http_url(url)
+        and (
+            category in MEDIA_CATEGORIES
+            or status in DIRECT_STATUSES
+            or mime.startswith(("video/", "audio/"))
+            or mime in HLS_MIMES
+            or "dash+xml" in mime
+            or ".m3u8" in safe_text(url).lower()
+            or ".mpd" in safe_text(url).lower()
+            or ".mp4" in safe_text(url).lower()
+            or ".ts" in safe_text(url).lower()
+        )
+    )
+
+
+def normalize_candidate(obj):
+    url = (
+        obj.get("url")
+        or obj.get("media_url")
+        or obj.get("request_url")
+        or obj.get("source_url")
+    )
+
+    mime = (
+        obj.get("mime")
+        or obj.get("mime_type")
+        or obj.get("content_type")
+        or ""
+    )
+
+    player = (
+        obj.get("player")
+        or obj.get("player_id")
+        or obj.get("player_relation")
+        or ""
+    )
+
+    relation_obj = obj.get("player_relation")
+    relation_confidence = relation_obj.get("confidence", "") if isinstance(relation_obj, dict) else ""
+    player_confidence = obj.get("player_confidence") or obj.get("player_status") or relation_confidence
+
+    status_value = obj.get("downloadability")
+    if isinstance(status_value, dict):
+        status_value = status_value.get("status") or status_value.get("verdict")
+    status = (
+        status_value
+        or obj.get("download_status")
+        or obj.get("status")
+        or ""
+    )
+
+    return {
+        "id": safe_text(
+            obj.get("candidate")
+            or obj.get("candidate_id")
+            or obj.get("id")
+        ),
+        "category": safe_text(obj.get("category")),
+        "status": safe_text(status),
+        "score": obj.get("score"),
+        "http": obj.get("http") if obj.get("http") is not None else obj.get("status_code"),
+        "mime": normalize_mime(mime),
+        "size": obj.get("size") if obj.get("size") is not None else obj.get("content_length"),
+        "range": safe_text(
+            obj.get("range")
+            or obj.get("content_range")
+            or obj.get("accept_ranges")
+        ),
+        "player": safe_text(player),
+        "player_confidence": safe_text(player_confidence),
+        "request_context": obj.get("request_context") if isinstance(obj.get("request_context"), dict) else {},
+        "request_id": obj.get("request_id") or obj.get("requestId"),
+        "frame_url": safe_text(obj.get("frame_url") or obj.get("source_frame_url")),
+        "separate_tab_id": safe_text(obj.get("separate_tab_id") or obj.get("candidate_id")),
+        "url": safe_text(url),
+        "source_site": safe_text(
+            obj.get("page_site_at_event")
+            or obj.get("site")
+            or obj.get("site_name")
+            or obj.get("source_site")
+            or obj.get("page_host")
+        ),
+        "video_title": safe_text(
+            obj.get("video_title") or obj.get("media_title") or obj.get("player_title")
+            or obj.get("content_title")
+        ),
+        "page_title": safe_text(
+            obj.get("page_title_at_event") or obj.get("page_title") or obj.get("title")
+            or (obj.get("page", {}).get("title") if isinstance(obj.get("page"), dict) else None)
+        ),
+        "page_url": safe_text(
+            obj.get("page_url_at_event") or obj.get("page_url")
+            or (obj.get("page", {}).get("url") if isinstance(obj.get("page"), dict) else None)
+        ),
+        "player_id": safe_text(relation_obj.get("player_id") if isinstance(relation_obj, dict) else obj.get("player_id")),
+        "duration_seconds": safe_int(
+            obj.get("player_duration_seconds")
+            or obj.get("duration_seconds")
+            or ((obj.get("playback") or {}).get("duration") if isinstance(obj.get("playback"), dict) else None)
+        ),
+    }
+
+
+def _canonical_media_url(url):
+    """Keep query credentials intact, but ignore URL fragments for identity."""
+    try:
+        parts = urlsplit(str(url or ""))
+        return urlunsplit((parts.scheme.lower(), parts.netloc.lower(), parts.path, parts.query, ""))
+    except Exception:
+        return str(url or "")
+
+
+def _candidate_metadata_score(candidate):
+    score = 0
+    score += 8 if candidate.get("page_url") else 0
+    score += 8 if candidate.get("page_title") else 0
+    score += 5 if candidate.get("source_site") else 0
+    score += 4 if candidate.get("player_id") else 0
+    score += 3 if str(candidate.get("player_confidence", "")).upper() == "CONFIRMED" else 0
+    score += 2 if candidate.get("duration_seconds") else 0
+    score += 1 if candidate.get("http") is not None else 0
+    return score
+
+
+def collect_candidates(data):
+    # A media URL is one downloadable asset even if the same URL was discovered
+    # once from the source page and again from its CDN/player trace.
+    by_url = {}
+
+    def merge_candidate(existing, incoming):
+        if _candidate_metadata_score(incoming) > _candidate_metadata_score(existing):
+            preferred, secondary = incoming, existing
+        else:
+            preferred, secondary = existing, incoming
+        merged = dict(secondary)
+        for key, value in preferred.items():
+            if value not in (None, "", [], {}):
+                merged[key] = value
+        # Keep all page provenance, but only one downloadable media asset.
+        source_pages = set(existing.get("source_page_urls", [])) | set(incoming.get("source_page_urls", []))
+        source_pages.update(x for x in (existing.get("page_url"), incoming.get("page_url")) if x)
+        if source_pages:
+            merged["source_page_urls"] = sorted(source_pages)
+        if not merged.get("request_context"):
+            merged["request_context"] = existing.get("request_context") or incoming.get("request_context") or {}
+        for field in ("request_id", "frame_url", "separate_tab_id"):
+            if not merged.get(field):
+                merged[field] = existing.get(field) or incoming.get(field)
+        source_page = preferred.get("page_url") or secondary.get("page_url")
+        if source_page:
+            try:
+                merged["source_site"] = (urlsplit(source_page).hostname or "").lower()
+            except Exception:
+                pass
+        return merged
+
+    def walk(obj):
+        if isinstance(obj, dict):
+            if looks_like_candidate(obj):
+                candidate = normalize_candidate(obj)
+                key = _canonical_media_url(candidate["url"])
+                if key:
+                    if key in by_url:
+                        by_url[key] = merge_candidate(by_url[key], candidate)
+                    else:
+                        by_url[key] = candidate
+            for value in obj.values():
+                walk(value)
+        elif isinstance(obj, list):
+            for value in obj:
+                walk(value)
+
+    walk(data)
+    found = list(by_url.values())
+    found.sort(key=candidate_priority)
+    return found
+
+
+def _merge_candidate_metadata(existing, incoming):
+    if _candidate_metadata_score(incoming) > _candidate_metadata_score(existing):
+        preferred, secondary = incoming, existing
+    else:
+        preferred, secondary = existing, incoming
+    merged = dict(secondary)
+    for key, value in preferred.items():
+        if value not in (None, "", [], {}):
+            merged[key] = value
+    source_pages = set(existing.get("source_page_urls", [])) | set(incoming.get("source_page_urls", []))
+    source_pages.update(x for x in (existing.get("page_url"), incoming.get("page_url")) if x)
+    if source_pages:
+        merged["source_page_urls"] = sorted(source_pages)
+    source_page = merged.get("page_url")
+    if source_page:
+        try:
+            merged["source_site"] = (urlsplit(source_page).hostname or "").lower()
+        except Exception:
+            pass
+    if not merged.get("request_context"):
+        merged["request_context"] = existing.get("request_context") or incoming.get("request_context") or {}
+    for field in ("request_id", "frame_url", "separate_tab_id"):
+        if not merged.get(field):
+            merged[field] = existing.get(field) or incoming.get(field)
+    return merged
+
+
+def display_value(value, fallback="None"):
+    if value is None or value == "":
+        return fallback
+    return str(value)
+
+
+def safe_filename(value, fallback="video"):
+    value = safe_text(value, fallback)
+    value = re.sub(r'[<>:"/\\|?*\x00-\x1f]', "_", value)
+    value = re.sub(r"\s+", " ", value).strip(" ._")
+    return (value or fallback)[:100]
+
+
+def candidate_site_label(candidate):
+    page_url = candidate.get("page_url")
+    if page_url:
+        try:
+            host = (urlparse(page_url).hostname or "").lower()
+            if host:
+                return host
+        except Exception:
+            pass
+    source_site = safe_text(candidate.get("source_site")).lower()
+    media_host = host_from_url(candidate.get("url", "")).lower()
+    if source_site and source_site != media_host:
+        return source_site
+    # A media host is not necessarily the website the user visited. Do not
+    # mislabel a CDN as a separate source site when page provenance is absent.
+    return "unknown-source-site"
+
+
+def candidate_title(candidate, index=None):
+    title = safe_text(candidate.get("page_title") or candidate.get("video_title"))
+    if title:
+        return title
+    # Avoid presenting opaque CDN file names as if they were verified titles.
+    return f"영상 후보 {index or candidate.get('id') or 'unknown'}"
+
+
+def _redacted_evidence_url(value):
+    """Keep a useful URL reference in reports without signed query values."""
+    try:
+        parts = urlsplit(str(value or ""))
+        if not parts.scheme or not parts.netloc:
+            return str(value or "")
+        return urlunsplit((parts.scheme, parts.netloc, parts.path, "[query-redacted]" if parts.query else "", ""))
+    except Exception:
+        return ""
+
+
+def write_candidate_details_report(candidates):
+    """Store technical candidate metadata separately from the CMD picker."""
+    report_root = DOWNLOADS_ROOT / "_reports"
+    report_root.mkdir(parents=True, exist_ok=True)
+    stamp = time.strftime("%y%m%d_%H%M%S")
+    json_path = report_root / f"download_candidate_details_{stamp}.json"
+    text_path = report_root / f"download_candidate_details_{stamp}.txt"
+    rows = []
+    for index, candidate in enumerate(candidates, 1):
+        rows.append({
+            "display_number": index,
+            "site": candidate_site_label(candidate),
+            "title": candidate_title(candidate, index),
+            "title_source": "page_title" if safe_text(candidate.get("page_title")) else ("video_metadata" if safe_text(candidate.get("video_title")) else "unknown"),
+            "media_server": host_from_url(candidate.get("url", "")),
+            "media_url_reference": _redacted_evidence_url(candidate.get("url", "")),
+            "candidate_id": candidate.get("id"),
+            "candidate_kind": candidate_kind(candidate),
+            "category": candidate.get("category"),
+            "http_status": candidate.get("http"),
+            "mime": candidate.get("mime"),
+            "duration_seconds": candidate.get("duration_seconds"),
+            "player_id": candidate.get("player_id") or candidate.get("player"),
+            "player_confidence": candidate.get("player_confidence"),
+            "source_page_reference": _redacted_evidence_url(candidate.get("page_url", "")),
+            "analysis_session": candidate.get("analysis_session"),
+            "source_sessions": candidate.get("session_refs", []),
+            "source_page_urls": [_redacted_evidence_url(x) for x in candidate.get("source_page_urls", [])],
+        })
+    payload = {
+        "schema": "VideoInspector V3 download candidate details v38",
+        "created_local": time.strftime("%Y-%m-%d %H:%M:%S"),
+        "candidate_count": len(rows),
+        "note": "Technical details are stored separately from the interactive CMD list. URL query values are redacted.",
+        "items": rows,
+    }
+    json_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    lines = ["VideoInspector V3 - Download Candidate Details V38", f"후보 수: {len(rows)}", "URL query values are redacted.", ""]
+    for row in rows:
+        lines.extend([
+            f"[{row['display_number']}] {row['site']} | {row['title']}",
+            f"  media_server={row['media_server']}",
+            f"  kind={row['candidate_kind']} category={row['category']}",
+            f"  http={row['http_status']} mime={row['mime']} duration={row['duration_seconds']}",
+            f"  candidate_id={row['candidate_id']} player={row['player_id']} confidence={row['player_confidence']}",
+            f"  page={row['source_page_reference']}",
+            f"  media={row['media_url_reference']}",
+            f"  sessions={', '.join(row['source_sessions'])}", ""
+        ])
+    text_path.write_text("\n".join(lines), encoding="utf-8")
+    return json_path, text_path
+
+
+
+def _walk_strings(obj, path=""):
+    if isinstance(obj, dict):
+        for k, v in obj.items():
+            yield from _walk_strings(v, f"{path}.{k}" if path else str(k))
+    elif isinstance(obj, list):
+        for i, v in enumerate(obj):
+            yield from _walk_strings(v, f"{path}[{i}]")
+    elif isinstance(obj, (str, int, float, bool)):
+        yield path.lower(), str(obj)
+
+
+def _event_context(obj):
+    """Extract only non-secret correlation metadata from one JSONL event."""
+    def pick(*names):
+        for name in names:
+            value = obj.get(name) if isinstance(obj, dict) else None
+            if isinstance(value, (str, int)) and str(value).strip():
+                return str(value).strip()
+        return ""
+    page = pick("page_url_at_event", "page_url", "source_page_url")
+    page_obj = obj.get("page") if isinstance(obj, dict) else None
+    if not page and isinstance(page_obj, dict):
+        page = safe_text(page_obj.get("url"))
+    player = pick("player_id", "player")
+    relation = obj.get("player_relation") if isinstance(obj, dict) else None
+    if not player and isinstance(relation, dict):
+        player = safe_text(relation.get("player_id"))
+    candidate_id = pick("candidate_id", "candidate")
+    frame = pick("frame_id", "frameId")
+    return {"page_url": page, "player_id": player, "candidate_id": candidate_id, "frame_id": frame}
+
+
+def _same_page_context(event_page, candidate_page):
+    if not event_page or not candidate_page:
+        return False
+    try:
+        a, b = urlsplit(event_page), urlsplit(candidate_page)
+        return (a.scheme.lower(), a.netloc.lower(), a.path.rstrip("/")) == (b.scheme.lower(), b.netloc.lower(), b.path.rstrip("/"))
+    except Exception:
+        return event_page == candidate_page
+
+
+def _observed_key_events(session_dir, candidate):
+    """Read-only scan of request metadata; payloads, keys and license bodies are never read."""
+    evidence = []
+    candidate_host = host_from_url(candidate.get("url", ""))
+    needles = ("key", "license", "licence", "widevine", "playready", "fairplay", "drm")
+    for path in session_dir.rglob("*.jsonl"):
+        try:
+            with path.open("r", encoding="utf-8", errors="replace") as stream:
+                for line_no, line in enumerate(stream, 1):
+                    if not any(n in line.lower() for n in needles):
+                        continue
+                    try:
+                        obj = json.loads(line)
+                    except json.JSONDecodeError:
+                        continue
+                    flat = list(_walk_strings(obj))
+                    url = next((v for k, v in flat if k.endswith(("url", "request_url", "response_url")) and v.startswith(("http://", "https://"))), "")
+                    path_text = urlparse(url).path.lower() if url else ""
+                    labels = " ".join(v.lower() for k, v in flat if any(t in k for t in ("type", "kind", "event", "resource")))
+                    joined = (path_text + " " + labels).lower()
+                    is_license = any(x in joined for x in ("license", "licence", "widevine", "playready", "fairplay"))
+                    is_key = ("key" in path_text or "key" in labels) and not is_license
+                    if not (is_license or is_key):
+                        continue
+                    host = host_from_url(url) if url else None
+                    if not is_license and host and candidate_host and host != candidate_host:
+                        continue
+                    status = next((v for k, v in flat if (k.endswith("status") or "status_code" in k) and v.isdigit()), None)
+                    method = next((v.upper() for k, v in flat if "method" in k and v.upper() in ("GET", "POST")), None)
+                    ctx = _event_context(obj)
+                    candidate_id = safe_text(candidate.get("id"))
+                    player_id = safe_text(candidate.get("player_id") or candidate.get("player"))
+                    page_url = safe_text(candidate.get("page_url"))
+                    matches = []
+                    if candidate_id and ctx["candidate_id"] and candidate_id == ctx["candidate_id"]:
+                        matches.append("CANDIDATE_ID")
+                    if player_id and ctx["player_id"] and player_id == ctx["player_id"]:
+                        matches.append("PLAYER_ID")
+                    if _same_page_context(ctx["page_url"], page_url):
+                        matches.append("PAGE_URL")
+                    evidence.append({
+                        "file": str(path.relative_to(session_dir)), "line": line_no,
+                        "event_url_host": host, "http_status": int(status) if status else None,
+                        "method": method, "event_class": "LICENSE_SIGNAL" if is_license else "KEY_SIGNAL",
+                        "correlation_matches": matches,
+                        "correlation_status": "CANDIDATE_CONTEXT_MATCH" if matches else "SESSION_ONLY",
+                        "signal": "request metadata only; payload omitted"
+                    })
+        except OSError:
+            continue
+    return evidence
+
+
+def _observed_media_responses(session_dir, target_urls):
+    """Find browser-observed successful responses for exact manifest segment URLs."""
+    targets = {u.split("#", 1)[0] for u in target_urls if u}
+    if not targets:
+        return []
+    found = []
+    for path in session_dir.rglob("*.jsonl"):
+        try:
+            with path.open("r", encoding="utf-8", errors="replace") as stream:
+                for line_no, line in enumerate(stream, 1):
+                    try:
+                        obj = json.loads(line)
+                    except json.JSONDecodeError:
+                        continue
+                    flat = list(_walk_strings(obj))
+                    url = next((v for k, v in flat if k.endswith(("url", "request_url", "response_url")) and v.startswith(("http://", "https://"))), "")
+                    if not url or url.split("#", 1)[0] not in targets:
+                        continue
+                    status_text = next((v for k, v in flat if (k.endswith("status") or "status_code" in k) and v.isdigit()), None)
+                    size_text = next((v for k, v in flat if any(t in k for t in ("content_length", "encoded_data_length", "body_size", "response_size", "transfer_size", "bytes_received")) and v.isdigit()), None)
+                    status = int(status_text) if status_text else None
+                    size = int(size_text) if size_text else None
+                    found.append({"file": str(path.relative_to(session_dir)), "line": line_no,
+                                  "http_status": status, "response_size_bytes": size,
+                                  "response_success": bool(status is not None and 200 <= status < 300),
+                                  "positive_size_observed": bool(size is not None and size > 0)})
+        except OSError:
+            continue
+    return found
+
+
+def _candidate_verdict_reason_codes(result):
+    codes = []
+    if result.get("protection_discovery_status") == "AES128_CONFIRMED":
+        codes.append("HLS_AES128_DECLARATION_FOUND")
+    elif result.get("protection_discovery_status") == "PROTECTION_SIGNAL_FOUND":
+        codes.append("PROTECTION_SIGNAL_FOUND_NOT_FULLY_CLASSIFIED")
+    elif str(result.get("protection_discovery_status", "")).startswith("NO_"):
+        codes.append("NO_PROTECTION_TAG_IN_INSPECTED_MANIFEST_ONLY")
+    else:
+        codes.append("PROTECTION_STATUS_UNKNOWN")
+    if result.get("drm_classification", "").startswith("DRM_EVIDENCE_CORRELATED"):
+        codes.append("LICENSE_LIKE_EVENT_CORRELATED_BY_CONTEXT_NOT_VALIDATED")
+    elif result.get("drm_signal_observed"):
+        codes.append("LICENSE_LIKE_EVENT_SESSION_ONLY")
+    else:
+        codes.append("NO_LICENSE_LIKE_EVENT_OBSERVED_IN_AVAILABLE_LOGS")
+    if result.get("actual_media_data_observed"):
+        codes.append("MEDIA_RESPONSE_METADATA_OBSERVED_NOT_FULL_FILE_VERIFIED")
+    else:
+        codes.append("MEDIA_DATA_NOT_CONFIRMED")
+    if result.get("official_download_path", "NOT_CHECKED") == "NOT_CHECKED":
+        codes.append("OFFICIAL_DOWNLOAD_PATH_NOT_VERIFIED")
+    codes.append("DOWNLOAD_AUTHORIZATION_NOT_ASSESSED")
+    return codes
+
+
+def diagnose_candidate_protection(candidate):
+    """Two-stage, per-candidate protection discovery and media-access assessment."""
+    from hls_downloader import fetch_text, parse_media_playlist
+    kind = candidate_kind(candidate)
+    result = {
+        "schema": "VideoInspector V3 protection preflight v38",
+        "site": candidate_site_label(candidate), "page_title": candidate_title(candidate),
+        "media_host": host_from_url(candidate.get("url", "")), "candidate_kind": kind,
+        "protection_discovery_status": "UNKNOWN", "encryption": "UNKNOWN", "method": [],
+        "key_uri_declared": False, "key_formats": [], "drm_systems_declared": [], "key_request_observed": False,
+        "key_response_observed": False, "key_http_statuses": [],
+        "license_request_observed": False, "license_response_observed": False,
+        "drm_signal_observed": False, "drm_required": "UNKNOWN",
+        "license_signal_scope": "NOT_OBSERVED",
+        "license_candidate_correlation": "NOT_ESTABLISHED",
+        "drm_classification": "UNKNOWN_NOT_CONFIRMED",
+        "official_download_path": "NOT_CHECKED",
+        "manifest_access_status": "NOT_APPLICABLE",
+        "media_access_status": "UNCONFIRMED",
+        "actual_media_data_observed": False,
+        "processing_verification_status": "NOT_TESTED",
+        "download_assessment": "UNKNOWN", "evidence": [], "limitations": []
+    }
+    session_name = safe_text(candidate.get("analysis_session"))
+    session_dir = RESULTS_ROOT / session_name if session_name else None
+    observed_media = []
+    if session_dir and session_dir.exists():
+        events = _observed_key_events(session_dir, candidate)
+        result["evidence"].extend(events)
+        key_events = [x for x in events if x["event_class"] == "KEY_SIGNAL"]
+        license_events = [x for x in events if x["event_class"] == "LICENSE_SIGNAL"]
+        result["key_request_observed"] = any(x.get("method") for x in key_events)
+        result["key_response_observed"] = any(x.get("http_status") is not None for x in key_events)
+        result["key_http_statuses"] = sorted(set(x["http_status"] for x in key_events if x.get("http_status") is not None))
+        result["license_request_observed"] = any(x.get("method") for x in license_events)
+        result["license_response_observed"] = any(x.get("http_status") is not None for x in license_events)
+        result["drm_signal_observed"] = bool(license_events)
+        if license_events:
+            correlated = [x for x in license_events if x.get("correlation_matches")]
+            result["license_signal_scope"] = "CANDIDATE_CONTEXT_OBSERVED" if correlated else "SESSION_LEVEL_OBSERVED"
+            result["license_candidate_correlation"] = (
+                "CORRELATED_BY_" + "+".join(sorted({m for x in correlated for m in x.get("correlation_matches", [])}))
+                if correlated else "NOT_ESTABLISHED"
+            )
+    else:
+        result["limitations"].append("원본 세션 JSONL을 찾지 못해 키/라이선스 요청 이력을 확인하지 못함")
+
+    # Stage 1: discover protection from manifest declarations; no key/license payloads are fetched.
+    if kind == "HLS_MANIFEST":
+        try:
+            text = fetch_text(candidate["url"], timeout=20)
+            result["manifest_access_status"] = "MANIFEST_RESPONSE_RECEIVED"
+            parsed = parse_media_playlist(text, candidate["url"])
+            playlists = [parsed]
+            if parsed.get("variants"):
+                playlists = []
+                for variant in [v for v in parsed["variants"] if v.get("uri")][:8]:
+                    try:
+                        playlists.append(parse_media_playlist(fetch_text(variant["uri"], timeout=20), variant["uri"]))
+                    except Exception as exc:
+                        result["limitations"].append(f"하위 HLS 목록 확인 실패: {type(exc).__name__}: {exc}")
+            declarations = [item for pl in playlists for item in pl.get("encrypted", [])]
+            segment_urls = [seg.get("url") for pl in playlists for seg in pl.get("segments", []) if seg.get("url")]
+            if session_dir and session_dir.exists():
+                observed_media = _observed_media_responses(session_dir, segment_urls)
+                result["media_response_evidence"] = observed_media
+            result["method"] = sorted(set(x.get("method", "UNKNOWN") for x in declarations))
+            result["key_uri_declared"] = any(x.get("key_uri_present") for x in declarations)
+            result["key_formats"] = sorted(set(str(x.get("keyformat", "identity")) for x in declarations))
+            known_hls_drm = {
+                "com.apple.streamingkeydelivery": "FAIRPLAY",
+                "urn:uuid:edef8ba9-79d6-4ace-a3c8-27dcd51d21ed": "WIDEVINE",
+                "com.microsoft.playready": "PLAYREADY",
+            }
+            result["drm_systems_declared"] = sorted(set(known_hls_drm[k.lower()] for k in result["key_formats"] if k.lower() in known_hls_drm))
+            non_identity = any(x.get("keyformat", "identity") not in ("identity", "") for x in declarations)
+            aes128 = any(x.get("method", "").upper() == "AES-128" for x in declarations)
+            other_encryption = any(x.get("method", "").upper() not in ("AES-128", "NONE") for x in declarations)
+            if aes128 and not non_identity and not other_encryption:
+                result["protection_discovery_status"] = "AES128_CONFIRMED"
+                result["encryption"] = "AES128_CONFIRMED"
+                result["drm_required"] = "NOT_INDICATED_BY_HLS_KEYFORMAT"
+            elif declarations and (non_identity or other_encryption):
+                result["protection_discovery_status"] = "PROTECTION_SIGNAL_FOUND"
+                result["encryption"] = "HLS_ENCRYPTION_OR_DRM_SIGNAL"
+                result["drm_required"] = "POSSIBLE_NOT_CONFIRMED"
+            else:
+                result["protection_discovery_status"] = "NO_HLS_KEY_TAG_DETECTED"
+                result["encryption"] = "NO_HLS_KEY_TAG_DETECTED"
+                result["drm_required"] = "NOT_INDICATED_BY_HLS_KEYFORMAT"
+        except Exception as exc:
+            result["manifest_access_status"] = "MANIFEST_UNREACHABLE"
+            result["limitations"].append(f"매니페스트 사전 확인 실패: {type(exc).__name__}: {exc}")
+    elif kind == "DASH_MANIFEST":
+        try:
+            import re
+            dash_text = fetch_text(candidate["url"], timeout=20)
+            result["manifest_access_status"] = "MANIFEST_RESPONSE_RECEIVED"
+            protection_tags = re.findall(r"<(?:(?:[A-Za-z0-9_-]+):)?ContentProtection\b([^>]*)>", dash_text, re.I)
+            if protection_tags:
+                result["protection_discovery_status"] = "PROTECTION_SIGNAL_FOUND"
+                result["encryption"] = "DASH_CONTENT_PROTECTION_SIGNAL"
+                schemes = sorted(set(re.findall(r"schemeIdUri=[\"']([^\"']+)", " ".join(protection_tags), re.I)))
+                result["method"] = schemes
+                known_dash_drm = {
+                    "urn:uuid:edef8ba9-79d6-4ace-a3c8-27dcd51d21ed": "WIDEVINE",
+                    "urn:uuid:9a04f079-9840-4286-ab92-e65be0885f95": "PLAYREADY",
+                    "urn:uuid:94ce86fb-07ff-4f43-adb8-93d2fa968ca2": "FAIRPLAY",
+                }
+                result["drm_systems_declared"] = sorted(set(known_dash_drm[x.lower()] for x in schemes if x.lower() in known_dash_drm))
+                result["drm_required"] = "KNOWN_DRM_SYSTEM_DECLARED_IN_MANIFEST" if result["drm_systems_declared"] else "POSSIBLE_NOT_CONFIRMED"
+            else:
+                result["protection_discovery_status"] = "NO_DASH_CONTENTPROTECTION_TAG_DETECTED"
+                result["encryption"] = "NO_DASH_CONTENTPROTECTION_TAG_DETECTED"
+                result["drm_required"] = "NOT_INDICATED_BY_MANIFEST"
+        except Exception as exc:
+            result["manifest_access_status"] = "MANIFEST_UNREACHABLE"
+            result["limitations"].append(f"DASH 매니페스트 확인 실패: {type(exc).__name__}: {exc}")
+    else:
+        result["limitations"].append("직접 미디어 URL만으로는 보호 방식을 확정할 수 없음")
+
+    # Known DRM system identifiers in the manifest are explicit declaration evidence.
+    if result.get("drm_systems_declared"):
+        result["drm_classification"] = "DRM_DECLARATION_CONFIRMED"
+        result["drm_required"] = "KNOWN_DRM_SYSTEM_DECLARED_IN_MANIFEST"
+        result["limitations"].append("매니페스트에 알려진 DRM 시스템 식별자가 선언됨. 실제 라이선스 발급 성공이나 복호화 성공은 별도 검증되지 않음")
+
+    # License traffic is an independent signal; it is never inferred from an AES-128 key request.
+    if result["drm_signal_observed"] and not result.get("drm_systems_declared"):
+        if result["license_candidate_correlation"].startswith("CORRELATED_BY_"):
+            result["drm_required"] = "CANDIDATE_CORRELATED_LICENSE_LIKE_TRAFFIC"
+            result["drm_classification"] = "DRM_EVIDENCE_CORRELATED_NOT_CRYPTOGRAPHICALLY_VERIFIED"
+            result["limitations"].append("라이선스 형태의 요청이 후보의 페이지/플레이어/후보 식별자와 연결됐으나, 요청 내용과 실제 라이선스 유효성은 확인하지 않음")
+        else:
+            result["drm_required"] = "LICENSE_LIKE_TRAFFIC_OBSERVED_NOT_ATTRIBUTED_TO_CANDIDATE"
+            result["drm_classification"] = "POSSIBLE_NOT_CONFIRMED"
+            result["limitations"].append("라이선스 형태의 요청이 세션에서 관찰됐지만 후보와 연결할 식별자가 없어 해당 영상의 DRM으로 확정하지 않음")
+    elif result["protection_discovery_status"] == "PROTECTION_SIGNAL_FOUND" and not result.get("drm_systems_declared"):
+        result["drm_classification"] = "POSSIBLE_NOT_CONFIRMED"
+    elif result["protection_discovery_status"] == "AES128_CONFIRMED":
+        result["drm_classification"] = "NOT_INDICATED_BY_HLS_AES128_DECLARATION"
+    elif result["protection_discovery_status"].startswith("NO_"):
+        result["drm_classification"] = "NO_DRM_SIGNAL_IN_INSPECTED_MANIFEST"
+
+    # Stage 2: media-data evidence. A manifest response is not a media-file response.
+    try:
+        status = int(candidate.get("http")) if candidate.get("http") is not None else None
+    except (TypeError, ValueError):
+        status = None
+    try:
+        size = int(candidate.get("size")) if candidate.get("size") is not None else None
+    except (TypeError, ValueError):
+        size = None
+    if kind in {"DIRECT_MP4", "OTHER_VIDEO"} and status is not None and 200 <= status < 300 and size is not None and size > 0:
+        result["media_access_status"] = "MEDIA_RESPONSE_METADATA_CONFIRMED"
+        result["actual_media_data_observed"] = True
+    elif kind in {"DIRECT_MP4", "OTHER_VIDEO"} and status in (401, 403, 404, 429):
+        result["media_access_status"] = "ACCESS_BLOCKED_OR_NOT_FOUND"
+    elif kind == "HLS_MANIFEST" and any(x.get("response_success") and x.get("positive_size_observed") for x in observed_media):
+        result["media_access_status"] = "SEGMENT_RESPONSE_METADATA_CONFIRMED"
+        result["actual_media_data_observed"] = True
+    elif kind in {"HLS_MANIFEST", "DASH_MANIFEST"}:
+        result["media_access_status"] = "MANIFEST_ONLY_MEDIA_SEGMENTS_UNVERIFIED"
+        result["limitations"].append("매니페스트 응답만으로 실제 영상 세그먼트 수신을 확정하지 않음. 세그먼트 URL과 원본 JSONL 이벤트가 정확히 일치하고 성공 상태·양수 응답 크기가 기록된 경우에만 수신 메타데이터를 확인함")
+    else:
+        result["media_access_status"] = "MEDIA_RESPONSE_UNCONFIRMED"
+    result["download_assessment"] = (
+        "PROTECTION_FOUND_MEDIA_UNCONFIRMED" if result["protection_discovery_status"] in ("AES128_CONFIRMED", "PROTECTION_SIGNAL_FOUND") and not result["actual_media_data_observed"]
+        else "MEDIA_RESPONSE_OBSERVED_PROTECTION_UNKNOWN" if result["actual_media_data_observed"] and result["protection_discovery_status"] == "UNKNOWN"
+        else "PROTECTION_AND_MEDIA_EVIDENCE_PARTIAL" if result["protection_discovery_status"] != "UNKNOWN" or result["actual_media_data_observed"]
+        else "UNKNOWN_NEEDS_MORE_EVIDENCE"
+    )
+    result["processing_verification_status"] = "NOT_TESTED"
+    # This preflight does not inspect service terms or official download controls.
+    # Media response evidence alone cannot establish copying/download authorization.
+    explicit_official_url = safe_text(candidate.get("official_download_url"))
+    explicit_official_flag = str(candidate.get("download_path_type", "")).strip().lower() in {"official", "authorized", "service_provided"}
+    if explicit_official_url and explicit_official_flag:
+        result["official_download_path"] = "DECLARED_BY_SOURCE_METADATA_NOT_LIVE_VERIFIED"
+    else:
+        result["official_download_path"] = "NOT_CHECKED"
+    result["authorization_status"] = "NOT_ASSESSED_FROM_NETWORK_EVIDENCE"
+    result["evidence_quality"] = {
+        "candidate_identity": "PAGE_AND_PLAYER_CONTEXT_AVAILABLE" if candidate.get("page_url") or candidate.get("player_id") else "INSUFFICIENT_CONTEXT",
+        "manifest": result["manifest_access_status"],
+        "media_response": result["media_access_status"],
+        "license_correlation": result["license_candidate_correlation"],
+        "authorization_source": "EXPLICIT_SOURCE_METADATA" if result["official_download_path"].startswith("DECLARED") else "NO_AUTHORIZATION_SOURCE"
+    }
+    result["final_verdict"] = {
+        "protection": result["protection_discovery_status"],
+        "drm": result["drm_classification"],
+        "media_access": result["media_access_status"],
+        "downloadability": "NOT_ESTABLISHED_BY_PREFLIGHT",
+        "authorization": result["authorization_status"],
+        "official_download_path": result["official_download_path"],
+        "reason_codes": _candidate_verdict_reason_codes(result),
+        "reason": "네트워크 관찰은 기술적 보호·접근 증거만 제공하며, 서비스 정책/권리자의 다운로드 허용 여부를 단독으로 증명하지 않음"
+    }
+    return result
+
+
+def write_protection_preflight_report(candidates):
+    root = DOWNLOADS_ROOT / "_reports"
+    root.mkdir(parents=True, exist_ok=True)
+    stamp = time.strftime("%Y%m%d_%H%M%S")
+    rows = []
+    for index, candidate in enumerate(candidates, 1):
+        try:
+            rows.append(diagnose_candidate_protection(candidate))
+        except Exception as exc:
+            # One malformed candidate must not abort the complete preflight batch.
+            rows.append({
+                "schema": "VideoInspector V3 protection preflight v38",
+                "site": safe_text((candidate or {}).get("source_site")) if isinstance(candidate, dict) else "UNKNOWN",
+                "page_title": safe_text((candidate or {}).get("page_title")) if isinstance(candidate, dict) else f"candidate-{index}",
+                "media_host": None, "candidate_kind": "UNKNOWN",
+                "protection_discovery_status": "UNKNOWN", "encryption": "UNKNOWN", "method": [],
+                "key_uri_declared": False, "key_formats": [], "drm_systems_declared": [], "key_request_observed": False, "key_response_observed": False,
+                "key_http_statuses": [], "license_request_observed": False, "license_response_observed": False,
+                "drm_signal_observed": False, "drm_required": "UNKNOWN", "license_signal_scope": "UNKNOWN",
+                "license_candidate_correlation": "NOT_ESTABLISHED", "drm_classification": "UNKNOWN_NOT_CONFIRMED",
+                "official_download_path": "NOT_CHECKED", "manifest_access_status": "NOT_CHECKED",
+                "media_access_status": "UNCONFIRMED", "actual_media_data_observed": False,
+                "processing_verification_status": "NOT_TESTED", "download_assessment": "UNKNOWN_NEEDS_MORE_EVIDENCE",
+                "evidence": [], "limitations": [f"후보 {index} 진단 중 예외: {type(exc).__name__}: {exc}"],
+                "final_verdict": {"protection": "UNKNOWN", "drm": "UNKNOWN_NOT_CONFIRMED",
+                                  "media_access": "UNCONFIRMED", "downloadability": "NOT_ESTABLISHED_BY_PREFLIGHT",
+                                  "authorization": "NOT_ASSESSED", "reason": "후보별 진단 예외로 판정 불가"}
+            })
+    payload = {
+        "schema": "VideoInspector V3 protection preflight batch v38",
+        "created_local": time.strftime("%Y-%m-%d %H:%M:%S"),
+        "candidate_count": len(rows), "items": rows,
+        "interpretation": {
+            "stage_1": "protection discovery from manifest declarations and observed request metadata",
+            "stage_2": "media response evidence; manifest response alone is not proof of media segment access",
+            "processing_verification": "not performed by preflight",
+            "key_license_payloads": "never read or stored"
+        },
+        "policy": "No key retrieval, no license exchange, no decryption, no DRM/access-control bypass."
+    }
+    jp = root / f"protection_preflight_{stamp}.json"
+    tp = root / f"protection_preflight_{stamp}.txt"
+    jp.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    lines = ["VideoInspector V3 - Protection Preflight V38", f"검사 후보: {len(rows)}", ""]
+    for i, row in enumerate(rows, 1):
+        lines += [f"[{i}] {row['site']} | {row['page_title']}",
+                  f"  보호 방식 발견: {row['protection_discovery_status']} | 암호화: {row['encryption']} | 방식: {', '.join(row['method']) or '미확인'}",
+                  f"  선언된 DRM 시스템: {', '.join(row.get('drm_systems_declared', [])) or '확인 안 됨'} | DRM 판정: {row['drm_classification']}",
+                  f"  키 URI 선언: {row['key_uri_declared']} | 키 요청/응답: {row['key_request_observed']}/{row['key_response_observed']}",
+                  f"  라이선스 요청/응답: {row['license_request_observed']}/{row['license_response_observed']} | 후보 연결: {row['license_candidate_correlation']} | DRM 판단: {row['drm_classification']}",
+                  f"  매니페스트 접근: {row['manifest_access_status']} | 실제 미디어 데이터: {row['media_access_status']}",
+                  f"  처리 검증: {row['processing_verification_status']} | 종합: {row['download_assessment']}",
+                  f"  최종 다운로드 판정: {row['final_verdict']['downloadability']} | 공식 경로: {row['official_download_path']} | 권한: {row['final_verdict']['authorization']}",
+                  f"  근거 코드: {'; '.join(row['final_verdict'].get('reason_codes', [])) or '미생성'}",
+                  f"  추가 확인: {'; '.join(row['limitations']) or '없음'}", ""]
+    tp.write_text("\n".join(lines), encoding="utf-8")
+    return jp, tp, rows
+
+def print_candidate(index, candidate):
+    # Keep the interactive selection list to the three requested fields.
+    print(f"[{index}] 사이트      : {candidate_site_label(candidate)}")
+    print(f"    영상 제목   : {candidate_title(candidate, index)}")
+    print(f"    미디어 서버 : {host_from_url(candidate.get('url', '')) or '미확인'}")
+
+
+def print_candidate_summary(candidates):
+    print()
+    print("=" * 78)
+    print("VideoInspector V3 V38 - 사이트/영상별 다운로드 목록")
+    print("=" * 78)
+    print(f"다운로드 후보 : {len(candidates)}개")
+    print("-" * 78)
+    for i, candidate in enumerate(candidates[:MAX_DISPLAY_CANDIDATES], 1):
+        print_candidate(i, candidate)
+        print()
+    if len(candidates) > MAX_DISPLAY_CANDIDATES:
+        print(f"... 나머지 {len(candidates) - MAX_DISPLAY_CANDIDATES}개는 표시 생략")
+
+
+def choose_action(candidates):
+    eligible = [c for c in candidates if candidate_kind(c) in {"DIRECT_MP4", "HLS_MANIFEST", "DASH_MANIFEST", "OTHER_VIDEO"}]
+    print("다운로드 방식을 선택하세요.")
+    print("  [1] 후보 하나 선택 다운로드")
+    print(f"  [2] 전체 다운로드 가능 후보 순차 다운로드 ({len(eligible)}개)")
+    print("  [Q] 종료")
+    while True:
+        try:
+            value = input("선택: ").strip().lower()
+        except (EOFError, KeyboardInterrupt):
+            print()
+            return None, eligible
+        if value in {"q", ""}:
+            return None, eligible
+        if value == "1":
+            while True:
+                try:
+                    number = input(f"다운로드할 번호 (1-{min(len(candidates), MAX_DISPLAY_CANDIDATES)}, q=취소): ").strip().lower()
+                except (EOFError, KeyboardInterrupt):
+                    print()
+                    return None, eligible
+                if number == "q":
+                    return None, eligible
+                try:
+                    index = int(number)
+                except ValueError:
+                    print("숫자 또는 q를 입력하세요.")
+                    continue
+                if 1 <= index <= min(len(candidates), MAX_DISPLAY_CANDIDATES):
+                    return [candidates[index - 1]], eligible
+                print("목록에 표시된 번호를 입력하세요.")
+        if value == "2":
+            return eligible, eligible
+        print("1, 2 또는 q를 입력하세요.")
+
+
+def output_folder_for(candidate, session_dir, index):
+    site = safe_filename(candidate_site_label(candidate), "unknown-site")
+    title = safe_filename(candidate_title(candidate, index), f"video-{index}")
+    # Per-title folders prevent files from different sites/pages overwriting each other.
+    session_name = safe_text(candidate.get("analysis_session")) or session_dir.name
+    folder = DOWNLOADS_ROOT / session_name / site / f"{title}__{index:03d}"
+    folder.mkdir(parents=True, exist_ok=True)
+    return folder, title
+
+
+def build_headers(url, candidate=None):
+    observed = (candidate or {}).get("request_context") or {}
+    headers = {
+        "User-Agent": observed.get("user_agent") or (
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+            "AppleWebKit/537.36 (KHTML, like Gecko) "
+            "Chrome/159.0.0.0 Safari/537.36"
+        ),
+        "Accept": (
+            "video/mp4,video/webm,video/*;q=0.9,"
+            "application/vnd.apple.mpegurl,*/*;q=0.8"
+        ),
+        "Accept-Language": "ko-KR,ko;q=0.9,en-US;q=0.8,en;q=0.7",
+    }
+
+    # Reuse only non-secret request metadata observed for this candidate.
+    # Cookie and Authorization values are deliberately never extracted/replayed.
+    referer = observed.get("referer")
+    origin = observed.get("origin")
+    if referer and isinstance(referer, str) and referer.startswith(("http://", "https://")):
+        headers["Referer"] = referer
+    if origin and isinstance(origin, str) and origin.startswith(("http://", "https://")):
+        headers["Origin"] = origin
+    accept = observed.get("accept")
+    if accept and isinstance(accept, str):
+        headers["Accept"] = accept
+    return headers
+
+
+def validate_file(path, kind):
+    """Apply format-aware checks; unknown containers are never auto-PASS."""
+    if not path.exists() or path.stat().st_size <= 0:
+        return False, "파일 크기가 0입니다."
+    size = path.stat().st_size
+    with path.open("rb") as f:
+        head = f.read(min(1024 * 1024, size))
+        if size > 1024 * 1024:
+            f.seek(max(0, size - 1024 * 1024))
+            tail = f.read(1024 * 1024)
+        else:
+            tail = head
+
+    if kind == "DIRECT_MP4":
+        if len(head) >= 8 and head[4:8] == b"ftyp" and (b"moov" in head + tail or b"moof" in head + tail):
+            return True, "MP4 ftyp 및 moov/moof 구조 시그니처 확인"
+        return False, "MP4 ftyp와 moov/moof 구조 시그니처를 모두 확인하지 못했습니다."
+    if kind == "HLS_SEGMENT":
+        if head[:1] == b"\x47":
+            return True, "MPEG-TS sync byte 확인"
+        return False, "MPEG-TS sync byte를 확인하지 못했습니다."
+    if kind == "HLS_MANIFEST":
+        if b"#EXTM3U" in head[:4096]:
+            return True, "HLS #EXTM3U 확인"
+        return False, "HLS manifest 형식을 확인하지 못했습니다."
+    if kind in {"OTHER_VIDEO", "OTHER_MEDIA"}:
+        if head.startswith(b"\x1aE\xdf\xa3"):
+            return True, "EBML/WebM/Matroska signature 확인"
+        if len(head) >= 8 and head[4:8] == b"ftyp" and (b"moov" in head + tail or b"moof" in head + tail):
+            return True, "ISO-BMFF ftyp 및 moov/moof signature 확인"
+        if len(head) >= 188 and all(head[i] == 0x47 for i in range(0, min(len(head), 5*188), 188)):
+            return True, "MPEG-TS sync-byte pattern 확인"
+        ffprobe = shutil.which("ffprobe")
+        if ffprobe:
+            try:
+                proc = subprocess.run([ffprobe, "-v", "error", "-show_entries",
+                    "stream=codec_type", "-of", "json", str(path)],
+                    capture_output=True, text=True, timeout=30)
+                streams = json.loads(proc.stdout or "{}").get("streams", [])
+                if proc.returncode == 0 and any(x.get("codec_type") in {"video", "audio"} for x in streams):
+                    return True, "ffprobe에서 미디어 스트림 확인"
+            except Exception:
+                pass
+        return False, "수신 바이트는 있으나 지원되는 컨테이너/미디어 스트림 검증 근거가 없습니다."
+    return False, "이 후보 유형에 대한 검증기가 없습니다."
+
+
+def download_hls_candidate(candidate, session_dir, output_folder=None, output_title=None):
+    """V25 HLS VOD downloader; keeps browser credentials out of requests."""
+    if output_folder is None:
+        output_folder, inferred_title = output_folder_for(candidate, session_dir, 1)
+        output_title = output_title or inferred_title
+    output_title = output_title or candidate_title(candidate)
+    from hls_downloader import download_hls
+    session_name = safe_text(candidate.get("analysis_session")) or session_dir.name
+    result = download_hls(
+        candidate["url"],
+        candidate.get("id") or "HLS_CANDIDATE",
+        DOWNLOADS_ROOT,
+        session_name,
+        output_dir=output_folder,
+        output_basename=output_title,
+        source_metadata={
+            "site": candidate_site_label(candidate),
+            "page_title": candidate_title(candidate),
+            "page_url": candidate.get("page_url"),
+            "player_id": candidate.get("player_id"),
+            "player_confidence": candidate.get("player_confidence"),
+            "request_context": candidate.get("request_context"),
+        },
+    )
+    print(f"\\nHLS 결과: {result['result']['status']}")
+    print(f"세그먼트: {result['result']['segments_downloaded']}/{result['result']['segments_total']}")
+    print(f"받은 크기: {result['result']['bytes']:,} bytes")
+    print(f"검증: {result['result'].get('validation') or '미확인'}")
+    print(f"오류: {result['result']['error'] or '없음'}")
+    print(f"결과 JSON: {output_folder / 'download_result.json'}")
+    return result
+
+
+
+def _range_probe(url, headers, timeout=30):
+    """Probe ordinary HTTP byte-range support without credentials or retries."""
+    probe_headers = dict(headers)
+    probe_headers["Range"] = "bytes=0-0"
+    request = urllib.request.Request(url, headers=probe_headers, method="GET")
+    try:
+        response = urllib.request.urlopen(request, timeout=timeout)
+    except urllib.error.HTTPError as exc:
+        if exc.code in (401, 403, 429):
+            raise
+        return None
+    try:
+        if response.getcode() != 206:
+            return None
+        content_range = response.headers.get("Content-Range", "")
+        match = re.fullmatch(r"bytes\s+0-0/(\d+)", content_range.strip(), re.I)
+        if not match:
+            return None
+        total = int(match.group(1))
+        if total <= 1:
+            return None
+        return total
+    finally:
+        response.close()
+
+
+def _download_range_part(url, headers, start, end, total, part_path, timeout=90):
+    part_headers = dict(headers)
+    part_headers["Range"] = f"bytes={start}-{end}"
+    request = urllib.request.Request(url, headers=part_headers, method="GET")
+    with urllib.request.urlopen(request, timeout=timeout) as response:
+        if response.getcode() != 206:
+            raise RuntimeError(f"Range 요청 HTTP 206 필요, 실제 {response.getcode()}")
+        raw = response.headers.get("Content-Range", "")
+        match = re.fullmatch(r"bytes\s+(\d+)-(\d+)/(\d+)", raw.strip(), re.I)
+        if not match:
+            raise RuntimeError(f"Content-Range 누락/오류: {raw or 'missing'}")
+        got_start, got_end, got_total = map(int, match.groups())
+        if (got_start, got_end, got_total) != (start, end, total):
+            raise RuntimeError(
+                f"Content-Range 불일치: 기대 {start}-{end}/{total}, 실제 {raw}"
+            )
+        written = 0
+        with part_path.open("wb") as out:
+            while True:
+                block = response.read(DOWNLOAD_CHUNK_SIZE)
+                if not block:
+                    break
+                out.write(block)
+                written += len(block)
+        if written != end - start + 1:
+            raise RuntimeError(
+                f"Range 조각 크기 불일치: 기대 {end-start+1}, 실제 {written}"
+            )
+    return written
+
+
+def download_direct_with_ranges(url, destination, headers, timeout=90):
+    """Download a public/authorized HTTP resource with verified resumable ranges.
+
+    Resume state is local to the destination and is bound to the exact URL hash
+    and server-reported total size. No Cookie or Authorization values are added.
+    """
+    import hashlib
+
+    destination = Path(destination)
+    partial = destination.with_suffix(destination.suffix + ".part")
+    total_size = _range_probe(url, headers)
+
+    # Single-stream fallback supports HTTP Range resume when the server honors it.
+    if total_size is None:
+        offset = partial.stat().st_size if partial.exists() else 0
+        request_headers = dict(headers)
+        if offset:
+            request_headers["Range"] = f"bytes={offset}-"
+        request = urllib.request.Request(url, headers=request_headers, method="GET")
+        with urllib.request.urlopen(request, timeout=timeout) as response:
+            status = response.getcode()
+            if offset and status == 206:
+                raw = response.headers.get("Content-Range", "")
+                match = re.fullmatch(r"bytes\s+(\d+)-(\d+)/(\d+|\*)", raw.strip(), re.I)
+                if not match or int(match.group(1)) != offset:
+                    raise RuntimeError(f"재개 Content-Range 불일치: {raw or 'missing'}")
+                mode = "single-stream-resume"
+                open_mode = "ab"
+            else:
+                # Server ignored Range or no partial existed: restart safely.
+                if status not in (200, 206):
+                    raise RuntimeError(f"전체 파일 요청 HTTP {status}")
+                offset = 0
+                mode = "single-stream-restart" if partial.exists() else "single-stream"
+                open_mode = "wb"
+            received = offset
+            with partial.open(open_mode) as out:
+                while True:
+                    block = response.read(DOWNLOAD_CHUNK_SIZE)
+                    if not block:
+                        break
+                    out.write(block)
+                    received += len(block)
+        expected = None
+        if response.headers.get("Content-Length"):
+            expected = offset + int(response.headers["Content-Length"])
+        if expected is not None and received != expected:
+            raise RuntimeError(f"전체 파일 크기 불일치: 기대 {expected}, 실제 {received}")
+        partial.replace(destination)
+        return {"bytes": received, "mode": mode, "connections": 1, "http_status": status,
+                "resumed_from_bytes": offset}
+
+    part_dir = destination.parent / (destination.name + ".ranges_tmp")
+    part_dir.mkdir(parents=True, exist_ok=True)
+    meta_path = part_dir / "resume.json"
+    identity = hashlib.sha256(url.encode("utf-8", "replace")).hexdigest()
+    old_meta = {}
+    try:
+        old_meta = json.loads(meta_path.read_text(encoding="utf-8")) if meta_path.exists() else {}
+    except Exception:
+        old_meta = {}
+    if old_meta.get("url_sha256") != identity or old_meta.get("total_size") != total_size:
+        shutil.rmtree(part_dir, ignore_errors=True)
+        part_dir.mkdir(parents=True, exist_ok=True)
+    meta_path.write_text(json.dumps({"url_sha256": identity, "total_size": total_size,
+                                     "chunk_size": DOWNLOAD_CHUNK_SIZE,
+                                     "parallel_limit": MAX_PARALLEL_RANGES}, indent=2), encoding="utf-8")
+
+    part_size = (total_size + MAX_PARALLEL_RANGES - 1) // MAX_PARALLEL_RANGES
+    jobs = []
+    completed = {}
+    resumed_parts = 0
+    for idx in range(MAX_PARALLEL_RANGES):
+        start = idx * part_size
+        if start >= total_size:
+            break
+        end = min(total_size - 1, start + part_size - 1)
+        part_path = part_dir / f"part_{idx:02d}.bin"
+        expected_len = end - start + 1
+        if part_path.exists() and part_path.stat().st_size == expected_len:
+            completed[idx] = expected_len
+            resumed_parts += 1
+        else:
+            part_path.unlink(missing_ok=True)
+            jobs.append((idx, start, end, part_path))
+
+    def _retry_part(start, end, part_path):
+        last_error = None
+        for attempt in range(3):
+            try:
+                return _download_range_part(url, headers, start, end, total_size, part_path, timeout)
+            except urllib.error.HTTPError as exc:
+                last_error = exc
+                if exc.code not in (500, 502, 503, 504) or attempt == 2:
+                    raise
+            except (urllib.error.URLError, TimeoutError, OSError, RuntimeError) as exc:
+                last_error = exc
+                if attempt == 2:
+                    raise
+            time.sleep(0.5 * (2 ** attempt))
+        raise last_error
+
+    if jobs:
+        with ThreadPoolExecutor(max_workers=min(MAX_PARALLEL_RANGES, len(jobs))) as pool:
+            futures = {pool.submit(_retry_part, start, end, part_path): (idx, part_path)
+                       for idx, start, end, part_path in jobs}
+            for future in as_completed(futures):
+                idx, part_path = futures[future]
+                completed[idx] = future.result()
+
+    if sum(completed.values()) != total_size:
+        raise RuntimeError(f"병렬 다운로드 전체 크기 검증 실패: {sum(completed.values())}/{total_size}")
+    with partial.open("wb") as out:
+        for idx in range(len(completed)):
+            part_path = part_dir / f"part_{idx:02d}.bin"
+            expected_len = min(part_size, total_size - idx * part_size)
+            if not part_path.exists() or part_path.stat().st_size != expected_len:
+                raise RuntimeError(f"Range 조각 누락/크기 불일치: {idx}")
+            with part_path.open("rb") as src:
+                shutil.copyfileobj(src, out, length=DOWNLOAD_CHUNK_SIZE)
+    if partial.stat().st_size != total_size:
+        raise RuntimeError("병렬 다운로드 조립 후 파일 크기 불일치")
+    partial.replace(destination)
+    shutil.rmtree(part_dir, ignore_errors=True)
+    return {"bytes": total_size, "mode": "parallel-range-resume" if resumed_parts else "parallel-range",
+            "connections": len(jobs), "range_parts": len(completed),
+            "resumed_parts": resumed_parts}
+
+
+def download_candidate(candidate, session_dir, index=1):
+    url = candidate["url"]
+    kind = candidate_kind(candidate)
+
+    output_folder, output_title = output_folder_for(candidate, session_dir, index)
+    if kind == "HLS_MANIFEST":
+        return download_hls_candidate(candidate, session_dir, output_folder, output_title)
+    if kind == "DASH_MANIFEST":
+        from dash_downloader import download_dash
+        result = download_dash(
+            url, candidate.get("id") or "DASH_CANDIDATE", output_folder,
+            output_title, source_metadata={
+                "site": candidate_site_label(candidate),
+                "page_title": candidate_title(candidate),
+                "page_url": candidate.get("page_url"),
+                "player_id": candidate.get("player_id"),
+                "request_context": candidate.get("request_context") or {},
+            })
+        print(f"\\nDASH 결과: {result['result']['status']}")
+        print(f"트랙: {result['result'].get('tracks_downloaded', 0)}")
+        print(f"결과 JSON: {output_folder / 'download_result.json'}")
+        return result
+
+    if not is_http_url(url):
+        raise ValueError("HTTP/HTTPS URL이 아닙니다.")
+
+    candidate_id = candidate["id"] or "UNKNOWN_CANDIDATE"
+    safe_id = re.sub(r"[^A-Za-z0-9._-]+", "_", candidate_id)
+
+    folder = output_folder
+
+    filename = output_title + "." + get_extension(url, candidate["mime"])
+    if filename in ("", ".", ".."):
+        filename = f"download.{get_extension(url, candidate['mime'])}"
+
+    destination = folder / filename
+    result_path = folder / "download_result.json"
+
+    headers = build_headers(url, candidate)
+
+    print()
+    print("---------------- 다운로드 테스트 시작 ----------------")
+    print(f"사이트    : {candidate_site_label(candidate)}")
+    print(f"영상 제목 : {candidate_title(candidate, index)}")
+    print(f"원본 페이지: {candidate.get('page_url') or '미확인'}")
+    print(f"Candidate : {candidate_id}")
+    print(f"Type      : {kind_label(kind)}")
+    print(f"URL       : {url}")
+    print(f"병렬 구간 : 최대 {MAX_PARALLEL_RANGES}개 (서버 Range 지원 확인 시)")
+    print("재시도    : 일시적 연결 오류 및 HTTP 5xx 최대 2회")
+    print("Cookie    : 실제 값 저장/재전달 안 함 (브라우저 관측 여부만 진단)")
+    print("Authorization: 실제 값 저장/재전달 안 함")
+    print("403/429   : 자동 재시도하지 않고 요청 맥락 차이 기록")
+    print("500/502/503/504: 최대 2회 재시도")
+    print(f"저장 위치: {destination}")
+
+    start = time.perf_counter()
+    result = {
+        "schema": "VideoInspector V3 download_test_v38",
+        "session": safe_text(candidate.get("analysis_session")) or session_dir.name,
+        "candidate": candidate,
+        "source_site": candidate_site_label(candidate),
+        "page_title": candidate_title(candidate, index),
+        "page_url": candidate.get("page_url"),
+        "test_policy": {
+            "connections": MAX_PARALLEL_RANGES,
+            "parallel_range_limit": MAX_PARALLEL_RANGES,
+            "range_requests_only_when_advertised_and_verified": True,
+            "retries": 2,
+            "retry_policy": "HTTP 5xx 및 일시적 연결 오류만 지수 대기 후 재시도; 401/403/404/429는 재시도하지 않음",
+            "cookie_sent": False,
+            "observed_referer_reused": bool(headers.get("Referer")),
+            "observed_origin_reused": bool(headers.get("Origin")),
+            "authorization_sent": False,
+            "browser_cookie_observed": bool((candidate.get("request_context") or {}).get("cookie_present")),
+            "browser_cookie_names": (candidate.get("request_context") or {}).get("cookie_names", []),
+            "credential_values_persisted": False,
+            "vpn_control": False,
+            "proxy_control": False,
+        },
+        "request": {
+            "url": url,
+            "headers": headers,
+            "request_context": summarize_headers(headers),
+        },
+        "request_context_comparison": compare_context_summaries(candidate.get("request_context"), headers),
+        "result": {
+            "status": "DOWNLOAD_FAILED",
+            "http": None,
+            "bytes": 0,
+            "elapsed_seconds": None,
+            "average_bytes_per_second": None,
+            "file_check": None,
+            "validation": None,
+            "whole_file_playback_tested": False,
+            "output_path": str(destination),
+            "error": None,
+        },
+    }
+
+    try:
+        transfer = None
+        retry_log = []
+        for attempt in range(3):
+            try:
+                transfer = download_direct_with_ranges(url, destination, headers, timeout=90)
+                retry_log.append({"attempt": attempt + 1, "outcome": "SUCCESS"})
+                break
+            except urllib.error.HTTPError as retry_exc:
+                retry_log.append({"attempt": attempt + 1, "http": retry_exc.code, "error": str(retry_exc)})
+                if retry_exc.code not in (500, 502, 503, 504) or attempt >= 2:
+                    raise
+            except urllib.error.URLError as retry_exc:
+                retry_log.append({"attempt": attempt + 1, "error": str(retry_exc.reason)})
+                if attempt >= 2:
+                    raise
+            if attempt < 2:
+                time.sleep(1.5 * (2 ** attempt))
+        result["result"]["retry_history"] = retry_log
+        total = transfer["bytes"]
+        result["result"]["http"] = 206 if transfer["mode"] == "parallel-range" else transfer.get("http_status", 200)
+        result["result"]["transfer_mode"] = transfer["mode"]
+        result["result"]["connections_used"] = transfer["connections"]
+        result["result"]["range_parts"] = transfer.get("range_parts", 0)
+
+        elapsed = max(time.perf_counter() - start, 0.000001)
+        speed = total / elapsed
+
+        result["result"]["bytes"] = total
+        result["result"]["elapsed_seconds"] = round(elapsed, 6)
+        result["result"]["average_bytes_per_second"] = round(speed, 2)
+
+        valid, validation_message = validate_file(destination, kind)
+        result["result"]["file_check"] = "OK" if valid else "FAILED"
+        result["result"]["validation"] = validation_message
+
+        if total > 0 and valid:
+            result["result"]["status"] = "DOWNLOAD_SUCCESS"
+        else:
+            result["result"]["status"] = "DOWNLOADED_VALIDATION_UNCONFIRMED" if total > 0 else "DOWNLOAD_FAILED"
+            result["result"]["error"] = validation_message
+
+    except urllib.error.HTTPError as exc:
+        result["result"]["http"] = exc.code
+
+        if exc.code in (403, 429):
+            result["result"]["status"] = "DOWNLOAD_BLOCKED"
+        elif exc.code in (500, 502, 503, 504):
+            result["result"]["status"] = "DOWNLOAD_SERVER_ERROR"
+        else:
+            result["result"]["status"] = "DOWNLOAD_HTTP_ERROR"
+
+        result["result"]["error"] = f"HTTP {exc.code}: {exc.reason}"
+        result["result"]["failure_class"] = {
+            401: "AUTHENTICATION_REQUIRED", 403: "ACCESS_FORBIDDEN",
+            404: "URL_NOT_FOUND_OR_EXPIRED", 429: "RATE_LIMITED",
+            500: "SERVER_ERROR", 502: "BAD_GATEWAY",
+            503: "SERVICE_UNAVAILABLE", 504: "GATEWAY_TIMEOUT"
+        }.get(exc.code, "HTTP_ERROR")
+        if exc.code == 403:
+            result["result"]["diagnosis"] = "HTTP 403. 브라우저 요청에서 Cookie/Referer/Origin 등이 관측됐는지와 별도 요청의 차이를 함께 기록했으나, 실제 거부 원인은 서버 정책·URL 만료·세션 조건 등 추가 근거 없이는 확정할 수 없음. 인증정보 값의 추출·재전달은 수행하지 않음."
+            result["result"]["possible_context_causes"] = [x["field"] for x in result["request_context_comparison"].get("differences", [])]
+        elif exc.code == 401:
+            result["result"]["diagnosis"] = "인증 필요. 브라우저 세션 자격 증명을 자동 전달하지 않으므로 수동 확인 필요."
+        elif exc.code == 429:
+            result["result"]["diagnosis"] = "요청 제한. 자동 재시도하지 않음."
+
+    except KeyboardInterrupt:
+        result["result"]["status"] = "DOWNLOAD_INTERRUPTED"
+        result["result"]["error"] = "사용자에 의해 다운로드 테스트가 중단되었습니다."
+
+        if destination.exists():
+            try:
+                result["result"]["bytes"] = destination.stat().st_size
+            except OSError:
+                pass
+
+        result["result"]["elapsed_seconds"] = round(
+            time.perf_counter() - start, 6
+        )
+
+        print()
+        print("사용자에 의해 다운로드 테스트가 중단되었습니다.")
+
+    except urllib.error.URLError as exc:
+        result["result"]["status"] = "DOWNLOAD_CONNECTION_ERROR"
+        result["result"]["error"] = str(exc.reason)
+        result["result"]["failure_class"] = "NETWORK_OR_DNS_ERROR"
+        result["result"]["diagnosis"] = "연결/DNS/타임아웃 계열 오류. 원인 세부정보는 예외 reason을 확인해야 함."
+
+    except Exception as exc:
+        result["result"]["error"] = f"{type(exc).__name__}: {exc}"
+        result["result"]["failure_class"] = "UNCLASSIFIED_TRANSFER_OR_VALIDATION_ERROR"
+        result["result"]["diagnosis"] = "자동 분류 근거 부족. 원본 예외와 전송 단계 기록을 확인해야 함."
+
+    finally:
+        elapsed = max(time.perf_counter() - start, 0.000001)
+        result["result"]["elapsed_seconds"] = round(elapsed, 6)
+
+        if result["result"]["bytes"] and not result["result"]["average_bytes_per_second"]:
+            result["result"]["average_bytes_per_second"] = round(
+                result["result"]["bytes"] / elapsed, 2
+            )
+
+        with result_path.open("w", encoding="utf-8") as f:
+            json.dump(result, f, ensure_ascii=False, indent=2)
+
+    print()
+    print("---------------- 테스트 완료 ----------------")
+    print(f"최종 결과 : {result['result']['status']}")
+    print(f"HTTP       : {display_value(result['result']['http'])}")
+    print(f"받은 크기  : {result['result']['bytes']:,} bytes")
+
+    speed = result["result"]["average_bytes_per_second"]
+    if speed is not None:
+        print(f"평균 속도  : {speed:,.0f} B/s")
+
+    print(f"파일 검사  : {display_value(result['result']['file_check'])}")
+    if result["result"]["validation"]:
+        print(f"파일 검증  : {result['result']['validation']}")
+    print(f"결과 JSON  : {result_path}")
+    print()
+
+    return result
+
+
+def _load_all_session_candidates():
+    """Load candidate records from every analysis session, not only the newest."""
+    session_dirs = all_session_dirs()
+    all_candidates = {}
+    usable_sessions = []
+    skipped = []
+
+    for session_dir in session_dirs:
+        try:
+            analysis_file, data = load_analysis(session_dir)
+        except (OSError, json.JSONDecodeError, FileNotFoundError) as exc:
+            skipped.append((session_dir.name, str(exc)))
+            continue
+
+        candidates = collect_candidates(data)
+        trace_file = session_dir / "analysis" / "player_source_trace.json"
+        if trace_file.exists():
+            try:
+                trace_data = json.loads(trace_file.read_text(encoding="utf-8"))
+                trace_candidates = collect_candidates(trace_data.get("primary_video_candidates", []))
+                merged_local = {_canonical_media_url(x["url"]): x for x in candidates}
+                for item in trace_candidates:
+                    key = _canonical_media_url(item["url"])
+                    if key in merged_local:
+                        merged_local[key] = _merge_candidate_metadata(merged_local[key], item)
+                    else:
+                        merged_local[key] = item
+                candidates = sorted(merged_local.values(), key=candidate_priority)
+            except (OSError, json.JSONDecodeError, TypeError) as exc:
+                print(f"주의: {session_dir.name} player_source_trace.json 읽기 실패: {exc}")
+
+        if not candidates:
+            skipped.append((session_dir.name, "다운로드 후보 없음"))
+            continue
+
+        usable_sessions.append(session_dir)
+        for candidate in candidates:
+            candidate["analysis_session"] = session_dir.name
+            candidate["analysis_file"] = str(analysis_file)
+            candidate["session_refs"] = [session_dir.name]
+            # A URL may be repeated across sessions. Consolidate identical URLs,
+            # but preserve every originating session and page for audit.
+            key = _canonical_media_url(candidate["url"])
+            if key in all_candidates:
+                existing = all_candidates[key]
+                merged = _merge_candidate_metadata(existing, candidate)
+                merged["session_refs"] = sorted(set(existing.get("session_refs", [])) | set(candidate.get("session_refs", [])))
+                merged["analysis_session"] = candidate.get("analysis_session") or existing.get("analysis_session")
+                # Keep the newest source session as the default output location;
+                # full provenance remains in session_refs.
+                merged["analysis_file"] = candidate.get("analysis_file") or existing.get("analysis_file")
+                all_candidates[key] = merged
+            else:
+                all_candidates[key] = candidate
+
+    result = sorted(all_candidates.values(), key=candidate_priority)
+    return session_dirs, usable_sessions, skipped, result
+
+
+def _main():
+    print("=" * 78)
+    print("          VideoInspector V3 - Download Manager V38")
+    print("       Two-stage protection/media evidence preflight + conservative download test")
+    print("=" * 78)
+    print()
+
+    try:
+        session_dirs, usable_sessions, skipped, candidates = _load_all_session_candidates()
+        print(f"검색한 분석 세션 : {len(session_dirs)}개")
+        print(f"후보가 있는 세션 : {len(usable_sessions)}개")
+        print(f"통합 다운로드 후보: {len(candidates)}개")
+        if skipped:
+            print("후보 미확인/제외 세션:")
+            for name, reason in skipped:
+                print(f"  - {name}: {reason}")
+        print()
+
+        if not candidates:
+            print("전체 분석 세션에서 다운로드 테스트 후보를 찾지 못했습니다.")
+            return 1
+
+        # Mandatory first-stage check: classify protection before any download choice.
+        protection_json, protection_text, protection_rows = write_protection_preflight_report(candidates)
+        detail_json, detail_text = write_candidate_details_report(candidates)
+        print_candidate_summary(candidates)
+        print(f"보호 방식 사전진단 JSON: {protection_json}")
+        print(f"보호 방식 사전진단 TXT : {protection_text}")
+        print(f"상세 후보 정보 저장: {detail_json}")
+        print(f"상세 텍스트 기록 저장: {detail_text}")
+        print("\n[보호 방식 사전진단 요약]")
+        for i, row in enumerate(protection_rows[:MAX_DISPLAY_CANDIDATES], 1):
+            print(f"[{i}] {row['site']} | {row['page_title']} | {row['encryption']} | {row['download_assessment']}")
+        selected_items, eligible = choose_action(candidates)
+        if selected_items is None:
+            print("다운로드를 취소했습니다.")
+            return 0
+
+        results = []
+        for index, selected in enumerate(selected_items, 1):
+            print("\n" + "=" * 78)
+            print(f"다운로드 진행: {index}/{len(selected_items)}")
+            print(f"분석 출처 세션: {', '.join(selected.get('session_refs', [])) or selected.get('analysis_session', '미확인')}")
+            print("=" * 78)
+            source_session_name = safe_text(selected.get("analysis_session"))
+            source_session = RESULTS_ROOT / source_session_name if source_session_name else latest_session_dir()
+            try:
+                result = download_candidate(selected, source_session, index=index)
+            except Exception as exc:
+                result = {"result": {"status": "DOWNLOAD_FAILED", "error": f"{type(exc).__name__}: {exc}"}}
+                print(f"후보 처리 오류: {result['result']['error']}")
+            results.append(result)
+            print(f"후보 결과: {result.get('result', {}).get('status', 'UNKNOWN')}")
+
+        success_count = sum(1 for r in results if r.get("result", {}).get("status") == "DOWNLOAD_SUCCESS")
+        print("\n" + "=" * 78)
+        print(f"전체 다운로드 처리 완료: {len(results)}개 | 성공: {success_count}개 | 기타/실패: {len(results)-success_count}개")
+        batch_summary = {
+            "schema": "VideoInspector V3 download batch summary v38",
+            "sessions_scanned": [p.name for p in session_dirs],
+            "sessions_with_candidates": [p.name for p in usable_sessions],
+            "candidate_count": len(selected_items),
+            "success_count": success_count,
+            "other_or_failed_count": len(results) - success_count,
+            "items": [
+                {
+                    "site": candidate_site_label(selected_items[i]),
+                    "page_title": candidate_title(selected_items[i], i + 1),
+                    "page_url": selected_items[i].get("page_url"),
+                    "source_page_urls": selected_items[i].get("source_page_urls", []),
+                    "media_host": host_from_url(selected_items[i].get("url", "")),
+                    "media_url": selected_items[i].get("url"),
+                    "analysis_session": selected_items[i].get("analysis_session"),
+                    "source_sessions": selected_items[i].get("session_refs", []),
+                    "status": r.get("result", {}).get("status", "UNKNOWN"),
+                    "output_path": r.get("result", {}).get("output_path"),
+                    "error": r.get("result", {}).get("error"),
+                }
+                for i, r in enumerate(results)
+            ],
+        }
+        batch_root = DOWNLOADS_ROOT / "_batches"
+        batch_root.mkdir(parents=True, exist_ok=True)
+        stamp = time.strftime("%y%m%d_%H%M%S")
+        batch_path = batch_root / f"download_batch_{stamp}.json"
+        batch_path.write_text(json.dumps(batch_summary, ensure_ascii=False, indent=2), encoding="utf-8")
+        print(f"일괄 결과 요약: {batch_path}")
+        # Refresh each affected session's quality center after download attempts so
+        # the verification pages include actual download outcomes, not just static analysis.
+        refreshed = []
+        for session_name in sorted({safe_text(x.get("analysis_session")) for x in selected_items if x.get("analysis_session")}):
+            analysis_dir = RESULTS_ROOT / session_name / "analysis"
+            if analysis_dir.exists():
+                try:
+                    from quality_center import build_quality_report
+                    q = build_quality_report(analysis_dir, DOWNLOADS_ROOT)
+                    refreshed.append({"session": session_name, "review_count": q["summary"].get("review_count"),
+                                      "download_failure_count": q["summary"].get("download_failure_count")})
+                except Exception as qexc:
+                    refreshed.append({"session": session_name, "error": f"{type(qexc).__name__}: {qexc}"})
+        if refreshed:
+            print("품질 검증 페이지 갱신:")
+            for row in refreshed:
+                print(f"  - {row}")
+        print(f"저장 위치: {DOWNLOADS_ROOT}")
+        print("=" * 78)
+        return 0 if success_count else 1
+
+    except KeyboardInterrupt:
+        print()
+        print("사용자에 의해 프로그램이 중단되었습니다.")
+        return 130
+    except Exception as exc:
+        print()
+        print(f"다운로드 테스트 실행 오류: {type(exc).__name__}: {exc}")
+        return 1
+
+def main():
+    # Download logs intentionally use a different prefix from main.py logs.
+    log = CommandLog(RESULTS_ROOT, filename_prefix="cmd 다운로드 결과값")
+    session_dirs = []
+    try:
+        try:
+            session_dirs = all_session_dirs()
+        except Exception:
+            pass
+        return _main()
+    finally:
+        path = log.finalize(session_dirs)
+        if path:
+            print(f"CMD 다운로드 기록 저장: {path}")
+
+
+if __name__ == "__main__":
+    sys.exit(main())
