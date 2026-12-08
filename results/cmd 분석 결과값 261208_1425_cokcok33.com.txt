@@ -1,0 +1,42 @@
+================================================================
+          VideoInspector V3
+ Build: 2026-12-08-v40-aes128-identity-hls-pipeline
+ Browser Observation & Collection Audit
+================================================================
+
+CDP endpoint 확인: http://127.0.0.1:9222
+브라우저: Chrome/160.0.8195.7
+
+현재 Chrome Beta 대상:
+  [1] 퍼시 잭슨과 올림포스의 신들 다시보기 (초고화질) - 콕콕티비 | 
+
+연결 및 관찰을 시작했습니다.
+분석할 사이트는 수집기 실행 전에 Chrome Beta에서 열어 두세요.
+이제 영상 재생을 진행하세요. 필수 광고가 있으면 정상적인 재생 흐름도 관찰합니다.
+초기 페이지 접근 전 네트워크 요청은 기록되지 않으며, 현재 페이지/플레이어 상태부터 관찰합니다.
+광고 탭은 자동으로 닫지 않습니다. 필요한 관찰 후 Enter로 수집을 종료하세요.
+수집 중 CMD에 이벤트 수·증가 속도·저장 용량·이벤트 유형이 표시됩니다.
+독립 영상 탭 분석: 활성화 (영상 iframe 후보 자동 실행, 회차 링크는 수집만)
+
+수집 중입니다. Enter를 누르면 현재 세션을 종료합니다.
+
+[1/6] 세션 종료 요청을 기록했습니다.
+
+---------------- 종료 처리 시작 ----------------
+[2/6] PlayerObserver 종료 완료.
+[3/6] Chrome Beta 브라우저는 종료하지 않고 V3 리스너만 분리합니다.
+[3/6] V3 리스너 분리 완료. (진행 중 callback=0)
+[3/6] 진행 중 네트워크 callback 정리 완료.
+[4/6] Collector 종료 처리 완료.
+Playwright 연결 종료 완료. callback 정리 완료.
+[5/6] 이벤트 flush, manifest.json 및 summary.json 저장 완료.
+[6/6] 수집 결과 오프라인 분석 및 보고서 생성 중...
+V37 품질 검증: 15개 항목 / 검토 6개
+검증 페이지: G:\VideoInspector_V3\results\analysis_20261208_142602_51fdec25\analysis\quality_dashboard.html
+[6/6] 분석 완료: G:\VideoInspector_V3\results\analysis_20261208_142602_51fdec25\analysis
+       HTML 보고서: G:\VideoInspector_V3\results\analysis_20261208_142602_51fdec25\analysis\report.html
+       Markdown 보고서: G:\VideoInspector_V3\results\analysis_20261208_142602_51fdec25\analysis\report.md
+       이벤트=12 / 사이트=1 / Player=0 / 미디어 후보=0
+-----------------------------------------------
+분석 종료: 정상
+결과 폴더: G:\VideoInspector_V3\results\analysis_20261208_142602_51fdec25

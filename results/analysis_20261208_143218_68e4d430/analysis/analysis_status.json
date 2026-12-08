@@ -1,0 +1,200 @@
+{
+  "schema_version": "1.1",
+  "producer": "VideoInspector V3",
+  "build": "v21",
+  "overall_status": "REVIEW_REQUIRED",
+  "source_of_truth": "원본 events_*.jsonl 전체 파일. 이 보고서는 해당 파일을 분석기가 실제로 읽은 범위와 분석 결과를 기록함.",
+  "raw_file_coverage": {
+    "files_found": 9,
+    "files_read": 9,
+    "parsed_events": 1354,
+    "raw_bytes": 3118087,
+    "line_count_including_blank": 1354,
+    "file_details": [
+      {
+        "file": "events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 11221,
+        "line_count_including_blank": 14
+      },
+      {
+        "file": "sites\\mvking19.org\\root__ba8c6d76fd\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 58482,
+        "line_count_including_blank": 21
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-_-2025__59d29d6365\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 613275,
+        "line_count_including_blank": 337
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-_-2025__59d29d6365\\events_0002.jsonl",
+        "read_status": "READ",
+        "size_bytes": 611850,
+        "line_count_including_blank": 130
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-_-2025__59d29d6365\\events_0003.jsonl",
+        "read_status": "READ",
+        "size_bytes": 613222,
+        "line_count_including_blank": 146
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-_-2025__59d29d6365\\events_0004.jsonl",
+        "read_status": "READ",
+        "size_bytes": 53082,
+        "line_count_including_blank": 13
+      },
+      {
+        "file": "sites\\mvking19.org\\video__5608fd2440\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 592156,
+        "line_count_including_blank": 340
+      },
+      {
+        "file": "sites\\mvking19.org\\video__d54a0c20f3\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 540020,
+        "line_count_including_blank": 337
+      },
+      {
+        "file": "sites\\player-v2.pongping.top\\player_v3_eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIn0..bot6d5YMPavMaPQt.4SeqypggNeyG__7a96f0ee85\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 24779,
+        "line_count_including_blank": 16
+      }
+    ],
+    "parse_errors": []
+  },
+  "analysis_items": [
+    {
+      "item": "원본 JSONL 파일 읽기",
+      "status": "COMPLETE",
+      "files_found": 9,
+      "files_read": 9,
+      "events_parsed": 1354,
+      "bytes_read_from_files": 3118087,
+      "line_count_including_blank": 1354
+    },
+    {
+      "item": "JSON 파싱",
+      "status": "COMPLETE",
+      "errors": 0
+    },
+    {
+      "item": "이벤트 순서/중복 검증",
+      "status": "COMPLETE",
+      "sequence_gaps": 0,
+      "duplicate_sequence_values": 0,
+      "events_without_sequence": 0
+    },
+    {
+      "item": "네트워크 요청·응답 상관관계",
+      "status": "COMPLETE",
+      "requests": 389,
+      "responses": 389
+    },
+    {
+      "item": "플레이어 및 Manifest 분석",
+      "status": "COMPLETE",
+      "players": 1,
+      "manifest_count": 1,
+      "parsed_manifests": 1
+    },
+    {
+      "item": "실제 파일 바이트/무결성 검증",
+      "status": "NOT_PERFORMED",
+      "reason": "V19/V20 관찰 데이터에는 미디어 세그먼트 본문 및 완성 파일 바이트 검증이 포함되지 않음"
+    },
+    {
+      "item": "실제 다운로드 실행",
+      "status": "NOT_PERFORMED",
+      "reason": "분석 단계에서는 다운로드 실행 여부를 검증하지 않음"
+    }
+  ],
+  "event_integrity": {
+    "sequence_gaps": [],
+    "duplicate_sequences": [],
+    "events_without_sequence": 0
+  },
+  "media_summary": {
+    "category_counts": {
+      "MEDIA_MANIFEST": 1
+    },
+    "direct_file_candidates": 0,
+    "manifest_candidates": 1,
+    "segment_candidates": 0,
+    "media_data_candidates": 0,
+    "actual_download_tests": 0,
+    "video_file_details": [
+      {
+        "title_or_page_title": "차라리 죽여 (2025) - 본편 - 무비킹",
+        "file_name": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NjcwNzk1NiwiZXhwIjoxNzk2NzA4MjU2LCJpZCI6MjEzNDExLCJwYXRoIjoiL3ZpZGVvcy8yMDI1MDMvMTUvOGQ1YzAyOGQtZmYzYS00Mzc5LTlkNTEtZjgwY2EzNmJhYWMyL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjAuMC4wLjApIn0.gomJ0nBfCMW_5JSc_bRuk5BKSJEJPgPgM0FsyGrO6Ho",
+        "url": "https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NjcwNzk1NiwiZXhwIjoxNzk2NzA4MjU2LCJpZCI6MjEzNDExLCJwYXRoIjoiL3ZpZGVvcy8yMDI1MDMvMTUvOGQ1YzAyOGQtZmYzYS00Mzc5LTlkNTEtZjgwY2EzNmJhYWMyL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjAuMC4wLjApIn0.gomJ0nBfCMW_5JSc_bRuk5BKSJEJPgPgM0FsyGrO6Ho",
+        "url_path": "/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NjcwNzk1NiwiZXhwIjoxNzk2NzA4MjU2LCJpZCI6MjEzNDExLCJwYXRoIjoiL3ZpZGVvcy8yMDI1MDMvMTUvOGQ1YzAyOGQtZmYzYS00Mzc5LTlkNTEtZjgwY2EzNmJhYWMyL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjAuMC4wLjApIn0.gomJ0nBfCMW_5JSc_bRuk5BKSJEJPgPgM0FsyGrO6Ho",
+        "category": "MEDIA_MANIFEST",
+        "extension": ".gomj0nbfcmw_5jsc_bruk5bksjejpgpgm0fsygro6ho",
+        "content_type": "application/vnd.apple.mpegurl",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-2d992a39b31fb0e5",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "MANIFEST_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      }
+    ]
+  },
+  "issues_and_errors": [],
+  "site_protection_indicators": {
+    "detected": false,
+    "markers": [],
+    "events": []
+  },
+  "analysis_needed": [
+    {
+      "priority": "HIGH",
+      "current_evidence": "Manifest가 수집/파싱됨",
+      "missing_or_uncertain": "Manifest 선언 리소스 1251개 중 미관측 1211개; 응답 MIME은 바이트 서명 검증이 아님",
+      "next_data_needed": [
+        "선언된 하위 리소스 URL과 실제 네트워크 요청 대조",
+        "각 리소스의 상태·MIME·Content-Length·Content-Range",
+        "리다이렉트 및 요청 ID 연결 정보"
+      ],
+      "follow_on_checks": [
+        "미관측 리소스가 수집 시간 범위 밖인지 확인",
+        "세그먼트 순서와 플레이어/프레임 관계 확인",
+        "초기화 세그먼트 및 변형 스트림 관계 확인"
+      ]
+    },
+    {
+      "priority": "HIGH",
+      "current_evidence": "직접 파일형 MEDIA_FILE 후보가 관측되지 않음",
+      "missing_or_uncertain": "Manifest/세그먼트/확장자 없는 미디어 요청 형태일 수 있어 직접 파일명과 전체 크기 확정 불가",
+      "next_data_needed": [
+        "Manifest 하위 리소스 관측",
+        "응답 MIME 및 길이/범위 정보",
+        "플레이어 currentSrc와 네트워크 요청의 시간·프레임 연결"
+      ],
+      "follow_on_checks": [
+        "개별 리소스가 영상 본체인지 보조 데이터인지 분류",
+        "세그먼트 전체 집합과 총량 추정 가능 여부 검증"
+      ]
+    }
+  ],
+  "scope_notes": [
+    "다운로드 후보 점수/HTTP 응답 성공은 완전한 파일 다운로드 성공을 의미하지 않음.",
+    "Content-Length는 해당 응답의 크기이며 전체 영상 크기와 동일하다고 단정하지 않음.",
+    "HLS/DASH 세그먼트 크기의 합은 미관측 세그먼트·중복·암호화·컨테이너 오버헤드 때문에 전체 영상 크기와 다를 수 있음.",
+    "코덱·해상도·프레임레이트는 실제 미디어 바이트나 신뢰할 수 있는 메타데이터가 없으면 UNKNOWN으로 둠.",
+    "GOOD 수집 품질은 기본 이벤트 무결성만 뜻하며 모든 미디어 경로의 관측 완전성을 보장하지 않음."
+  ]
+}
