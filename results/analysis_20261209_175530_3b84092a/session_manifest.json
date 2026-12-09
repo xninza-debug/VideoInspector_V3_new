@@ -1,0 +1,54 @@
+{
+  "session_id": "3b84092afeb54d9eb0086d7c4a9b4a68",
+  "started_at": "2026-12-09T08:55:30.420258+00:00",
+  "operating_mode": "manual Chrome Beta CDP attach-only",
+  "raw_event_policy": "lossless; repeated requests are never dropped, sampled, or replaced",
+  "analysis_policy": "offline analysis is separate from raw collection",
+  "results_directory": "G:\\VideoInspector_V3\\results\\analysis_20261209_175530_3b84092a",
+  "config": {
+    "cdp": {
+      "host": "127.0.0.1",
+      "port": 9222
+    },
+    "collection": {
+      "poll_player_state_seconds": 1.0,
+      "repeat_window_seconds": 10,
+      "repeat_threshold": 100,
+      "event_chunking": {
+        "enabled": true,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "player_detection": {
+        "include_dom_signatures": true,
+        "include_script_signatures": true,
+        "include_fluid_player": true,
+        "capture_media_role_hints": true
+      },
+      "tab_observation": {
+        "capture_document_visibility": true,
+        "capture_document_focus": true,
+        "poll_all_pages": true
+      },
+      "network_analysis": {
+        "correlate_request_response_finished_failed": true,
+        "capture_response_range_metadata": true,
+        "classify_extensionless_media": true
+      },
+      "separate_tab_analysis": {
+        "enabled": true,
+        "auto_open_video_frames": false,
+        "auto_open_episode_pages": false,
+        "max_new_tabs_per_session": 3,
+        "max_episode_candidates_per_page": 100,
+        "scan_interval_seconds": 5,
+        "navigation_timeout_ms": 15000,
+        "fallback_on_disruption": true,
+        "max_tabs_per_source_page": 2,
+        "navigation_churn_window_seconds": 45,
+        "navigation_churn_threshold": 2,
+        "open_only_independent_player_candidates": true
+      }
+    }
+  }
+}

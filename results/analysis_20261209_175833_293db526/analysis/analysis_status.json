@@ -1,0 +1,271 @@
+{
+  "schema_version": "1.1",
+  "producer": "VideoInspector V3",
+  "build": "v21",
+  "overall_status": "REVIEW_REQUIRED",
+  "source_of_truth": "원본 events_*.jsonl 전체 파일. 이 보고서는 해당 파일을 분석기가 실제로 읽은 범위와 분석 결과를 기록함.",
+  "raw_file_coverage": {
+    "files_found": 11,
+    "files_read": 11,
+    "parsed_events": 2124,
+    "raw_bytes": 4187749,
+    "line_count_including_blank": 2124,
+    "file_details": [
+      {
+        "file": "events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 2372,
+        "line_count_including_blank": 9
+      },
+      {
+        "file": "sites\\mimitv18.com\\root__16d1ea08a0\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 397675,
+        "line_count_including_blank": 111
+      },
+      {
+        "file": "sites\\mimitv18.com\\search.php__9d7d70d61b\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 294877,
+        "line_count_including_blank": 200
+      },
+      {
+        "file": "sites\\mimitv18.com\\search.php__bdfb06f686\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 287489,
+        "line_count_including_blank": 203
+      },
+      {
+        "file": "sites\\mimitv18.com\\show.php__d2fbe5bc6e\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 605805,
+        "line_count_including_blank": 321
+      },
+      {
+        "file": "sites\\mimitv18.com\\show.php__d2fbe5bc6e\\events_0002.jsonl",
+        "read_status": "READ",
+        "size_bytes": 597538,
+        "line_count_including_blank": 301
+      },
+      {
+        "file": "sites\\mimitv18.com\\show.php__dfd6d38d3c\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 608229,
+        "line_count_including_blank": 325
+      },
+      {
+        "file": "sites\\mimitv18.com\\show.php__dfd6d38d3c\\events_0002.jsonl",
+        "read_status": "READ",
+        "size_bytes": 596031,
+        "line_count_including_blank": 325
+      },
+      {
+        "file": "sites\\mimitv18.com\\show.php__dfd6d38d3c\\events_0003.jsonl",
+        "read_status": "READ",
+        "size_bytes": 93687,
+        "line_count_including_blank": 26
+      },
+      {
+        "file": "sites\\mimitv18.com\\shplay.php__2f92ee6e3d\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 492831,
+        "line_count_including_blank": 255
+      },
+      {
+        "file": "sites\\mimitv18.com\\shplay.php__2f92ee6e3d\\events_0002.jsonl",
+        "read_status": "READ",
+        "size_bytes": 211215,
+        "line_count_including_blank": 48
+      }
+    ],
+    "parse_errors": []
+  },
+  "analysis_items": [
+    {
+      "item": "원본 JSONL 파일 읽기",
+      "status": "COMPLETE",
+      "files_found": 11,
+      "files_read": 11,
+      "events_parsed": 2124,
+      "bytes_read_from_files": 4187749,
+      "line_count_including_blank": 2124
+    },
+    {
+      "item": "JSON 파싱",
+      "status": "COMPLETE",
+      "errors": 0
+    },
+    {
+      "item": "이벤트 순서/중복 검증",
+      "status": "COMPLETE",
+      "sequence_gaps": 0,
+      "duplicate_sequence_values": 0,
+      "events_without_sequence": 0
+    },
+    {
+      "item": "네트워크 요청·응답 상관관계",
+      "status": "PARTIAL",
+      "requests": 569,
+      "responses": 562
+    },
+    {
+      "item": "플레이어 및 Manifest 분석",
+      "status": "COMPLETE",
+      "players": 2,
+      "manifest_count": 1,
+      "parsed_manifests": 1
+    },
+    {
+      "item": "실제 파일 바이트/무결성 검증",
+      "status": "NOT_PERFORMED",
+      "reason": "V19/V20 관찰 데이터에는 미디어 세그먼트 본문 및 완성 파일 바이트 검증이 포함되지 않음"
+    },
+    {
+      "item": "실제 다운로드 실행",
+      "status": "NOT_PERFORMED",
+      "reason": "분석 단계에서는 다운로드 실행 여부를 검증하지 않음"
+    }
+  ],
+  "event_integrity": {
+    "sequence_gaps": [],
+    "duplicate_sequences": [],
+    "events_without_sequence": 0
+  },
+  "media_summary": {
+    "category_counts": {
+      "MEDIA_MANIFEST": 1,
+      "SCRIPT": 1
+    },
+    "direct_file_candidates": 0,
+    "manifest_candidates": 1,
+    "segment_candidates": 0,
+    "media_data_candidates": 0,
+    "actual_download_tests": 0,
+    "video_file_details": [
+      {
+        "title_or_page_title": "프라이빗 레슨(2021) - 무료 영화 드라마 예능 애니 OTT 다시보기 사이트 | 미미티비 - 티비 다시보기, 영화 다시보기, 드라마 다시보기",
+        "file_name": "6afbed539c8ee3aae587fc96.m3u8",
+        "url": "https://wiselife.blog/hls/6afbed539c8ee3aae587fc96.m3u8?t=6b19188d&n=pk0KeIjE9cUlRCrDV259leV9GjUzA9WW&s=89901f9239f981bc66e41178e13be86e",
+        "url_path": "/hls/6afbed539c8ee3aae587fc96.m3u8",
+        "category": "MEDIA_MANIFEST",
+        "extension": ".m3u8",
+        "content_type": "application/x-mpegURL",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": "91617",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-66e9bc5599b6d9a5",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "MANIFEST_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      }
+    ]
+  },
+  "issues_and_errors": [
+    {
+      "severity": "MEDIUM",
+      "issue": "SITE_PROTECTION_INTERSTITIAL_INDICATED",
+      "count": 3,
+      "indicators": [
+        "disable-devtool"
+      ],
+      "meaning": "페이지 이벤트에 anti-devtool/protection interstitial 관련 문자열이 관측됨. 이것만으로 차단 원인이나 자동화 감지 여부를 확정하지 않음.",
+      "next_required": "사이트가 정상 페이지 접근을 허용하는지 수동 확인. 보호 기능 우회나 비활성화는 수행하지 않음."
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "REQUEST_WITHOUT_RESPONSE",
+      "count": 7,
+      "meaning": "요청은 기록됐지만 응답이 연결되지 않음",
+      "next_required": "실패 이벤트, 타임아웃, 탭 종료 및 수집 경계 이벤트 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 392,
+      "url": "https://static.aroa.io/sync/sync.php?eyeid=2JUbwVauqsApHg7nQknaNbdtLp_QZbfFkwpGrx-WHRQs",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 394,
+      "url": "https://visitor.fiftyt.com/p.gif?ev=sync&bstep=2&p=ey&uid=2OWZPSTToxa-hM5xCRy2VVRdsVJ5khpUXTMqAn9JDDqg",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    }
+  ],
+  "site_protection_indicators": {
+    "detected": true,
+    "markers": [
+      "disable-devtool"
+    ],
+    "events": [
+      {
+        "sequence": 1724,
+        "event_type": "NETWORK_RESPONSE",
+        "markers": [
+          "disable-devtool"
+        ]
+      },
+      {
+        "sequence": 1725,
+        "event_type": "NETWORK_REQUEST_FINISHED",
+        "markers": [
+          "disable-devtool"
+        ]
+      },
+      {
+        "sequence": 1771,
+        "event_type": "NETWORK_REQUEST",
+        "markers": [
+          "disable-devtool"
+        ]
+      }
+    ]
+  },
+  "analysis_needed": [
+    {
+      "priority": "HIGH",
+      "current_evidence": "Manifest가 수집/파싱됨",
+      "missing_or_uncertain": "Manifest 선언 리소스 348개 중 미관측 345개; 응답 MIME은 바이트 서명 검증이 아님",
+      "next_data_needed": [
+        "선언된 하위 리소스 URL과 실제 네트워크 요청 대조",
+        "각 리소스의 상태·MIME·Content-Length·Content-Range",
+        "리다이렉트 및 요청 ID 연결 정보"
+      ],
+      "follow_on_checks": [
+        "미관측 리소스가 수집 시간 범위 밖인지 확인",
+        "세그먼트 순서와 플레이어/프레임 관계 확인",
+        "초기화 세그먼트 및 변형 스트림 관계 확인"
+      ]
+    },
+    {
+      "priority": "HIGH",
+      "current_evidence": "직접 파일형 MEDIA_FILE 후보가 관측되지 않음",
+      "missing_or_uncertain": "Manifest/세그먼트/확장자 없는 미디어 요청 형태일 수 있어 직접 파일명과 전체 크기 확정 불가",
+      "next_data_needed": [
+        "Manifest 하위 리소스 관측",
+        "응답 MIME 및 길이/범위 정보",
+        "플레이어 currentSrc와 네트워크 요청의 시간·프레임 연결"
+      ],
+      "follow_on_checks": [
+        "개별 리소스가 영상 본체인지 보조 데이터인지 분류",
+        "세그먼트 전체 집합과 총량 추정 가능 여부 검증"
+      ]
+    }
+  ],
+  "scope_notes": [
+    "다운로드 후보 점수/HTTP 응답 성공은 완전한 파일 다운로드 성공을 의미하지 않음.",
+    "Content-Length는 해당 응답의 크기이며 전체 영상 크기와 동일하다고 단정하지 않음.",
+    "HLS/DASH 세그먼트 크기의 합은 미관측 세그먼트·중복·암호화·컨테이너 오버헤드 때문에 전체 영상 크기와 다를 수 있음.",
+    "코덱·해상도·프레임레이트는 실제 미디어 바이트나 신뢰할 수 있는 메타데이터가 없으면 UNKNOWN으로 둠.",
+    "GOOD 수집 품질은 기본 이벤트 무결성만 뜻하며 모든 미디어 경로의 관측 완전성을 보장하지 않음."
+  ]
+}

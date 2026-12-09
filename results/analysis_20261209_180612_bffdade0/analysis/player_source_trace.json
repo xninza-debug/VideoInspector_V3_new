@@ -1,0 +1,45 @@
+{
+  "known_player_placeholder_count": 0,
+  "placeholder_items": [],
+  "primary_video_candidate_count": 1,
+  "primary_video_candidates": [
+    {
+      "request_id": "req-00000265",
+      "url": "https://every9.poorcdn.com/v/e/fd9fdcb95f2686c2771909c1d5185046/c.html?token=767a785e95bbce67.KnNZohiPTGYzuQ3T1cbKZcM0E6A=&expires=1796807380&sid=mxfwly8trekn1m7kxjo",
+      "category": "MEDIA_MANIFEST",
+      "content_type": "application/vnd.apple.mpegurl",
+      "http_status": 200,
+      "player_relation": {
+        "player_id": "player-98d6c748e0dfb38e",
+        "confidence": "CONFIRMED",
+        "score": 1.0,
+        "basis": [
+          "page_id_match",
+          "frame_id_match",
+          "temporal_proximity"
+        ]
+      },
+      "playback": {
+        "player_id": "player-98d6c748e0dfb38e",
+        "player_context_duration_seconds": 9415.781400001,
+        "player_context_duration_display": "156:55",
+        "duration_meaning": "duration of the linked player element; NOT the duration of this individual network file/segment",
+        "duration_source": "native_media_element",
+        "duration_note": "player duration may be unavailable for segmented, live, DRM, or non-native players"
+      },
+      "downloadability": {
+        "candidate": true,
+        "method": "hls_or_dash_manifest",
+        "score": 0.65,
+        "confidence": "PROBABLE",
+        "status": "MANIFEST_CANDIDATE",
+        "reasons": [
+          "MEDIA_MANIFEST",
+          "successful_http_status"
+        ]
+      },
+      "timestamp": "2026-12-09T09:06:32.993066+00:00"
+    }
+  ],
+  "decision_rule": "known player placeholder is excluded from primary video ranking; successful player-linked manifests/media/segments are prioritized."
+}

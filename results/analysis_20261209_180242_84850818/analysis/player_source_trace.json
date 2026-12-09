@@ -1,0 +1,50 @@
+{
+  "known_player_placeholder_count": 0,
+  "placeholder_items": [],
+  "primary_video_candidate_count": 1,
+  "primary_video_candidates": [
+    {
+      "request_id": "req-00000079",
+      "url": "https://cdn1.cokcok.vip/assets/videos/htmp.mp4",
+      "category": "MEDIA_DATA",
+      "content_type": "video/mp4",
+      "http_status": 206,
+      "player_relation": {
+        "player_id": "player-08e1ada1bf718f86",
+        "confidence": "CONFIRMED",
+        "score": 1.0,
+        "basis": [
+          "page_id_match",
+          "frame_id_match",
+          "temporal_proximity"
+        ]
+      },
+      "playback": {
+        "player_id": "player-08e1ada1bf718f86",
+        "player_context_duration_seconds": 5,
+        "player_context_duration_display": "0:05",
+        "duration_meaning": "duration of the linked player element; NOT the duration of this individual network file/segment",
+        "duration_source": "native_media_element",
+        "duration_note": "player duration may be unavailable for segmented, live, DRM, or non-native players"
+      },
+      "downloadability": {
+        "candidate": true,
+        "method": "direct_media_candidate",
+        "score": 1.0,
+        "confidence": "CONFIRMED",
+        "status": "STRONG_DIRECT_CANDIDATE",
+        "reasons": [
+          "MEDIA_DATA",
+          "successful_http_status",
+          "media_mime",
+          "browser_media_resource",
+          "range_support_or_range_response",
+          "large_response",
+          "content_length"
+        ]
+      },
+      "timestamp": "2026-12-09T09:02:50.303383+00:00"
+    }
+  ],
+  "decision_rule": "known player placeholder is excluded from primary video ranking; successful player-linked manifests/media/segments are prioritized."
+}
