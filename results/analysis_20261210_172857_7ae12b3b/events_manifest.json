@@ -1,0 +1,121 @@
+{
+  "session_id": "7ae12b3baeb84a8e86e442ede81f62bc",
+  "lossless_raw_events": true,
+  "aggregation_or_drop_in_raw_stream": false,
+  "chunking_enabled": true,
+  "max_bytes": 614400,
+  "max_events": 0,
+  "chunk_size_policy": "614400 byte limit; max_events disabled by default",
+  "total_chunks": 1,
+  "total_events": 352,
+  "root_event_count": 9,
+  "page_attributed_event_count": 343,
+  "root_stream_contains_page_event_copies": false,
+  "site_page_event_files": {
+    "av19t.com": {
+      "korea_110447__e32527891d": [
+        "sites\\av19t.com\\korea_110447__e32527891d\\events_0001.jsonl"
+      ],
+      "dg.html__40996d9434": [
+        "sites\\av19t.com\\dg.html__40996d9434\\events_0001.jsonl"
+      ],
+      "root__cfc9cc12e2": [
+        "sites\\av19t.com\\root__cfc9cc12e2\\events_0001.jsonl"
+      ],
+      "dg.html__5c45ca321e": [
+        "sites\\av19t.com\\dg.html__5c45ca321e\\events_0001.jsonl"
+      ]
+    }
+  },
+  "site_page_event_chunks": {
+    "av19t.com": {
+      "korea_110447__e32527891d": {
+        "page_url": "https://av19t.com/korea/110447",
+        "chunks": [
+          "sites\\av19t.com\\korea_110447__e32527891d\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\av19t.com\\korea_110447__e32527891d\\events_0001.jsonl",
+            "first_sequence": 2,
+            "last_sequence": 346,
+            "event_count": 91,
+            "bytes": 155165
+          }
+        ],
+        "total_events": 91,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "dg.html__40996d9434": {
+        "page_url": "https://av19t.com/dg.html?t=a&v=3&r=%2Fkorea%2F110447",
+        "chunks": [
+          "sites\\av19t.com\\dg.html__40996d9434\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\av19t.com\\dg.html__40996d9434\\events_0001.jsonl",
+            "first_sequence": 85,
+            "last_sequence": 108,
+            "event_count": 23,
+            "bytes": 21790
+          }
+        ],
+        "total_events": 23,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "root__cfc9cc12e2": {
+        "page_url": "https://av19t.com/",
+        "chunks": [
+          "sites\\av19t.com\\root__cfc9cc12e2\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\av19t.com\\root__cfc9cc12e2\\events_0001.jsonl",
+            "first_sequence": 109,
+            "last_sequence": 246,
+            "event_count": 136,
+            "bytes": 155722
+          }
+        ],
+        "total_events": 136,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "dg.html__5c45ca321e": {
+        "page_url": "https://av19t.com/dg.html?t=a&v=3&r=%2F",
+        "chunks": [
+          "sites\\av19t.com\\dg.html__5c45ca321e\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\av19t.com\\dg.html__5c45ca321e\\events_0001.jsonl",
+            "first_sequence": 208,
+            "last_sequence": 337,
+            "event_count": 93,
+            "bytes": 141989
+          }
+        ],
+        "total_events": 93,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      }
+    }
+  },
+  "chunks": [
+    {
+      "file": "events_0001.jsonl",
+      "first_sequence": 1,
+      "last_sequence": 352,
+      "event_count": 9,
+      "bytes": 2431
+    }
+  ],
+  "storage_close_errors": [],
+  "storage_close_verified": true
+}

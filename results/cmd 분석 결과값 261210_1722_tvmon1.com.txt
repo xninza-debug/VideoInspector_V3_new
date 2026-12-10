@@ -1,0 +1,990 @@
+================================================================
+          VideoInspector V3
+ Build: 2026-12-10-v43-adaptive-interference-recovery
+ Browser Observation & Collection Audit
+================================================================
+
+CDP endpoint 확인: http://127.0.0.1:9222
+브라우저: Chrome/160.0.8195.19
+
+현재 Chrome Beta 대상:
+  [1] 새 탭 | 
+
+연결 및 관찰을 시작했습니다.
+분석할 사이트는 수집기 실행 전에 Chrome Beta에서 열어 두세요.
+이제 영상 재생을 진행하세요. 필수 광고가 있으면 정상적인 재생 흐름도 관찰합니다.
+초기 페이지 접근 전 네트워크 요청은 기록되지 않으며, 현재 페이지/플레이어 상태부터 관찰합니다.
+광고 탭은 자동으로 닫지 않습니다. 필요한 관찰 후 Enter로 수집을 종료하세요.
+수집 중 CMD에 이벤트 수·증가 속도·저장 용량·이벤트 유형이 표시됩니다.
+독립 영상 탭 분석: 원본 페이지 우선, 방해 징후가 확인될 때만 별도 플레이어 탭으로 전환
+
+수집 중입니다. Enter를 누르면 현재 세션을 종료합니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:01
+전체 이벤트        : 20
+이벤트 증가 속도   : 9.0 events/sec
+누적 저장 용량     : 11.4 KB
+  페이지 이벤트    : 17 / 10.5 KB
+  세션 이벤트      : 3 / 947.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                               6
+  PLAYER_OBSERVATION                         3
+  PAGE_FOCUS_CHANGED                         3
+  FRAME_SEEN                                 2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+  PAGE_VISIBILITY_OBSERVED                   1
+  PAGE_FOCUS_OBSERVED                        1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  new-tab-page | 17 events | 10.5 KB
+    chrome://new-tab-page/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:03
+전체 이벤트        : 25
+이벤트 증가 속도   : 3.3 events/sec
+누적 저장 용량     : 13.2 KB
+  페이지 이벤트    : 22 / 12.3 KB
+  세션 이벤트      : 3 / 947.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                               9
+  PAGE_FOCUS_CHANGED                         5
+  PLAYER_OBSERVATION                         3
+  FRAME_SEEN                                 2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+  PAGE_VISIBILITY_OBSERVED                   1
+  PAGE_FOCUS_OBSERVED                        1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  new-tab-page | 22 events | 12.3 KB
+    chrome://new-tab-page/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:04
+전체 이벤트        : 35
+이벤트 증가 속도   : 6.5 events/sec
+누적 저장 용량     : 16.8 KB
+  페이지 이벤트    : 32 / 15.9 KB
+  세션 이벤트      : 3 / 947.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                              15
+  PAGE_FOCUS_CHANGED                         9
+  PLAYER_OBSERVATION                         3
+  FRAME_SEEN                                 2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+  PAGE_VISIBILITY_OBSERVED                   1
+  PAGE_FOCUS_OBSERVED                        1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  new-tab-page | 32 events | 15.9 KB
+    chrome://new-tab-page/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:06
+전체 이벤트        : 40
+이벤트 증가 속도   : 3.3 events/sec
+누적 저장 용량     : 18.7 KB
+  페이지 이벤트    : 37 / 17.7 KB
+  세션 이벤트      : 3 / 947.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                              18
+  PAGE_FOCUS_CHANGED                        11
+  PLAYER_OBSERVATION                         3
+  FRAME_SEEN                                 2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+  PAGE_VISIBILITY_OBSERVED                   1
+  PAGE_FOCUS_OBSERVED                        1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  new-tab-page | 37 events | 17.7 KB
+    chrome://new-tab-page/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:07
+전체 이벤트        : 50
+이벤트 증가 속도   : 6.4 events/sec
+누적 저장 용량     : 22.3 KB
+  페이지 이벤트    : 47 / 21.4 KB
+  세션 이벤트      : 3 / 947.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                              24
+  PAGE_FOCUS_CHANGED                        15
+  PLAYER_OBSERVATION                         3
+  FRAME_SEEN                                 2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+  PAGE_VISIBILITY_OBSERVED                   1
+  PAGE_FOCUS_OBSERVED                        1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  new-tab-page | 47 events | 21.4 KB
+    chrome://new-tab-page/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:09
+전체 이벤트        : 55
+이벤트 증가 속도   : 3.3 events/sec
+누적 저장 용량     : 24.1 KB
+  페이지 이벤트    : 52 / 23.2 KB
+  세션 이벤트      : 3 / 947.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                              27
+  PAGE_FOCUS_CHANGED                        17
+  PLAYER_OBSERVATION                         3
+  FRAME_SEEN                                 2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+  PAGE_VISIBILITY_OBSERVED                   1
+  PAGE_FOCUS_OBSERVED                        1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  new-tab-page | 52 events | 23.2 KB
+    chrome://new-tab-page/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:10
+전체 이벤트        : 60
+이벤트 증가 속도   : 3.3 events/sec
+누적 저장 용량     : 25.9 KB
+  페이지 이벤트    : 57 / 25.0 KB
+  세션 이벤트      : 3 / 947.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                              30
+  PAGE_FOCUS_CHANGED                        19
+  PLAYER_OBSERVATION                         3
+  FRAME_SEEN                                 2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+  PAGE_VISIBILITY_OBSERVED                   1
+  PAGE_FOCUS_OBSERVED                        1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  new-tab-page | 57 events | 25.0 KB
+    chrome://new-tab-page/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:12
+전체 이벤트        : 70
+이벤트 증가 속도   : 6.5 events/sec
+누적 저장 용량     : 29.6 KB
+  페이지 이벤트    : 67 / 28.6 KB
+  세션 이벤트      : 3 / 947.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                              36
+  PAGE_FOCUS_CHANGED                        23
+  PLAYER_OBSERVATION                         3
+  FRAME_SEEN                                 2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+  PAGE_VISIBILITY_OBSERVED                   1
+  PAGE_FOCUS_OBSERVED                        1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  new-tab-page | 67 events | 28.6 KB
+    chrome://new-tab-page/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:13
+전체 이벤트        : 75
+이벤트 증가 속도   : 3.3 events/sec
+누적 저장 용량     : 31.4 KB
+  페이지 이벤트    : 72 / 30.5 KB
+  세션 이벤트      : 3 / 947.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                              39
+  PAGE_FOCUS_CHANGED                        25
+  PLAYER_OBSERVATION                         3
+  FRAME_SEEN                                 2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+  PAGE_VISIBILITY_OBSERVED                   1
+  PAGE_FOCUS_OBSERVED                        1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  new-tab-page | 72 events | 30.5 KB
+    chrome://new-tab-page/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:15
+전체 이벤트        : 85
+이벤트 증가 속도   : 6.4 events/sec
+누적 저장 용량     : 35.0 KB
+  페이지 이벤트    : 82 / 34.1 KB
+  세션 이벤트      : 3 / 947.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                              45
+  PAGE_FOCUS_CHANGED                        29
+  PLAYER_OBSERVATION                         3
+  FRAME_SEEN                                 2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+  PAGE_VISIBILITY_OBSERVED                   1
+  PAGE_FOCUS_OBSERVED                        1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  new-tab-page | 82 events | 34.1 KB
+    chrome://new-tab-page/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:16
+전체 이벤트        : 90
+이벤트 증가 속도   : 3.3 events/sec
+누적 저장 용량     : 36.8 KB
+  페이지 이벤트    : 87 / 35.9 KB
+  세션 이벤트      : 3 / 947.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                              48
+  PAGE_FOCUS_CHANGED                        31
+  PLAYER_OBSERVATION                         3
+  FRAME_SEEN                                 2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+  PAGE_VISIBILITY_OBSERVED                   1
+  PAGE_FOCUS_OBSERVED                        1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  new-tab-page | 87 events | 35.9 KB
+    chrome://new-tab-page/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:18
+전체 이벤트        : 95
+이벤트 증가 속도   : 3.3 events/sec
+누적 저장 용량     : 38.7 KB
+  페이지 이벤트    : 92 / 37.7 KB
+  세션 이벤트      : 3 / 947.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                              51
+  PAGE_FOCUS_CHANGED                        33
+  PLAYER_OBSERVATION                         3
+  FRAME_SEEN                                 2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+  PAGE_VISIBILITY_OBSERVED                   1
+  PAGE_FOCUS_OBSERVED                        1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  new-tab-page | 92 events | 37.7 KB
+    chrome://new-tab-page/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:19
+전체 이벤트        : 105
+이벤트 증가 속도   : 6.5 events/sec
+누적 저장 용량     : 42.3 KB
+  페이지 이벤트    : 102 / 41.4 KB
+  세션 이벤트      : 3 / 947.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                              57
+  PAGE_FOCUS_CHANGED                        37
+  PLAYER_OBSERVATION                         3
+  FRAME_SEEN                                 2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+  PAGE_VISIBILITY_OBSERVED                   1
+  PAGE_FOCUS_OBSERVED                        1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  new-tab-page | 102 events | 41.4 KB
+    chrome://new-tab-page/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:21
+전체 이벤트        : 110
+이벤트 증가 속도   : 3.3 events/sec
+누적 저장 용량     : 44.1 KB
+  페이지 이벤트    : 107 / 43.2 KB
+  세션 이벤트      : 3 / 947.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                              60
+  PAGE_FOCUS_CHANGED                        39
+  PLAYER_OBSERVATION                         3
+  FRAME_SEEN                                 2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+  PAGE_VISIBILITY_OBSERVED                   1
+  PAGE_FOCUS_OBSERVED                        1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  new-tab-page | 107 events | 43.2 KB
+    chrome://new-tab-page/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:22
+전체 이벤트        : 120
+이벤트 증가 속도   : 6.5 events/sec
+누적 저장 용량     : 47.8 KB
+  페이지 이벤트    : 117 / 46.8 KB
+  세션 이벤트      : 3 / 947.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                              66
+  PAGE_FOCUS_CHANGED                        43
+  PLAYER_OBSERVATION                         3
+  FRAME_SEEN                                 2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+  PAGE_VISIBILITY_OBSERVED                   1
+  PAGE_FOCUS_OBSERVED                        1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  new-tab-page | 117 events | 46.8 KB
+    chrome://new-tab-page/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:24
+전체 이벤트        : 125
+이벤트 증가 속도   : 3.3 events/sec
+누적 저장 용량     : 49.6 KB
+  페이지 이벤트    : 122 / 48.7 KB
+  세션 이벤트      : 3 / 947.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                              69
+  PAGE_FOCUS_CHANGED                        45
+  PLAYER_OBSERVATION                         3
+  FRAME_SEEN                                 2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+  PAGE_VISIBILITY_OBSERVED                   1
+  PAGE_FOCUS_OBSERVED                        1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  new-tab-page | 122 events | 48.7 KB
+    chrome://new-tab-page/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:25
+전체 이벤트        : 130
+이벤트 증가 속도   : 3.3 events/sec
+누적 저장 용량     : 51.4 KB
+  페이지 이벤트    : 127 / 50.5 KB
+  세션 이벤트      : 3 / 947.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                              72
+  PAGE_FOCUS_CHANGED                        47
+  PLAYER_OBSERVATION                         3
+  FRAME_SEEN                                 2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+  PAGE_VISIBILITY_OBSERVED                   1
+  PAGE_FOCUS_OBSERVED                        1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  new-tab-page | 127 events | 50.5 KB
+    chrome://new-tab-page/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:27
+전체 이벤트        : 140
+이벤트 증가 속도   : 6.5 events/sec
+누적 저장 용량     : 55.0 KB
+  페이지 이벤트    : 137 / 54.1 KB
+  세션 이벤트      : 3 / 947.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                              78
+  PAGE_FOCUS_CHANGED                        51
+  PLAYER_OBSERVATION                         3
+  FRAME_SEEN                                 2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+  PAGE_VISIBILITY_OBSERVED                   1
+  PAGE_FOCUS_OBSERVED                        1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  new-tab-page | 137 events | 54.1 KB
+    chrome://new-tab-page/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:29
+전체 이벤트        : 145
+이벤트 증가 속도   : 3.3 events/sec
+누적 저장 용량     : 56.9 KB
+  페이지 이벤트    : 142 / 55.9 KB
+  세션 이벤트      : 3 / 947.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                              81
+  PAGE_FOCUS_CHANGED                        53
+  PLAYER_OBSERVATION                         3
+  FRAME_SEEN                                 2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+  PAGE_VISIBILITY_OBSERVED                   1
+  PAGE_FOCUS_OBSERVED                        1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  new-tab-page | 142 events | 55.9 KB
+    chrome://new-tab-page/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:30
+전체 이벤트        : 155
+이벤트 증가 속도   : 6.5 events/sec
+누적 저장 용량     : 60.5 KB
+  페이지 이벤트    : 152 / 59.6 KB
+  세션 이벤트      : 3 / 947.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                              87
+  PAGE_FOCUS_CHANGED                        57
+  PLAYER_OBSERVATION                         3
+  FRAME_SEEN                                 2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+  PAGE_VISIBILITY_OBSERVED                   1
+  PAGE_FOCUS_OBSERVED                        1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  new-tab-page | 152 events | 59.6 KB
+    chrome://new-tab-page/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:32
+전체 이벤트        : 160
+이벤트 증가 속도   : 3.3 events/sec
+누적 저장 용량     : 62.3 KB
+  페이지 이벤트    : 157 / 61.4 KB
+  세션 이벤트      : 3 / 947.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                              90
+  PAGE_FOCUS_CHANGED                        59
+  PLAYER_OBSERVATION                         3
+  FRAME_SEEN                                 2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+  PAGE_VISIBILITY_OBSERVED                   1
+  PAGE_FOCUS_OBSERVED                        1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  new-tab-page | 157 events | 61.4 KB
+    chrome://new-tab-page/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:33
+전체 이벤트        : 165
+이벤트 증가 속도   : 3.3 events/sec
+누적 저장 용량     : 64.2 KB
+  페이지 이벤트    : 162 / 63.2 KB
+  세션 이벤트      : 3 / 947.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                              93
+  PAGE_FOCUS_CHANGED                        61
+  PLAYER_OBSERVATION                         3
+  FRAME_SEEN                                 2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+  PAGE_VISIBILITY_OBSERVED                   1
+  PAGE_FOCUS_OBSERVED                        1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  new-tab-page | 162 events | 63.2 KB
+    chrome://new-tab-page/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:35
+전체 이벤트        : 256
+이벤트 증가 속도   : 51.8 events/sec
+누적 저장 용량     : 221.6 KB
+  페이지 이벤트    : 253 / 220.6 KB
+  세션 이벤트      : 3 / 947.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                              97
+  PAGE_FOCUS_CHANGED                        64
+  NETWORK_REQUEST                           37
+  NETWORK_RESPONSE                          22
+  NETWORK_REQUEST_FINISHED                  21
+  PLAYER_OBSERVATION                         4
+  FRAME_SEEN                                 2
+  FRAME_DETACHED                             2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvmon1.com | 82 events | 150.8 KB
+    https://tvmon1.com/movie/36867/406794708
+  new-tab-page | 171 events | 69.8 KB
+    chrome://new-tab-page/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:37
+전체 이벤트        : 602
+이벤트 증가 속도   : 211.7 events/sec
+누적 저장 용량     : 1.4 MB
+  페이지 이벤트    : 599 / 1.4 MB
+  세션 이벤트      : 3 / 947.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          140
+  NETWORK_RESPONSE                         136
+  NETWORK_REQUEST_FINISHED                 135
+  PLAYER_STATE                              97
+  PAGE_FOCUS_CHANGED                        64
+  PLAYER_OBSERVATION                         4
+  FRAME_NAVIGATED                            4
+  EPISODE_LINK_CANDIDATE                     4
+  FRAME_SEEN                                 2
+  FRAME_DETACHED                             2
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvmon1.com | 428 events | 1.3 MB
+    https://tvmon1.com/movie/36867/406794708
+  new-tab-page | 171 events | 69.8 KB
+    chrome://new-tab-page/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:38
+전체 이벤트        : 813
+이벤트 증가 속도   : 133.6 events/sec
+누적 저장 용량     : 1.7 MB
+  페이지 이벤트    : 810 / 1.7 MB
+  세션 이벤트      : 3 / 947.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          204
+  NETWORK_RESPONSE                         199
+  NETWORK_REQUEST_FINISHED                 199
+  PLAYER_STATE                             102
+  PAGE_FOCUS_CHANGED                        67
+  PLAYER_OBSERVATION                         7
+  FRAME_NAVIGATED                            7
+  FRAME_DETACHED                             4
+  FRAME_ATTACHED                             4
+  EPISODE_LINK_CANDIDATE                     4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvmon1.com | 430 events | 1.3 MB
+    https://tvmon1.com/movie/36867/406794708
+  new-tab-page | 380 events | 369.2 KB
+    chrome://new-tab-page/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:40
+전체 이벤트        : 820
+이벤트 증가 속도   : 4.7 events/sec
+누적 저장 용량     : 1.7 MB
+  페이지 이벤트    : 817 / 1.7 MB
+  세션 이벤트      : 3 / 947.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          204
+  NETWORK_RESPONSE                         200
+  NETWORK_REQUEST_FINISHED                 200
+  PLAYER_STATE                             105
+  PAGE_FOCUS_CHANGED                        69
+  PLAYER_OBSERVATION                         7
+  FRAME_NAVIGATED                            7
+  FRAME_DETACHED                             4
+  FRAME_ATTACHED                             4
+  EPISODE_LINK_CANDIDATE                     4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvmon1.com | 430 events | 1.3 MB
+    https://tvmon1.com/movie/36867/406794708
+  new-tab-page | 387 events | 373.3 KB
+    chrome://new-tab-page/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:41
+전체 이벤트        : 825
+이벤트 증가 속도   : 3.3 events/sec
+누적 저장 용량     : 1.7 MB
+  페이지 이벤트    : 822 / 1.7 MB
+  세션 이벤트      : 3 / 947.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          204
+  NETWORK_RESPONSE                         200
+  NETWORK_REQUEST_FINISHED                 200
+  PLAYER_STATE                             108
+  PAGE_FOCUS_CHANGED                        71
+  PLAYER_OBSERVATION                         7
+  FRAME_NAVIGATED                            7
+  FRAME_DETACHED                             4
+  FRAME_ATTACHED                             4
+  EPISODE_LINK_CANDIDATE                     4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvmon1.com | 430 events | 1.3 MB
+    https://tvmon1.com/movie/36867/406794708
+  new-tab-page | 392 events | 375.1 KB
+    chrome://new-tab-page/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:43
+전체 이벤트        : 835
+이벤트 증가 속도   : 6.5 events/sec
+누적 저장 용량     : 1.7 MB
+  페이지 이벤트    : 832 / 1.7 MB
+  세션 이벤트      : 3 / 947.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          204
+  NETWORK_RESPONSE                         200
+  NETWORK_REQUEST_FINISHED                 200
+  PLAYER_STATE                             114
+  PAGE_FOCUS_CHANGED                        75
+  PLAYER_OBSERVATION                         7
+  FRAME_NAVIGATED                            7
+  FRAME_DETACHED                             4
+  FRAME_ATTACHED                             4
+  EPISODE_LINK_CANDIDATE                     4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvmon1.com | 430 events | 1.3 MB
+    https://tvmon1.com/movie/36867/406794708
+  new-tab-page | 402 events | 378.7 KB
+    chrome://new-tab-page/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:44
+전체 이벤트        : 840
+이벤트 증가 속도   : 3.3 events/sec
+누적 저장 용량     : 1.7 MB
+  페이지 이벤트    : 837 / 1.7 MB
+  세션 이벤트      : 3 / 947.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          204
+  NETWORK_RESPONSE                         200
+  NETWORK_REQUEST_FINISHED                 200
+  PLAYER_STATE                             117
+  PAGE_FOCUS_CHANGED                        77
+  PLAYER_OBSERVATION                         7
+  FRAME_NAVIGATED                            7
+  FRAME_DETACHED                             4
+  FRAME_ATTACHED                             4
+  EPISODE_LINK_CANDIDATE                     4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvmon1.com | 430 events | 1.3 MB
+    https://tvmon1.com/movie/36867/406794708
+  new-tab-page | 407 events | 380.6 KB
+    chrome://new-tab-page/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:46
+전체 이벤트        : 850
+이벤트 증가 속도   : 6.5 events/sec
+누적 저장 용량     : 1.7 MB
+  페이지 이벤트    : 847 / 1.7 MB
+  세션 이벤트      : 3 / 947.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          204
+  NETWORK_RESPONSE                         200
+  NETWORK_REQUEST_FINISHED                 200
+  PLAYER_STATE                             123
+  PAGE_FOCUS_CHANGED                        81
+  PLAYER_OBSERVATION                         7
+  FRAME_NAVIGATED                            7
+  FRAME_DETACHED                             4
+  FRAME_ATTACHED                             4
+  EPISODE_LINK_CANDIDATE                     4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvmon1.com | 430 events | 1.3 MB
+    https://tvmon1.com/movie/36867/406794708
+  new-tab-page | 417 events | 384.2 KB
+    chrome://new-tab-page/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:47
+전체 이벤트        : 855
+이벤트 증가 속도   : 3.3 events/sec
+누적 저장 용량     : 1.7 MB
+  페이지 이벤트    : 852 / 1.7 MB
+  세션 이벤트      : 3 / 947.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          204
+  NETWORK_RESPONSE                         200
+  NETWORK_REQUEST_FINISHED                 200
+  PLAYER_STATE                             126
+  PAGE_FOCUS_CHANGED                        83
+  PLAYER_OBSERVATION                         7
+  FRAME_NAVIGATED                            7
+  FRAME_DETACHED                             4
+  FRAME_ATTACHED                             4
+  EPISODE_LINK_CANDIDATE                     4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvmon1.com | 430 events | 1.3 MB
+    https://tvmon1.com/movie/36867/406794708
+  new-tab-page | 422 events | 386.0 KB
+    chrome://new-tab-page/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:49
+전체 이벤트        : 860
+이벤트 증가 속도   : 3.3 events/sec
+누적 저장 용량     : 1.7 MB
+  페이지 이벤트    : 857 / 1.7 MB
+  세션 이벤트      : 3 / 947.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          204
+  NETWORK_RESPONSE                         200
+  NETWORK_REQUEST_FINISHED                 200
+  PLAYER_STATE                             129
+  PAGE_FOCUS_CHANGED                        85
+  PLAYER_OBSERVATION                         7
+  FRAME_NAVIGATED                            7
+  FRAME_DETACHED                             4
+  FRAME_ATTACHED                             4
+  EPISODE_LINK_CANDIDATE                     4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvmon1.com | 430 events | 1.3 MB
+    https://tvmon1.com/movie/36867/406794708
+  new-tab-page | 427 events | 387.8 KB
+    chrome://new-tab-page/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+
+[1/6] 세션 종료 요청을 기록했습니다.
+
+---------------- 종료 처리 시작 ----------------
+[2/6] PlayerObserver 종료 완료.
+[3/6] Chrome Beta 브라우저는 종료하지 않고 V3 리스너만 분리합니다.
+[3/6] V3 리스너 분리 완료. (진행 중 callback=0)
+[3/6] 진행 중 네트워크 callback 정리 완료.
+[4/6] Collector 종료 처리 완료.
+Playwright 연결 종료 완료. callback 정리 완료.
+[5/6] 이벤트 flush, manifest.json 및 summary.json 저장 완료.
+[6/6] 수집 결과 오프라인 분석 및 보고서 생성 중...
+V37 품질 검증: 17개 항목 / 검토 2개
+검증 페이지: G:\VideoInspector_V3\results\analysis_20261210_172218_42c8f85a\analysis\quality_dashboard.html
+[6/6] 분석 완료: G:\VideoInspector_V3\results\analysis_20261210_172218_42c8f85a\analysis
+       HTML 보고서: G:\VideoInspector_V3\results\analysis_20261210_172218_42c8f85a\analysis\report.html
+       Markdown 보고서: G:\VideoInspector_V3\results\analysis_20261210_172218_42c8f85a\analysis\report.md
+       이벤트=876 / 사이트=1 / Player=0 / 미디어 후보=1
+-----------------------------------------------
+분석 종료: 정상
+결과 폴더: G:\VideoInspector_V3\results\analysis_20261210_172218_42c8f85a

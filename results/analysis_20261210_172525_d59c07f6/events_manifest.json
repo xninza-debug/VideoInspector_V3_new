@@ -1,0 +1,161 @@
+{
+  "session_id": "d59c07f688504212a8974beb735123e8",
+  "lossless_raw_events": true,
+  "aggregation_or_drop_in_raw_stream": false,
+  "chunking_enabled": true,
+  "max_bytes": 614400,
+  "max_events": 0,
+  "chunk_size_policy": "614400 byte limit; max_events disabled by default",
+  "total_chunks": 1,
+  "total_events": 1535,
+  "root_event_count": 14,
+  "page_attributed_event_count": 1521,
+  "root_stream_contains_page_event_copies": false,
+  "site_page_event_files": {
+    "cokcok33.com": {
+      "root__9a7c761055": [
+        "sites\\cokcok33.com\\root__9a7c761055\\events_0001.jsonl",
+        "sites\\cokcok33.com\\root__9a7c761055\\events_0002.jsonl"
+      ],
+      "country_france__71e431d1e3": [
+        "sites\\cokcok33.com\\country_france__71e431d1e3\\events_0001.jsonl",
+        "sites\\cokcok33.com\\country_france__71e431d1e3\\events_0002.jsonl"
+      ],
+      "root__e21351d666": [
+        "sites\\cokcok33.com\\root__e21351d666\\events_0001.jsonl",
+        "sites\\cokcok33.com\\root__e21351d666\\events_0002.jsonl",
+        "sites\\cokcok33.com\\root__e21351d666\\events_0003.jsonl"
+      ]
+    },
+    "cokcok.stream": {
+      "play_ZTA1Nzc2NjAtMGNiNS00NDBiLTk1MWUtOTczYzBhZDg3Mjgx__3d125617ec": [
+        "sites\\cokcok.stream\\play_ZTA1Nzc2NjAtMGNiNS00NDBiLTk1MWUtOTczYzBhZDg3Mjgx__3d125617ec\\events_0001.jsonl"
+      ]
+    }
+  },
+  "site_page_event_chunks": {
+    "cokcok33.com": {
+      "root__9a7c761055": {
+        "page_url": "https://cokcok33.com/",
+        "chunks": [
+          "sites\\cokcok33.com\\root__9a7c761055\\events_0001.jsonl",
+          "sites\\cokcok33.com\\root__9a7c761055\\events_0002.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\cokcok33.com\\root__9a7c761055\\events_0001.jsonl",
+            "first_sequence": 2,
+            "last_sequence": 116,
+            "event_count": 113,
+            "bytes": 576640
+          },
+          {
+            "file": "sites\\cokcok33.com\\root__9a7c761055\\events_0002.jsonl",
+            "first_sequence": 117,
+            "last_sequence": 160,
+            "event_count": 44,
+            "bytes": 359676
+          }
+        ],
+        "total_events": 157,
+        "total_chunks": 2,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "country_france__71e431d1e3": {
+        "page_url": "https://cokcok33.com/country/france/",
+        "chunks": [
+          "sites\\cokcok33.com\\country_france__71e431d1e3\\events_0001.jsonl",
+          "sites\\cokcok33.com\\country_france__71e431d1e3\\events_0002.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\cokcok33.com\\country_france__71e431d1e3\\events_0001.jsonl",
+            "first_sequence": 161,
+            "last_sequence": 471,
+            "event_count": 311,
+            "bytes": 602025
+          },
+          {
+            "file": "sites\\cokcok33.com\\country_france__71e431d1e3\\events_0002.jsonl",
+            "first_sequence": 472,
+            "last_sequence": 494,
+            "event_count": 23,
+            "bytes": 68648
+          }
+        ],
+        "total_events": 334,
+        "total_chunks": 2,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "root__e21351d666": {
+        "page_url": "https://cokcok33.com/%eb%8d%b0%eb%93%9c-%ec%84%9c%ed%8d%bc/",
+        "chunks": [
+          "sites\\cokcok33.com\\root__e21351d666\\events_0001.jsonl",
+          "sites\\cokcok33.com\\root__e21351d666\\events_0002.jsonl",
+          "sites\\cokcok33.com\\root__e21351d666\\events_0003.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\cokcok33.com\\root__e21351d666\\events_0001.jsonl",
+            "first_sequence": 495,
+            "last_sequence": 829,
+            "event_count": 335,
+            "bytes": 612879
+          },
+          {
+            "file": "sites\\cokcok33.com\\root__e21351d666\\events_0002.jsonl",
+            "first_sequence": 830,
+            "last_sequence": 1176,
+            "event_count": 233,
+            "bytes": 613920
+          },
+          {
+            "file": "sites\\cokcok33.com\\root__e21351d666\\events_0003.jsonl",
+            "first_sequence": 1177,
+            "last_sequence": 1529,
+            "event_count": 187,
+            "bytes": 311493
+          }
+        ],
+        "total_events": 755,
+        "total_chunks": 3,
+        "max_bytes": 614400,
+        "max_events": 0
+      }
+    },
+    "cokcok.stream": {
+      "play_ZTA1Nzc2NjAtMGNiNS00NDBiLTk1MWUtOTczYzBhZDg3Mjgx__3d125617ec": {
+        "page_url": "https://cokcok.stream/play/ZTA1Nzc2NjAtMGNiNS00NDBiLTk1MWUtOTczYzBhZDg3Mjgx",
+        "chunks": [
+          "sites\\cokcok.stream\\play_ZTA1Nzc2NjAtMGNiNS00NDBiLTk1MWUtOTczYzBhZDg3Mjgx__3d125617ec\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\cokcok.stream\\play_ZTA1Nzc2NjAtMGNiNS00NDBiLTk1MWUtOTczYzBhZDg3Mjgx__3d125617ec\\events_0001.jsonl",
+            "first_sequence": 925,
+            "last_sequence": 1493,
+            "event_count": 275,
+            "bytes": 394464
+          }
+        ],
+        "total_events": 275,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      }
+    }
+  },
+  "chunks": [
+    {
+      "file": "events_0001.jsonl",
+      "first_sequence": 1,
+      "last_sequence": 1535,
+      "event_count": 14,
+      "bytes": 8048
+    }
+  ],
+  "storage_close_errors": [],
+  "storage_close_verified": true
+}

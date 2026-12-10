@@ -1,0 +1,334 @@
+{
+  "schema_version": "1.1",
+  "producer": "VideoInspector V3",
+  "build": "v21",
+  "overall_status": "REVIEW_REQUIRED",
+  "source_of_truth": "원본 events_*.jsonl 전체 파일. 이 보고서는 해당 파일을 분석기가 실제로 읽은 범위와 분석 결과를 기록함.",
+  "raw_file_coverage": {
+    "files_found": 5,
+    "files_read": 5,
+    "parsed_events": 352,
+    "raw_bytes": 477449,
+    "line_count_including_blank": 352,
+    "file_details": [
+      {
+        "file": "events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 2440,
+        "line_count_including_blank": 9
+      },
+      {
+        "file": "sites\\av19t.com\\dg.html__40996d9434\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 21813,
+        "line_count_including_blank": 23
+      },
+      {
+        "file": "sites\\av19t.com\\dg.html__5c45ca321e\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 142082,
+        "line_count_including_blank": 93
+      },
+      {
+        "file": "sites\\av19t.com\\korea_110447__e32527891d\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 155256,
+        "line_count_including_blank": 91
+      },
+      {
+        "file": "sites\\av19t.com\\root__cfc9cc12e2\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 155858,
+        "line_count_including_blank": 136
+      }
+    ],
+    "parse_errors": []
+  },
+  "analysis_items": [
+    {
+      "item": "원본 JSONL 파일 읽기",
+      "status": "COMPLETE",
+      "files_found": 5,
+      "files_read": 5,
+      "events_parsed": 352,
+      "bytes_read_from_files": 477449,
+      "line_count_including_blank": 352
+    },
+    {
+      "item": "JSON 파싱",
+      "status": "COMPLETE",
+      "errors": 0
+    },
+    {
+      "item": "이벤트 순서/중복 검증",
+      "status": "COMPLETE",
+      "sequence_gaps": 0,
+      "duplicate_sequence_values": 0,
+      "events_without_sequence": 0
+    },
+    {
+      "item": "네트워크 요청·응답 상관관계",
+      "status": "PARTIAL",
+      "requests": 97,
+      "responses": 75
+    },
+    {
+      "item": "플레이어 및 Manifest 분석",
+      "status": "COMPLETE",
+      "players": 13,
+      "manifest_count": 0,
+      "parsed_manifests": 0
+    },
+    {
+      "item": "실제 파일 바이트/무결성 검증",
+      "status": "NOT_PERFORMED",
+      "reason": "V19/V20 관찰 데이터에는 미디어 세그먼트 본문 및 완성 파일 바이트 검증이 포함되지 않음"
+    },
+    {
+      "item": "실제 다운로드 실행",
+      "status": "NOT_PERFORMED",
+      "reason": "분석 단계에서는 다운로드 실행 여부를 검증하지 않음"
+    }
+  ],
+  "event_integrity": {
+    "sequence_gaps": [],
+    "duplicate_sequences": [],
+    "events_without_sequence": 0
+  },
+  "media_summary": {
+    "category_counts": {},
+    "direct_file_candidates": 0,
+    "manifest_candidates": 0,
+    "segment_candidates": 0,
+    "media_data_candidates": 0,
+    "actual_download_tests": 0,
+    "video_file_details": []
+  },
+  "issues_and_errors": [
+    {
+      "severity": "MEDIUM",
+      "issue": "REQUEST_WITHOUT_RESPONSE",
+      "count": 22,
+      "meaning": "요청은 기록됐지만 응답이 연결되지 않음",
+      "next_required": "실패 이벤트, 타임아웃, 탭 종료 및 수집 경계 이벤트 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 54,
+      "url": "https://p.nnvivi.site/images/icon1.png",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 224,
+      "url": "https://k.vdnext.com/cast2/c6623ed67f2ffee32f9a7e16e02e8642/thumbnail.jpg",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 225,
+      "url": "https://k.vdnext.com/cast2/4950b77772d84a5a4d8958f156d641b7/thumbnail.jpg",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 226,
+      "url": "https://k.vdnext.com/cast2/8611d65dea2ed99b7204047ddef698f1/thumbnail.jpg",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 227,
+      "url": "https://k.vdnext.com/cast2/29f3d622d493645471af837edfdfc8f2/thumbnail.jpg",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 228,
+      "url": "https://k.vdnext.com/cast2/ef8b35076d0bfe9de44f67707f2a4e67/thumbnail.jpg",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 229,
+      "url": "https://k.vdnext.com/cast2/850048f06224119321a401001bc3d0d1/thumbnail.jpg",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 230,
+      "url": "https://jp.tavireo.store/cast2/5769560d899ede3e82a747c742ee8968/poster.jpg?v=sogirl-origin-20260719",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 231,
+      "url": "https://k.vdnext.com/cast2/278b83978b4857a46d319c2225d8978b/thumbnail.jpg",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 232,
+      "url": "https://jp.tavireo.store/cast2/f9d053251c460628a4e7ef5a4267837d/poster.jpg?v=sogirl-origin-20260719",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 233,
+      "url": "https://k.vdnext.com/cast2/7bd688b64686254046f9fb4b4a3db5db/thumbnail.jpg",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 234,
+      "url": "https://k.vdnext.com/cast2/71fd8440886a81651faf3f11b4a75365/thumbnail.jpg",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 235,
+      "url": "https://jp.tavireo.store/cast2/70a78b28ce7191071d8376b5b7ee0df4/poster.jpg",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 236,
+      "url": "https://k.vdnext.com/cast2/1f81c507d40e5cd607daa2583b9c5171/thumbnail.jpg",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 237,
+      "url": "https://jp.tavireo.store/cast2/7d7ff6e4642e3752c3e050946195227b/poster.jpg?v=sogirl-origin-20260719",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 238,
+      "url": "https://jp.tavireo.store/cast2/c04db98448fd75eaec5a25a45f70bbdc/poster.jpg?v=sogirl-origin-20260719",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 239,
+      "url": "https://k.vdnext.com/cast2/e1786b375c561d382ab83f1794d22d79/thumbnail.jpg",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 240,
+      "url": "https://k.vdnext.com/cast2/5e0ab35d727b4f1f75df079d8aaed35d/thumbnail.jpg",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 241,
+      "url": "https://jp.tavireo.store/cast2/c340104d6ee8868acbfe3cfbba7f4888/poster.jpg?v=sogirl-origin-20260719",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 242,
+      "url": "https://jp.tavireo.store/cast2/e03fce21e8d8935b31331b5080b72777/poster.jpg?v=sogirl-origin-20260719",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 243,
+      "url": "https://k.vdnext.com/cast2/e131fd59a2215d3898d0c118286f159e/thumbnail.jpg",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 244,
+      "url": "https://jp.tavireo.store/cast2/06d6a0db200ec4928564c9e36ff90115/poster.jpg",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    }
+  ],
+  "site_protection_indicators": {
+    "detected": false,
+    "markers": [],
+    "events": []
+  },
+  "analysis_needed": [
+    {
+      "priority": "HIGH",
+      "current_evidence": "직접 파일형 MEDIA_FILE 후보가 관측되지 않음",
+      "missing_or_uncertain": "Manifest/세그먼트/확장자 없는 미디어 요청 형태일 수 있어 직접 파일명과 전체 크기 확정 불가",
+      "next_data_needed": [
+        "Manifest 하위 리소스 관측",
+        "응답 MIME 및 길이/범위 정보",
+        "플레이어 currentSrc와 네트워크 요청의 시간·프레임 연결"
+      ],
+      "follow_on_checks": [
+        "개별 리소스가 영상 본체인지 보조 데이터인지 분류",
+        "세그먼트 전체 집합과 총량 추정 가능 여부 검증"
+      ]
+    },
+    {
+      "priority": "HIGH",
+      "current_evidence": "미디어 파일/데이터/세그먼트/Manifest 후보가 분석 결과에 없음",
+      "missing_or_uncertain": "현재 이벤트에서 미디어 요청의 식별 근거를 확보하지 못함",
+      "next_data_needed": [
+        "재생 시작 전후 네트워크 이벤트",
+        "플레이어 src/currentSrc 및 frame_id/page_id",
+        "Manifest 응답 본문 또는 메타데이터"
+      ],
+      "follow_on_checks": [
+        "미디어 요청이 worker/service worker 등 관측 범위 밖인지 확인",
+        "플레이어가 blob URL을 사용하는 경우 생성 원천 추적"
+      ]
+    }
+  ],
+  "scope_notes": [
+    "다운로드 후보 점수/HTTP 응답 성공은 완전한 파일 다운로드 성공을 의미하지 않음.",
+    "Content-Length는 해당 응답의 크기이며 전체 영상 크기와 동일하다고 단정하지 않음.",
+    "HLS/DASH 세그먼트 크기의 합은 미관측 세그먼트·중복·암호화·컨테이너 오버헤드 때문에 전체 영상 크기와 다를 수 있음.",
+    "코덱·해상도·프레임레이트는 실제 미디어 바이트나 신뢰할 수 있는 메타데이터가 없으면 UNKNOWN으로 둠.",
+    "GOOD 수집 품질은 기본 이벤트 무결성만 뜻하며 모든 미디어 경로의 관측 완전성을 보장하지 않음."
+  ]
+}

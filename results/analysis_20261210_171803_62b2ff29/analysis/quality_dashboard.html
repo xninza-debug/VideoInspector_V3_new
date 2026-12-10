@@ -1,0 +1,1032 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><style>body{font-family:Arial,sans-serif;max-width:1400px;margin:28px auto;padding:0 18px;line-height:1.5}nav a{margin-right:18px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #bbb;padding:8px;text-align:left;vertical-align:top}.review{color:#9a5700}.pass{color:#16723b}.card{display:inline-block;padding:12px;margin:5px;border:1px solid #bbb;min-width:140px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f5f5f5;padding:12px}</style><body><nav><a href="quality_dashboard.html">전체 현황</a><a href="quality_verification.html">기능 검증</a><a href="quality_improvements.html">보완 과제</a><a href="separate_tab_analysis.html">독립 탭/회차 분석</a><a href="request_context_audit.html">요청 맥락 진단</a><a href="download_failure_analysis.html">다운로드 실패 분석</a><a href="report.html">기존 분석</a></nav><h1>V43 전체 현황</h1><div class="card"><b>이벤트</b><br>3388</div><div class="card"><b>미디어 후보</b><br>4</div><div class="card"><b>검증 항목</b><br>18</div><div class="card"><b>검토 필요</b><br>1</div><div class="card"><b>보완 과제</b><br>3</div><h2>분석 분포</h2><pre>{
+  &quot;category&quot;: {
+    &quot;MEDIA_MANIFEST&quot;: 4
+  },
+  &quot;protection&quot;: {
+    &quot;NOT_ATTACHED&quot;: 4
+  }
+}</pre><h2>다운로드 배치 처리 현황</h2><p>사용자 제외(SKIPPED_BY_USER)는 실패가 아닌 의도적 제외로 분리합니다.</p><pre>{
+  &quot;batches&quot;: [
+    {
+      &quot;path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\_batches\\download_batch_261210_173615_01.json&quot;,
+      &quot;batch_number&quot;: 1,
+      &quot;candidate_count&quot;: 67,
+      &quot;excluded_by_user_count&quot;: 0,
+      &quot;success_count&quot;: 4,
+      &quot;other_or_failed_count&quot;: 63,
+      &quot;items&quot;: [
+        {
+          &quot;site&quot;: &quot;nooo44.tv&quot;,
+          &quot;page_title&quot;: &quot;택시운전사 다시보기 - 누누티비&quot;,
+          &quot;page_url&quot;: &quot;https://nooo44.tv/nnnn/program_view.php?id=7357&quot;,
+          &quot;media_host&quot;: &quot;noonoo-e133.b-cdn.net&quot;,
+          &quot;media_url&quot;: &quot;https://noonoo-e133.b-cdn.net/250427/ac2647c691e16c1827227b16b6d5060a4e6c6757d2a09ed4981a57b708698f4c.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172038_f9d7a02b&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172038_f9d7a02b&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_BLOCKED&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172038_f9d7a02b\\nooo44.tv\\택시운전사 다시보기 - 누누티비__001\\택시운전사 다시보기 - 누누티비.mp4&quot;,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 403: Forbidden&quot;
+        },
+        {
+          &quot;site&quot;: &quot;nooo44.tv&quot;,
+          &quot;page_title&quot;: &quot;레지던트 이블: 0번째 밤 다시보기 - 누누티비&quot;,
+          &quot;page_url&quot;: &quot;https://nooo44.tv/nnnn/program_view.php?id=8749&quot;,
+          &quot;media_host&quot;: &quot;noonoo-e133.b-cdn.net&quot;,
+          &quot;media_url&quot;: &quot;https://noonoo-e133.b-cdn.net/261103/7f40f3a84e53b74a6e03bbb82cc9d7ace41eabedc0e24a4cb4de6b3b9217c199.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172038_f9d7a02b&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172038_f9d7a02b&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_BLOCKED&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172038_f9d7a02b\\nooo44.tv\\레지던트 이블_ 0번째 밤 다시보기 - 누누티비__002\\레지던트 이블_ 0번째 밤 다시보기 - 누누티비.mp4&quot;,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 403: Forbidden&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;콕콕티비: 영화, 드라마, 예능, 애니 무료 다시보기 사이트&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/&quot;,
+          &quot;media_host&quot;: &quot;media-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://media-hls.growcdnssedge.com/b-hls-26/84833542/84833542_240p_h264_init_OzfEVEBrClygGkLr.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_SUCCESS&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172525_d59c07f6\\cokcok33.com\\콕콕티비_ 영화, 드라마, 예능, 애니 무료 다시보기 사이트__003\\콕콕티비_ 영화, 드라마, 예능, 애니 무료 다시보기 사이트.mp4&quot;,
+          &quot;bytes&quot;: 1238,
+          &quot;error&quot;: null
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;콕콕티비: 영화, 드라마, 예능, 애니 무료 다시보기 사이트&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/&quot;,
+          &quot;media_host&quot;: &quot;media-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://media-hls.growcdnssedge.com/b-hls-26/84833542/84833542_240p_h264_328_hBfW75oMig4sAm5F_1796891129.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_HTTP_ERROR&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172525_d59c07f6\\cokcok33.com\\콕콕티비_ 영화, 드라마, 예능, 애니 무료 다시보기 사이트__004\\콕콕티비_ 영화, 드라마, 예능, 애니 무료 다시보기 사이트.mp4&quot;,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 404: Not Found&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;콕콕티비: 영화, 드라마, 예능, 애니 무료 다시보기 사이트&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/&quot;,
+          &quot;media_host&quot;: &quot;media-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://media-hls.growcdnssedge.com/b-hls-26/84833542/84833542_240p_h264_329_U9vYkcVSZ2Hdi2r7_1796891131.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_HTTP_ERROR&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172525_d59c07f6\\cokcok33.com\\콕콕티비_ 영화, 드라마, 예능, 애니 무료 다시보기 사이트__005\\콕콕티비_ 영화, 드라마, 예능, 애니 무료 다시보기 사이트.mp4&quot;,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 404: Not Found&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;콕콕티비: 영화, 드라마, 예능, 애니 무료 다시보기 사이트&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/&quot;,
+          &quot;media_host&quot;: &quot;media-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://media-hls.growcdnssedge.com/b-hls-26/84833542/84833542_240p_h264_330_8dcYGg8x6lQt43To_1796891133.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_HTTP_ERROR&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172525_d59c07f6\\cokcok33.com\\콕콕티비_ 영화, 드라마, 예능, 애니 무료 다시보기 사이트__006\\콕콕티비_ 영화, 드라마, 예능, 애니 무료 다시보기 사이트.mp4&quot;,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 404: Not Found&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;콕콕티비: 영화, 드라마, 예능, 애니 무료 다시보기 사이트&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/&quot;,
+          &quot;media_host&quot;: &quot;media-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://media-hls.growcdnssedge.com/b-hls-24/131766698/131766698_240p_h264_init_80ydQYuWZyifmSsn.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_SUCCESS&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172525_d59c07f6\\cokcok33.com\\콕콕티비_ 영화, 드라마, 예능, 애니 무료 다시보기 사이트__007\\콕콕티비_ 영화, 드라마, 예능, 애니 무료 다시보기 사이트.mp4&quot;,
+          &quot;bytes&quot;: 1234,
+          &quot;error&quot;: null
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;콕콕티비: 영화, 드라마, 예능, 애니 무료 다시보기 사이트&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/&quot;,
+          &quot;media_host&quot;: &quot;media-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://media-hls.growcdnssedge.com/b-hls-24/131766698/131766698_240p_h264_2453_mImEUEbK88JSRM6f_1796891128.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_HTTP_ERROR&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172525_d59c07f6\\cokcok33.com\\콕콕티비_ 영화, 드라마, 예능, 애니 무료 다시보기 사이트__008\\콕콕티비_ 영화, 드라마, 예능, 애니 무료 다시보기 사이트.mp4&quot;,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 404: Not Found&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;콕콕티비: 영화, 드라마, 예능, 애니 무료 다시보기 사이트&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/&quot;,
+          &quot;media_host&quot;: &quot;media-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://media-hls.growcdnssedge.com/b-hls-24/131766698/131766698_240p_h264_2454_C9Zca2HZVWwrQ1Yn_1796891130.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_HTTP_ERROR&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172525_d59c07f6\\cokcok33.com\\콕콕티비_ 영화, 드라마, 예능, 애니 무료 다시보기 사이트__009\\콕콕티비_ 영화, 드라마, 예능, 애니 무료 다시보기 사이트.mp4&quot;,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 404: Not Found&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;콕콕티비: 영화, 드라마, 예능, 애니 무료 다시보기 사이트&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/&quot;,
+          &quot;media_host&quot;: &quot;media-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://media-hls.growcdnssedge.com/b-hls-24/131766698/131766698_240p_h264_2455_DyE3R7z3rrk2GNZF_1796891132.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_HTTP_ERROR&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172525_d59c07f6\\cokcok33.com\\콕콕티비_ 영화, 드라마, 예능, 애니 무료 다시보기 사이트__010\\콕콕티비_ 영화, 드라마, 예능, 애니 무료 다시보기 사이트.mp4&quot;,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 404: Not Found&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;콕콕티비: 영화, 드라마, 예능, 애니 무료 다시보기 사이트&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/&quot;,
+          &quot;media_host&quot;: &quot;media-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://media-hls.growcdnssedge.com/b-hls-26/84833542/84833542_240p_h264_331_W2C7MECf22SSSIcX_1796891135.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_HTTP_ERROR&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172525_d59c07f6\\cokcok33.com\\콕콕티비_ 영화, 드라마, 예능, 애니 무료 다시보기 사이트__011\\콕콕티비_ 영화, 드라마, 예능, 애니 무료 다시보기 사이트.mp4&quot;,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 404: Not Found&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;콕콕티비: 영화, 드라마, 예능, 애니 무료 다시보기 사이트&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/&quot;,
+          &quot;media_host&quot;: &quot;media-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://media-hls.growcdnssedge.com/b-hls-24/131766698/131766698_240p_h264_2456_YBuWQ9J45NbAs3st_1796891134.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_HTTP_ERROR&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172525_d59c07f6\\cokcok33.com\\콕콕티비_ 영화, 드라마, 예능, 애니 무료 다시보기 사이트__012\\콕콕티비_ 영화, 드라마, 예능, 애니 무료 다시보기 사이트.mp4&quot;,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 404: Not Found&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;콕콕티비: 영화, 드라마, 예능, 애니 무료 다시보기 사이트&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/&quot;,
+          &quot;media_host&quot;: &quot;media-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://media-hls.growcdnssedge.com/b-hls-24/131766698/131766698_240p_h264_2457_syhZ7moQUy0QOBLC_1796891136.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_HTTP_ERROR&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172525_d59c07f6\\cokcok33.com\\콕콕티비_ 영화, 드라마, 예능, 애니 무료 다시보기 사이트__013\\콕콕티비_ 영화, 드라마, 예능, 애니 무료 다시보기 사이트.mp4&quot;,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 404: Not Found&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;콕콕티비: 영화, 드라마, 예능, 애니 무료 다시보기 사이트&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/&quot;,
+          &quot;media_host&quot;: &quot;media-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://media-hls.growcdnssedge.com/b-hls-26/84833542/84833542_240p_h264_332_jpMt1n7FSjGybBwa_1796891137.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_HTTP_ERROR&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172525_d59c07f6\\cokcok33.com\\콕콕티비_ 영화, 드라마, 예능, 애니 무료 다시보기 사이트__014\\콕콕티비_ 영화, 드라마, 예능, 애니 무료 다시보기 사이트.mp4&quot;,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 404: Not Found&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;콕콕티비: 영화, 드라마, 예능, 애니 무료 다시보기 사이트&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/&quot;,
+          &quot;media_host&quot;: &quot;media-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://media-hls.growcdnssedge.com/b-hls-24/131766698/131766698_240p_h264_2458_m4PkAp79zCteiSUz_1796891138.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_HTTP_ERROR&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172525_d59c07f6\\cokcok33.com\\콕콕티비_ 영화, 드라마, 예능, 애니 무료 다시보기 사이트__015\\콕콕티비_ 영화, 드라마, 예능, 애니 무료 다시보기 사이트.mp4&quot;,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 404: Not Found&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;콕콕티비: 영화, 드라마, 예능, 애니 무료 다시보기 사이트&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/&quot;,
+          &quot;media_host&quot;: &quot;media-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://media-hls.growcdnssedge.com/b-hls-26/84833542/84833542_240p_h264_333_eYCzhiWCz1uYinfb_1796891139.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_HTTP_ERROR&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172525_d59c07f6\\cokcok33.com\\콕콕티비_ 영화, 드라마, 예능, 애니 무료 다시보기 사이트__016\\콕콕티비_ 영화, 드라마, 예능, 애니 무료 다시보기 사이트.mp4&quot;,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 404: Not Found&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;콕콕티비: 영화, 드라마, 예능, 애니 무료 다시보기 사이트&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/&quot;,
+          &quot;media_host&quot;: &quot;media-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://media-hls.growcdnssedge.com/b-hls-24/131766698/131766698_240p_h264_2459_kguLAe6ERkGVekuC_1796891139.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_HTTP_ERROR&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172525_d59c07f6\\cokcok33.com\\콕콕티비_ 영화, 드라마, 예능, 애니 무료 다시보기 사이트__017\\콕콕티비_ 영화, 드라마, 예능, 애니 무료 다시보기 사이트.mp4&quot;,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 404: Not Found&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;콕콕티비: 영화, 드라마, 예능, 애니 무료 다시보기 사이트&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/&quot;,
+          &quot;media_host&quot;: &quot;media-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://media-hls.growcdnssedge.com/b-hls-24/131766698/131766698_240p_h264_2460_hVo8fFSkkuZEVhY6_1796891141.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_HTTP_ERROR&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172525_d59c07f6\\cokcok33.com\\콕콕티비_ 영화, 드라마, 예능, 애니 무료 다시보기 사이트__018\\콕콕티비_ 영화, 드라마, 예능, 애니 무료 다시보기 사이트.mp4&quot;,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 404: Not Found&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;콕콕티비: 영화, 드라마, 예능, 애니 무료 다시보기 사이트&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/&quot;,
+          &quot;media_host&quot;: &quot;media-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://media-hls.growcdnssedge.com/b-hls-26/84833542/84833542_240p_h264_334_oSea2pkbtCh6v4Ac_1796891141.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_HTTP_ERROR&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172525_d59c07f6\\cokcok33.com\\콕콕티비_ 영화, 드라마, 예능, 애니 무료 다시보기 사이트__019\\콕콕티비_ 영화, 드라마, 예능, 애니 무료 다시보기 사이트.mp4&quot;,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 404: Not Found&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;콕콕티비: 영화, 드라마, 예능, 애니 무료 다시보기 사이트&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/&quot;,
+          &quot;media_host&quot;: &quot;media-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://media-hls.growcdnssedge.com/b-hls-26/84833542/84833542_240p_h264_335_mgaNtqz0FU2Gce46_1796891142.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_HTTP_ERROR&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172525_d59c07f6\\cokcok33.com\\콕콕티비_ 영화, 드라마, 예능, 애니 무료 다시보기 사이트__020\\콕콕티비_ 영화, 드라마, 예능, 애니 무료 다시보기 사이트.mp4&quot;,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 404: Not Found&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;콕콕티비: 영화, 드라마, 예능, 애니 무료 다시보기 사이트&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/&quot;,
+          &quot;media_host&quot;: &quot;media-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://media-hls.growcdnssedge.com/b-hls-24/131766698/131766698_240p_h264_2461_Bw5I8GSZYo5ACgDH_1796891143.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_HTTP_ERROR&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172525_d59c07f6\\cokcok33.com\\콕콕티비_ 영화, 드라마, 예능, 애니 무료 다시보기 사이트__021\\콕콕티비_ 영화, 드라마, 예능, 애니 무료 다시보기 사이트.mp4&quot;,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 404: Not Found&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;콕콕티비: 영화, 드라마, 예능, 애니 무료 다시보기 사이트&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/&quot;,
+          &quot;media_host&quot;: &quot;media-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://media-hls.growcdnssedge.com/b-hls-26/84833542/84833542_240p_h264_336_F8t2FXZPImvgvit2_1796891144.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_HTTP_ERROR&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172525_d59c07f6\\cokcok33.com\\콕콕티비_ 영화, 드라마, 예능, 애니 무료 다시보기 사이트__022\\콕콕티비_ 영화, 드라마, 예능, 애니 무료 다시보기 사이트.mp4&quot;,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 404: Not Found&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;France 작품들 - 콕콕티비&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/country/france/&quot;,
+          &quot;media_host&quot;: &quot;media-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://media-hls.growcdnssedge.com/b-hls-26/84833542/84833542_240p_h264_337_sRA1qwLCd5yefkor_1796891146.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_HTTP_ERROR&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172525_d59c07f6\\cokcok33.com\\France 작품들 - 콕콕티비__023\\France 작품들 - 콕콕티비.mp4&quot;,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 404: Not Found&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;France 작품들 - 콕콕티비&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/country/france/&quot;,
+          &quot;media_host&quot;: &quot;media-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://media-hls.growcdnssedge.com/b-hls-24/131766698/131766698_240p_h264_2462_wJg6NLVyXUhUyeri_1796891145.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_HTTP_ERROR&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172525_d59c07f6\\cokcok33.com\\France 작품들 - 콕콕티비__024\\France 작품들 - 콕콕티비.mp4&quot;,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 404: Not Found&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;France 작품들 - 콕콕티비&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/country/france/&quot;,
+          &quot;media_host&quot;: &quot;media-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://media-hls.growcdnssedge.com/b-hls-26/84833542/84833542_240p_h264_338_WjeYrNdFSl73mpoE_1796891148.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_HTTP_ERROR&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172525_d59c07f6\\cokcok33.com\\France 작품들 - 콕콕티비__025\\France 작품들 - 콕콕티비.mp4&quot;,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 404: Not Found&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;France 작품들 - 콕콕티비&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/country/france/&quot;,
+          &quot;media_host&quot;: &quot;media-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://media-hls.growcdnssedge.com/b-hls-24/131766698/131766698_240p_h264_2463_fgxz5xZ1Q9uxuDQn_1796891147.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_HTTP_ERROR&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172525_d59c07f6\\cokcok33.com\\France 작품들 - 콕콕티비__026\\France 작품들 - 콕콕티비.mp4&quot;,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 404: Not Found&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;France 작품들 - 콕콕티비&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/country/france/&quot;,
+          &quot;media_host&quot;: &quot;media-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://media-hls.growcdnssedge.com/b-hls-26/84833542/84833542_240p_h264_339_efXYdqzYoiwrpCDu_1796891150.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_HTTP_ERROR&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172525_d59c07f6\\cokcok33.com\\France 작품들 - 콕콕티비__027\\France 작품들 - 콕콕티비.mp4&quot;,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 404: Not Found&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;France 작품들 - 콕콕티비&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/country/france/&quot;,
+          &quot;media_host&quot;: &quot;media-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://media-hls.growcdnssedge.com/b-hls-24/131766698/131766698_240p_h264_2464_Yo4UG3384ZiQromY_1796891149.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_HTTP_ERROR&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172525_d59c07f6\\cokcok33.com\\France 작품들 - 콕콕티비__028\\France 작품들 - 콕콕티비.mp4&quot;,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 404: Not Found&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;France 작품들 - 콕콕티비&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/country/france/&quot;,
+          &quot;media_host&quot;: &quot;media-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://media-hls.growcdnssedge.com/b-hls-24/131766698/131766698_240p_h264_2465_vzkNPGuYN48PCQQ7_1796891151.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_HTTP_ERROR&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172525_d59c07f6\\cokcok33.com\\France 작품들 - 콕콕티비__029\\France 작품들 - 콕콕티비.mp4&quot;,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 404: Not Found&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;France 작품들 - 콕콕티비&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/country/france/&quot;,
+          &quot;media_host&quot;: &quot;media-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://media-hls.growcdnssedge.com/b-hls-26/84833542/84833542_240p_h264_340_r6N4lPPlcd8BkNzu_1796891152.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_HTTP_ERROR&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172525_d59c07f6\\cokcok33.com\\France 작품들 - 콕콕티비__030\\France 작품들 - 콕콕티비.mp4&quot;,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 404: Not Found&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;France 작품들 - 콕콕티비&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/country/france/&quot;,
+          &quot;media_host&quot;: &quot;media-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://media-hls.growcdnssedge.com/b-hls-26/84833542/84833542_240p_h264_341_T3XgMORbGLwxReSW_1796891154.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_HTTP_ERROR&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172525_d59c07f6\\cokcok33.com\\France 작품들 - 콕콕티비__031\\France 작품들 - 콕콕티비.mp4&quot;,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 404: Not Found&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;France 작품들 - 콕콕티비&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/country/france/&quot;,
+          &quot;media_host&quot;: &quot;media-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://media-hls.growcdnssedge.com/b-hls-24/131766698/131766698_240p_h264_2466_BSKvhmU7z7M0H5nC_1796891153.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_HTTP_ERROR&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172525_d59c07f6\\cokcok33.com\\France 작품들 - 콕콕티비__032\\France 작품들 - 콕콕티비.mp4&quot;,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 404: Not Found&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;France 작품들 - 콕콕티비&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/country/france/&quot;,
+          &quot;media_host&quot;: &quot;media-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://media-hls.growcdnssedge.com/b-hls-24/131766698/131766698_240p_h264_2467_o7HRnAguAbmtuDrF_1796891155.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_HTTP_ERROR&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172525_d59c07f6\\cokcok33.com\\France 작품들 - 콕콕티비__033\\France 작품들 - 콕콕티비.mp4&quot;,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 404: Not Found&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;France 작품들 - 콕콕티비&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/country/france/&quot;,
+          &quot;media_host&quot;: &quot;media-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://media-hls.growcdnssedge.com/b-hls-26/84833542/84833542_240p_h264_342_adZMuoD5NwRCP1bC_1796891156.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_HTTP_ERROR&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172525_d59c07f6\\cokcok33.com\\France 작품들 - 콕콕티비__034\\France 작품들 - 콕콕티비.mp4&quot;,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 404: Not Found&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;데드 서퍼 다시보기 (초고화질) - 콕콕티비&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/%eb%8d%b0%eb%93%9c-%ec%84%9c%ed%8d%bc/&quot;,
+          &quot;media_host&quot;: &quot;media-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://media-hls.growcdnssedge.com/b-hls-26/84833542/84833542_240p_h264_343_AM2gh7rIlARuBch9_1796891158.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_HTTP_ERROR&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172525_d59c07f6\\cokcok33.com\\데드 서퍼 다시보기 (초고화질) - 콕콕티비__035\\데드 서퍼 다시보기 (초고화질) - 콕콕티비.mp4&quot;,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 404: Not Found&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;데드 서퍼 다시보기 (초고화질) - 콕콕티비&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/%eb%8d%b0%eb%93%9c-%ec%84%9c%ed%8d%bc/&quot;,
+          &quot;media_host&quot;: &quot;media-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://media-hls.growcdnssedge.com/b-hls-26/84833542/84833542_240p_h264_344_tVwUB0QhyKtqwCoq_1796891160.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_HTTP_ERROR&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172525_d59c07f6\\cokcok33.com\\데드 서퍼 다시보기 (초고화질) - 콕콕티비__036\\데드 서퍼 다시보기 (초고화질) - 콕콕티비.mp4&quot;,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 404: Not Found&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;데드 서퍼 다시보기 (초고화질) - 콕콕티비&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/%eb%8d%b0%eb%93%9c-%ec%84%9c%ed%8d%bc/&quot;,
+          &quot;media_host&quot;: &quot;media-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://media-hls.growcdnssedge.com/b-hls-24/131766698/131766698_240p_h264_2468_o8GfUMyJ9fUyO9ou_1796891157.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_HTTP_ERROR&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172525_d59c07f6\\cokcok33.com\\데드 서퍼 다시보기 (초고화질) - 콕콕티비__037\\데드 서퍼 다시보기 (초고화질) - 콕콕티비.mp4&quot;,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 404: Not Found&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;데드 서퍼 다시보기 (초고화질) - 콕콕티비&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/%eb%8d%b0%eb%93%9c-%ec%84%9c%ed%8d%bc/&quot;,
+          &quot;media_host&quot;: &quot;media-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://media-hls.growcdnssedge.com/b-hls-24/131766698/131766698_240p_h264_2469_V1OLZPWX6nMIoHZH_1796891159.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_HTTP_ERROR&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172525_d59c07f6\\cokcok33.com\\데드 서퍼 다시보기 (초고화질) - 콕콕티비__038\\데드 서퍼 다시보기 (초고화질) - 콕콕티비.mp4&quot;,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 404: Not Found&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;데드 서퍼 다시보기 (초고화질) - 콕콕티비&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/%eb%8d%b0%eb%93%9c-%ec%84%9c%ed%8d%bc/&quot;,
+          &quot;media_host&quot;: &quot;cdn1.cokcok.vip&quot;,
+          &quot;media_url&quot;: &quot;https://cdn1.cokcok.vip/assets/videos/btyomp8219.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_SUCCESS&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172525_d59c07f6\\cokcok33.com\\데드 서퍼 다시보기 (초고화질) - 콕콕티비__039\\데드 서퍼 다시보기 (초고화질) - 콕콕티비.mp4&quot;,
+          &quot;bytes&quot;: 15397553,
+          &quot;error&quot;: null
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;데드 서퍼 다시보기 (초고화질) - 콕콕티비&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/%eb%8d%b0%eb%93%9c-%ec%84%9c%ed%8d%bc/&quot;,
+          &quot;media_host&quot;: &quot;media-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://media-hls.growcdnssedge.com/b-hls-24/131766698/131766698_240p_h264_2470_XXFGgaAur0qIYP0e_1796891161.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_HTTP_ERROR&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172525_d59c07f6\\cokcok33.com\\데드 서퍼 다시보기 (초고화질) - 콕콕티비__040\\데드 서퍼 다시보기 (초고화질) - 콕콕티비.mp4&quot;,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 404: Not Found&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;데드 서퍼 다시보기 (초고화질) - 콕콕티비&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/%eb%8d%b0%eb%93%9c-%ec%84%9c%ed%8d%bc/&quot;,
+          &quot;media_host&quot;: &quot;media-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://media-hls.growcdnssedge.com/b-hls-26/84833542/84833542_240p_h264_345_XYGLg5YP0ivCJcfQ_1796891162.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_HTTP_ERROR&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172525_d59c07f6\\cokcok33.com\\데드 서퍼 다시보기 (초고화질) - 콕콕티비__041\\데드 서퍼 다시보기 (초고화질) - 콕콕티비.mp4&quot;,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 404: Not Found&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;데드 서퍼 다시보기 (초고화질) - 콕콕티비&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/%eb%8d%b0%eb%93%9c-%ec%84%9c%ed%8d%bc/&quot;,
+          &quot;media_host&quot;: &quot;media-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://media-hls.growcdnssedge.com/b-hls-26/84833542/84833542_240p_h264_346_RFS1QoT3iMEWGfLI_1796891164.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_HTTP_ERROR&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172525_d59c07f6\\cokcok33.com\\데드 서퍼 다시보기 (초고화질) - 콕콕티비__042\\데드 서퍼 다시보기 (초고화질) - 콕콕티비.mp4&quot;,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 404: Not Found&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;데드 서퍼 다시보기 (초고화질) - 콕콕티비&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/%eb%8d%b0%eb%93%9c-%ec%84%9c%ed%8d%bc/&quot;,
+          &quot;media_host&quot;: &quot;media-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://media-hls.growcdnssedge.com/b-hls-24/131766698/131766698_240p_h264_2471_SbxLX2WLul4cLHRx_1796891163.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_HTTP_ERROR&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172525_d59c07f6\\cokcok33.com\\데드 서퍼 다시보기 (초고화질) - 콕콕티비__043\\데드 서퍼 다시보기 (초고화질) - 콕콕티비.mp4&quot;,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 404: Not Found&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;데드 서퍼 다시보기 (초고화질) - 콕콕티비&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/%eb%8d%b0%eb%93%9c-%ec%84%9c%ed%8d%bc/&quot;,
+          &quot;media_host&quot;: &quot;media-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://media-hls.growcdnssedge.com/b-hls-26/84833542/84833542_240p_h264_347_07EOW4Nkq1nHpncR_1796891166.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_HTTP_ERROR&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172525_d59c07f6\\cokcok33.com\\데드 서퍼 다시보기 (초고화질) - 콕콕티비__044\\데드 서퍼 다시보기 (초고화질) - 콕콕티비.mp4&quot;,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 404: Not Found&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;데드 서퍼 다시보기 (초고화질) - 콕콕티비&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/%eb%8d%b0%eb%93%9c-%ec%84%9c%ed%8d%bc/&quot;,
+          &quot;media_host&quot;: &quot;media-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://media-hls.growcdnssedge.com/b-hls-24/131766698/131766698_240p_h264_2472_ZG1sPnLyiSGbzfBE_1796891165.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_HTTP_ERROR&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172525_d59c07f6\\cokcok33.com\\데드 서퍼 다시보기 (초고화질) - 콕콕티비__045\\데드 서퍼 다시보기 (초고화질) - 콕콕티비.mp4&quot;,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 404: Not Found&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;데드 서퍼 다시보기 (초고화질) - 콕콕티비&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/%eb%8d%b0%eb%93%9c-%ec%84%9c%ed%8d%bc/&quot;,
+          &quot;media_host&quot;: &quot;media-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://media-hls.growcdnssedge.com/b-hls-24/131766698/131766698_240p_h264_2473_I9CtTecnD6UCjm5e_1796891167.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_HTTP_ERROR&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172525_d59c07f6\\cokcok33.com\\데드 서퍼 다시보기 (초고화질) - 콕콕티비__046\\데드 서퍼 다시보기 (초고화질) - 콕콕티비.mp4&quot;,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 404: Not Found&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;데드 서퍼 다시보기 (초고화질) - 콕콕티비&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/%eb%8d%b0%eb%93%9c-%ec%84%9c%ed%8d%bc/&quot;,
+          &quot;media_host&quot;: &quot;media-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://media-hls.growcdnssedge.com/b-hls-26/84833542/84833542_240p_h264_348_BrKnkdUK3bkp7V7h_1796891168.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_HTTP_ERROR&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172525_d59c07f6\\cokcok33.com\\데드 서퍼 다시보기 (초고화질) - 콕콕티비__047\\데드 서퍼 다시보기 (초고화질) - 콕콕티비.mp4&quot;,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 404: Not Found&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;데드 서퍼 다시보기 (초고화질) - 콕콕티비&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/%eb%8d%b0%eb%93%9c-%ec%84%9c%ed%8d%bc/&quot;,
+          &quot;media_host&quot;: &quot;media-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://media-hls.growcdnssedge.com/b-hls-24/131766698/131766698_240p_h264_2474_g8xaWf8XCllV13BB_1796891169.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_HTTP_ERROR&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172525_d59c07f6\\cokcok33.com\\데드 서퍼 다시보기 (초고화질) - 콕콕티비__048\\데드 서퍼 다시보기 (초고화질) - 콕콕티비.mp4&quot;,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 404: Not Found&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;데드 서퍼 다시보기 (초고화질) - 콕콕티비&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/%eb%8d%b0%eb%93%9c-%ec%84%9c%ed%8d%bc/&quot;,
+          &quot;media_host&quot;: &quot;media-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://media-hls.growcdnssedge.com/b-hls-26/84833542/84833542_240p_h264_349_1EZpqaLK0GgU5EqD_1796891170.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_HTTP_ERROR&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172525_d59c07f6\\cokcok33.com\\데드 서퍼 다시보기 (초고화질) - 콕콕티비__049\\데드 서퍼 다시보기 (초고화질) - 콕콕티비.mp4&quot;,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 404: Not Found&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;데드 서퍼 다시보기 (초고화질) - 콕콕티비&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/%eb%8d%b0%eb%93%9c-%ec%84%9c%ed%8d%bc/&quot;,
+          &quot;media_host&quot;: &quot;media-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://media-hls.growcdnssedge.com/b-hls-24/131766698/131766698_240p_h264_2475_BsVqOV4BtHBS9Jru_1796891171.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_HTTP_ERROR&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172525_d59c07f6\\cokcok33.com\\데드 서퍼 다시보기 (초고화질) - 콕콕티비__050\\데드 서퍼 다시보기 (초고화질) - 콕콕티비.mp4&quot;,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 404: Not Found&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;데드 서퍼 다시보기 (초고화질) - 콕콕티비&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/%eb%8d%b0%eb%93%9c-%ec%84%9c%ed%8d%bc/&quot;,
+          &quot;media_host&quot;: &quot;media-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://media-hls.growcdnssedge.com/b-hls-24/131766698/131766698_240p_h264_2476_3gdc7ZIvJ52eli7r_1796891173.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_HTTP_ERROR&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172525_d59c07f6\\cokcok33.com\\데드 서퍼 다시보기 (초고화질) - 콕콕티비__051\\데드 서퍼 다시보기 (초고화질) - 콕콕티비.mp4&quot;,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 404: Not Found&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;데드 서퍼 다시보기 (초고화질) - 콕콕티비&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/%eb%8d%b0%eb%93%9c-%ec%84%9c%ed%8d%bc/&quot;,
+          &quot;media_host&quot;: &quot;media-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://media-hls.growcdnssedge.com/b-hls-26/84833542/84833542_240p_h264_350_JgGuSf3YfayYrha7_1796891172.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_HTTP_ERROR&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172525_d59c07f6\\cokcok33.com\\데드 서퍼 다시보기 (초고화질) - 콕콕티비__052\\데드 서퍼 다시보기 (초고화질) - 콕콕티비.mp4&quot;,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 404: Not Found&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;데드 서퍼 다시보기 (초고화질) - 콕콕티비&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/%eb%8d%b0%eb%93%9c-%ec%84%9c%ed%8d%bc/&quot;,
+          &quot;media_host&quot;: &quot;media-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://media-hls.growcdnssedge.com/b-hls-24/131766698/131766698_240p_h264_2477_6esPsON0akO5aWya_1796891175.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_HTTP_ERROR&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172525_d59c07f6\\cokcok33.com\\데드 서퍼 다시보기 (초고화질) - 콕콕티비__053\\데드 서퍼 다시보기 (초고화질) - 콕콕티비.mp4&quot;,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 404: Not Found&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;데드 서퍼 다시보기 (초고화질) - 콕콕티비&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/%eb%8d%b0%eb%93%9c-%ec%84%9c%ed%8d%bc/&quot;,
+          &quot;media_host&quot;: &quot;media-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://media-hls.growcdnssedge.com/b-hls-26/84833542/84833542_240p_h264_351_jLXgdqOWUmlKp7QI_1796891174.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_HTTP_ERROR&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172525_d59c07f6\\cokcok33.com\\데드 서퍼 다시보기 (초고화질) - 콕콕티비__054\\데드 서퍼 다시보기 (초고화질) - 콕콕티비.mp4&quot;,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 404: Not Found&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;데드 서퍼 다시보기 (초고화질) - 콕콕티비&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/%eb%8d%b0%eb%93%9c-%ec%84%9c%ed%8d%bc/&quot;,
+          &quot;media_host&quot;: &quot;media-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://media-hls.growcdnssedge.com/b-hls-24/131766698/131766698_240p_h264_2478_Ij3HbnooxRn1RPdM_1796891177.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_HTTP_ERROR&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172525_d59c07f6\\cokcok33.com\\데드 서퍼 다시보기 (초고화질) - 콕콕티비__055\\데드 서퍼 다시보기 (초고화질) - 콕콕티비.mp4&quot;,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 404: Not Found&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;데드 서퍼 다시보기 (초고화질) - 콕콕티비&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/%eb%8d%b0%eb%93%9c-%ec%84%9c%ed%8d%bc/&quot;,
+          &quot;media_host&quot;: &quot;media-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://media-hls.growcdnssedge.com/b-hls-26/84833542/84833542_240p_h264_352_1HuqaVa1COkIPecy_1796891176.mp4&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_HTTP_ERROR&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172525_d59c07f6\\cokcok33.com\\데드 서퍼 다시보기 (초고화질) - 콕콕티비__056\\데드 서퍼 다시보기 (초고화질) - 콕콕티비.mp4&quot;,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 404: Not Found&quot;
+        },
+        {
+          &quot;site&quot;: &quot;mvking19.org&quot;,
+          &quot;page_title&quot;: &quot;파묘 (2024) - 본편 - 무비킹&quot;,
+          &quot;page_url&quot;: &quot;https://mvking19.org/video/%ED%8C%8C%EB%AC%98-2024/%EB%B3%B8%ED%8E%B8&quot;,
+          &quot;media_host&quot;: &quot;player.pongping.top&quot;,
+          &quot;media_url&quot;: &quot;https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5Njg5MDcxNiwiZXhwIjoxNzk2ODkxMDE2LCJpZCI6MTQ4MzY1LCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDQvMjIvNzM4MzUxY2UtZmExYS00NWY1LWE0OGMtN2ViZmEyY2Y0MzE0L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjAuMC4wLjApIn0.m1yB7bByaSPZALh5mYQ7IC7vzJqh17vER3SlaAU333E&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_171803_62b2ff29&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_171803_62b2ff29&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_BLOCKED&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 403: Forbidden&quot;
+        },
+        {
+          &quot;site&quot;: &quot;player-v2.pongping.top&quot;,
+          &quot;page_title&quot;: &quot;영상 후보 58&quot;,
+          &quot;page_url&quot;: &quot;https://player-v2.pongping.top/player/v3/eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIn0..fSc7jf3BSmelMKYU.qWy-1NMhUbhZkR3LvRBKcwcDgLK0JVtFndc_jfQDaBSeIgfR6qwzEEM81W0DgoqF8rAk22Ha8sVD0kcY48WUgTJryIpE5PgpifU_FjyOLyr_Y5rKJP2_cZGYKhT4yjihXWFrlimqiufOy4BrKcRo4nWg6RU3k6Mwy571SzZAAt2RXO0owqLUAaIrVZxYU9VNJpasy_5ti02CpNtHCO_aYuo54A.U3fAMj4hR4F3njc0vH_IUA&quot;,
+          &quot;media_host&quot;: &quot;player.pongping.top&quot;,
+          &quot;media_url&quot;: &quot;https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5Njg5MDcxOCwiZXhwIjoxNzk2ODkxMDE4LCJpZCI6MTQ4MzY1LCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDQvMjIvNzM4MzUxY2UtZmExYS00NWY1LWE0OGMtN2ViZmEyY2Y0MzE0L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjAuMC4wLjApIn0.nuFcVf_nH1XjCX16HgwD_QI6vH4hbg4L9cPxjPHP43s&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_171803_62b2ff29&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_171803_62b2ff29&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_BLOCKED&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 403: Forbidden&quot;
+        },
+        {
+          &quot;site&quot;: &quot;mvking19.org&quot;,
+          &quot;page_title&quot;: &quot;지옥 (1994) - 본편 - 무비킹&quot;,
+          &quot;page_url&quot;: &quot;https://mvking19.org/video/%EC%A7%80%EC%98%A5-1994/%EB%B3%B8%ED%8E%B8&quot;,
+          &quot;media_host&quot;: &quot;player.pongping.top&quot;,
+          &quot;media_url&quot;: &quot;https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5Njg5MDc2MywiZXhwIjoxNzk2ODkxMDYzLCJpZCI6MTQ0NDI0LCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDMvMjMvOWIwNzNmM2UtMDA0OS00ZGQ3LTk2NmMtNTVkZmQ1ODJiMWJlL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjAuMC4wLjApIn0.uWqaOoE-23F93Jvl1WOVe-yMLS5vS04ovfSGgnKdWeY&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_171803_62b2ff29&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_171803_62b2ff29&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_BLOCKED&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 403: Forbidden&quot;
+        },
+        {
+          &quot;site&quot;: &quot;player-v2.pongping.top&quot;,
+          &quot;page_title&quot;: &quot;영상 후보 60&quot;,
+          &quot;page_url&quot;: &quot;https://player-v2.pongping.top/player/v3/eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIn0..4SMxI3dcTEWFedTV.Lc39SDiAc16Frf4C6WSfYnSl4EM09sZ6Eh-G35a9faYUHmPBjqm1NZXfwnTCPIlbQs85NsKV7f-B2fLw3es3AinrHjB_EqAHRYc5uym8sxtz2UqdoEMz9cEKoIW-DfFchofglJAxWKSOKcQN7TMVPwGn79dWzu9mnuXGBrDvC-3CjQrOZYgCKdM2OrYO-zPMeLFuRk8K4SnUhKVZ0KerL_PhAg.OH3TiQnbg407oIurrEhWlw&quot;,
+          &quot;media_host&quot;: &quot;player.pongping.top&quot;,
+          &quot;media_url&quot;: &quot;https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5Njg5MDc2OSwiZXhwIjoxNzk2ODkxMDY5LCJpZCI6MTQ0NDI0LCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDMvMjMvOWIwNzNmM2UtMDA0OS00ZGQ3LTk2NmMtNTVkZmQ1ODJiMWJlL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjAuMC4wLjApIn0.-xvyaEt9eqLHl8GfuS1bgrZSTYmKlO2964Hv5LjGdNI&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_171803_62b2ff29&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_171803_62b2ff29&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_BLOCKED&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 403: Forbidden&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;콕콕티비: 영화, 드라마, 예능, 애니 무료 다시보기 사이트&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/&quot;,
+          &quot;media_host&quot;: &quot;edge-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://edge-hls.growcdnssedge.com/hls/84833542/master/84833542_240p.m3u8&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;LIVE_OR_INCOMPLETE_PLAYLIST&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;RuntimeError: Playlist has no EXT-X-ENDLIST; a complete VOD snapshot cannot be confirmed.&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;콕콕티비: 영화, 드라마, 예능, 애니 무료 다시보기 사이트&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/&quot;,
+          &quot;media_host&quot;: &quot;edge-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://edge-hls.growcdnssedge.com/hls/131766698/master/131766698_240p.m3u8&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;LIVE_OR_INCOMPLETE_PLAYLIST&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;RuntimeError: Playlist has no EXT-X-ENDLIST; a complete VOD snapshot cannot be confirmed.&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;콕콕티비: 영화, 드라마, 예능, 애니 무료 다시보기 사이트&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/&quot;,
+          &quot;media_host&quot;: &quot;media-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://media-hls.growcdnssedge.com/b-hls-26/84833542/84833542_240p.m3u8?playlistType=standard&amp;preferredVideoCodec=h264&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;LIVE_OR_INCOMPLETE_PLAYLIST&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;RuntimeError: Playlist has no EXT-X-ENDLIST; a complete VOD snapshot cannot be confirmed.&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;콕콕티비: 영화, 드라마, 예능, 애니 무료 다시보기 사이트&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/&quot;,
+          &quot;media_host&quot;: &quot;media-hls.growcdnssedge.com&quot;,
+          &quot;media_url&quot;: &quot;https://media-hls.growcdnssedge.com/b-hls-24/131766698/131766698_240p.m3u8?playlistType=standard&amp;preferredVideoCodec=h264&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;LIVE_OR_INCOMPLETE_PLAYLIST&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;RuntimeError: Playlist has no EXT-X-ENDLIST; a complete VOD snapshot cannot be confirmed.&quot;
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;데드 서퍼 다시보기 (초고화질) - 콕콕티비&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/%eb%8d%b0%eb%93%9c-%ec%84%9c%ed%8d%bc/&quot;,
+          &quot;media_host&quot;: &quot;pangcdn6.xyz&quot;,
+          &quot;media_url&quot;: &quot;https://pangcdn6.xyz/e0577660-0cb5-440b-951e-973c0ad87281/playlist.txt&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_SUCCESS&quot;,
+          &quot;output_path&quot;: &quot;G:\\VideoInspector_V3\\downloads\\analysis_20261210_172525_d59c07f6\\cokcok33.com\\데드 서퍼 다시보기 (초고화질) - 콕콕티비__065\\데드 서퍼 다시보기 (초고화질) - 콕콕티비.ts&quot;,
+          &quot;bytes&quot;: 729924476,
+          &quot;error&quot;: null
+        },
+        {
+          &quot;site&quot;: &quot;cokcok33.com&quot;,
+          &quot;page_title&quot;: &quot;데드 서퍼 다시보기 (초고화질) - 콕콕티비&quot;,
+          &quot;page_url&quot;: &quot;https://cokcok33.com/%eb%8d%b0%eb%93%9c-%ec%84%9c%ed%8d%bc/&quot;,
+          &quot;media_host&quot;: &quot;pangcdn6.xyz&quot;,
+          &quot;media_url&quot;: &quot;https://pangcdn6.xyz/e0577660-0cb5-440b-951e-973c0ad87281/480p/video.txt&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172525_d59c07f6&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172525_d59c07f6&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_BLOCKED&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 429: Too Many Requests&quot;
+        },
+        {
+          &quot;site&quot;: &quot;tvmon1.com&quot;,
+          &quot;page_title&quot;: &quot;Loading chrome://new-tab-page/&quot;,
+          &quot;page_url&quot;: &quot;https://tvmon1.com/movie/36867/406794708&quot;,
+          &quot;media_host&quot;: &quot;every9.poorcdn.com&quot;,
+          &quot;media_url&quot;: &quot;https://every9.poorcdn.com/v/e/fd9fdcb95f2686c2771909c1d5185046/c.html?token=2b10dd765d3fbfba.g3SXjkgl1Ew04H8YQDYpEdm5C7Q=&amp;expires=1796891167&amp;sid=mxhahq6ou8er2k9xwfa&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261210_172218_42c8f85a&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261210_172218_42c8f85a&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_BLOCKED&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 403: Forbidden&quot;
+        }
+      ]
+    }
+  ],
+  &quot;status_counts&quot;: {
+    &quot;DOWNLOAD_BLOCKED&quot;: 8,
+    &quot;DOWNLOAD_SUCCESS&quot;: 4,
+    &quot;DOWNLOAD_HTTP_ERROR&quot;: 51,
+    &quot;LIVE_OR_INCOMPLETE_PLAYLIST&quot;: 4
+  }
+}</pre><h2>해석상 제한</h2><ul><li>정적 산출물 내부 점검이며 실제 사이트/브라우저 작동 보증이 아님</li><li>응답 상태·Content-Length·매니페스트 관측은 파일 무결성 또는 재생 성공의 증명이 아님</li><li>서비스 약관 및 권리자의 다운로드 허용 여부는 네트워크 관찰만으로 판정하지 않음</li></ul></body></html>

@@ -1,0 +1,87 @@
+{
+  "schema": "VideoInspector V3 HLS download v43",
+  "manifest_url": "https://pangcdn6.xyz/e0577660-0cb5-440b-951e-973c0ad87281/480p/video.txt",
+  "source": {
+    "site": "cokcok33.com",
+    "page_title": "데드 서퍼 다시보기 (초고화질) - 콕콕티비",
+    "page_url": "https://cokcok33.com/%eb%8d%b0%eb%93%9c-%ec%84%9c%ed%8d%bc/",
+    "player_id": "player-51e0d3892a031c60",
+    "player_confidence": "CONFIRMED",
+    "request_context": {
+      "cookie_present": false,
+      "cookie_count": 0,
+      "cookie_names": [],
+      "cookie_fingerprint_session_scoped": null,
+      "authorization_present": false,
+      "proxy_authorization_present": false,
+      "referer_present": true,
+      "referer": "https://cokcok.stream/",
+      "origin_present": false,
+      "origin": null,
+      "user_agent_present": true,
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+      "accept_present": false,
+      "accept": null,
+      "range": null,
+      "sec_fetch_site": null,
+      "sec_fetch_mode": null,
+      "sec_fetch_dest": null
+    }
+  },
+  "policy": {
+    "browser_cookie_provider_available": true,
+    "browser_cookie_policy": "REQUEST_SCOPE_MATCHED_IN_MEMORY_ONLY",
+    "authorization_sent": false,
+    "credential_values_persisted": false,
+    "credential_extraction": false,
+    "drm_bypass": false,
+    "retries": 2,
+    "ordinary_identity_aes128": "manifest-declared key URI only; no browser credentials or license exchange"
+  },
+  "request_context_diagnostics": {
+    "browser_observed": {
+      "cookie_present": false,
+      "cookie_count": 0,
+      "cookie_names": [],
+      "cookie_fingerprint_session_scoped": null,
+      "authorization_present": false,
+      "proxy_authorization_present": false,
+      "referer_present": true,
+      "referer": "https://cokcok.stream/",
+      "origin_present": false,
+      "origin": null,
+      "user_agent_present": true,
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+      "accept_present": false,
+      "accept": null,
+      "range": null,
+      "sec_fetch_site": null,
+      "sec_fetch_mode": null,
+      "sec_fetch_dest": null
+    },
+    "downloader_request": {
+      "cookie_provider_available": true,
+      "cookie_presence_per_request": "NOT_AGGREGATED",
+      "cookie_value_persisted": false,
+      "authorization_present": false,
+      "referer_present": false,
+      "origin_present": false
+    },
+    "note": "브라우저 요청 맥락과 비교하기 위한 진단. 쿠키/인증 값은 저장하거나 재전달하지 않음."
+  },
+  "result": {
+    "status": "DOWNLOAD_BLOCKED",
+    "segments_total": 1336,
+    "segments_downloaded": 564,
+    "bytes": 0,
+    "output_path": null,
+    "error": "HTTP 429: Too Many Requests",
+    "validation": null,
+    "segment_log": [],
+    "master_playlist_depth": 0,
+    "separate_audio_playlist": null,
+    "init_segment_present": false,
+    "diagnosis": "요청 제한. 자동 재시도하지 않음.",
+    "elapsed_seconds": 61.286
+  }
+}

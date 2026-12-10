@@ -1,0 +1,85 @@
+{
+  "schema": "VideoInspector V3 HLS download v43",
+  "manifest_url": "https://media-hls.growcdnssedge.com/b-hls-24/131766698/131766698_240p.m3u8?playlistType=standard&preferredVideoCodec=h264",
+  "source": {
+    "site": "cokcok33.com",
+    "page_title": "콕콕티비: 영화, 드라마, 예능, 애니 무료 다시보기 사이트",
+    "page_url": "https://cokcok33.com/",
+    "player_id": "player-172421268fd4c3a0",
+    "player_confidence": "CONFIRMED",
+    "request_context": {
+      "cookie_present": false,
+      "cookie_count": 0,
+      "cookie_names": [],
+      "cookie_fingerprint_session_scoped": null,
+      "authorization_present": false,
+      "proxy_authorization_present": false,
+      "referer_present": false,
+      "referer": "",
+      "origin_present": false,
+      "origin": null,
+      "user_agent_present": true,
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+      "accept_present": false,
+      "accept": null,
+      "range": null,
+      "sec_fetch_site": null,
+      "sec_fetch_mode": null,
+      "sec_fetch_dest": null
+    }
+  },
+  "policy": {
+    "browser_cookie_provider_available": true,
+    "browser_cookie_policy": "REQUEST_SCOPE_MATCHED_IN_MEMORY_ONLY",
+    "authorization_sent": false,
+    "credential_values_persisted": false,
+    "credential_extraction": false,
+    "drm_bypass": false,
+    "retries": 2,
+    "ordinary_identity_aes128": "manifest-declared key URI only; no browser credentials or license exchange"
+  },
+  "request_context_diagnostics": {
+    "browser_observed": {
+      "cookie_present": false,
+      "cookie_count": 0,
+      "cookie_names": [],
+      "cookie_fingerprint_session_scoped": null,
+      "authorization_present": false,
+      "proxy_authorization_present": false,
+      "referer_present": false,
+      "referer": "",
+      "origin_present": false,
+      "origin": null,
+      "user_agent_present": true,
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+      "accept_present": false,
+      "accept": null,
+      "range": null,
+      "sec_fetch_site": null,
+      "sec_fetch_mode": null,
+      "sec_fetch_dest": null
+    },
+    "downloader_request": {
+      "cookie_provider_available": true,
+      "cookie_presence_per_request": "NOT_AGGREGATED",
+      "cookie_value_persisted": false,
+      "authorization_present": false,
+      "referer_present": false,
+      "origin_present": false
+    },
+    "note": "브라우저 요청 맥락과 비교하기 위한 진단. 쿠키/인증 값은 저장하거나 재전달하지 않음."
+  },
+  "result": {
+    "status": "LIVE_OR_INCOMPLETE_PLAYLIST",
+    "segments_total": 0,
+    "segments_downloaded": 0,
+    "bytes": 0,
+    "output_path": null,
+    "error": "RuntimeError: Playlist has no EXT-X-ENDLIST; a complete VOD snapshot cannot be confirmed.",
+    "validation": null,
+    "segment_log": [],
+    "master_playlist_depth": 0,
+    "separate_audio_playlist": null,
+    "elapsed_seconds": 0.383
+  }
+}

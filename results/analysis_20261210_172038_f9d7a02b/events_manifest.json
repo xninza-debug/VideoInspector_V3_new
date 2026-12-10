@@ -1,0 +1,227 @@
+{
+  "session_id": "f9d7a02bee3e47a78b913fd487625d2b",
+  "lossless_raw_events": true,
+  "aggregation_or_drop_in_raw_stream": false,
+  "chunking_enabled": true,
+  "max_bytes": 614400,
+  "max_events": 0,
+  "chunk_size_policy": "614400 byte limit; max_events disabled by default",
+  "total_chunks": 1,
+  "total_events": 2123,
+  "root_event_count": 19,
+  "page_attributed_event_count": 2104,
+  "root_stream_contains_page_event_copies": false,
+  "site_page_event_files": {
+    "nooo44.tv": {
+      "all_program_list.php__619207be11": [
+        "sites\\nooo44.tv\\all_program_list.php__619207be11\\events_0001.jsonl"
+      ],
+      "nnnn_top100.php__b7938ec69b": [
+        "sites\\nooo44.tv\\nnnn_top100.php__b7938ec69b\\events_0001.jsonl",
+        "sites\\nooo44.tv\\nnnn_top100.php__b7938ec69b\\events_0002.jsonl"
+      ],
+      "nnnn_program_view.php__07e4d73894": [
+        "sites\\nooo44.tv\\nnnn_program_view.php__07e4d73894\\events_0001.jsonl",
+        "sites\\nooo44.tv\\nnnn_program_view.php__07e4d73894\\events_0002.jsonl"
+      ],
+      "nnnn_top100.php__8cfdadba3f": [
+        "sites\\nooo44.tv\\nnnn_top100.php__8cfdadba3f\\events_0001.jsonl",
+        "sites\\nooo44.tv\\nnnn_top100.php__8cfdadba3f\\events_0002.jsonl"
+      ],
+      "nnnn_program_view.php__ed6d56b798": [
+        "sites\\nooo44.tv\\nnnn_program_view.php__ed6d56b798\\events_0001.jsonl",
+        "sites\\nooo44.tv\\nnnn_program_view.php__ed6d56b798\\events_0002.jsonl"
+      ]
+    },
+    "nn.jooflix.com": {
+      "stream_getPlayer_15407__dd6d15ab14": [
+        "sites\\nn.jooflix.com\\stream_getPlayer_15407__dd6d15ab14\\events_0001.jsonl"
+      ],
+      "stream_getPlayer_91700__03788335aa": [
+        "sites\\nn.jooflix.com\\stream_getPlayer_91700__03788335aa\\events_0001.jsonl"
+      ]
+    }
+  },
+  "site_page_event_chunks": {
+    "nooo44.tv": {
+      "all_program_list.php__619207be11": {
+        "page_url": "https://nooo44.tv/all/program_list.php",
+        "chunks": [
+          "sites\\nooo44.tv\\all_program_list.php__619207be11\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\nooo44.tv\\all_program_list.php__619207be11\\events_0001.jsonl",
+            "first_sequence": 2,
+            "last_sequence": 988,
+            "event_count": 64,
+            "bytes": 54333
+          }
+        ],
+        "total_events": 64,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "nnnn_top100.php__b7938ec69b": {
+        "page_url": "https://nooo44.tv/nnnn/top100.php?section=KR_MOVIE",
+        "chunks": [
+          "sites\\nooo44.tv\\nnnn_top100.php__b7938ec69b\\events_0001.jsonl",
+          "sites\\nooo44.tv\\nnnn_top100.php__b7938ec69b\\events_0002.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\nooo44.tv\\nnnn_top100.php__b7938ec69b\\events_0001.jsonl",
+            "first_sequence": 62,
+            "last_sequence": 361,
+            "event_count": 295,
+            "bytes": 613164
+          },
+          {
+            "file": "sites\\nooo44.tv\\nnnn_top100.php__b7938ec69b\\events_0002.jsonl",
+            "first_sequence": 362,
+            "last_sequence": 1015,
+            "event_count": 106,
+            "bytes": 137580
+          }
+        ],
+        "total_events": 401,
+        "total_chunks": 2,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "nnnn_program_view.php__07e4d73894": {
+        "page_url": "https://nooo44.tv/nnnn/program_view.php?id=7357",
+        "chunks": [
+          "sites\\nooo44.tv\\nnnn_program_view.php__07e4d73894\\events_0001.jsonl",
+          "sites\\nooo44.tv\\nnnn_program_view.php__07e4d73894\\events_0002.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\nooo44.tv\\nnnn_program_view.php__07e4d73894\\events_0001.jsonl",
+            "first_sequence": 467,
+            "last_sequence": 878,
+            "event_count": 361,
+            "bytes": 613844
+          },
+          {
+            "file": "sites\\nooo44.tv\\nnnn_program_view.php__07e4d73894\\events_0002.jsonl",
+            "first_sequence": 879,
+            "last_sequence": 2108,
+            "event_count": 146,
+            "bytes": 225753
+          }
+        ],
+        "total_events": 507,
+        "total_chunks": 2,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "nnnn_top100.php__8cfdadba3f": {
+        "page_url": "https://nooo44.tv/nnnn/top100.php?section=EN_MOVIE",
+        "chunks": [
+          "sites\\nooo44.tv\\nnnn_top100.php__8cfdadba3f\\events_0001.jsonl",
+          "sites\\nooo44.tv\\nnnn_top100.php__8cfdadba3f\\events_0002.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\nooo44.tv\\nnnn_top100.php__8cfdadba3f\\events_0001.jsonl",
+            "first_sequence": 1037,
+            "last_sequence": 1383,
+            "event_count": 346,
+            "bytes": 613433
+          },
+          {
+            "file": "sites\\nooo44.tv\\nnnn_top100.php__8cfdadba3f\\events_0002.jsonl",
+            "first_sequence": 1384,
+            "last_sequence": 2057,
+            "event_count": 128,
+            "bytes": 299931
+          }
+        ],
+        "total_events": 474,
+        "total_chunks": 2,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "nnnn_program_view.php__ed6d56b798": {
+        "page_url": "https://nooo44.tv/nnnn/program_view.php?id=8749",
+        "chunks": [
+          "sites\\nooo44.tv\\nnnn_program_view.php__ed6d56b798\\events_0001.jsonl",
+          "sites\\nooo44.tv\\nnnn_program_view.php__ed6d56b798\\events_0002.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\nooo44.tv\\nnnn_program_view.php__ed6d56b798\\events_0001.jsonl",
+            "first_sequence": 1513,
+            "last_sequence": 1929,
+            "event_count": 372,
+            "bytes": 612908
+          },
+          {
+            "file": "sites\\nooo44.tv\\nnnn_program_view.php__ed6d56b798\\events_0002.jsonl",
+            "first_sequence": 1930,
+            "last_sequence": 2117,
+            "event_count": 143,
+            "bytes": 185121
+          }
+        ],
+        "total_events": 515,
+        "total_chunks": 2,
+        "max_bytes": 614400,
+        "max_events": 0
+      }
+    },
+    "nn.jooflix.com": {
+      "stream_getPlayer_15407__dd6d15ab14": {
+        "page_url": "https://nn.jooflix.com/stream/getPlayer/15407",
+        "chunks": [
+          "sites\\nn.jooflix.com\\stream_getPlayer_15407__dd6d15ab14\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\nn.jooflix.com\\stream_getPlayer_15407__dd6d15ab14\\events_0001.jsonl",
+            "first_sequence": 756,
+            "last_sequence": 1009,
+            "event_count": 70,
+            "bytes": 102121
+          }
+        ],
+        "total_events": 70,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "stream_getPlayer_91700__03788335aa": {
+        "page_url": "https://nn.jooflix.com/stream/getPlayer/91700",
+        "chunks": [
+          "sites\\nn.jooflix.com\\stream_getPlayer_91700__03788335aa\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\nn.jooflix.com\\stream_getPlayer_91700__03788335aa\\events_0001.jsonl",
+            "first_sequence": 1877,
+            "last_sequence": 2058,
+            "event_count": 73,
+            "bytes": 110024
+          }
+        ],
+        "total_events": 73,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      }
+    }
+  },
+  "chunks": [
+    {
+      "file": "events_0001.jsonl",
+      "first_sequence": 1,
+      "last_sequence": 2123,
+      "event_count": 19,
+      "bytes": 13012
+    }
+  ],
+  "storage_close_errors": [],
+  "storage_close_verified": true
+}

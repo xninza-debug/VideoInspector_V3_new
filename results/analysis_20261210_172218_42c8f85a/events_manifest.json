@@ -1,0 +1,108 @@
+{
+  "session_id": "42c8f85a6f6e4a2d8c6649e796e69fc0",
+  "lossless_raw_events": true,
+  "aggregation_or_drop_in_raw_stream": false,
+  "chunking_enabled": true,
+  "max_bytes": 614400,
+  "max_events": 0,
+  "chunk_size_policy": "614400 byte limit; max_events disabled by default",
+  "total_chunks": 1,
+  "total_events": 876,
+  "root_event_count": 9,
+  "page_attributed_event_count": 867,
+  "root_stream_contains_page_event_copies": false,
+  "site_page_event_files": {
+    "new-tab-page": {
+      "root__fa3357e8b4": [
+        "sites\\new-tab-page\\root__fa3357e8b4\\events_0001.jsonl"
+      ]
+    },
+    "tvmon1.com": {
+      "movie_36867_406794708__a5f8e33a0c": [
+        "sites\\tvmon1.com\\movie_36867_406794708__a5f8e33a0c\\events_0001.jsonl",
+        "sites\\tvmon1.com\\movie_36867_406794708__a5f8e33a0c\\events_0002.jsonl",
+        "sites\\tvmon1.com\\movie_36867_406794708__a5f8e33a0c\\events_0003.jsonl",
+        "sites\\tvmon1.com\\movie_36867_406794708__a5f8e33a0c\\events_0004.jsonl"
+      ]
+    }
+  },
+  "site_page_event_chunks": {
+    "new-tab-page": {
+      "root__fa3357e8b4": {
+        "page_url": "chrome://new-tab-page/",
+        "chunks": [
+          "sites\\new-tab-page\\root__fa3357e8b4\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\new-tab-page\\root__fa3357e8b4\\events_0001.jsonl",
+            "first_sequence": 2,
+            "last_sequence": 870,
+            "event_count": 437,
+            "bytes": 400890
+          }
+        ],
+        "total_events": 437,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      }
+    },
+    "tvmon1.com": {
+      "movie_36867_406794708__a5f8e33a0c": {
+        "page_url": "https://tvmon1.com/movie/36867/406794708",
+        "chunks": [
+          "sites\\tvmon1.com\\movie_36867_406794708__a5f8e33a0c\\events_0001.jsonl",
+          "sites\\tvmon1.com\\movie_36867_406794708__a5f8e33a0c\\events_0002.jsonl",
+          "sites\\tvmon1.com\\movie_36867_406794708__a5f8e33a0c\\events_0003.jsonl",
+          "sites\\tvmon1.com\\movie_36867_406794708__a5f8e33a0c\\events_0004.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\tvmon1.com\\movie_36867_406794708__a5f8e33a0c\\events_0001.jsonl",
+            "first_sequence": 175,
+            "last_sequence": 540,
+            "event_count": 366,
+            "bytes": 613414
+          },
+          {
+            "file": "sites\\tvmon1.com\\movie_36867_406794708__a5f8e33a0c\\events_0002.jsonl",
+            "first_sequence": 541,
+            "last_sequence": 577,
+            "event_count": 37,
+            "bytes": 64442
+          },
+          {
+            "file": "sites\\tvmon1.com\\movie_36867_406794708__a5f8e33a0c\\events_0003.jsonl",
+            "first_sequence": 578,
+            "last_sequence": 578,
+            "event_count": 1,
+            "bytes": 670375
+          },
+          {
+            "file": "sites\\tvmon1.com\\movie_36867_406794708__a5f8e33a0c\\events_0004.jsonl",
+            "first_sequence": 579,
+            "last_sequence": 604,
+            "event_count": 26,
+            "bytes": 46496
+          }
+        ],
+        "total_events": 430,
+        "total_chunks": 4,
+        "max_bytes": 614400,
+        "max_events": 0
+      }
+    }
+  },
+  "chunks": [
+    {
+      "file": "events_0001.jsonl",
+      "first_sequence": 1,
+      "last_sequence": 876,
+      "event_count": 9,
+      "bytes": 2432
+    }
+  ],
+  "storage_close_errors": [],
+  "storage_close_verified": true
+}

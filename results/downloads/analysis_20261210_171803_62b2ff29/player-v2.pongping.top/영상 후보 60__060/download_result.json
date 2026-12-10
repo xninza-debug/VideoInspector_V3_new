@@ -1,0 +1,91 @@
+{
+  "schema": "VideoInspector V3 HLS download v43",
+  "manifest_url": "https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5Njg5MDc2OSwiZXhwIjoxNzk2ODkxMDY5LCJpZCI6MTQ0NDI0LCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDMvMjMvOWIwNzNmM2UtMDA0OS00ZGQ3LTk2NmMtNTVkZmQ1ODJiMWJlL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjAuMC4wLjApIn0.-xvyaEt9eqLHl8GfuS1bgrZSTYmKlO2964Hv5LjGdNI",
+  "source": {
+    "site": "player-v2.pongping.top",
+    "page_title": "영상 후보 unknown",
+    "page_url": "https://player-v2.pongping.top/player/v3/eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIn0..4SMxI3dcTEWFedTV.Lc39SDiAc16Frf4C6WSfYnSl4EM09sZ6Eh-G35a9faYUHmPBjqm1NZXfwnTCPIlbQs85NsKV7f-B2fLw3es3AinrHjB_EqAHRYc5uym8sxtz2UqdoEMz9cEKoIW-DfFchofglJAxWKSOKcQN7TMVPwGn79dWzu9mnuXGBrDvC-3CjQrOZYgCKdM2OrYO-zPMeLFuRk8K4SnUhKVZ0KerL_PhAg.OH3TiQnbg407oIurrEhWlw",
+    "player_id": "player-7b1ec6f81b28dabd",
+    "player_confidence": "CONFIRMED",
+    "request_context": {
+      "cookie_present": false,
+      "cookie_count": 0,
+      "cookie_names": [],
+      "cookie_fingerprint_session_scoped": null,
+      "authorization_present": false,
+      "proxy_authorization_present": false,
+      "referer_present": true,
+      "referer": "https://player-v2.pongping.top/",
+      "origin_present": false,
+      "origin": null,
+      "user_agent_present": true,
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+      "accept_present": false,
+      "accept": null,
+      "range": null,
+      "sec_fetch_site": null,
+      "sec_fetch_mode": null,
+      "sec_fetch_dest": null
+    }
+  },
+  "policy": {
+    "browser_cookie_provider_available": true,
+    "browser_cookie_policy": "REQUEST_SCOPE_MATCHED_IN_MEMORY_ONLY",
+    "authorization_sent": false,
+    "credential_values_persisted": false,
+    "credential_extraction": false,
+    "drm_bypass": false,
+    "retries": 2,
+    "ordinary_identity_aes128": "manifest-declared key URI only; no browser credentials or license exchange"
+  },
+  "request_context_diagnostics": {
+    "browser_observed": {
+      "cookie_present": false,
+      "cookie_count": 0,
+      "cookie_names": [],
+      "cookie_fingerprint_session_scoped": null,
+      "authorization_present": false,
+      "proxy_authorization_present": false,
+      "referer_present": true,
+      "referer": "https://player-v2.pongping.top/",
+      "origin_present": false,
+      "origin": null,
+      "user_agent_present": true,
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+      "accept_present": false,
+      "accept": null,
+      "range": null,
+      "sec_fetch_site": null,
+      "sec_fetch_mode": null,
+      "sec_fetch_dest": null
+    },
+    "downloader_request": {
+      "cookie_provider_available": true,
+      "cookie_presence_per_request": "NOT_AGGREGATED",
+      "cookie_value_persisted": false,
+      "authorization_present": false,
+      "referer_present": false,
+      "origin_present": false
+    },
+    "note": "브라우저 요청 맥락과 비교하기 위한 진단. 쿠키/인증 값은 저장하거나 재전달하지 않음."
+  },
+  "result": {
+    "status": "DOWNLOAD_BLOCKED",
+    "segments_total": 0,
+    "segments_downloaded": 0,
+    "bytes": 0,
+    "output_path": null,
+    "error": "HTTP 403: Forbidden",
+    "validation": null,
+    "segment_log": [],
+    "diagnosis": "접근 거부(HTTP 403). 브라우저 관측 요청 맥락과 다운로드 요청의 Cookie/Referer/Origin 차이를 확인해야 함. 현재는 원인 미확정이며 인증정보 값의 추출·재전달은 수행하지 않음.",
+    "possible_context_causes": [
+      "browser_cookie_not_forwarded",
+      "referer_not_present",
+      "origin_not_present",
+      "signed_url_expired",
+      "server_access_policy"
+    ],
+    "elapsed_seconds": 0.318
+  }
+}
