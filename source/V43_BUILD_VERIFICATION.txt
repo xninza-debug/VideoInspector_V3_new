@@ -1,0 +1,48 @@
+VideoInspector V3 V43 Build Verification
+Build: 2026-12-10-v43-adaptive-interference-recovery
+Baseline: uploaded VideoInspector_V3_V42.zip (VERSION.txt confirmed V42)
+
+Source audit:
+- Compared V41 and V42 archive contents and inspected downloader, browser manager,
+  separate-tab analyzer, configuration, report generation and regression tests.
+- Confirmed V42's new-tab fallback was driven mainly by main-page navigation churn.
+- Confirmed previously seen iframe candidates were not retained as eligible fallback
+  candidates on later polls.
+- Confirmed no observed Referer was passed to separate-tab navigation.
+- Confirmed HLS separate-audio cancellation could be caught by a broad exception.
+- Confirmed HLS audio assembly did not check cancellation.
+- Confirmed DASH did not reuse observed non-secret request headers.
+- Confirmed quality reporting treated no fallback tab as a failure even when original
+  page was intentionally kept primary.
+
+V43 implementation:
+- Added adaptive_interference_engine.py with InterferenceDiagnosisEngine,
+  RecoveryStrategyManager and AdaptiveInterferenceEngine.
+- Added visible interference notice, player disappearance, navigation churn and
+  frame-set observations.
+- Preserved player iframe candidates across polls and added a delayed fallback test.
+- Reuses only an exact Referer captured from the browser's own navigation request
+  for the exact target URL; missing Referer is never fabricated.
+- Playback confirmation now requires currentTime progression.
+- Added original-vs-separate playback comparison and V43 separate-tab summary data.
+- Updated quality checks so an unused fallback is NOT_APPLICABLE when the original
+  page remains the selected strategy; a requested but unopened fallback is FAIL.
+- DASH reuses observed non-secret User-Agent/Accept/Referer/Origin only.
+- HLS audio cancellation propagates and local audio assembly checks cancellation.
+- HLS request timeout is capped at 12 seconds, including key requests.
+- Preserved Mode B / manual Chrome Beta CDP attach-only, AES-128 identity HLS,
+  V42 candidate menu, multiple exclusions and cooperative download cancellation.
+
+Validation performed in this build environment:
+- Python: 3.13.5
+- python -m compileall -q . : PASS
+- python -m pytest -q : 71 passed
+- Playwright Page.goto referer parameter confirmed by installed API signature.
+- ZIP integrity and exclusions: checked after packaging.
+
+Not performed:
+- No live Windows 10 / Python 3.13.14 / Chrome Beta CDP run.
+- No live tests against av19t.com, mvking19.org, nooo43.tv or mimitv18.com.
+- No claim that developer-tools detection, HTTP 403, server authorization, anti-bot
+  challenges, parent-page messaging or DRM/license restrictions are bypassed.
+- Download container validation is not equivalent to full-file playback validation.

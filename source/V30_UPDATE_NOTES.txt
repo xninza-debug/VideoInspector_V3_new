@@ -1,0 +1,7 @@
+VideoInspector V3 V30 update notes
+
+1. Interactive download selection list displays only source site, page/video title, and media-server host.
+2. Technical candidate metadata is written separately to downloads/_reports/ as JSON and TXT. URL query values are redacted in these reports. The CMD transcript remains an operational execution log.
+3. HLS encryption diagnostics record METHOD, KEYFORMAT, whether a key URI/IV was declared, and whether key retrieval/decryption was attempted. No key URI is fetched, no license exchange is performed, and no decryption or access-control bypass is implemented.
+4. Existing V29 issue tracker and V28 download engine are retained.
+5. Live-site behavior and real download improvements are not claimed until tested by the user.

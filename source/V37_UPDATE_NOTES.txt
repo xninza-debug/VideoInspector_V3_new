@@ -1,0 +1,38 @@
+VideoInspector V3 V37 — 요청 맥락 진단, 독립 탭 재생 검증, 실패 역추적 강화
+
+기준: V36 source package
+
+1. 브라우저 요청 맥락 진단
+- NETWORK_REQUEST에서 Cookie 존재 여부, 쿠키 이름, 쿠키 개수, 프로세스 범위 HMAC 지문 기록
+- Referer, Origin, User-Agent, Accept, Range, Sec-Fetch-* 기록
+- Cookie/Authorization/Proxy-Authorization 실제 값은 JSONL 및 보고서에 저장하지 않음
+- Set-Cookie 응답 헤더 값도 저장하지 않음
+- 미디어 분석 후보에 request_context 연결
+
+2. 다운로드 요청과 브라우저 요청 비교
+- 브라우저에서 Cookie가 실제 요청에 포함되었는지 확인
+- 별도 다운로드 요청의 Cookie/Authorization/Referer/Origin/User-Agent/Accept 차이 기록
+- HTTP 403 결과에 가능한 요청 맥락 차이와 미확정 원인 기록
+- HLS 결과에도 브라우저 관측 맥락과 다운로드 요청 정책 기록
+- 쿠키/인증정보 값 추출, 저장, 재전달 및 접근통제 우회는 수행하지 않음
+
+3. 독립 탭/회차 분석 강화
+- 현재 페이지뿐 아니라 접근 가능한 nested frame 내부 DOM도 탐색
+- 회차 링크의 부모 컨텍스트, aria/title, data-* 속성, 회차 번호 단서 기록
+- 후보 강도 점수는 제공하되 회차 정체성 확정으로 간주하지 않음
+- 독립 탭의 video 요소, readyState, paused, currentTime, duration, 크기 등 재생 증거를 주기적으로 관찰
+- OPENED / READY_NOT_PLAYING / PLAYING / NO_VIDEO_ELEMENT_OBSERVED 구분
+- 동일 BrowserContext의 브라우저 관리 쿠키 적용 여부는 실제 요청 이벤트로 관찰. iframe Referer/postMessage 보존은 별도 문제로 기록
+
+4. 품질 검증 및 보완 보고서
+- request_context_audit.json/html
+- download_failure_analysis.html
+- 브라우저 Cookie 관측 후보, 다운로드 결과 파일, 실패/미검증 건수 집계
+- 실패를 PASS로 숨기지 않고 REVIEW/보완 항목으로 반영
+
+중요 제한
+- 브라우저 Cookie 값과 Authorization 값은 비밀 인증정보이므로 수집·저장·재전달하지 않음. 분석에는 존재 여부, 이름, 개수, 프로세스 범위 지문을 사용.
+- Cookie가 관측되었다는 사실만으로 403 원인이 Cookie 누락이라고 확정하지 않음.
+- 403은 URL 만료, Referer/Origin, 세션, CDN 정책, 권한 등 여러 가능성이 있어 원인 미확정 상태를 유지.
+- DRM 우회, 라이선스/키 추출, 복호화, 접근통제 우회 미지원.
+- Windows/Chrome Beta 실사이트 테스트는 사용자가 실행해야 함.

@@ -1,0 +1,34 @@
+V40 Build Verification
+Build: 2026-12-08-v40-aes128-identity-hls-pipeline
+
+Source: VideoInspector_V3_V39(3).zip
+Source entries: 108
+Excluded from output: .pytest_cache, __pycache__, .pyc, results, downloads, .git
+
+Checks:
+- Python syntax compilation: PASS (all .py files)
+- Full pytest suite: PASS (43 passed)
+- Local HTTP fixture: PASS
+  - Existing unencrypted HLS transfer
+  - Byte-range HLS
+  - fMP4 assembly
+  - Separate audio rendition behavior
+  - AES-128 identity key fetch
+  - AES-128 CBC decryption and PKCS#7 validation
+  - MPEG-TS signature validation after decryption
+  - Live/incomplete playlist rejection
+- V40 parser tests: PASS
+  - KEY URI query sanitization and fingerprint
+  - Explicit IV
+  - Media-sequence-derived IV
+  - Key rotation
+  - METHOD=NONE reset
+
+Not performed:
+- Live Windows 10 / Python 3.13 / Chrome Beta CDP run
+- Live mvking19.org, av19t.com, nooo43.tv site tests
+- Real protected/DRM stream testing
+- Actual FFmpeg track probing/playback validation on user's PC
+
+Important:
+PASS means the local fixture and automated tests passed. It does not mean any target website's AES-128 stream has been downloaded successfully.

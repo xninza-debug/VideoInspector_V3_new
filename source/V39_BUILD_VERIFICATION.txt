@@ -1,0 +1,25 @@
+VideoInspector V3 V39 build verification
+Baseline: uploaded VideoInspector_V3_V38(2).zip
+Confirmed source baseline: VERSION.txt = V38, build 2026-12-07-v38-multi-path-download-and-evidence-validation.
+
+Changes:
+- Added downloadability_diagnosis.py: automatic, non-interactive, protection-first one-pass candidate diagnosis.
+- Added run_downloadability_diagnosis.bat.
+- Integrates existing candidate discovery, protection preflight, direct/HLS/DASH download engines, file validation and separate-player evidence.
+- Each eligible candidate URL is processed once; existing downloader's bounded transient retry policy remains active.
+- Maximum 30 eligible candidates per run; deferred count is recorded.
+- DRM declaration is a hard stop. AES-128 is reported separately and is not mislabeled as DRM.
+- Adds explicit verdict categories and JSON/TXT aggregate report.
+- Updated VERSION.txt, version_info.py, README.md and source tree.
+
+Validation:
+- Python compileall: PASS
+- pytest: PASS (39 tests)
+- V38 regression suite: PASS (33 tests included)
+- New V39 verdict tests: PASS (6 tests)
+- Live Windows 10 / Chrome Beta / real-site download test: NOT RUN in build environment.
+
+Important:
+- A successful transfer verdict requires the existing downloader's file validation to pass.
+- Whole-file playback and A/V sync are not automatically proven by DOWNLOAD_SUCCESS; the report preserves that limitation.
+- No Cookie/Authorization extraction or replay, DRM decryption, license/key retrieval, or access-control bypass.

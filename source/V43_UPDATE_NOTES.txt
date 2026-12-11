@@ -1,0 +1,67 @@
+# V43 Update Notes — Adaptive Interference & Recovery
+
+Build: `2026-12-10-v43-adaptive-interference-recovery`
+Baseline: V42
+
+## 1. V42 audit findings addressed
+
+- The V42 new-tab fallback depended almost entirely on repeated main-page URL changes. A site could remove/replace the player or display an interference notice without changing the URL, so the fallback would never trigger.
+- An iframe candidate discovered before disruption was marked as seen and then omitted from later polls. If disruption appeared later, that candidate was no longer eligible to open.
+- New-tab navigation did not reuse a Referer even when the exact value had already been observed on the browser's original navigation request.
+- HLS separate-audio cancellation could be caught by a broad exception handler and downgraded to an audio-rendition failure instead of propagating `CANCELLED`.
+- HLS separate-audio assembly used an uninterruptible `copyfileobj` loop.
+- DASH did not reuse the observed non-secret User-Agent/Accept/Referer/Origin context, even though the direct and HLS paths already had request-context support.
+- The quality dashboard treated "no separate tab opened" as a failure even when the adaptive policy correctly kept analysis on the original page.
+
+## 2. Adaptive Interference Engine
+
+Added `adaptive_interference_engine.py` with separate components:
+
+- `InterferenceDiagnosisEngine`: observes repeated navigation, explicit visible developer-tools/access-denied/player-block notices, player-media disappearance while a player frame remains, and significant frame-set changes.
+- `RecoveryStrategyManager`: chooses a bounded response and avoids opening tabs for ordinary iframe presence alone.
+- `AdaptiveInterferenceEngine`: coordinates diagnosis and strategy.
+
+The engine does not hide automation, alter site code, defeat challenges, or bypass access controls. It improves observation and legitimate browser lifecycle recovery only.
+
+## 3. New-tab / player recovery
+
+- The original page remains primary.
+- A plain iframe candidate does not automatically open a tab.
+- Previously discovered player candidates remain eligible on later scans, so a later disruption can trigger fallback.
+- Fallback is bounded by the existing session/source-page tab limits.
+- New tabs use the already attached BrowserContext and are attached to the V3 collectors.
+- The exact Referer is reused only if it was captured from the browser's own navigation request for that exact target URL. If unavailable, no Referer is fabricated.
+- Navigation status, HTTP status, source/new-tab relationship and playback observations remain recorded.
+- Playback is confirmed only when `currentTime` advances across observations. A merely unpaused/ready video is not called confirmed playback.
+- Original-page versus separate-tab playback comparison is included in the derived report.
+
+## 4. Download-engine coherence
+
+- DASH now reuses only observed non-secret `User-Agent`, `Accept`, `Referer`, and `Origin` values from the candidate request context.
+- DASH still does not forward Cookie or Authorization values.
+- HLS continues to use request-scope-matched browser cookies in memory only, plus observed non-secret request headers.
+- HLS separate-audio cancellation now propagates as `CANCELLED`; audio assembly checks the cancellation flag while copying.
+- HLS network read timeout is capped at 12 seconds, including AES-128 key requests.
+- Existing direct/HLS/DASH cancellation, bounded retry, AES-128 identity handling, and FFmpeg termination behavior are preserved.
+
+## 5. Summary and quality-report alignment
+
+- `separate_tab_analysis.json` now includes strategy diagnoses, original-vs-separate playback comparisons, and progress-confirmed playback counts.
+- `separate_tab_analysis.html` includes the same evidence.
+- `quality_report.json` / `quality_dashboard.html` no longer call the lack of a separate tab a failure when the strategy correctly selected `ORIGINAL_PAGE_PRIMARY`.
+- A requested fallback that cannot create a tab remains a failure; an opened tab without playback progress remains a playback review/failure according to the available evidence.
+
+## 6. Validation
+
+- `python -m compileall -q .` — PASS
+- `python -m pytest -q` — 71 passed
+- ZIP integrity and source-tree verification — to be completed after packaging
+- Live Windows 10 + Chrome Beta CDP + target-site verification — NOT RUN in this environment
+
+## 7. Important limits
+
+- A visible developer-tools notice is diagnosed, not bypassed.
+- HTTP 403/401/429, server authorization, anti-bot challenges, parent-page messaging requirements and DRM/license controls are not evaded.
+- Reusing an exact browser-observed Referer does not guarantee the server will accept a separate top-level navigation.
+- Browser-context cookies remain browser-managed; only the HLS path obtains URL-matched cookies in memory. Direct and DASH do not replay cookies or Authorization.
+- `DOWNLOAD_SUCCESS` remains a format/container-level validation result, not proof of full-file playback. User-side playback verification is still required.

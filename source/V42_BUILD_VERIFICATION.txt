@@ -1,0 +1,25 @@
+VideoInspector V3 V42 Build Verification
+Build: 2026-12-10-v42-cooperative-download-manager
+
+Source base:
+- Uploaded archive: VideoInspector_V3_V41(1).zip
+- Confirmed source version: V41
+- Root: VideoInspector_V3_V41/
+
+Changes:
+- download_test.py: cooperative cancellation, bounded read timeout, direct transfer progress, multi-exclusion selection, persistent menu, SKIPPED_BY_USER, V42 batch summary.
+- hls_downloader.py: cooperative cancellation during segment reads/retries/assembly, worker shutdown, FFmpeg termination; truthful browser-cookie policy diagnostics.
+- dash_downloader.py: cooperative cancellation during resource reads/retries/assembly, worker shutdown, FFmpeg termination.
+- quality_center.py: V42 dashboard/report synchronized with download batch outcomes and intentional exclusions.
+- tests/v42_download_manager_test.py: 9 focused regression tests.
+
+Validation:
+- Python compile checks: PASS
+- pytest: 57 passed
+- ZIP integrity: PASS (verified after packaging)
+- Source archive exclusions: results/, downloads/, .git/, __pycache__/, *.pyc, .pytest_cache
+- Live Windows CMD / Chrome Beta / target-site validation: NOT RUN; must be tested on user's PC.
+
+Important limitation:
+- Ctrl+C is cooperative, not mathematically instantaneous. A currently blocked urllib read may take up to the configured 12-second socket timeout before the worker can observe cancellation.
+- Successful transfer/container validation does not prove whole-file playback. Verify the final media file in a player.
