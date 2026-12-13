@@ -1,0 +1,31 @@
+{
+  "tests": [
+    {
+      "test_id": "CTRL_c873e1368a05",
+      "site_id": "tvmon1",
+      "scenario_id": "B4",
+      "mode_id": "C1",
+      "control_condition_id": "COND_97029bcb63d7",
+      "condition_name": "CDP ENABLED / NO ANALYZER",
+      "analyzer_process_state": "NOT_RUNNING",
+      "cdp_attach_state": "NOT_ATTACHED",
+      "chrome_cdp_state": "ENABLED",
+      "page_url": "https://tvmon1.com/movie/31358/406745299",
+      "page_title": "",
+      "playback_state": "UNKNOWN",
+      "manual_observation": "",
+      "observation_source": "USER_MANUAL_ENTRY",
+      "required_playback_state": "PLAYING",
+      "outcome": "PRECONDITION_FAILED",
+      "started": {
+        "timestamp_utc": "2026-12-13T06:27:18.534399+00:00",
+        "monotonic_ns": 12459363068500
+      },
+      "ended": {
+        "timestamp_utc": "2026-12-13T06:27:18.534417+00:00",
+        "monotonic_ns": 12459363073300
+      },
+      "note": "No CDP capture is claimed for this manual control record."
+    }
+  ]
+}

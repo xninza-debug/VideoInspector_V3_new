@@ -1,0 +1,188 @@
+{
+  "schema_version": "1.2",
+  "manifest": {
+    "site_id": "tvmon1",
+    "session_id": "20261213_152014_cc4e41a5",
+    "created": {
+      "timestamp_utc": "2026-12-13T06:21:17.800040+00:00",
+      "monotonic_ns": 12098628713000
+    },
+    "schema_version": "1.2",
+    "last_update": {
+      "timestamp_utc": "2026-12-13T06:22:13.987967+00:00",
+      "monotonic_ns": 12154816625100
+    },
+    "tests_recorded": 1,
+    "event_count": 685
+  },
+  "tests": [
+    {
+      "test_id": "TEST_636bfd9b1ac8",
+      "scenario_id": "B2",
+      "mode_id": "M1",
+      "test_index": 0,
+      "test_name": "FULL_ON_BASELINE",
+      "outcome": "PRECONDITION_FAILED",
+      "playback_state": "UNKNOWN",
+      "required_playback_state": "PLAYING",
+      "ended": {
+        "timestamp_utc": "2026-12-13T06:22:12.388109+00:00",
+        "monotonic_ns": 12153216767600
+      }
+    }
+  ],
+  "event_count": 685,
+  "event_types": {
+    "observer_initialized": 1,
+    "scenario_started": 1,
+    "controller_state_applied": 4,
+    "user_checkpoint": 2,
+    "console": 58,
+    "request": 153,
+    "response": 153,
+    "frame_navigated": 2,
+    "navigation": 2,
+    "request_finished": 304,
+    "dom_content_loaded": 1,
+    "page_load": 1,
+    "browser_snapshot": 1,
+    "system_metrics": 1,
+    "scenario_ended": 1
+  },
+  "collection_audit": {
+    "total_events": 685,
+    "request_count": 153,
+    "response_count": 153,
+    "request_finished_count": 304,
+    "request_failed_count": 0,
+    "manifest_request_count": 0,
+    "manifest_response_count": 0,
+    "media_resource_request_count": 0,
+    "popup_count": 0,
+    "page_error_count": 0,
+    "lab_error_count": 0,
+    "request_without_response_estimate": 0,
+    "capture_gaps_and_uncertainties": [
+      "No HLS/DASH manifest response was captured; this may mean none was requested or CT10 was not enabled.",
+      "No page errors were observed; absence is not proof that no page-side issue occurred."
+    ]
+  },
+  "interference_candidates": [
+    {
+      "event_id": "EVT_95e88edd7f77",
+      "test_id": "TEST_636bfd9b1ac8",
+      "scenario_id": "B2",
+      "mode_id": "M1",
+      "controller_id": "CT05",
+      "event_type": "navigation",
+      "time": {
+        "timestamp_utc": "2026-12-13T06:22:08.472691+00:00",
+        "monotonic_ns": 12149301346800
+      },
+      "evidence": {
+        "event_id": "EVT_95e88edd7f77",
+        "site_id": "tvmon1",
+        "session_id": "20261213_152014_cc4e41a5",
+        "event_type": "navigation",
+        "controller_id": "CT05",
+        "test_id": "TEST_636bfd9b1ac8",
+        "scenario_id": "B2",
+        "mode_id": "M1",
+        "timestamp_utc": "2026-12-13T06:22:08.472684+00:00",
+        "monotonic_ns": 12149301342700,
+        "execution_count": 1,
+        "url": "https://tvmon1.com/movie?&sst=wr_5&sod=desc&subcate=%EA%B8%B0%ED%83%80&page=8",
+        "is_main": true,
+        "page_url": "https://tvmon1.com/movie?&sst=wr_5&sod=desc&subcate=%EA%B8%B0%ED%83%80&page=8",
+        "time": {
+          "timestamp_utc": "2026-12-13T06:22:08.472691+00:00",
+          "monotonic_ns": 12149301346800
+        }
+      },
+      "cause_class": "UNKNOWN",
+      "causal_confidence": "NOT_ASSESSED"
+    },
+    {
+      "event_id": "EVT_8e807360f72d",
+      "test_id": "TEST_636bfd9b1ac8",
+      "scenario_id": "B2",
+      "mode_id": "M1",
+      "controller_id": "CT05",
+      "event_type": "navigation",
+      "time": {
+        "timestamp_utc": "2026-12-13T06:22:08.735558+00:00",
+        "monotonic_ns": 12149564213200
+      },
+      "evidence": {
+        "event_id": "EVT_8e807360f72d",
+        "site_id": "tvmon1",
+        "session_id": "20261213_152014_cc4e41a5",
+        "event_type": "navigation",
+        "controller_id": "CT05",
+        "test_id": "TEST_636bfd9b1ac8",
+        "scenario_id": "B2",
+        "mode_id": "M1",
+        "timestamp_utc": "2026-12-13T06:22:08.735552+00:00",
+        "monotonic_ns": 12149564209800,
+        "execution_count": 4,
+        "url": "https://tvmon1.com/movie?subcate=%EA%B8%B0%ED%83%80&sst=wr_5&sod=desc",
+        "is_main": true,
+        "page_url": "https://tvmon1.com/movie?subcate=%EA%B8%B0%ED%83%80&sst=wr_5&sod=desc",
+        "time": {
+          "timestamp_utc": "2026-12-13T06:22:08.735558+00:00",
+          "monotonic_ns": 12149564213200
+        }
+      },
+      "cause_class": "UNKNOWN",
+      "causal_confidence": "NOT_ASSESSED"
+    }
+  ],
+  "causal_policy": "Temporal correlation alone never assigns ANALYZER_RELATED or SITE_NATIVE_BEHAVIOR; default is UNKNOWN.",
+  "errors": [],
+  "assessment": {
+    "scenario_results": [
+      {
+        "scenario_id": "B2",
+        "mode_id": "M1",
+        "tests_recorded": 1,
+        "completed": false
+      }
+    ],
+    "capability": {
+      "status": "PARTIAL",
+      "evidence": {
+        "page_dom_or_boundary": true,
+        "frames": true,
+        "network_requests": true,
+        "network_responses": true,
+        "request_failures": false,
+        "player_state": false,
+        "hls_dash_manifest": false,
+        "media_segment_or_resource": false,
+        "popup_target_lifecycle": false,
+        "console_errors": true,
+        "request_auth_context": true
+      },
+      "observed_event_types": [
+        "browser_snapshot",
+        "console",
+        "controller_state_applied",
+        "dom_content_loaded",
+        "frame_navigated",
+        "navigation",
+        "observer_initialized",
+        "page_load",
+        "request",
+        "request_finished",
+        "response",
+        "scenario_ended",
+        "scenario_started",
+        "system_metrics",
+        "user_checkpoint"
+      ],
+      "captured_categories": 6,
+      "total_categories": 11,
+      "note": "FULL means all listed evidence categories appeared at least once in this session; it does not guarantee complete site-wide or download-ready capture."
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.2",
+  "manifest": {
+    "site_id": "tvmon1",
+    "session_id": "20261213_152615_85e39191",
+    "created": {
+      "timestamp_utc": "2026-12-13T06:27:01.685286+00:00",
+      "monotonic_ns": 12442513957800
+    },
+    "schema_version": "1.2",
+    "last_update": {
+      "timestamp_utc": "2026-12-13T06:27:18.535810+00:00",
+      "monotonic_ns": 12459364470400
+    },
+    "tests_recorded": 1,
+    "event_count": 1
+  },
+  "tests": [
+    {
+      "test_id": "CTRL_c873e1368a05",
+      "site_id": "tvmon1",
+      "scenario_id": "B4",
+      "mode_id": "C1",
+      "control_condition_id": "COND_97029bcb63d7",
+      "condition_name": "CDP ENABLED / NO ANALYZER",
+      "analyzer_process_state": "NOT_RUNNING",
+      "cdp_attach_state": "NOT_ATTACHED",
+      "chrome_cdp_state": "ENABLED",
+      "page_url": "https://tvmon1.com/movie/31358/406745299",
+      "page_title": "",
+      "playback_state": "UNKNOWN",
+      "manual_observation": "",
+      "observation_source": "USER_MANUAL_ENTRY",
+      "required_playback_state": "PLAYING",
+      "outcome": "PRECONDITION_FAILED",
+      "started": {
+        "timestamp_utc": "2026-12-13T06:27:18.534399+00:00",
+        "monotonic_ns": 12459363068500
+      },
+      "ended": {
+        "timestamp_utc": "2026-12-13T06:27:18.534417+00:00",
+        "monotonic_ns": 12459363073300
+      },
+      "note": "No CDP capture is claimed for this manual control record."
+    }
+  ],
+  "event_count": 1,
+  "event_types": {
+    "manual_control_recorded": 1
+  },
+  "collection_audit": {
+    "total_events": 1,
+    "request_count": 0,
+    "response_count": 0,
+    "request_finished_count": 0,
+    "request_failed_count": 0,
+    "manifest_request_count": 0,
+    "manifest_response_count": 0,
+    "media_resource_request_count": 0,
+    "popup_count": 0,
+    "page_error_count": 0,
+    "lab_error_count": 0,
+    "request_without_response_estimate": 0,
+    "capture_gaps_and_uncertainties": [
+      "No HLS/DASH manifest response was captured; this may mean none was requested or CT10 was not enabled.",
+      "No page errors were observed; absence is not proof that no page-side issue occurred."
+    ]
+  },
+  "interference_candidates": [],
+  "causal_policy": "Temporal correlation alone never assigns ANALYZER_RELATED or SITE_NATIVE_BEHAVIOR; default is UNKNOWN.",
+  "errors": [],
+  "assessment": {
+    "capability": {
+      "status": "UNKNOWN",
+      "note": "Manual control; no attached observation source."
+    }
+  }
+}
