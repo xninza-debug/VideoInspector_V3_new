@@ -1,0 +1,27 @@
+{
+  "matched_repeat_groups": [
+    {
+      "scenario_id": "B2",
+      "mode_id": "M1",
+      "controller_id": null,
+      "runs": [
+        {
+          "test_id": "TEST_f0f0774c2a39",
+          "outcome": "PRECONDITION_FAILED",
+          "detected_changes": [],
+          "control_condition_id": null
+        },
+        {
+          "test_id": "TEST_afa5c8db0b44",
+          "outcome": "PRECONDITION_FAILED",
+          "detected_changes": [],
+          "control_condition_id": null
+        }
+      ],
+      "repeatability": "CONSISTENT",
+      "cause_class": "UNKNOWN",
+      "causal_confidence": "NOT_ASSESSED"
+    }
+  ],
+  "policy": "Matched comparisons identify repeatability and differences only. They do not establish causation without controlled, repeated evidence."
+}

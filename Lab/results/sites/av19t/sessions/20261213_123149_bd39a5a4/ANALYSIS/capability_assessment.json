@@ -1,0 +1,37 @@
+{
+  "status": "PARTIAL",
+  "evidence": {
+    "page_dom_or_boundary": true,
+    "frames": true,
+    "network_requests": true,
+    "network_responses": true,
+    "request_failures": true,
+    "player_state": false,
+    "hls_dash_manifest": false,
+    "media_segment_or_resource": false,
+    "popup_target_lifecycle": false,
+    "console_errors": true,
+    "request_auth_context": true
+  },
+  "observed_event_types": [
+    "browser_snapshot",
+    "console",
+    "controller_state_applied",
+    "dom_content_loaded",
+    "frame_navigated",
+    "navigation",
+    "observer_initialized",
+    "page_load",
+    "request",
+    "request_failed",
+    "request_finished",
+    "response",
+    "scenario_ended",
+    "scenario_started",
+    "system_metrics",
+    "user_checkpoint"
+  ],
+  "captured_categories": 7,
+  "total_categories": 11,
+  "note": "FULL means all listed evidence categories appeared at least once in this session; it does not guarantee complete site-wide or download-ready capture."
+}
