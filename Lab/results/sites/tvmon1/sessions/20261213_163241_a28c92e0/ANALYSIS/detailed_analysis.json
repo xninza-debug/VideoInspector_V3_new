@@ -1,0 +1,310 @@
+{
+  "schema_version": "1.3",
+  "manifest": {
+    "site_id": "tvmon1",
+    "session_id": "20261213_163241_a28c92e0",
+    "created": {
+      "timestamp_utc": "2026-12-13T07:32:41.158753+00:00",
+      "monotonic_ns": 16381987424700
+    },
+    "schema_version": "1.2",
+    "last_update": {
+      "timestamp_utc": "2026-12-13T07:33:13.075933+00:00",
+      "monotonic_ns": 16413904603200
+    },
+    "tests_recorded": 2,
+    "event_count": 1210
+  },
+  "tests": [
+    {
+      "test_id": "TEST_3b966c260c7b",
+      "scenario_id": "B3",
+      "mode_id": "M1",
+      "test_index": 0,
+      "test_name": "FULL_ON_BASELINE",
+      "outcome": "PRECONDITION_FAILED",
+      "playback_state": "UNKNOWN",
+      "required_playback_state": "PLAYING",
+      "ended": {
+        "timestamp_utc": "2026-12-13T07:33:01.084545+00:00",
+        "monotonic_ns": 16401913203000
+      }
+    },
+    {
+      "test_id": "TEST_349420588510",
+      "scenario_id": "B3",
+      "mode_id": "M1",
+      "test_index": 1,
+      "test_name": "CT04_OFF",
+      "outcome": "PRECONDITION_FAILED",
+      "playback_state": "UNKNOWN",
+      "required_playback_state": "PLAYING",
+      "ended": {
+        "timestamp_utc": "2026-12-13T07:33:09.404119+00:00",
+        "monotonic_ns": 16410232777200
+      }
+    }
+  ],
+  "user_observations": [],
+  "event_count": 1210,
+  "event_types": {
+    "observer_initialized": 1,
+    "scenario_started": 1,
+    "controller_state_applied": 10,
+    "user_checkpoint": 3,
+    "console": 68,
+    "request": 369,
+    "response": 368,
+    "frame_navigated": 5,
+    "navigation": 5,
+    "request_finished": 368,
+    "dom_content_loaded": 3,
+    "page_load": 3,
+    "browser_snapshot": 2,
+    "system_metrics": 2,
+    "player_snapshot": 1,
+    "scenario_ended": 1
+  },
+  "collection_audit": {
+    "total_events": 1210,
+    "request_count": 369,
+    "response_count": 368,
+    "request_finished_count": 368,
+    "request_failed_count": 0,
+    "manifest_request_count": 0,
+    "manifest_response_count": 0,
+    "media_resource_request_count": 0,
+    "popup_count": 0,
+    "page_error_count": 0,
+    "lab_error_count": 0,
+    "request_without_response_estimate": 1,
+    "capture_gaps_and_uncertainties": [
+      "No HLS/DASH manifest response was captured; this may mean none was requested or CT10 was not enabled.",
+      "No page errors were observed; absence is not proof that no page-side issue occurred."
+    ]
+  },
+  "interference_candidates": [
+    {
+      "event_id": "EVT_8337dabf861e",
+      "test_id": "TEST_3b966c260c7b",
+      "scenario_id": "B3",
+      "mode_id": "M1",
+      "controller_id": "CT05",
+      "event_type": "navigation",
+      "time": {
+        "timestamp_utc": "2026-12-13T07:32:51.339079+00:00",
+        "monotonic_ns": 16392167733800
+      },
+      "evidence": {
+        "event_id": "EVT_8337dabf861e",
+        "site_id": "tvmon1",
+        "session_id": "20261213_163241_a28c92e0",
+        "event_type": "navigation",
+        "controller_id": "CT05",
+        "test_id": "TEST_3b966c260c7b",
+        "scenario_id": "B3",
+        "mode_id": "M1",
+        "timestamp_utc": "2026-12-13T07:32:51.339073+00:00",
+        "monotonic_ns": 16392167730400,
+        "execution_count": 1,
+        "url": "https://tvmon1.com/movie",
+        "is_main": true,
+        "page_url": "https://tvmon1.com/movie",
+        "time": {
+          "timestamp_utc": "2026-12-13T07:32:51.339079+00:00",
+          "monotonic_ns": 16392167733800
+        }
+      },
+      "cause_class": "UNKNOWN",
+      "causal_confidence": "NOT_ASSESSED"
+    },
+    {
+      "event_id": "EVT_85a2f149429e",
+      "test_id": "TEST_3b966c260c7b",
+      "scenario_id": "B3",
+      "mode_id": "M1",
+      "controller_id": "CT05",
+      "event_type": "navigation",
+      "time": {
+        "timestamp_utc": "2026-12-13T07:32:52.529844+00:00",
+        "monotonic_ns": 16393358498900
+      },
+      "evidence": {
+        "event_id": "EVT_85a2f149429e",
+        "site_id": "tvmon1",
+        "session_id": "20261213_163241_a28c92e0",
+        "event_type": "navigation",
+        "controller_id": "CT05",
+        "test_id": "TEST_3b966c260c7b",
+        "scenario_id": "B3",
+        "mode_id": "M1",
+        "timestamp_utc": "2026-12-13T07:32:52.529838+00:00",
+        "monotonic_ns": 16393358495500,
+        "execution_count": 4,
+        "url": "https://tvmon1.com/",
+        "is_main": true,
+        "page_url": "https://tvmon1.com/",
+        "time": {
+          "timestamp_utc": "2026-12-13T07:32:52.529844+00:00",
+          "monotonic_ns": 16393358498900
+        }
+      },
+      "cause_class": "UNKNOWN",
+      "causal_confidence": "NOT_ASSESSED"
+    },
+    {
+      "event_id": "EVT_cdb0bdee19fb",
+      "test_id": "TEST_349420588510",
+      "scenario_id": "B3",
+      "mode_id": "M1",
+      "controller_id": "CT05",
+      "event_type": "navigation",
+      "time": {
+        "timestamp_utc": "2026-12-13T07:33:06.470990+00:00",
+        "monotonic_ns": 16407299645400
+      },
+      "evidence": {
+        "event_id": "EVT_cdb0bdee19fb",
+        "site_id": "tvmon1",
+        "session_id": "20261213_163241_a28c92e0",
+        "event_type": "navigation",
+        "controller_id": "CT05",
+        "test_id": "TEST_349420588510",
+        "scenario_id": "B3",
+        "mode_id": "M1",
+        "active_controller_id": "CT04",
+        "timestamp_utc": "2026-12-13T07:33:06.470984+00:00",
+        "monotonic_ns": 16407299641900,
+        "execution_count": 3,
+        "url": "chrome://new-tab-page/",
+        "is_main": true,
+        "page_url": "chrome://new-tab-page/",
+        "time": {
+          "timestamp_utc": "2026-12-13T07:33:06.470990+00:00",
+          "monotonic_ns": 16407299645400
+        }
+      },
+      "cause_class": "UNKNOWN",
+      "causal_confidence": "NOT_ASSESSED"
+    },
+    {
+      "event_id": "EVT_a29ce3b40120",
+      "test_id": "TEST_349420588510",
+      "scenario_id": "B3",
+      "mode_id": "M1",
+      "controller_id": "CT05",
+      "event_type": "navigation",
+      "time": {
+        "timestamp_utc": "2026-12-13T07:33:06.472644+00:00",
+        "monotonic_ns": 16407301299700
+      },
+      "evidence": {
+        "event_id": "EVT_a29ce3b40120",
+        "site_id": "tvmon1",
+        "session_id": "20261213_163241_a28c92e0",
+        "event_type": "navigation",
+        "controller_id": "CT05",
+        "test_id": "TEST_349420588510",
+        "scenario_id": "B3",
+        "mode_id": "M1",
+        "active_controller_id": "CT04",
+        "timestamp_utc": "2026-12-13T07:33:06.472639+00:00",
+        "monotonic_ns": 16407301296100,
+        "execution_count": 4,
+        "url": "about:blank",
+        "is_main": false,
+        "page_url": "chrome://new-tab-page/",
+        "time": {
+          "timestamp_utc": "2026-12-13T07:33:06.472644+00:00",
+          "monotonic_ns": 16407301299700
+        }
+      },
+      "cause_class": "UNKNOWN",
+      "causal_confidence": "NOT_ASSESSED"
+    },
+    {
+      "event_id": "EVT_8d6f0c2f146d",
+      "test_id": "TEST_349420588510",
+      "scenario_id": "B3",
+      "mode_id": "M1",
+      "controller_id": "CT05",
+      "event_type": "navigation",
+      "time": {
+        "timestamp_utc": "2026-12-13T07:33:06.558094+00:00",
+        "monotonic_ns": 16407386750900
+      },
+      "evidence": {
+        "event_id": "EVT_8d6f0c2f146d",
+        "site_id": "tvmon1",
+        "session_id": "20261213_163241_a28c92e0",
+        "event_type": "navigation",
+        "controller_id": "CT05",
+        "test_id": "TEST_349420588510",
+        "scenario_id": "B3",
+        "mode_id": "M1",
+        "active_controller_id": "CT04",
+        "timestamp_utc": "2026-12-13T07:33:06.558082+00:00",
+        "monotonic_ns": 16407386745700,
+        "execution_count": 5,
+        "url": "chrome-untrusted://new-tab-page/one-google-bar?paramsencoded=",
+        "is_main": false,
+        "page_url": "chrome://new-tab-page/",
+        "time": {
+          "timestamp_utc": "2026-12-13T07:33:06.558094+00:00",
+          "monotonic_ns": 16407386750900
+        }
+      },
+      "cause_class": "UNKNOWN",
+      "causal_confidence": "NOT_ASSESSED"
+    }
+  ],
+  "causal_policy": "Temporal correlation alone never assigns ANALYZER_RELATED or SITE_NATIVE_BEHAVIOR; default is UNKNOWN.",
+  "errors": [],
+  "assessment": {
+    "scenario_results": [
+      {
+        "scenario_id": "B3",
+        "mode_id": "M1",
+        "tests_recorded": 2,
+        "completed": false
+      }
+    ],
+    "capability": {
+      "status": "PARTIAL",
+      "evidence": {
+        "page_dom_or_boundary": true,
+        "frames": true,
+        "network_requests": true,
+        "network_responses": true,
+        "request_failures": false,
+        "player_state": true,
+        "hls_dash_manifest": false,
+        "media_segment_or_resource": false,
+        "popup_target_lifecycle": false,
+        "console_errors": true,
+        "request_auth_context": true
+      },
+      "observed_event_types": [
+        "browser_snapshot",
+        "console",
+        "controller_state_applied",
+        "dom_content_loaded",
+        "frame_navigated",
+        "navigation",
+        "observer_initialized",
+        "page_load",
+        "player_snapshot",
+        "request",
+        "request_finished",
+        "response",
+        "scenario_ended",
+        "scenario_started",
+        "system_metrics",
+        "user_checkpoint"
+      ],
+      "captured_categories": 7,
+      "total_categories": 11,
+      "note": "FULL means all listed evidence categories appeared at least once in this session; it does not guarantee complete site-wide or download-ready capture."
+    }
+  }
+}

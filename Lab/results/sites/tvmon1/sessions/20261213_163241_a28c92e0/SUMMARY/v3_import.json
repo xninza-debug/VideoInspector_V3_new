@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.2",
+  "source": "Reverse Access Lab",
+  "site_id": "tvmon1",
+  "session_id": "20261213_163241_a28c92e0",
+  "tests": [
+    {
+      "test_id": "TEST_3b966c260c7b",
+      "scenario_id": "B3",
+      "mode_id": "M1",
+      "test_index": 0,
+      "test_name": "FULL_ON_BASELINE",
+      "outcome": "PRECONDITION_FAILED",
+      "playback_state": "UNKNOWN",
+      "required_playback_state": "PLAYING",
+      "ended": {
+        "timestamp_utc": "2026-12-13T07:33:01.084545+00:00",
+        "monotonic_ns": 16401913203000
+      }
+    },
+    {
+      "test_id": "TEST_349420588510",
+      "scenario_id": "B3",
+      "mode_id": "M1",
+      "test_index": 1,
+      "test_name": "CT04_OFF",
+      "outcome": "PRECONDITION_FAILED",
+      "playback_state": "UNKNOWN",
+      "required_playback_state": "PLAYING",
+      "ended": {
+        "timestamp_utc": "2026-12-13T07:33:09.404119+00:00",
+        "monotonic_ns": 16410232777200
+      }
+    }
+  ],
+  "events_file_pattern": "RAW/events_*.jsonl"
+}

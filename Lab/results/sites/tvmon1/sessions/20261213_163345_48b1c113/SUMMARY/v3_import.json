@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.2",
+  "source": "Reverse Access Lab",
+  "site_id": "tvmon1",
+  "session_id": "20261213_163345_48b1c113",
+  "tests": [
+    {
+      "test_id": "TEST_429b8fcd1a0f",
+      "scenario_id": "B3",
+      "mode_id": "M2",
+      "test_index": 0,
+      "test_name": "FULL_OFF_BASELINE",
+      "outcome": "PRECONDITION_FAILED",
+      "playback_state": "UNKNOWN",
+      "required_playback_state": "PLAYING",
+      "ended": {
+        "timestamp_utc": "2026-12-13T07:33:59.801751+00:00",
+        "monotonic_ns": 16460630409600
+      }
+    }
+  ],
+  "events_file_pattern": "RAW/events_*.jsonl"
+}

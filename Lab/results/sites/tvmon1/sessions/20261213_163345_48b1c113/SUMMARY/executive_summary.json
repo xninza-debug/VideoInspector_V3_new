@@ -1,0 +1,88 @@
+{
+  "lab_version": "1.3.0",
+  "site_id": "tvmon1",
+  "session_id": "20261213_163345_48b1c113",
+  "event_count": 11,
+  "tests": 1,
+  "scenario_ids": [
+    "B3"
+  ],
+  "mode_ids": [
+    "M2"
+  ],
+  "control_condition_ids": [],
+  "analyzer_process_states": [],
+  "cdp_attach_states": [],
+  "chrome_cdp_states": [],
+  "playback_states": [
+    "UNKNOWN"
+  ],
+  "outcome_counts": {
+    "PRECONDITION_FAILED": 1
+  },
+  "detected_changes": [],
+  "user_observation_count": 0,
+  "user_observations": [],
+  "interference_candidate_count": 0,
+  "event_types": {
+    "observer_initialized": 1,
+    "scenario_started": 1,
+    "controller_state_applied": 6,
+    "user_checkpoint": 2,
+    "scenario_ended": 1
+  },
+  "collection_audit": {
+    "total_events": 11,
+    "request_count": 0,
+    "response_count": 0,
+    "request_finished_count": 0,
+    "request_failed_count": 0,
+    "manifest_request_count": 0,
+    "manifest_response_count": 0,
+    "media_resource_request_count": 0,
+    "popup_count": 0,
+    "page_error_count": 0,
+    "lab_error_count": 0,
+    "request_without_response_estimate": 0,
+    "capture_gaps_and_uncertainties": [
+      "No HLS/DASH manifest response was captured; this may mean none was requested or CT10 was not enabled.",
+      "No page errors were observed; absence is not proof that no page-side issue occurred."
+    ]
+  },
+  "assessment": {
+    "scenario_results": [
+      {
+        "scenario_id": "B3",
+        "mode_id": "M2",
+        "tests_recorded": 1,
+        "completed": false
+      }
+    ],
+    "capability": {
+      "status": "UNKNOWN",
+      "evidence": {
+        "page_dom_or_boundary": false,
+        "frames": false,
+        "network_requests": false,
+        "network_responses": false,
+        "request_failures": false,
+        "player_state": false,
+        "hls_dash_manifest": false,
+        "media_segment_or_resource": false,
+        "popup_target_lifecycle": false,
+        "console_errors": false,
+        "request_auth_context": false
+      },
+      "observed_event_types": [
+        "controller_state_applied",
+        "observer_initialized",
+        "scenario_ended",
+        "scenario_started",
+        "user_checkpoint"
+      ],
+      "captured_categories": 0,
+      "total_categories": 11,
+      "note": "FULL means all listed evidence categories appeared at least once in this session; it does not guarantee complete site-wide or download-ready capture."
+    }
+  }
+}
