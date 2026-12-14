@@ -1,0 +1,218 @@
+{
+  "session_id": "1231d36cac1d46718213847193ef895e",
+  "lossless_raw_events": true,
+  "aggregation_or_drop_in_raw_stream": false,
+  "chunking_enabled": true,
+  "max_bytes": 614400,
+  "max_events": 0,
+  "chunk_size_policy": "614400 byte limit; max_events disabled by default",
+  "total_chunks": 1,
+  "total_events": 1683,
+  "root_event_count": 9,
+  "page_attributed_event_count": 1674,
+  "root_stream_contains_page_event_copies": false,
+  "site_page_event_files": {
+    "extensions": {
+      "root__7cb7ff8df2": [
+        "sites\\extensions\\root__7cb7ff8df2\\events_0001.jsonl"
+      ]
+    },
+    "cokcok33.com": {
+      "category_movies__34144953a4": [
+        "sites\\cokcok33.com\\category_movies__34144953a4\\events_0001.jsonl"
+      ],
+      "2026__dc9275540e": [
+        "sites\\cokcok33.com\\2026__dc9275540e\\events_0001.jsonl",
+        "sites\\cokcok33.com\\2026__dc9275540e\\events_0002.jsonl"
+      ],
+      "root__2bac597947": [
+        "sites\\cokcok33.com\\root__2bac597947\\events_0001.jsonl",
+        "sites\\cokcok33.com\\root__2bac597947\\events_0002.jsonl"
+      ],
+      "root__3c5810a355": [
+        "sites\\cokcok33.com\\root__3c5810a355\\events_0001.jsonl",
+        "sites\\cokcok33.com\\root__3c5810a355\\events_0002.jsonl"
+      ],
+      "s1-e2__e98553fff6": [
+        "sites\\cokcok33.com\\s1-e2__e98553fff6\\events_0001.jsonl"
+      ],
+      "s1-e3__41f5295dfb": [
+        "sites\\cokcok33.com\\s1-e3__41f5295dfb\\events_0001.jsonl"
+      ]
+    }
+  },
+  "site_page_event_chunks": {
+    "extensions": {
+      "root__7cb7ff8df2": {
+        "page_url": "chrome://extensions/",
+        "chunks": [
+          "sites\\extensions\\root__7cb7ff8df2\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\extensions\\root__7cb7ff8df2\\events_0001.jsonl",
+            "first_sequence": 2,
+            "last_sequence": 1160,
+            "event_count": 55,
+            "bytes": 37888
+          }
+        ],
+        "total_events": 55,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      }
+    },
+    "cokcok33.com": {
+      "category_movies__34144953a4": {
+        "page_url": "https://cokcok33.com/category/movies/",
+        "chunks": [
+          "sites\\cokcok33.com\\category_movies__34144953a4\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\cokcok33.com\\category_movies__34144953a4\\events_0001.jsonl",
+            "first_sequence": 3,
+            "last_sequence": 27,
+            "event_count": 18,
+            "bytes": 62542
+          }
+        ],
+        "total_events": 18,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "2026__dc9275540e": {
+        "page_url": "https://cokcok33.com/%ed%95%98%eb%85%80-2026/",
+        "chunks": [
+          "sites\\cokcok33.com\\2026__dc9275540e\\events_0001.jsonl",
+          "sites\\cokcok33.com\\2026__dc9275540e\\events_0002.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\cokcok33.com\\2026__dc9275540e\\events_0001.jsonl",
+            "first_sequence": 28,
+            "last_sequence": 365,
+            "event_count": 327,
+            "bytes": 613707
+          },
+          {
+            "file": "sites\\cokcok33.com\\2026__dc9275540e\\events_0002.jsonl",
+            "first_sequence": 366,
+            "last_sequence": 732,
+            "event_count": 334,
+            "bytes": 566629
+          }
+        ],
+        "total_events": 661,
+        "total_chunks": 2,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "root__2bac597947": {
+        "page_url": "https://cokcok33.com/%ED%95%9C%EA%B5%AD-%EB%93%9C%EB%9D%BC%EB%A7%88%EC%98%88%EB%8A%A5/",
+        "chunks": [
+          "sites\\cokcok33.com\\root__2bac597947\\events_0001.jsonl",
+          "sites\\cokcok33.com\\root__2bac597947\\events_0002.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\cokcok33.com\\root__2bac597947\\events_0001.jsonl",
+            "first_sequence": 729,
+            "last_sequence": 1029,
+            "event_count": 295,
+            "bytes": 607983
+          },
+          {
+            "file": "sites\\cokcok33.com\\root__2bac597947\\events_0002.jsonl",
+            "first_sequence": 1031,
+            "last_sequence": 1040,
+            "event_count": 9,
+            "bytes": 70292
+          }
+        ],
+        "total_events": 304,
+        "total_chunks": 2,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "root__3c5810a355": {
+        "page_url": "https://cokcok33.com/%ec%8b%a0%ec%9d%98-%ea%b5%ac%ec%8a%ac/",
+        "chunks": [
+          "sites\\cokcok33.com\\root__3c5810a355\\events_0001.jsonl",
+          "sites\\cokcok33.com\\root__3c5810a355\\events_0002.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\cokcok33.com\\root__3c5810a355\\events_0001.jsonl",
+            "first_sequence": 1041,
+            "last_sequence": 1379,
+            "event_count": 338,
+            "bytes": 613244
+          },
+          {
+            "file": "sites\\cokcok33.com\\root__3c5810a355\\events_0002.jsonl",
+            "first_sequence": 1380,
+            "last_sequence": 1454,
+            "event_count": 75,
+            "bytes": 138165
+          }
+        ],
+        "total_events": 413,
+        "total_chunks": 2,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "s1-e2__e98553fff6": {
+        "page_url": "https://cokcok33.com/%ec%8b%a0%ec%9d%98-%ea%b5%ac%ec%8a%ac/s1-e2/",
+        "chunks": [
+          "sites\\cokcok33.com\\s1-e2__e98553fff6\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\cokcok33.com\\s1-e2__e98553fff6\\events_0001.jsonl",
+            "first_sequence": 1455,
+            "last_sequence": 1568,
+            "event_count": 114,
+            "bytes": 239659
+          }
+        ],
+        "total_events": 114,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "s1-e3__41f5295dfb": {
+        "page_url": "https://cokcok33.com/%ec%8b%a0%ec%9d%98-%ea%b5%ac%ec%8a%ac/s1-e3/",
+        "chunks": [
+          "sites\\cokcok33.com\\s1-e3__41f5295dfb\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\cokcok33.com\\s1-e3__41f5295dfb\\events_0001.jsonl",
+            "first_sequence": 1569,
+            "last_sequence": 1677,
+            "event_count": 109,
+            "bytes": 228401
+          }
+        ],
+        "total_events": 109,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      }
+    }
+  },
+  "chunks": [
+    {
+      "file": "events_0001.jsonl",
+      "first_sequence": 1,
+      "last_sequence": 1683,
+      "event_count": 9,
+      "bytes": 2479
+    }
+  ],
+  "storage_close_errors": [],
+  "storage_close_verified": true
+}
