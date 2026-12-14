@@ -1,0 +1,38 @@
+VideoInspector V3 V36 build verification
+Build date: 2026-12-06
+Source baseline: uploaded VideoInspector_V3_V35.zip
+Baseline VERSION.txt: v35-integrated-download-analysis-verification
+
+Checks performed in this environment:
+- Python compileall: PASS
+- pytest: PASS (22 passed)
+- V36 separate-tab analyzer tests: 2 passed
+- Existing V35 regression tests retained: PASS
+- Configuration JSON parse: PASS
+- ZIP integrity: checked after packaging
+
+V36 implementation checks:
+- Iframe/frame discovery event path added
+- Video-like iframe heuristic and ad-hint exclusion added
+- Candidate iframe opened in same attached BrowserContext, with bounded session tab count
+- Existing BrowserManager attaches to created tab for network/frame/player observation
+- Episode/series links discovered from DOM anchors; not auto-opened by default
+- Separate-tab JSON/HTML analysis report generated from raw event records
+- Quality center verifies separate-tab report presence and aggregate fields
+- Original raw JSONL remains authoritative and unchanged by offline report generation
+
+Not performed:
+- Windows 10 / Chrome Beta live CDP test
+- TVMON live test (separate diagnostic project)
+- Real-site cross-domain iframe behavior test
+- Real series page with dynamically loaded episode list test
+- Actual playback confirmation on newly opened tabs
+- External-site download test
+
+Important limitations:
+- Same BrowserContext does not preserve iframe Referer or parent postMessage semantics on top-level navigation.
+- Frame classification is heuristic; non-ad visible player-sized frames can still be false positives.
+- Episode discovery is limited to links exposed in the scanned DOM at scan time.
+- Episode auto-open is disabled by default to avoid opening many unrelated tabs.
+- This V3 update does not import the TVMON-specific automatic downloader implementation.
+- No DRM circumvention, credential extraction, key/license retrieval, decryption, or access-control bypass.

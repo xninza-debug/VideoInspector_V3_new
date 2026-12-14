@@ -1,0 +1,29 @@
+VideoInspector V3 V40 Update Notes
+Build: 2026-12-08-v40-aes128-identity-hls-pipeline
+
+1. Collection
+- Browser network request/response events now include key_resource_candidate (heuristic) and key_material_captured=false.
+- No key response body is captured.
+- Existing raw JSONL event storage and page-scoped storage remain unchanged.
+- SeparateTabAnalyzer emits ORIGINAL_VS_SEPARATE_TAB_PLAYBACK_COMPARISON, comparing observed HTMLVideoElement playback states on the source page and opened tab.
+
+2. Manifest analysis
+- HLS key records preserve METHOD, KEYFORMAT, KEYFORMATVERSIONS, resolved KEY URI identity, IV, declaration tag/scope, and query-presence.
+- URI query strings are excluded from derived manifest analysis records; a short SHA-256 fingerprint supports identity matching.
+- Each segment receives the active key declaration, supporting key rotation and METHOD=NONE transitions.
+- Analysis distinguishes identity AES-128 from unsupported/protected encryption and correlates matching browser key request/response events by URL scheme/host/path.
+
+3. Download utilization
+- HLS downloader fetches only the manifest-declared identity AES-128 key URI using ordinary HTTP(S), without cookies, Authorization, browser credentials, or license exchange.
+- Key bytes are held in memory only and are never written to output reports or files.
+- Explicit IV is used when declared; otherwise the media sequence number is encoded as a 128-bit IV.
+- AES-CBC decryption validates PKCS#7 padding. Key rotation is applied per segment.
+- Separate audio rendition playlists use the same identity AES-128 processing.
+- HTTP 401/403/rate-limit key failures are reported as key access outcomes, not misclassified as DRM.
+- Unsupported methods such as SAMPLE-AES or non-identity KEYFORMAT remain unsupported; no DRM/license bypass is attempted.
+
+4. Regression and limitations
+- Existing ordinary HLS transfer, byte-range, fMP4, separate-audio and V39 diagnosis tests remain in the suite.
+- AES-128 fixture covers declared URI, IV, media sequence IV fallback, key rotation parsing, key fetch and decryption.
+- MPEG-TS/fMP4 signature checks are not full media validation. Track probing and actual playback remain required.
+- Live Windows/Chrome Beta and target-site tests have not been run by this build environment.

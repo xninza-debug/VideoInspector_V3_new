@@ -1,0 +1,36 @@
+VideoInspector V3 V41 Build Verification
+Build: 2026-12-09-v41-adaptive-player-authenticated-hls-pipeline
+Baseline: VideoInspector_V3_V40.zip (VERSION.txt confirmed V40)
+
+Checks performed:
+- Python compileall: PASS
+- Full pytest suite: PASS (48 passed)
+- Existing V40 regression tests retained.
+- New adaptive-discovery/config tests: PASS
+- New in-memory browser-cookie-provider tests: PASS
+- Existing V40 AES-128 parser, key rotation, identity key fetch/decrypt fixtures: PASS as part of full suite.
+- Existing ordinary HLS, byte-range, fMP4 and separate-audio fixtures: PASS as part of full suite.
+- ZIP integrity: checked after packaging.
+
+Implemented:
+- Original-page-first conditional separate-player fallback.
+- Separate-tab cap: 3 per session, 2 per source page.
+- Additional frame/player/HTML5/Shadow DOM-visible/Blob/MediaSource discovery evidence.
+- Separate-tab navigation HTTP status and final URL recording.
+- Playback status requires observed currentTime progression for PLAYBACK_PROGRESS_CONFIRMED; merely unpaused state remains explicitly unconfirmed.
+- HLS browser-cookie provider uses existing Chrome Beta CDP BrowserContext cookies in memory, scoped by requested URL; no cookie values are persisted.
+
+Not performed:
+- Live Windows 10 / Python 3.13 / Chrome Beta CDP run.
+- Live testing against mvking19.org, av19t.com, nooo43.tv or other target sites.
+- Real-site authenticated HLS/AES-128 download verification.
+- Direct MP4/DASH browser-cookie integration.
+- Authorization-header extraction/replay.
+- Whole-file playback and A/V sync on user's PC.
+
+Important limitations:
+- Navigation churn is a conservative disruption signal, not a complete anti-analysis detector.
+- Some player removal, JS tampering, closed Shadow DOM, cross-origin restrictions, parent postMessage dependencies and Referer-bound players may not be independently executable.
+- Browser-cookie reuse applies to HLS HTTP requests only; Direct MP4 and DASH remain unchanged.
+- No DRM/license bypass or access-control circumvention.
+- mimitv18.com is treated as an existing successful site and is not a V41 defect; preserve as a regression check if the user has local fixtures/results.

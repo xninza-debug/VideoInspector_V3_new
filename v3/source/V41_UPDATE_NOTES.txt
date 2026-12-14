@@ -1,0 +1,38 @@
+VideoInspector V3 V41 Update Notes
+Build: 2026-12-09-v41-adaptive-player-authenticated-hls-pipeline
+Baseline: V40
+
+1. Adaptive player discovery
+- Expanded frame scan evidence for iframe/frame attributes, HTML5 video/audio, player DOM/global signatures, player scripts, Blob URLs and MediaSource-backed elements.
+- Existing PlayerObserver deep-scans accessible open Shadow DOM; V41 scan records additional candidate evidence.
+- Existing BrowserManager popup/new-page observation remains the source of popup/tab lifecycle events.
+- Candidate role is heuristic; ad/preview/main candidate labels are evidence, not certainty.
+
+2. Original-page-first strategy
+- Automatic opening of every iframe is disabled by default.
+- Original page remains primary. Separate-player fallback is attempted only after repeated main-page URL changes within a configured time window, a conservative disruption proxy.
+- Maximum three fallback tabs per session and two per source page; tabs are deduplicated.
+- The new tab is attached to the same existing BrowserContext and processed by the normal V3 BrowserManager/PlayerObserver collectors.
+- Playback status distinguishes a playing state from observed currentTime progression.
+- This is not a complete anti-analysis detector: some script tampering/player removal may not produce navigation churn and requires evidence from site testing.
+
+3. Browser-session cookie use for HLS
+- HLS downloader can request cookie values from the already-running Chrome Beta CDP BrowserContext at download time.
+- Playwright scopes cookies to each requested URL; values are held in memory only and are not written to result reports or logs.
+- If Chrome/CDP is unavailable, HLS falls back to existing unauthenticated HTTP behavior.
+- This bridge currently applies to the HLS downloader only. Direct MP4 and DASH downloader cookie reuse are not implemented in this build.
+- Authorization header values are not extracted or replayed. Referer/Origin/User-Agent continue to use existing observed non-secret context.
+
+4. AES-128 and HLS
+- V40 identity AES-128 parser, KEY/segment association, in-memory key handling, CBC decryption, key rotation and existing HLS behavior are preserved.
+- V41 adds browser cookie context to HLS manifest, key and segment HTTP requests through the existing shared request path.
+- No DRM/license bypass or non-identity DRM key retrieval.
+
+5. Known limitations / not performed
+- No live Windows 10 / Chrome Beta / target-site test was performed in this build environment.
+- Navigation churn is only a proxy for analysis disruption; it does not detect every anti-analysis behavior.
+- Cross-origin iframe context, Referer semantics, parent postMessage initialization, and some JS/Shadow DOM closed-root cases may prevent independent playback.
+- Candidate role classification remains heuristic.
+- Cookie reuse is implemented for HLS only; direct MP4/DASH cookie reuse and Authorization header replay are not included.
+- DASH ContentProtection remains a hard stop; no DRM bypass.
+- Actual file playback and A/V sync must be verified on the user's PC.

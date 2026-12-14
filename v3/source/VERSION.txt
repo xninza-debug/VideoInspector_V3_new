@@ -1,0 +1,7 @@
+VideoInspector V3
+Build: 2026-12-10-v43-adaptive-interference-recovery
+Operating mode: manual Chrome Beta CDP attach-only
+Baseline: V42 (2026-12-10-v42-cooperative-download-manager)
+Update: modular Adaptive Interference Engine; evidence-based player disruption diagnosis; delayed fallback for previously discovered iframe candidates; same-context new-tab opening with exact browser-observed Referer reuse only; playback progress proof; DASH observed non-secret request-context reuse; HLS audio-rendition cancellation propagation and cancellable assembly; V43 separate-tab summary and quality-dashboard synchronization
+Safety: no automation hiding; no challenge/access-control bypass; no DRM/license bypass; no fabricated Referer/Origin; HLS cookies remain request-scope matched and in-memory only; credential values are not persisted
+Validation: compileall and pytest completed; 71 tests passed; live Windows/Chrome Beta/site validation required

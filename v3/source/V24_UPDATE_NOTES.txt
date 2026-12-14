@@ -1,0 +1,45 @@
+VideoInspector V3 — V24 Update Notes
+Build: 2026-12-04-hls-vod-download-validation-v24
+Base: VideoInspector_V3_V23.zip
+
+PRIMARY GOAL
+Move from identifying the played stream to safely testing whether a complete playable media file can be assembled.
+
+V24 CHANGES
+1. Player-linked download priority
+   - Candidate ordering now prefers confirmed/probable player-linked direct media and HLS manifests over unrelated media.
+   - PLAYER_ASSET / known blank.mp4 remains last and is not treated as title video.
+   - download_test.py also reads analysis/player_source_trace.json primary_video_candidates, not only media_analysis.json.
+
+2. HLS VOD downloader rewrite
+   - New hls_downloader.py parses real CRLF/LF playlists, resolves highest-bandwidth master variant, and downloads media segments in playlist order.
+   - Requires EXT-X-ENDLIST before claiming a complete VOD snapshot.
+   - Supports EXT-X-MAP initialization segments and explicit/implicit EXT-X-BYTERANGE requests with Content-Range verification.
+   - Records per-segment byte counts and status, total bytes, elapsed time, output path and validation result.
+   - Uses temporary segment files and atomically writes the assembled output.
+   - Checks MPEG-TS sync-byte pattern or fragmented-MP4 box signatures after assembly.
+   - Removes temporary segment files after successful signature validation; retains them on failure for diagnosis.
+
+3. Explicit unsupported states
+   - Encryption/key tags are reported as ENCRYPTED_OR_KEYED_STREAM; no key retrieval/decryption.
+   - Live/incomplete playlists without EXT-X-ENDLIST are reported as LIVE_OR_INCOMPLETE_PLAYLIST.
+   - Separate audio renditions are reported as SEPARATE_AUDIO_RENDITION_REQUIRED; V24 does not silently produce a video-only output.
+   - DASH manifests remain visible candidates but DASH download/assembly is explicitly not implemented.
+   - Nested master playlists are not silently misinterpreted.
+
+4. Safety and integrity
+   - No browser cookie, Authorization header, credential extraction, DRM bypass, retries, or access-control bypass.
+   - HTTP 401/403/429 and missing resources are recorded as blocked/errors.
+   - Playlist, segment-count, individual resource and combined output safety limits are enforced.
+   - A successful byte transfer is distinguished from container-signature validation and whole-file playback verification.
+
+5. HLS regression coverage
+   - Adds a local HTTP integration test with valid CRLF playlists, master variant selection, segment ordering, encryption refusal and live-playlist refusal.
+   - Replaces the V23 HLS test fixture that used literal backslash-n sequences rather than actual newline bytes.
+
+LIMITATIONS
+- No real AV19T/MVKing19 live-site test was possible in the build environment.
+- Browser cookies/Authorization are intentionally not copied. Authenticated streams may return 401/403.
+- AES-128/SAMPLE-AES, DRM, separate audio muxing, DASH assembly, LL-HLS partial segments and nested master playlists are not supported.
+- Signature validation is not a full decode/playback test. Verify assembled files in a media player.
+- V23 collection and analysis logic is retained unless noted above.

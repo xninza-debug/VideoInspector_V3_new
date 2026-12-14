@@ -1,0 +1,29 @@
+VideoInspector V3 V37 build verification
+Baseline: uploaded VideoInspector V36 ZIP
+Build: 2026-12-06
+
+Static checks:
+- Python compileall: PASS
+- pytest: PASS (27 passed)
+- Configuration JSON parse: PASS
+- ZIP integrity: verified after packaging
+- Excluded runtime/cache files: __pycache__, .pyc, .pytest_cache, results, downloads, .git
+
+Implemented checks:
+- Browser request Cookie presence/name/count and process-scoped HMAC fingerprint
+- Redaction of Cookie, Set-Cookie, Authorization and Proxy-Authorization values before event persistence
+- Browser-observed vs standalone downloader request-context comparison
+- HTTP 403 possible-context-cause diagnostics without claiming a definitive cause
+- Nested frame DOM scan and richer episode link context
+- Independent-tab HTML5 playback telemetry distinct from OPENED status
+- Quality-center download failure reconciliation and post-download report refresh
+
+Not performed:
+- Windows 10 / Chrome Beta live CDP test
+- Actual site playback or download test
+- Server-side cause confirmation for HTTP 403
+- Validation against an authorized controlled media endpoint
+
+Security boundary:
+- Credential values are not stored or replayed.
+- No DRM/license/key extraction, decryption, or access-control bypass.

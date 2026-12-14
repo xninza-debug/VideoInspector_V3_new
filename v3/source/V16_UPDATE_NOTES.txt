@@ -1,0 +1,40 @@
+VideoInspector V3 — V16
+
+통합 변경 사항
+1. V15의 종료 콜백 게이트, 기존 수집기, 원본 이벤트 저장 정책 및 기존 분석 기능을 유지합니다.
+2. Media Candidate의 이벤트 시점 페이지/프레임 문맥을 Resource Inventory와 동일하게 통일합니다.
+3. HLS 분석을 보강했습니다.
+   - Master/Media Playlist 구분
+   - Variant의 해상도, 대역폭, 코덱, 오디오/자막 그룹, 프레임레이트
+   - AUDIO/SUBTITLES/CLOSED-CAPTIONS Rendition
+   - EXT-X-MAP, MEDIA-SEQUENCE, TARGETDURATION, ENDLIST, DISCONTINUITY
+   - EXT-X-BYTERANGE의 명시/암시 오프셋(동일 URI 범위) 처리
+   - EXT-X-PROGRAM-DATE-TIME 및 재생시간 집계
+4. DASH MPD 분석을 보강했습니다.
+   - MPD/Period/AdaptationSet/Representation
+   - 계층형 BaseURL 및 SegmentTemplate/List/Base 상속 정보
+   - SegmentTimeline, SegmentURL, Initialization
+   - video/audio/subtitle 역할, 언어, 해상도, 코덱, 대역폭
+   - ContentProtection 표시
+5. Manifest가 선언한 하위 Playlist/Segment/Initialization URL을 실제 브라우저 관찰 요청/응답과 URL 기준으로 대조합니다.
+6. 관찰된 응답의 HTTP 상태, Content-Type, Content-Length, Content-Range를 기록하고 미디어 MIME 근거/비미디어 MIME/바이너리 미확인/미관찰 상태를 구분합니다.
+7. 동일 페이지·프레임·시간 근거가 충분한 경우에만 Manifest와 Player를 연결합니다. 근거가 약하면 UNKNOWN으로 둡니다.
+8. 다음 결과를 생성합니다.
+   - download/download_manifest.json: 향후 별도 v3download.py용 구조화 스트림 및 검증 상태
+   - download/stream_relationships.json: 페이지·Player·Manifest·하위 리소스 관계
+   - download/validation_report.json: Manifest별 검증 결과 요약
+9. 분석 report.md/report.html 및 analysis/summary.json에 다운로드 분석 요약을 표시합니다.
+
+중요한 한계
+- 미디어 세그먼트 본문은 수집하지 않습니다. 따라서 MIME/HTTP 메타데이터는 미디어 가능성의 근거일 뿐, 파일 시그니처/바이트 수준 검증이 아닙니다.
+- `MEDIA_MIME_SUPPORTED_NOT_BYTE_VERIFIED`는 실제 미디어 파일 검증 완료를 뜻하지 않습니다.
+- 브라우저에서 요청/응답이 관찰되지 않은 세그먼트는 NOT_OBSERVED/UNVERIFIED로 유지합니다.
+- DASH SegmentTemplate의 동적 URL 전개/라이브 타임라인 완전 해석은 포함하지 않습니다.
+- HLS/DASH의 모든 벤더별 확장, 저지연 HLS 부분 세그먼트, 복잡한 다중 Period/DRM 동작을 완전 지원한다고 보장하지 않습니다.
+- DRM 우회, 키 추출, 접근통제 우회, 실제 다운로드 기능은 포함하지 않습니다.
+- 공개 GitHub 결과의 토큰/쿠키/인증 헤더 마스킹은 요청에 따라 이번 버전에서 의도적으로 제외했습니다. 로컬 원본 기록을 변경하거나 정제하지 않습니다.
+
+테스트
+- 기존 smoke/classification/coverage/shutdown 테스트
+- HLS Master/Media, ByteRange, DASH 계층 구조 테스트
+- Manifest child-resource ↔ 실제 관찰 응답 대조 통합 테스트
