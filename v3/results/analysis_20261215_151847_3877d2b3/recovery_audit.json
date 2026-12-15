@@ -1,0 +1,20 @@
+{
+  "session": "analysis_20261215_151847_3877d2b3",
+  "detected_at_utc": "2026-12-15T06:27:28.228246+00:00",
+  "classification": "USER_INTERRUPT_FINALIZATION_INCOMPLETE",
+  "cause": "CTRL_C_USER_INTERRUPT",
+  "raw_stop_marker_found": true,
+  "raw_stop_marker": {
+    "sequence": 2852,
+    "timestamp": "2026-12-15T06:23:13.473125+00:00",
+    "session_id": "3877d2b31b594edab25daa064bee1d85",
+    "severity": "INFO",
+    "event_type": "SESSION_END",
+    "data": {
+      "ended_at": "2026-12-15T06:23:13.473100+00:00",
+      "reason": "CTRL_C_USER_INTERRUPT",
+      "event_count_before_end": 2851
+    }
+  },
+  "note": "RAW에 종료 요청 기록이 있으면 그 요청 유형을 우선 표시합니다. 종료 완료 여부는 별도로 미완료로 남깁니다."
+}

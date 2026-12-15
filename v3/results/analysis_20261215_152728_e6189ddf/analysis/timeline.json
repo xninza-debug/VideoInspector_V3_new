@@ -1,0 +1,3204 @@
+{
+  "events": [
+    {
+      "sequence": 1,
+      "timestamp": "2026-12-15T06:27:28.263715+00:00",
+      "event_type": "SESSION_START",
+      "severity": "INFO",
+      "url": null,
+      "request_id": null,
+      "page_id": null,
+      "frame_id": null
+    },
+    {
+      "sequence": 2,
+      "timestamp": "2026-12-15T06:27:30.406752+00:00",
+      "event_type": "PAGE_ATTACHED",
+      "severity": "INFO",
+      "url": "https://tvmon1.com/movie/7169/336768",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": null
+    },
+    {
+      "sequence": 3,
+      "timestamp": "2026-12-15T06:27:30.408195+00:00",
+      "event_type": "BROWSER_CONNECTED",
+      "severity": "INFO",
+      "url": null,
+      "request_id": null,
+      "page_id": null,
+      "frame_id": null
+    },
+    {
+      "sequence": 4,
+      "timestamp": "2026-12-15T06:27:30.412877+00:00",
+      "event_type": "FRAME_DETACHED",
+      "severity": "INFO",
+      "url": "https://tvmon1.com/movie/7169/336768",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000001"
+    },
+    {
+      "sequence": 5,
+      "timestamp": "2026-12-15T06:27:30.464381+00:00",
+      "event_type": "FRAME_DETACHED",
+      "severity": "INFO",
+      "url": "https://tvmon1.com/movie/7169/336768",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000002"
+    },
+    {
+      "sequence": 6,
+      "timestamp": "2026-12-15T06:27:30.464900+00:00",
+      "event_type": "FRAME_NAVIGATED",
+      "severity": "INFO",
+      "url": "https://tvmon1.com/movie?&sst=wr_hit",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 7,
+      "timestamp": "2026-12-15T06:27:30.469329+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "https://whoas.xyz/beacon",
+      "request_id": "req-00000001",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 8,
+      "timestamp": "2026-12-15T06:27:30.505588+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "https://whoas.xyz/beacon",
+      "request_id": "req-00000001",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 9,
+      "timestamp": "2026-12-15T06:27:30.514043+00:00",
+      "event_type": "FRAME_NAVIGATED",
+      "severity": "INFO",
+      "url": "https://tvmon1.com/movie",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 10,
+      "timestamp": "2026-12-15T06:27:30.544045+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "https://whoas.xyz/beacon",
+      "request_id": "req-00000002",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 11,
+      "timestamp": "2026-12-15T06:27:30.552655+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "https://whoas.xyz/beacon",
+      "request_id": "req-00000002",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 12,
+      "timestamp": "2026-12-15T06:27:30.557296+00:00",
+      "event_type": "FRAME_NAVIGATED",
+      "severity": "INFO",
+      "url": "https://tvmon1.com/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 13,
+      "timestamp": "2026-12-15T06:27:31.029947+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "https://whoas.xyz/beacon",
+      "request_id": "req-00000003",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 14,
+      "timestamp": "2026-12-15T06:27:31.088124+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/",
+      "request_id": "req-00000004",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 15,
+      "timestamp": "2026-12-15T06:27:31.088895+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "https://whoas.xyz/beacon",
+      "request_id": "req-00000001",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 16,
+      "timestamp": "2026-12-15T06:27:31.091353+00:00",
+      "event_type": "FRAME_NAVIGATED",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 17,
+      "timestamp": "2026-12-15T06:27:31.323878+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://resources/css/text_defaults_md.css",
+      "request_id": "req-00000006",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 18,
+      "timestamp": "2026-12-15T06:27:31.346071+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://resources/css/text_defaults_md.css",
+      "request_id": "req-00000006",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 19,
+      "timestamp": "2026-12-15T06:27:31.346320+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/shared_vars.css",
+      "request_id": "req-00000008",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 20,
+      "timestamp": "2026-12-15T06:27:31.346577+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/shared_vars.css",
+      "request_id": "req-00000008",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 21,
+      "timestamp": "2026-12-15T06:27:31.346720+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/",
+      "request_id": "req-00000004",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 22,
+      "timestamp": "2026-12-15T06:27:31.346851+00:00",
+      "event_type": "FRAME_ATTACHED",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000004"
+    },
+    {
+      "sequence": 23,
+      "timestamp": "2026-12-15T06:27:31.346984+00:00",
+      "event_type": "FRAME_NAVIGATED",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000004"
+    },
+    {
+      "sequence": 24,
+      "timestamp": "2026-12-15T06:27:31.347141+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/new_tab_page.js",
+      "request_id": "req-00000005",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 25,
+      "timestamp": "2026-12-15T06:27:31.347386+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://theme/colors.css?sets=ui,chrome",
+      "request_id": "req-00000007",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 26,
+      "timestamp": "2026-12-15T06:27:31.347545+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://theme/colors.css?sets=ui,chrome",
+      "request_id": "req-00000007",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 27,
+      "timestamp": "2026-12-15T06:27:31.347668+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/new_tab_page.js",
+      "request_id": "req-00000005",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 28,
+      "timestamp": "2026-12-15T06:27:31.385606+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://resources/cr_components/color_change_listener/color_change_listener.mojom-webui.js",
+      "request_id": "req-00000010",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 29,
+      "timestamp": "2026-12-15T06:27:31.385982+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://resources/js/load_time_data.js",
+      "request_id": "req-00000011",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 30,
+      "timestamp": "2026-12-15T06:27:31.386219+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://resources/lit/v3_0/lit.rollup.js",
+      "request_id": "req-00000012",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 31,
+      "timestamp": "2026-12-15T06:27:31.386421+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/mojo/public/js/bindings.js",
+      "request_id": "req-00000013",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 32,
+      "timestamp": "2026-12-15T06:27:31.386692+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/mojo/public/mojom/base/time.mojom-webui.js",
+      "request_id": "req-00000014",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 33,
+      "timestamp": "2026-12-15T06:27:31.386889+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://resources/js/cr.js",
+      "request_id": "req-00000015",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 34,
+      "timestamp": "2026-12-15T06:27:31.387099+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/mojo/public/mojom/base/string16.mojom-webui.js",
+      "request_id": "req-00000017",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 35,
+      "timestamp": "2026-12-15T06:27:31.387301+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/url/mojom/url.mojom-webui.js",
+      "request_id": "req-00000019",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 36,
+      "timestamp": "2026-12-15T06:27:31.387517+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/skia/public/mojom/skcolor.mojom-webui.js",
+      "request_id": "req-00000018",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 37,
+      "timestamp": "2026-12-15T06:27:31.387708+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://resources/cr_components/most_visited/most_visited.mojom-webui.js",
+      "request_id": "req-00000021",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 38,
+      "timestamp": "2026-12-15T06:27:31.387920+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://resources/cr_components/composebox/composebox_query.mojom-webui.js",
+      "request_id": "req-00000020",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 39,
+      "timestamp": "2026-12-15T06:27:31.388108+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://resources/cr_components/composebox/composebox.mojom-webui.js",
+      "request_id": "req-00000022",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 40,
+      "timestamp": "2026-12-15T06:27:31.388260+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://resources/cr_components/color_change_listener/color_change_listener.mojom-webui.js",
+      "request_id": "req-00000010",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 41,
+      "timestamp": "2026-12-15T06:27:31.388386+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://resources/js/load_time_data.js",
+      "request_id": "req-00000011",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 42,
+      "timestamp": "2026-12-15T06:27:31.388509+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/mojo/public/mojom/base/time.mojom-webui.js",
+      "request_id": "req-00000014",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 43,
+      "timestamp": "2026-12-15T06:27:31.388636+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://resources/js/cr.js",
+      "request_id": "req-00000015",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 44,
+      "timestamp": "2026-12-15T06:27:31.388786+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/shared.rollup.js",
+      "request_id": "req-00000009",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 45,
+      "timestamp": "2026-12-15T06:27:31.389006+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/mojo/public/mojom/base/string16.mojom-webui.js",
+      "request_id": "req-00000017",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 46,
+      "timestamp": "2026-12-15T06:27:31.389134+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/url/mojom/url.mojom-webui.js",
+      "request_id": "req-00000019",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 47,
+      "timestamp": "2026-12-15T06:27:31.389251+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/skia/public/mojom/skcolor.mojom-webui.js",
+      "request_id": "req-00000018",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 48,
+      "timestamp": "2026-12-15T06:27:31.389367+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://resources/lit/v3_0/lit.rollup.js",
+      "request_id": "req-00000012",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 49,
+      "timestamp": "2026-12-15T06:27:31.389484+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/mojo/public/js/bindings.js",
+      "request_id": "req-00000013",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 50,
+      "timestamp": "2026-12-15T06:27:31.389607+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://resources/cr_components/most_visited/most_visited.mojom-webui.js",
+      "request_id": "req-00000021",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 51,
+      "timestamp": "2026-12-15T06:27:31.394684+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://resources/cr_components/composebox/composebox_query.mojom-webui.js",
+      "request_id": "req-00000020",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 52,
+      "timestamp": "2026-12-15T06:27:31.397223+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://resources/cr_components/composebox/composebox.mojom-webui.js",
+      "request_id": "req-00000022",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 53,
+      "timestamp": "2026-12-15T06:27:31.411795+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/strings.m.js",
+      "request_id": "req-00000016",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 54,
+      "timestamp": "2026-12-15T06:27:31.419235+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/mojo/public/mojom/base/time.mojom-converters.js",
+      "request_id": "req-00000024",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 55,
+      "timestamp": "2026-12-15T06:27:31.419612+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://resources/js/assert.js",
+      "request_id": "req-00000023",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 56,
+      "timestamp": "2026-12-15T06:27:31.419841+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/mojo/public/mojom/base/time_converters.js",
+      "request_id": "req-00000025",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 57,
+      "timestamp": "2026-12-15T06:27:31.422245+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://resources/js/promise_resolver.js",
+      "request_id": "req-00000026",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 58,
+      "timestamp": "2026-12-15T06:27:31.422598+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/mojo/public/mojom/base/big_buffer.mojom-webui.js",
+      "request_id": "req-00000027",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 59,
+      "timestamp": "2026-12-15T06:27:31.422812+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/mojo/public/mojom/base/string16.mojom-converters.js",
+      "request_id": "req-00000028",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 60,
+      "timestamp": "2026-12-15T06:27:31.422988+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/mojo/public/mojom/base/string16_converter.js",
+      "request_id": "req-00000029",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 61,
+      "timestamp": "2026-12-15T06:27:31.423168+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/url/mojom/url.mojom-converters.js",
+      "request_id": "req-00000030",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 62,
+      "timestamp": "2026-12-15T06:27:31.423343+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/url/mojom/url_converter.js",
+      "request_id": "req-00000031",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 63,
+      "timestamp": "2026-12-15T06:27:31.423501+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/strings.m.js",
+      "request_id": "req-00000016",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 64,
+      "timestamp": "2026-12-15T06:27:31.423810+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/mojo/public/mojom/base/text_direction.mojom-webui.js",
+      "request_id": "req-00000034",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 65,
+      "timestamp": "2026-12-15T06:27:31.424107+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/components/ntp_tiles/tile_source.mojom-webui.js",
+      "request_id": "req-00000033",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 66,
+      "timestamp": "2026-12-15T06:27:31.424323+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/mojo_browser_proxy.js",
+      "request_id": "req-00000032",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 67,
+      "timestamp": "2026-12-15T06:27:31.424494+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/mojo/public/mojom/base/time.mojom-converters.js",
+      "request_id": "req-00000024",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 68,
+      "timestamp": "2026-12-15T06:27:31.424657+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://resources/js/assert.js",
+      "request_id": "req-00000023",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 69,
+      "timestamp": "2026-12-15T06:27:31.424796+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/mojo/public/mojom/base/time_converters.js",
+      "request_id": "req-00000025",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 70,
+      "timestamp": "2026-12-15T06:27:31.424944+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/components/omnibox/browser/searchbox.mojom-webui.js",
+      "request_id": "req-00000035",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 71,
+      "timestamp": "2026-12-15T06:27:31.425086+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://resources/js/promise_resolver.js",
+      "request_id": "req-00000026",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 72,
+      "timestamp": "2026-12-15T06:27:31.425205+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/mojo/public/mojom/base/big_buffer.mojom-webui.js",
+      "request_id": "req-00000027",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 73,
+      "timestamp": "2026-12-15T06:27:31.425325+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/mojo/public/mojom/base/string16.mojom-converters.js",
+      "request_id": "req-00000028",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 74,
+      "timestamp": "2026-12-15T06:27:31.425441+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/mojo/public/mojom/base/string16_converter.js",
+      "request_id": "req-00000029",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 75,
+      "timestamp": "2026-12-15T06:27:31.425561+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/url/mojom/url.mojom-converters.js",
+      "request_id": "req-00000030",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 76,
+      "timestamp": "2026-12-15T06:27:31.425677+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/url/mojom/url_converter.js",
+      "request_id": "req-00000031",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 77,
+      "timestamp": "2026-12-15T06:27:31.425796+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/mojo/public/mojom/base/text_direction.mojom-webui.js",
+      "request_id": "req-00000034",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 78,
+      "timestamp": "2026-12-15T06:27:31.425945+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/components/ntp_tiles/tile_source.mojom-webui.js",
+      "request_id": "req-00000033",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 79,
+      "timestamp": "2026-12-15T06:27:31.426065+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/mojo_browser_proxy.js",
+      "request_id": "req-00000032",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 80,
+      "timestamp": "2026-12-15T06:27:31.426279+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/components/omnibox/browser/searchbox.mojom-webui.js",
+      "request_id": "req-00000035",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 81,
+      "timestamp": "2026-12-15T06:27:31.444038+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/mojo/public/mojom/base/unguessable_token.mojom-webui.js",
+      "request_id": "req-00000036",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 82,
+      "timestamp": "2026-12-15T06:27:31.444389+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/ui/base/mojom/window_open_disposition.mojom-webui.js",
+      "request_id": "req-00000037",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 83,
+      "timestamp": "2026-12-15T06:27:31.444744+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/ui/gfx/geometry/mojom/geometry.mojom-webui.js",
+      "request_id": "req-00000038",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 84,
+      "timestamp": "2026-12-15T06:27:31.445228+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/ui/gfx/range/mojom/range.mojom-webui.js",
+      "request_id": "req-00000039",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 85,
+      "timestamp": "2026-12-15T06:27:31.445555+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/components/omnibox/composebox/composebox_query.mojom-webui.js",
+      "request_id": "req-00000040",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 86,
+      "timestamp": "2026-12-15T06:27:31.445862+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/components/omnibox/browser/fusebox_action.mojom-webui.js",
+      "request_id": "req-00000041",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 87,
+      "timestamp": "2026-12-15T06:27:31.446095+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/components/omnibox/browser/omnibox.mojom-webui.js",
+      "request_id": "req-00000042",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 88,
+      "timestamp": "2026-12-15T06:27:31.446276+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/components/omnibox/browser/suggest_template_info.mojom-webui.js",
+      "request_id": "req-00000043",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 89,
+      "timestamp": "2026-12-15T06:27:31.446424+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/mojo/public/mojom/base/unguessable_token.mojom-webui.js",
+      "request_id": "req-00000036",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 90,
+      "timestamp": "2026-12-15T06:27:31.446550+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/ui/base/mojom/window_open_disposition.mojom-webui.js",
+      "request_id": "req-00000037",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 91,
+      "timestamp": "2026-12-15T06:27:31.446667+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/ui/gfx/geometry/mojom/geometry.mojom-webui.js",
+      "request_id": "req-00000038",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 92,
+      "timestamp": "2026-12-15T06:27:31.446782+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/ui/gfx/range/mojom/range.mojom-webui.js",
+      "request_id": "req-00000039",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 93,
+      "timestamp": "2026-12-15T06:27:31.446898+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/components/omnibox/browser/fusebox_action.mojom-webui.js",
+      "request_id": "req-00000041",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 94,
+      "timestamp": "2026-12-15T06:27:31.447034+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/components/omnibox/browser/omnibox.mojom-webui.js",
+      "request_id": "req-00000042",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 95,
+      "timestamp": "2026-12-15T06:27:31.449280+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/components/omnibox/browser/suggest_template_info.mojom-webui.js",
+      "request_id": "req-00000043",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 96,
+      "timestamp": "2026-12-15T06:27:31.451636+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/components/omnibox/composebox/composebox_query.mojom-webui.js",
+      "request_id": "req-00000040",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 97,
+      "timestamp": "2026-12-15T06:27:31.451945+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/mojo/public/mojom/base/unguessable_token_converter.js",
+      "request_id": "req-00000045",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 98,
+      "timestamp": "2026-12-15T06:27:31.452150+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/mojo/public/mojom/base/unguessable_token.mojom-converters.js",
+      "request_id": "req-00000044",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 99,
+      "timestamp": "2026-12-15T06:27:31.452307+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/mojo/public/mojom/base/unguessable_token_converter.js",
+      "request_id": "req-00000045",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 100,
+      "timestamp": "2026-12-15T06:27:31.452430+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/mojo/public/mojom/base/unguessable_token.mojom-converters.js",
+      "request_id": "req-00000044",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 101,
+      "timestamp": "2026-12-15T06:27:31.452554+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/shared.rollup.js",
+      "request_id": "req-00000009",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 102,
+      "timestamp": "2026-12-15T06:27:31.463879+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://resources/cr_components/searchbox/icons/mic.svg",
+      "request_id": "req-00000046",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 103,
+      "timestamp": "2026-12-15T06:27:31.464216+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://resources/cr_components/searchbox/icons/mic.svg",
+      "request_id": "req-00000046",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 104,
+      "timestamp": "2026-12-15T06:27:31.464393+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://resources/cr_components/searchbox/icons/camera.svg",
+      "request_id": "req-00000047",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 105,
+      "timestamp": "2026-12-15T06:27:31.464552+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://resources/cr_components/searchbox/icons/camera.svg",
+      "request_id": "req-00000047",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 106,
+      "timestamp": "2026-12-15T06:27:31.464707+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://resources/cr_components/searchbox/icons/search_spark.svg",
+      "request_id": "req-00000048",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 107,
+      "timestamp": "2026-12-15T06:27:31.464867+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://resources/cr_components/searchbox/icons/search_spark.svg",
+      "request_id": "req-00000048",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 108,
+      "timestamp": "2026-12-15T06:27:31.465018+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://resources/cr_components/searchbox/icons/arrow_forward.svg",
+      "request_id": "req-00000049",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 109,
+      "timestamp": "2026-12-15T06:27:31.465188+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://resources/cr_components/searchbox/icons/arrow_forward.svg",
+      "request_id": "req-00000049",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 110,
+      "timestamp": "2026-12-15T06:27:31.500086+00:00",
+      "event_type": "SEPARATE_TAB_ANALYSIS_CONFIG",
+      "severity": "INFO",
+      "url": null,
+      "request_id": null,
+      "page_id": null,
+      "frame_id": null
+    },
+    {
+      "sequence": 111,
+      "timestamp": "2026-12-15T06:27:31.520917+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "https://whoas.xyz/beacon",
+      "request_id": "req-00000002",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 112,
+      "timestamp": "2026-12-15T06:27:31.522634+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "https://whoas.xyz/beacon",
+      "request_id": "req-00000003",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 113,
+      "timestamp": "2026-12-15T06:27:31.523871+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/",
+      "request_id": "req-00000004",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 114,
+      "timestamp": "2026-12-15T06:27:31.587298+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://theme/colors.css?sets=ui%2Cchrome&version=1797316050656",
+      "request_id": "req-00000050",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 115,
+      "timestamp": "2026-12-15T06:27:31.589963+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://theme/colors.css?sets=ui%2Cchrome&version=1797316050656",
+      "request_id": "req-00000050",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 116,
+      "timestamp": "2026-12-15T06:27:31.592619+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://resources/cr_components/searchbox/icons/google_logo_26/google_logo.svg",
+      "request_id": "req-00000051",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 117,
+      "timestamp": "2026-12-15T06:27:31.593080+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://resources/cr_components/searchbox/icons/google_logo_26/google_logo.svg",
+      "request_id": "req-00000051",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 118,
+      "timestamp": "2026-12-15T06:27:31.597785+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/lazy_load.js",
+      "request_id": "req-00000052",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 119,
+      "timestamp": "2026-12-15T06:27:31.598106+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/lazy_load.js",
+      "request_id": "req-00000052",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 120,
+      "timestamp": "2026-12-15T06:27:31.600480+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://resources/cr_components/page_image_service/page_image_service.mojom-webui.js",
+      "request_id": "req-00000053",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 121,
+      "timestamp": "2026-12-15T06:27:31.600804+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://resources/cr_components/page_image_service/page_image_service.mojom-webui.js",
+      "request_id": "req-00000053",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 122,
+      "timestamp": "2026-12-15T06:27:31.600985+00:00",
+      "event_type": "FRAME_ATTACHED",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000005"
+    },
+    {
+      "sequence": 123,
+      "timestamp": "2026-12-15T06:27:31.617028+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://favicon2/?size=24&scaleFactor=1x&showFallbackMonogram=&pageUrl=https%3A%2F%2Fchrome.google.com%2Fwebstore%3Fhl%3Dko",
+      "request_id": "req-00000059",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 124,
+      "timestamp": "2026-12-15T06:27:31.617422+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://favicon2/?size=24&scaleFactor=1x&showFallbackMonogram=&pageUrl=https%3A%2F%2Fchrome.google.com%2Fwebstore%3Fhl%3Dko",
+      "request_id": "req-00000059",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 125,
+      "timestamp": "2026-12-15T06:27:31.623093+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://favicon2/?size=24&scaleFactor=1x&showFallbackMonogram=&pageUrl=https%3A%2F%2Ftvmon1.com%2F",
+      "request_id": "req-00000055",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 126,
+      "timestamp": "2026-12-15T06:27:31.623458+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://favicon2/?size=24&scaleFactor=1x&showFallbackMonogram=&pageUrl=https%3A%2F%2Ftvmon1.com%2F",
+      "request_id": "req-00000055",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 127,
+      "timestamp": "2026-12-15T06:27:31.623690+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://favicon2/?size=24&scaleFactor=1x&showFallbackMonogram=&pageUrl=http%3A%2F%2Fmimitv19.com%2F",
+      "request_id": "req-00000056",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 128,
+      "timestamp": "2026-12-15T06:27:31.623857+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://favicon2/?size=24&scaleFactor=1x&showFallbackMonogram=&pageUrl=http%3A%2F%2Fmimitv19.com%2F",
+      "request_id": "req-00000056",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 129,
+      "timestamp": "2026-12-15T06:27:31.624004+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://favicon2/?size=24&scaleFactor=1x&showFallbackMonogram=&pageUrl=http%3A%2F%2F127.0.0.1%3A9222%2Fjson%2Fversion",
+      "request_id": "req-00000057",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 130,
+      "timestamp": "2026-12-15T06:27:31.624154+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://favicon2/?size=24&scaleFactor=1x&showFallbackMonogram=&pageUrl=http%3A%2F%2F127.0.0.1%3A9222%2Fjson%2Fversion",
+      "request_id": "req-00000057",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 131,
+      "timestamp": "2026-12-15T06:27:31.624399+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://favicon2/?size=24&scaleFactor=1x&showFallbackMonogram=&pageUrl=https%3A%2F%2Fcokcok33.com%2F",
+      "request_id": "req-00000058",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 132,
+      "timestamp": "2026-12-15T06:27:31.626080+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://favicon2/?size=24&scaleFactor=1x&showFallbackMonogram=&pageUrl=https%3A%2F%2Fcokcok33.com%2F",
+      "request_id": "req-00000058",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 133,
+      "timestamp": "2026-12-15T06:27:31.629791+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://resources/images/icon_more_vert.svg",
+      "request_id": "req-00000060",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 134,
+      "timestamp": "2026-12-15T06:27:31.630188+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://resources/images/icon_more_vert.svg",
+      "request_id": "req-00000060",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 135,
+      "timestamp": "2026-12-15T06:27:31.630384+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome://resources/images/add.svg",
+      "request_id": "req-00000061",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 136,
+      "timestamp": "2026-12-15T06:27:31.630546+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome://resources/images/add.svg",
+      "request_id": "req-00000061",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 137,
+      "timestamp": "2026-12-15T06:27:31.720579+00:00",
+      "event_type": "PAGE_DOMCONTENTLOADED",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": null
+    },
+    {
+      "sequence": 138,
+      "timestamp": "2026-12-15T06:27:31.730182+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome-untrusted://new-tab-page/one-google-bar?paramsencoded=",
+      "request_id": "req-00000054",
+      "page_id": "page-00001",
+      "frame_id": "frame-000005"
+    },
+    {
+      "sequence": 139,
+      "timestamp": "2026-12-15T06:27:31.730506+00:00",
+      "event_type": "FRAME_NAVIGATED",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000005"
+    },
+    {
+      "sequence": 140,
+      "timestamp": "2026-12-15T06:27:31.730699+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome-untrusted://new-tab-page/one-google-bar?paramsencoded=",
+      "request_id": "req-00000054",
+      "page_id": "page-00001",
+      "frame_id": "frame-000005"
+    },
+    {
+      "sequence": 141,
+      "timestamp": "2026-12-15T06:27:31.736916+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome-untrusted://new-tab-page/one_google_bar.js",
+      "request_id": "req-00000064",
+      "page_id": "page-00001",
+      "frame_id": "frame-000005"
+    },
+    {
+      "sequence": 142,
+      "timestamp": "2026-12-15T06:27:31.737278+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "https://www.gstatic.com/og/_/ss/k=og.qtm.EGa39nrnpwo.L.W.O/m=qmd,qcwid,d_b_gm3,d_wi_gm3,d_lo_gm3/excm=qaaw,qabr,qadd,qaid,qalo,qebr,qein,qhaw,qhawgm3,qhba,qhbr,qhbrgm3,qhch,qhchgm3,qhga,qhid,qhidgm3,qhin,qhlo,qhlogm3,qhmn,qhpc,qhsf,qhsfgm3,qhtt/d=1/ed=1/ct=zgms/rs=AA2YrTuNTDrifqkzeklsGQ5JsORPIYYHBQ",
+      "request_id": "req-00000063",
+      "page_id": "page-00001",
+      "frame_id": "frame-000005"
+    },
+    {
+      "sequence": 143,
+      "timestamp": "2026-12-15T06:27:31.737549+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome-untrusted://new-tab-page/one_google_bar.js",
+      "request_id": "req-00000064",
+      "page_id": "page-00001",
+      "frame_id": "frame-000005"
+    },
+    {
+      "sequence": 144,
+      "timestamp": "2026-12-15T06:27:31.737731+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "https://www.gstatic.com/og/_/ss/k=og.qtm.EGa39nrnpwo.L.W.O/m=qmd,qcwid,d_b_gm3,d_wi_gm3,d_lo_gm3/excm=qaaw,qabr,qadd,qaid,qalo,qebr,qein,qhaw,qhawgm3,qhba,qhbr,qhbrgm3,qhch,qhchgm3,qhga,qhid,qhidgm3,qhin,qhlo,qhlogm3,qhmn,qhpc,qhsf,qhsfgm3,qhtt/d=1/ed=1/ct=zgms/rs=AA2YrTuNTDrifqkzeklsGQ5JsORPIYYHBQ",
+      "request_id": "req-00000063",
+      "page_id": "page-00001",
+      "frame_id": "frame-000005"
+    },
+    {
+      "sequence": 145,
+      "timestamp": "2026-12-15T06:27:31.740496+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "chrome-untrusted://new-tab-page/one_google_bar_api.js",
+      "request_id": "req-00000065",
+      "page_id": "page-00001",
+      "frame_id": "frame-000005"
+    },
+    {
+      "sequence": 146,
+      "timestamp": "2026-12-15T06:27:31.740786+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "chrome-untrusted://new-tab-page/one_google_bar_api.js",
+      "request_id": "req-00000065",
+      "page_id": "page-00001",
+      "frame_id": "frame-000005"
+    },
+    {
+      "sequence": 147,
+      "timestamp": "2026-12-15T06:27:31.740991+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "https://www.gstatic.com/og/_/js/k=og.qtm.en_US.u79pd1ERewY.2019.O/rt=j/m=q_dnp,qmd,qcwid,qapid,qald,qads/exm=qaaw,qabr,qadd,qaid,qalo,qebr,qein,qhaw,qhawgm3,qhba,qhbr,qhbrgm3,qhch,qhchgm3,qhga,qhid,qhidgm3,qhin,qhlo,qhlogm3,qhmn,qhpc,qhsf,qhsfgm3,qhtt/d=1/ed=1/rs=AA2YrTuMmM1AxljPUID87Zog2kS-YuCrzg",
+      "request_id": "req-00000062",
+      "page_id": "page-00001",
+      "frame_id": "frame-000005"
+    },
+    {
+      "sequence": 148,
+      "timestamp": "2026-12-15T06:27:31.741190+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "https://www.gstatic.com/og/_/js/k=og.qtm.en_US.u79pd1ERewY.2019.O/rt=j/m=q_dnp,qmd,qcwid,qapid,qald,qads/exm=qaaw,qabr,qadd,qaid,qalo,qebr,qein,qhaw,qhawgm3,qhba,qhbr,qhbrgm3,qhch,qhchgm3,qhga,qhid,qhidgm3,qhin,qhlo,qhlogm3,qhmn,qhpc,qhsf,qhsfgm3,qhtt/d=1/ed=1/rs=AA2YrTuMmM1AxljPUID87Zog2kS-YuCrzg",
+      "request_id": "req-00000062",
+      "page_id": "page-00001",
+      "frame_id": "frame-000005"
+    },
+    {
+      "sequence": 149,
+      "timestamp": "2026-12-15T06:27:31.745516+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "https://www.gstatic.com/images/branding/googlelogo/svg/googlelogo_surface_dark_74x24px.svg",
+      "request_id": "req-00000067",
+      "page_id": "page-00001",
+      "frame_id": "frame-000005"
+    },
+    {
+      "sequence": 150,
+      "timestamp": "2026-12-15T06:27:31.745854+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "https://www.gstatic.com/images/branding/googlelogo/svg/googlelogo_surface_dark_74x24px.svg",
+      "request_id": "req-00000067",
+      "page_id": "page-00001",
+      "frame_id": "frame-000005"
+    },
+    {
+      "sequence": 151,
+      "timestamp": "2026-12-15T06:27:31.748189+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/new_tab_page.js",
+      "request_id": "req-00000005",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 152,
+      "timestamp": "2026-12-15T06:27:31.748497+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://resources/css/text_defaults_md.css",
+      "request_id": "req-00000006",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 153,
+      "timestamp": "2026-12-15T06:27:31.748724+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://theme/colors.css?sets=ui,chrome",
+      "request_id": "req-00000007",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 154,
+      "timestamp": "2026-12-15T06:27:31.751150+00:00",
+      "event_type": "PAGE_LOAD",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": null
+    },
+    {
+      "sequence": 155,
+      "timestamp": "2026-12-15T06:27:32.142902+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "https://ogads-pa.clients6.google.com/$rpc/google.internal.onegoogle.asyncdata.v1.AsyncDataService/GetAsyncData",
+      "request_id": "req-00000066",
+      "page_id": "page-00001",
+      "frame_id": "frame-000005"
+    },
+    {
+      "sequence": 156,
+      "timestamp": "2026-12-15T06:27:32.143264+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "https://ogads-pa.clients6.google.com/$rpc/google.internal.onegoogle.asyncdata.v1.AsyncDataService/GetAsyncData",
+      "request_id": "req-00000066",
+      "page_id": "page-00001",
+      "frame_id": "frame-000005"
+    },
+    {
+      "sequence": 157,
+      "timestamp": "2026-12-15T06:27:32.143536+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/shared_vars.css",
+      "request_id": "req-00000008",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 158,
+      "timestamp": "2026-12-15T06:27:32.143821+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/shared.rollup.js",
+      "request_id": "req-00000009",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 159,
+      "timestamp": "2026-12-15T06:27:32.144274+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://resources/cr_components/color_change_listener/color_change_listener.mojom-webui.js",
+      "request_id": "req-00000010",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 160,
+      "timestamp": "2026-12-15T06:27:32.144663+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://resources/js/load_time_data.js",
+      "request_id": "req-00000011",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 161,
+      "timestamp": "2026-12-15T06:27:32.144876+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://resources/lit/v3_0/lit.rollup.js",
+      "request_id": "req-00000012",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 162,
+      "timestamp": "2026-12-15T06:27:32.145081+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/mojo/public/js/bindings.js",
+      "request_id": "req-00000013",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 163,
+      "timestamp": "2026-12-15T06:27:32.145255+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/mojo/public/mojom/base/time.mojom-webui.js",
+      "request_id": "req-00000014",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 164,
+      "timestamp": "2026-12-15T06:27:32.145439+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://resources/js/cr.js",
+      "request_id": "req-00000015",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 165,
+      "timestamp": "2026-12-15T06:27:32.145632+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/strings.m.js",
+      "request_id": "req-00000016",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 166,
+      "timestamp": "2026-12-15T06:27:32.145831+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/mojo/public/mojom/base/string16.mojom-webui.js",
+      "request_id": "req-00000017",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 167,
+      "timestamp": "2026-12-15T06:27:32.146051+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/skia/public/mojom/skcolor.mojom-webui.js",
+      "request_id": "req-00000018",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 168,
+      "timestamp": "2026-12-15T06:27:32.146291+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/url/mojom/url.mojom-webui.js",
+      "request_id": "req-00000019",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 169,
+      "timestamp": "2026-12-15T06:27:32.146479+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://resources/cr_components/composebox/composebox_query.mojom-webui.js",
+      "request_id": "req-00000020",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 170,
+      "timestamp": "2026-12-15T06:27:32.146666+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://resources/cr_components/most_visited/most_visited.mojom-webui.js",
+      "request_id": "req-00000021",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 171,
+      "timestamp": "2026-12-15T06:27:32.146853+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://resources/cr_components/composebox/composebox.mojom-webui.js",
+      "request_id": "req-00000022",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 172,
+      "timestamp": "2026-12-15T06:27:32.147023+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://resources/js/assert.js",
+      "request_id": "req-00000023",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 173,
+      "timestamp": "2026-12-15T06:27:32.147212+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/mojo/public/mojom/base/time.mojom-converters.js",
+      "request_id": "req-00000024",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 174,
+      "timestamp": "2026-12-15T06:27:32.147379+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/mojo/public/mojom/base/time_converters.js",
+      "request_id": "req-00000025",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 175,
+      "timestamp": "2026-12-15T06:27:32.147565+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://resources/js/promise_resolver.js",
+      "request_id": "req-00000026",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 176,
+      "timestamp": "2026-12-15T06:27:32.147786+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/mojo/public/mojom/base/big_buffer.mojom-webui.js",
+      "request_id": "req-00000027",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 177,
+      "timestamp": "2026-12-15T06:27:32.147966+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/mojo/public/mojom/base/string16.mojom-converters.js",
+      "request_id": "req-00000028",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 178,
+      "timestamp": "2026-12-15T06:27:32.148156+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/mojo/public/mojom/base/string16_converter.js",
+      "request_id": "req-00000029",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 179,
+      "timestamp": "2026-12-15T06:27:32.148402+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/url/mojom/url.mojom-converters.js",
+      "request_id": "req-00000030",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 180,
+      "timestamp": "2026-12-15T06:27:32.148622+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/url/mojom/url_converter.js",
+      "request_id": "req-00000031",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 181,
+      "timestamp": "2026-12-15T06:27:32.148834+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/mojo_browser_proxy.js",
+      "request_id": "req-00000032",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 182,
+      "timestamp": "2026-12-15T06:27:32.149025+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/components/ntp_tiles/tile_source.mojom-webui.js",
+      "request_id": "req-00000033",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 183,
+      "timestamp": "2026-12-15T06:27:32.149199+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/mojo/public/mojom/base/text_direction.mojom-webui.js",
+      "request_id": "req-00000034",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 184,
+      "timestamp": "2026-12-15T06:27:32.149373+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/components/omnibox/browser/searchbox.mojom-webui.js",
+      "request_id": "req-00000035",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 185,
+      "timestamp": "2026-12-15T06:27:32.149613+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/mojo/public/mojom/base/unguessable_token.mojom-webui.js",
+      "request_id": "req-00000036",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 186,
+      "timestamp": "2026-12-15T06:27:32.149792+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/ui/base/mojom/window_open_disposition.mojom-webui.js",
+      "request_id": "req-00000037",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 187,
+      "timestamp": "2026-12-15T06:27:32.149951+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/ui/gfx/geometry/mojom/geometry.mojom-webui.js",
+      "request_id": "req-00000038",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 188,
+      "timestamp": "2026-12-15T06:27:32.150117+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/ui/gfx/range/mojom/range.mojom-webui.js",
+      "request_id": "req-00000039",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 189,
+      "timestamp": "2026-12-15T06:27:32.150277+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/components/omnibox/composebox/composebox_query.mojom-webui.js",
+      "request_id": "req-00000040",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 190,
+      "timestamp": "2026-12-15T06:27:32.150445+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/components/omnibox/browser/fusebox_action.mojom-webui.js",
+      "request_id": "req-00000041",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 191,
+      "timestamp": "2026-12-15T06:27:32.150611+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/components/omnibox/browser/omnibox.mojom-webui.js",
+      "request_id": "req-00000042",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 192,
+      "timestamp": "2026-12-15T06:27:32.150780+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/components/omnibox/browser/suggest_template_info.mojom-webui.js",
+      "request_id": "req-00000043",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 193,
+      "timestamp": "2026-12-15T06:27:32.150943+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/mojo/public/mojom/base/unguessable_token.mojom-converters.js",
+      "request_id": "req-00000044",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 194,
+      "timestamp": "2026-12-15T06:27:32.151104+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://resources/mojo/mojo/public/mojom/base/unguessable_token_converter.js",
+      "request_id": "req-00000045",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 195,
+      "timestamp": "2026-12-15T06:27:32.151268+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://resources/cr_components/searchbox/icons/mic.svg",
+      "request_id": "req-00000046",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 196,
+      "timestamp": "2026-12-15T06:27:32.151451+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://resources/cr_components/searchbox/icons/camera.svg",
+      "request_id": "req-00000047",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 197,
+      "timestamp": "2026-12-15T06:27:32.151641+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://resources/cr_components/searchbox/icons/search_spark.svg",
+      "request_id": "req-00000048",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 198,
+      "timestamp": "2026-12-15T06:27:32.151815+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://resources/cr_components/searchbox/icons/arrow_forward.svg",
+      "request_id": "req-00000049",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 199,
+      "timestamp": "2026-12-15T06:27:32.167894+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://theme/colors.css?sets=ui%2Cchrome&version=1797316050656",
+      "request_id": "req-00000050",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 200,
+      "timestamp": "2026-12-15T06:27:32.168262+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://resources/cr_components/searchbox/icons/google_logo_26/google_logo.svg",
+      "request_id": "req-00000051",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 201,
+      "timestamp": "2026-12-15T06:27:32.168488+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/lazy_load.js",
+      "request_id": "req-00000052",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 202,
+      "timestamp": "2026-12-15T06:27:32.168750+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://resources/cr_components/page_image_service/page_image_service.mojom-webui.js",
+      "request_id": "req-00000053",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 203,
+      "timestamp": "2026-12-15T06:27:32.168928+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome-untrusted://new-tab-page/one-google-bar?paramsencoded=",
+      "request_id": "req-00000054",
+      "page_id": "page-00001",
+      "frame_id": "frame-000005"
+    },
+    {
+      "sequence": 204,
+      "timestamp": "2026-12-15T06:27:32.169098+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://favicon2/?size=24&scaleFactor=1x&showFallbackMonogram=&pageUrl=https%3A%2F%2Ftvmon1.com%2F",
+      "request_id": "req-00000055",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 205,
+      "timestamp": "2026-12-15T06:27:32.169294+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://favicon2/?size=24&scaleFactor=1x&showFallbackMonogram=&pageUrl=http%3A%2F%2Fmimitv19.com%2F",
+      "request_id": "req-00000056",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 206,
+      "timestamp": "2026-12-15T06:27:32.169475+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://favicon2/?size=24&scaleFactor=1x&showFallbackMonogram=&pageUrl=http%3A%2F%2F127.0.0.1%3A9222%2Fjson%2Fversion",
+      "request_id": "req-00000057",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 207,
+      "timestamp": "2026-12-15T06:27:32.169677+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://favicon2/?size=24&scaleFactor=1x&showFallbackMonogram=&pageUrl=https%3A%2F%2Fcokcok33.com%2F",
+      "request_id": "req-00000058",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 208,
+      "timestamp": "2026-12-15T06:27:32.169885+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://favicon2/?size=24&scaleFactor=1x&showFallbackMonogram=&pageUrl=https%3A%2F%2Fchrome.google.com%2Fwebstore%3Fhl%3Dko",
+      "request_id": "req-00000059",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 209,
+      "timestamp": "2026-12-15T06:27:32.174569+00:00",
+      "event_type": "PAGE_VISIBILITY_OBSERVED",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": null
+    },
+    {
+      "sequence": 210,
+      "timestamp": "2026-12-15T06:27:32.174698+00:00",
+      "event_type": "PAGE_FOCUS_OBSERVED",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": null
+    },
+    {
+      "sequence": 211,
+      "timestamp": "2026-12-15T06:27:32.174855+00:00",
+      "event_type": "PLAYER_OBSERVATION",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 212,
+      "timestamp": "2026-12-15T06:27:32.174966+00:00",
+      "event_type": "PLAYER_STATE",
+      "severity": "DEBUG",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 213,
+      "timestamp": "2026-12-15T06:27:32.176813+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://resources/images/icon_more_vert.svg",
+      "request_id": "req-00000060",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 214,
+      "timestamp": "2026-12-15T06:27:32.177117+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome://resources/images/add.svg",
+      "request_id": "req-00000061",
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 215,
+      "timestamp": "2026-12-15T06:27:32.177355+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "https://www.gstatic.com/og/_/js/k=og.qtm.en_US.u79pd1ERewY.2019.O/rt=j/m=q_dnp,qmd,qcwid,qapid,qald,qads/exm=qaaw,qabr,qadd,qaid,qalo,qebr,qein,qhaw,qhawgm3,qhba,qhbr,qhbrgm3,qhch,qhchgm3,qhga,qhid,qhidgm3,qhin,qhlo,qhlogm3,qhmn,qhpc,qhsf,qhsfgm3,qhtt/d=1/ed=1/rs=AA2YrTuMmM1AxljPUID87Zog2kS-YuCrzg",
+      "request_id": "req-00000062",
+      "page_id": "page-00001",
+      "frame_id": "frame-000005"
+    },
+    {
+      "sequence": 216,
+      "timestamp": "2026-12-15T06:27:32.177588+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "https://www.gstatic.com/og/_/ss/k=og.qtm.EGa39nrnpwo.L.W.O/m=qmd,qcwid,d_b_gm3,d_wi_gm3,d_lo_gm3/excm=qaaw,qabr,qadd,qaid,qalo,qebr,qein,qhaw,qhawgm3,qhba,qhbr,qhbrgm3,qhch,qhchgm3,qhga,qhid,qhidgm3,qhin,qhlo,qhlogm3,qhmn,qhpc,qhsf,qhsfgm3,qhtt/d=1/ed=1/ct=zgms/rs=AA2YrTuNTDrifqkzeklsGQ5JsORPIYYHBQ",
+      "request_id": "req-00000063",
+      "page_id": "page-00001",
+      "frame_id": "frame-000005"
+    },
+    {
+      "sequence": 217,
+      "timestamp": "2026-12-15T06:27:32.177821+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome-untrusted://new-tab-page/one_google_bar.js",
+      "request_id": "req-00000064",
+      "page_id": "page-00001",
+      "frame_id": "frame-000005"
+    },
+    {
+      "sequence": 218,
+      "timestamp": "2026-12-15T06:27:32.178027+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "chrome-untrusted://new-tab-page/one_google_bar_api.js",
+      "request_id": "req-00000065",
+      "page_id": "page-00001",
+      "frame_id": "frame-000005"
+    },
+    {
+      "sequence": 219,
+      "timestamp": "2026-12-15T06:27:32.208919+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "https://ogads-pa.clients6.google.com/$rpc/google.internal.onegoogle.asyncdata.v1.AsyncDataService/GetAsyncData",
+      "request_id": "req-00000066",
+      "page_id": "page-00001",
+      "frame_id": "frame-000005"
+    },
+    {
+      "sequence": 220,
+      "timestamp": "2026-12-15T06:27:32.209161+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "https://www.gstatic.com/images/branding/googlelogo/svg/googlelogo_surface_dark_74x24px.svg",
+      "request_id": "req-00000067",
+      "page_id": "page-00001",
+      "frame_id": "frame-000005"
+    },
+    {
+      "sequence": 221,
+      "timestamp": "2026-12-15T06:27:32.211669+00:00",
+      "event_type": "PAGE_FOCUS_CHANGED",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": null
+    },
+    {
+      "sequence": 222,
+      "timestamp": "2026-12-15T06:27:32.211816+00:00",
+      "event_type": "PLAYER_OBSERVATION",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000004"
+    },
+    {
+      "sequence": 223,
+      "timestamp": "2026-12-15T06:27:32.211874+00:00",
+      "event_type": "PLAYER_STATE",
+      "severity": "DEBUG",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000004"
+    },
+    {
+      "sequence": 224,
+      "timestamp": "2026-12-15T06:27:32.216862+00:00",
+      "event_type": "NETWORK_REQUEST",
+      "severity": "INFO",
+      "url": "https://play.google.com/log?format=json&hasfast=true",
+      "request_id": "req-00000068",
+      "page_id": "page-00001",
+      "frame_id": "frame-000005"
+    },
+    {
+      "sequence": 225,
+      "timestamp": "2026-12-15T06:27:32.220443+00:00",
+      "event_type": "PLAYER_OBSERVATION",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000005"
+    },
+    {
+      "sequence": 226,
+      "timestamp": "2026-12-15T06:27:32.220538+00:00",
+      "event_type": "PLAYER_STATE",
+      "severity": "DEBUG",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000005"
+    },
+    {
+      "sequence": 227,
+      "timestamp": "2026-12-15T06:27:32.371160+00:00",
+      "event_type": "NETWORK_RESPONSE",
+      "severity": "INFO",
+      "url": "https://play.google.com/log?format=json&hasfast=true",
+      "request_id": "req-00000068",
+      "page_id": "page-00001",
+      "frame_id": "frame-000005"
+    },
+    {
+      "sequence": 228,
+      "timestamp": "2026-12-15T06:27:32.371936+00:00",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "severity": "INFO",
+      "url": "https://play.google.com/log?format=json&hasfast=true",
+      "request_id": "req-00000068",
+      "page_id": "page-00001",
+      "frame_id": "frame-000005"
+    },
+    {
+      "sequence": 229,
+      "timestamp": "2026-12-15T06:27:32.873014+00:00",
+      "event_type": "PAGE_FOCUS_CHANGED",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": null
+    },
+    {
+      "sequence": 230,
+      "timestamp": "2026-12-15T06:27:32.873267+00:00",
+      "event_type": "PLAYER_STATE",
+      "severity": "DEBUG",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 231,
+      "timestamp": "2026-12-15T06:27:32.877892+00:00",
+      "event_type": "PAGE_FOCUS_CHANGED",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": null
+    },
+    {
+      "sequence": 232,
+      "timestamp": "2026-12-15T06:27:32.878049+00:00",
+      "event_type": "PLAYER_STATE",
+      "severity": "DEBUG",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000004"
+    },
+    {
+      "sequence": 233,
+      "timestamp": "2026-12-15T06:27:32.882994+00:00",
+      "event_type": "PLAYER_STATE",
+      "severity": "DEBUG",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000005"
+    },
+    {
+      "sequence": 234,
+      "timestamp": "2026-12-15T06:27:33.867292+00:00",
+      "event_type": "PAGE_FOCUS_CHANGED",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": null
+    },
+    {
+      "sequence": 235,
+      "timestamp": "2026-12-15T06:27:33.867520+00:00",
+      "event_type": "PLAYER_STATE",
+      "severity": "DEBUG",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 236,
+      "timestamp": "2026-12-15T06:27:33.871654+00:00",
+      "event_type": "PAGE_FOCUS_CHANGED",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": null
+    },
+    {
+      "sequence": 237,
+      "timestamp": "2026-12-15T06:27:33.871832+00:00",
+      "event_type": "PLAYER_STATE",
+      "severity": "DEBUG",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000004"
+    },
+    {
+      "sequence": 238,
+      "timestamp": "2026-12-15T06:27:33.876003+00:00",
+      "event_type": "PLAYER_STATE",
+      "severity": "DEBUG",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000005"
+    },
+    {
+      "sequence": 239,
+      "timestamp": "2026-12-15T06:27:34.962137+00:00",
+      "event_type": "PAGE_FOCUS_CHANGED",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": null
+    },
+    {
+      "sequence": 240,
+      "timestamp": "2026-12-15T06:27:34.962369+00:00",
+      "event_type": "PLAYER_STATE",
+      "severity": "DEBUG",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 241,
+      "timestamp": "2026-12-15T06:27:34.966133+00:00",
+      "event_type": "PAGE_FOCUS_CHANGED",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": null
+    },
+    {
+      "sequence": 242,
+      "timestamp": "2026-12-15T06:27:34.966295+00:00",
+      "event_type": "PLAYER_STATE",
+      "severity": "DEBUG",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000004"
+    },
+    {
+      "sequence": 243,
+      "timestamp": "2026-12-15T06:27:34.970031+00:00",
+      "event_type": "PLAYER_STATE",
+      "severity": "DEBUG",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000005"
+    },
+    {
+      "sequence": 244,
+      "timestamp": "2026-12-15T06:27:36.041628+00:00",
+      "event_type": "PAGE_FOCUS_CHANGED",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": null
+    },
+    {
+      "sequence": 245,
+      "timestamp": "2026-12-15T06:27:36.041852+00:00",
+      "event_type": "PLAYER_STATE",
+      "severity": "DEBUG",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 246,
+      "timestamp": "2026-12-15T06:27:36.045476+00:00",
+      "event_type": "PAGE_FOCUS_CHANGED",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": null
+    },
+    {
+      "sequence": 247,
+      "timestamp": "2026-12-15T06:27:36.045642+00:00",
+      "event_type": "PLAYER_STATE",
+      "severity": "DEBUG",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000004"
+    },
+    {
+      "sequence": 248,
+      "timestamp": "2026-12-15T06:27:36.049325+00:00",
+      "event_type": "PLAYER_STATE",
+      "severity": "DEBUG",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000005"
+    },
+    {
+      "sequence": 249,
+      "timestamp": "2026-12-15T06:27:37.137216+00:00",
+      "event_type": "PAGE_FOCUS_CHANGED",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": null
+    },
+    {
+      "sequence": 250,
+      "timestamp": "2026-12-15T06:27:37.137434+00:00",
+      "event_type": "PLAYER_STATE",
+      "severity": "DEBUG",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 251,
+      "timestamp": "2026-12-15T06:27:37.141265+00:00",
+      "event_type": "PAGE_FOCUS_CHANGED",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": null
+    },
+    {
+      "sequence": 252,
+      "timestamp": "2026-12-15T06:27:37.141424+00:00",
+      "event_type": "PLAYER_STATE",
+      "severity": "DEBUG",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000004"
+    },
+    {
+      "sequence": 253,
+      "timestamp": "2026-12-15T06:27:37.145182+00:00",
+      "event_type": "PLAYER_STATE",
+      "severity": "DEBUG",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000005"
+    },
+    {
+      "sequence": 254,
+      "timestamp": "2026-12-15T06:27:38.232386+00:00",
+      "event_type": "PAGE_FOCUS_CHANGED",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": null
+    },
+    {
+      "sequence": 255,
+      "timestamp": "2026-12-15T06:27:38.232606+00:00",
+      "event_type": "PLAYER_STATE",
+      "severity": "DEBUG",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 256,
+      "timestamp": "2026-12-15T06:27:38.236544+00:00",
+      "event_type": "PAGE_FOCUS_CHANGED",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": null
+    },
+    {
+      "sequence": 257,
+      "timestamp": "2026-12-15T06:27:38.236704+00:00",
+      "event_type": "PLAYER_STATE",
+      "severity": "DEBUG",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000004"
+    },
+    {
+      "sequence": 258,
+      "timestamp": "2026-12-15T06:27:38.240484+00:00",
+      "event_type": "PLAYER_STATE",
+      "severity": "DEBUG",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000005"
+    },
+    {
+      "sequence": 259,
+      "timestamp": "2026-12-15T06:27:39.328378+00:00",
+      "event_type": "PAGE_FOCUS_CHANGED",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": null
+    },
+    {
+      "sequence": 260,
+      "timestamp": "2026-12-15T06:27:39.328603+00:00",
+      "event_type": "PLAYER_STATE",
+      "severity": "DEBUG",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 261,
+      "timestamp": "2026-12-15T06:27:39.332380+00:00",
+      "event_type": "PAGE_FOCUS_CHANGED",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": null
+    },
+    {
+      "sequence": 262,
+      "timestamp": "2026-12-15T06:27:39.332549+00:00",
+      "event_type": "PLAYER_STATE",
+      "severity": "DEBUG",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000004"
+    },
+    {
+      "sequence": 263,
+      "timestamp": "2026-12-15T06:27:39.336770+00:00",
+      "event_type": "PLAYER_STATE",
+      "severity": "DEBUG",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000005"
+    },
+    {
+      "sequence": 264,
+      "timestamp": "2026-12-15T06:27:40.408482+00:00",
+      "event_type": "PAGE_FOCUS_CHANGED",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": null
+    },
+    {
+      "sequence": 265,
+      "timestamp": "2026-12-15T06:27:40.408724+00:00",
+      "event_type": "PLAYER_STATE",
+      "severity": "DEBUG",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 266,
+      "timestamp": "2026-12-15T06:27:40.412795+00:00",
+      "event_type": "PAGE_FOCUS_CHANGED",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": null
+    },
+    {
+      "sequence": 267,
+      "timestamp": "2026-12-15T06:27:40.412963+00:00",
+      "event_type": "PLAYER_STATE",
+      "severity": "DEBUG",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000004"
+    },
+    {
+      "sequence": 268,
+      "timestamp": "2026-12-15T06:27:40.417389+00:00",
+      "event_type": "PLAYER_STATE",
+      "severity": "DEBUG",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000005"
+    },
+    {
+      "sequence": 269,
+      "timestamp": "2026-12-15T06:27:41.503846+00:00",
+      "event_type": "PAGE_FOCUS_CHANGED",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": null
+    },
+    {
+      "sequence": 270,
+      "timestamp": "2026-12-15T06:27:41.504065+00:00",
+      "event_type": "PLAYER_STATE",
+      "severity": "DEBUG",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 271,
+      "timestamp": "2026-12-15T06:27:41.508197+00:00",
+      "event_type": "PAGE_FOCUS_CHANGED",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": null
+    },
+    {
+      "sequence": 272,
+      "timestamp": "2026-12-15T06:27:41.508362+00:00",
+      "event_type": "PLAYER_STATE",
+      "severity": "DEBUG",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000004"
+    },
+    {
+      "sequence": 273,
+      "timestamp": "2026-12-15T06:27:41.512495+00:00",
+      "event_type": "PLAYER_STATE",
+      "severity": "DEBUG",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000005"
+    },
+    {
+      "sequence": 274,
+      "timestamp": "2026-12-15T06:27:42.598814+00:00",
+      "event_type": "PAGE_FOCUS_CHANGED",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": null
+    },
+    {
+      "sequence": 275,
+      "timestamp": "2026-12-15T06:27:42.599035+00:00",
+      "event_type": "PLAYER_STATE",
+      "severity": "DEBUG",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 276,
+      "timestamp": "2026-12-15T06:27:42.602736+00:00",
+      "event_type": "PAGE_FOCUS_CHANGED",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": null
+    },
+    {
+      "sequence": 277,
+      "timestamp": "2026-12-15T06:27:42.602897+00:00",
+      "event_type": "PLAYER_STATE",
+      "severity": "DEBUG",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000004"
+    },
+    {
+      "sequence": 278,
+      "timestamp": "2026-12-15T06:27:42.606502+00:00",
+      "event_type": "PLAYER_STATE",
+      "severity": "DEBUG",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000005"
+    },
+    {
+      "sequence": 279,
+      "timestamp": "2026-12-15T06:27:43.679102+00:00",
+      "event_type": "PAGE_FOCUS_CHANGED",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": null
+    },
+    {
+      "sequence": 280,
+      "timestamp": "2026-12-15T06:27:43.679328+00:00",
+      "event_type": "PLAYER_STATE",
+      "severity": "DEBUG",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 281,
+      "timestamp": "2026-12-15T06:27:43.683594+00:00",
+      "event_type": "PAGE_FOCUS_CHANGED",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": null
+    },
+    {
+      "sequence": 282,
+      "timestamp": "2026-12-15T06:27:43.683758+00:00",
+      "event_type": "PLAYER_STATE",
+      "severity": "DEBUG",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000004"
+    },
+    {
+      "sequence": 283,
+      "timestamp": "2026-12-15T06:27:43.687478+00:00",
+      "event_type": "PLAYER_STATE",
+      "severity": "DEBUG",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000005"
+    },
+    {
+      "sequence": 284,
+      "timestamp": "2026-12-15T06:27:44.773780+00:00",
+      "event_type": "PAGE_FOCUS_CHANGED",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": null
+    },
+    {
+      "sequence": 285,
+      "timestamp": "2026-12-15T06:27:44.773997+00:00",
+      "event_type": "PLAYER_STATE",
+      "severity": "DEBUG",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 286,
+      "timestamp": "2026-12-15T06:27:44.777802+00:00",
+      "event_type": "PAGE_FOCUS_CHANGED",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": null
+    },
+    {
+      "sequence": 287,
+      "timestamp": "2026-12-15T06:27:44.777963+00:00",
+      "event_type": "PLAYER_STATE",
+      "severity": "DEBUG",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000004"
+    },
+    {
+      "sequence": 288,
+      "timestamp": "2026-12-15T06:27:44.781834+00:00",
+      "event_type": "PLAYER_STATE",
+      "severity": "DEBUG",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000005"
+    },
+    {
+      "sequence": 289,
+      "timestamp": "2026-12-15T06:27:45.869648+00:00",
+      "event_type": "PAGE_FOCUS_CHANGED",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": null
+    },
+    {
+      "sequence": 290,
+      "timestamp": "2026-12-15T06:27:45.869866+00:00",
+      "event_type": "PLAYER_STATE",
+      "severity": "DEBUG",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 291,
+      "timestamp": "2026-12-15T06:27:45.873562+00:00",
+      "event_type": "PAGE_FOCUS_CHANGED",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": null
+    },
+    {
+      "sequence": 292,
+      "timestamp": "2026-12-15T06:27:45.873715+00:00",
+      "event_type": "PLAYER_STATE",
+      "severity": "DEBUG",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000004"
+    },
+    {
+      "sequence": 293,
+      "timestamp": "2026-12-15T06:27:45.877414+00:00",
+      "event_type": "PLAYER_STATE",
+      "severity": "DEBUG",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000005"
+    },
+    {
+      "sequence": 294,
+      "timestamp": "2026-12-15T06:27:45.992359+00:00",
+      "event_type": "NETWORK_REQUEST_STALLED",
+      "severity": "WARNING",
+      "url": "https://whoas.xyz/beacon",
+      "request_id": "req-00000003",
+      "page_id": null,
+      "frame_id": null
+    },
+    {
+      "sequence": 295,
+      "timestamp": "2026-12-15T06:27:46.963880+00:00",
+      "event_type": "PAGE_FOCUS_CHANGED",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": null
+    },
+    {
+      "sequence": 296,
+      "timestamp": "2026-12-15T06:27:46.964105+00:00",
+      "event_type": "PLAYER_STATE",
+      "severity": "DEBUG",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 297,
+      "timestamp": "2026-12-15T06:27:46.967611+00:00",
+      "event_type": "PAGE_FOCUS_CHANGED",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": null
+    },
+    {
+      "sequence": 298,
+      "timestamp": "2026-12-15T06:27:46.967776+00:00",
+      "event_type": "PLAYER_STATE",
+      "severity": "DEBUG",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000004"
+    },
+    {
+      "sequence": 299,
+      "timestamp": "2026-12-15T06:27:46.971705+00:00",
+      "event_type": "PLAYER_STATE",
+      "severity": "DEBUG",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000005"
+    },
+    {
+      "sequence": 300,
+      "timestamp": "2026-12-15T06:27:48.044576+00:00",
+      "event_type": "PAGE_FOCUS_CHANGED",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": null
+    },
+    {
+      "sequence": 301,
+      "timestamp": "2026-12-15T06:27:48.044826+00:00",
+      "event_type": "PLAYER_STATE",
+      "severity": "DEBUG",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 302,
+      "timestamp": "2026-12-15T06:27:48.048641+00:00",
+      "event_type": "PAGE_FOCUS_CHANGED",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": null
+    },
+    {
+      "sequence": 303,
+      "timestamp": "2026-12-15T06:27:48.048808+00:00",
+      "event_type": "PLAYER_STATE",
+      "severity": "DEBUG",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000004"
+    },
+    {
+      "sequence": 304,
+      "timestamp": "2026-12-15T06:27:48.052619+00:00",
+      "event_type": "PLAYER_STATE",
+      "severity": "DEBUG",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000005"
+    },
+    {
+      "sequence": 305,
+      "timestamp": "2026-12-15T06:27:49.140155+00:00",
+      "event_type": "PAGE_FOCUS_CHANGED",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": null
+    },
+    {
+      "sequence": 306,
+      "timestamp": "2026-12-15T06:27:49.140378+00:00",
+      "event_type": "PLAYER_STATE",
+      "severity": "DEBUG",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 307,
+      "timestamp": "2026-12-15T06:27:49.144458+00:00",
+      "event_type": "PAGE_FOCUS_CHANGED",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": null
+    },
+    {
+      "sequence": 308,
+      "timestamp": "2026-12-15T06:27:49.144639+00:00",
+      "event_type": "PLAYER_STATE",
+      "severity": "DEBUG",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000004"
+    },
+    {
+      "sequence": 309,
+      "timestamp": "2026-12-15T06:27:49.148627+00:00",
+      "event_type": "PLAYER_STATE",
+      "severity": "DEBUG",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000005"
+    },
+    {
+      "sequence": 310,
+      "timestamp": "2026-12-15T06:27:50.640624+00:00",
+      "event_type": "PAGE_FOCUS_CHANGED",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": null
+    },
+    {
+      "sequence": 311,
+      "timestamp": "2026-12-15T06:27:50.640849+00:00",
+      "event_type": "PLAYER_STATE",
+      "severity": "DEBUG",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000003"
+    },
+    {
+      "sequence": 312,
+      "timestamp": "2026-12-15T06:27:50.644534+00:00",
+      "event_type": "PAGE_FOCUS_CHANGED",
+      "severity": "INFO",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": null
+    },
+    {
+      "sequence": 313,
+      "timestamp": "2026-12-15T06:27:50.644695+00:00",
+      "event_type": "PLAYER_STATE",
+      "severity": "DEBUG",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000004"
+    },
+    {
+      "sequence": 314,
+      "timestamp": "2026-12-15T06:27:50.648316+00:00",
+      "event_type": "PLAYER_STATE",
+      "severity": "DEBUG",
+      "url": "chrome://new-tab-page/",
+      "request_id": null,
+      "page_id": "page-00001",
+      "frame_id": "frame-000005"
+    },
+    {
+      "sequence": 315,
+      "timestamp": "2026-12-15T06:27:51.288811+00:00",
+      "event_type": "SESSION_STOP_REQUESTED",
+      "severity": "INFO",
+      "url": null,
+      "request_id": null,
+      "page_id": null,
+      "frame_id": null
+    },
+    {
+      "sequence": 316,
+      "timestamp": "2026-12-15T06:27:51.302884+00:00",
+      "event_type": "BROWSER_DETACH",
+      "severity": "INFO",
+      "url": null,
+      "request_id": null,
+      "page_id": null,
+      "frame_id": null
+    },
+    {
+      "sequence": 317,
+      "timestamp": "2026-12-15T06:27:51.306310+00:00",
+      "event_type": "COLLECTOR_SHUTDOWN_STARTED",
+      "severity": "INFO",
+      "url": null,
+      "request_id": null,
+      "page_id": null,
+      "frame_id": null
+    },
+    {
+      "sequence": 318,
+      "timestamp": "2026-12-15T06:27:51.306455+00:00",
+      "event_type": "COLLECTOR_SHUTDOWN_COMPLETE",
+      "severity": "INFO",
+      "url": null,
+      "request_id": null,
+      "page_id": null,
+      "frame_id": null
+    },
+    {
+      "sequence": 319,
+      "timestamp": "2026-12-15T06:27:51.324617+00:00",
+      "event_type": "SESSION_END",
+      "severity": "INFO",
+      "url": null,
+      "request_id": null,
+      "page_id": null,
+      "frame_id": null
+    },
+    {
+      "sequence": 320,
+      "timestamp": "2026-12-15T06:27:51.324703+00:00",
+      "event_type": "DATA_FLUSH_STARTED",
+      "severity": "INFO",
+      "url": null,
+      "request_id": null,
+      "page_id": null,
+      "frame_id": null
+    }
+  ]
+}

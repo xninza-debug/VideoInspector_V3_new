@@ -1,0 +1,156 @@
+{
+  "session_id": "2da309c73d5c4d9dbd413fe885b005f4",
+  "lossless_raw_events": true,
+  "aggregation_or_drop_in_raw_stream": false,
+  "chunking_enabled": true,
+  "max_bytes": 614400,
+  "max_events": 0,
+  "chunk_size_policy": "614400 byte limit; max_events disabled by default",
+  "total_chunks": 1,
+  "total_events": 899,
+  "root_event_count": 9,
+  "page_attributed_event_count": 890,
+  "root_stream_contains_page_event_copies": false,
+  "site_page_event_files": {
+    "new-tab-page": {
+      "root__fa3357e8b4": [
+        "sites\\new-tab-page\\root__fa3357e8b4\\events_0001.jsonl"
+      ]
+    },
+    "cokcok34.com": {
+      "root__54dd87f36b": [
+        "sites\\cokcok34.com\\root__54dd87f36b\\events_0001.jsonl",
+        "sites\\cokcok34.com\\root__54dd87f36b\\events_0002.jsonl"
+      ],
+      "root__8c39ffd0bb": [
+        "sites\\cokcok34.com\\root__8c39ffd0bb\\events_0001.jsonl"
+      ],
+      "s1-e3__88cf10fedd": [
+        "sites\\cokcok34.com\\s1-e3__88cf10fedd\\events_0001.jsonl"
+      ],
+      "s1-e1__7930280e7c": [
+        "sites\\cokcok34.com\\s1-e1__7930280e7c\\events_0001.jsonl"
+      ]
+    }
+  },
+  "site_page_event_chunks": {
+    "new-tab-page": {
+      "root__fa3357e8b4": {
+        "page_url": "chrome://new-tab-page/",
+        "chunks": [
+          "sites\\new-tab-page\\root__fa3357e8b4\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\new-tab-page\\root__fa3357e8b4\\events_0001.jsonl",
+            "first_sequence": 2,
+            "last_sequence": 67,
+            "event_count": 64,
+            "bytes": 35103
+          }
+        ],
+        "total_events": 64,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      }
+    },
+    "cokcok34.com": {
+      "root__54dd87f36b": {
+        "page_url": "https://cokcok34.com/",
+        "chunks": [
+          "sites\\cokcok34.com\\root__54dd87f36b\\events_0001.jsonl",
+          "sites\\cokcok34.com\\root__54dd87f36b\\events_0002.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\cokcok34.com\\root__54dd87f36b\\events_0001.jsonl",
+            "first_sequence": 68,
+            "last_sequence": 342,
+            "event_count": 275,
+            "bytes": 613634
+          },
+          {
+            "file": "sites\\cokcok34.com\\root__54dd87f36b\\events_0002.jsonl",
+            "first_sequence": 343,
+            "last_sequence": 376,
+            "event_count": 34,
+            "bytes": 226129
+          }
+        ],
+        "total_events": 309,
+        "total_chunks": 2,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "root__8c39ffd0bb": {
+        "page_url": "https://cokcok34.com/%ec%8b%a0%ec%9d%98-%ea%b5%ac%ec%8a%ac/",
+        "chunks": [
+          "sites\\cokcok34.com\\root__8c39ffd0bb\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\cokcok34.com\\root__8c39ffd0bb\\events_0001.jsonl",
+            "first_sequence": 377,
+            "last_sequence": 677,
+            "event_count": 301,
+            "bytes": 508662
+          }
+        ],
+        "total_events": 301,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "s1-e3__88cf10fedd": {
+        "page_url": "https://cokcok34.com/%ec%8b%a0%ec%9d%98-%ea%b5%ac%ec%8a%ac/s1-e3/",
+        "chunks": [
+          "sites\\cokcok34.com\\s1-e3__88cf10fedd\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\cokcok34.com\\s1-e3__88cf10fedd\\events_0001.jsonl",
+            "first_sequence": 678,
+            "last_sequence": 806,
+            "event_count": 129,
+            "bytes": 264649
+          }
+        ],
+        "total_events": 129,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "s1-e1__7930280e7c": {
+        "page_url": "https://cokcok34.com/%ec%8b%a0%ec%9d%98-%ea%b5%ac%ec%8a%ac/s1-e1/",
+        "chunks": [
+          "sites\\cokcok34.com\\s1-e1__7930280e7c\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\cokcok34.com\\s1-e1__7930280e7c\\events_0001.jsonl",
+            "first_sequence": 807,
+            "last_sequence": 893,
+            "event_count": 87,
+            "bytes": 192807
+          }
+        ],
+        "total_events": 87,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      }
+    }
+  },
+  "chunks": [
+    {
+      "file": "events_0001.jsonl",
+      "first_sequence": 1,
+      "last_sequence": 899,
+      "event_count": 9,
+      "bytes": 2440
+    }
+  ],
+  "storage_close_errors": [],
+  "storage_close_verified": true
+}
