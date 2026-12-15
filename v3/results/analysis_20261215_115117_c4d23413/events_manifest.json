@@ -1,0 +1,152 @@
+{
+  "session_id": "c4d2341337e84be1aedd63b9930490c9",
+  "lossless_raw_events": true,
+  "aggregation_or_drop_in_raw_stream": false,
+  "chunking_enabled": true,
+  "max_bytes": 614400,
+  "max_events": 0,
+  "chunk_size_policy": "614400 byte limit; max_events disabled by default",
+  "total_chunks": 1,
+  "total_events": 1197,
+  "root_event_count": 14,
+  "page_attributed_event_count": 1183,
+  "root_stream_contains_page_event_copies": false,
+  "site_page_event_files": {
+    "mimitv19.com": {
+      "shplay.php__7c1f87bf62": [
+        "sites\\mimitv19.com\\shplay.php__7c1f87bf62\\events_0001.jsonl"
+      ],
+      "show.php__5d82417b0a": [
+        "sites\\mimitv19.com\\show.php__5d82417b0a\\events_0001.jsonl",
+        "sites\\mimitv19.com\\show.php__5d82417b0a\\events_0002.jsonl"
+      ],
+      "shplay.php__77ff4e2fc4": [
+        "sites\\mimitv19.com\\shplay.php__77ff4e2fc4\\events_0001.jsonl",
+        "sites\\mimitv19.com\\shplay.php__77ff4e2fc4\\events_0002.jsonl",
+        "sites\\mimitv19.com\\shplay.php__77ff4e2fc4\\events_0003.jsonl"
+      ]
+    },
+    "codicebusiness.shinystat.com": {
+      "cgi-bin_getcod.cgi__166a4b59fb": [
+        "sites\\codicebusiness.shinystat.com\\cgi-bin_getcod.cgi__166a4b59fb\\events_0001.jsonl"
+      ]
+    }
+  },
+  "site_page_event_chunks": {
+    "mimitv19.com": {
+      "shplay.php__7c1f87bf62": {
+        "page_url": "https://mimitv19.com/shplay.php?id=8556",
+        "chunks": [
+          "sites\\mimitv19.com\\shplay.php__7c1f87bf62\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\mimitv19.com\\shplay.php__7c1f87bf62\\events_0001.jsonl",
+            "first_sequence": 2,
+            "last_sequence": 74,
+            "event_count": 71,
+            "bytes": 86381
+          }
+        ],
+        "total_events": 71,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "show.php__5d82417b0a": {
+        "page_url": "https://mimitv19.com/show.php?tid=42&order_type=",
+        "chunks": [
+          "sites\\mimitv19.com\\show.php__5d82417b0a\\events_0001.jsonl",
+          "sites\\mimitv19.com\\show.php__5d82417b0a\\events_0002.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\mimitv19.com\\show.php__5d82417b0a\\events_0001.jsonl",
+            "first_sequence": 75,
+            "last_sequence": 403,
+            "event_count": 310,
+            "bytes": 614061
+          },
+          {
+            "file": "sites\\mimitv19.com\\show.php__5d82417b0a\\events_0002.jsonl",
+            "first_sequence": 404,
+            "last_sequence": 651,
+            "event_count": 240,
+            "bytes": 542996
+          }
+        ],
+        "total_events": 550,
+        "total_chunks": 2,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "shplay.php__77ff4e2fc4": {
+        "page_url": "https://mimitv19.com/shplay.php?id=8373",
+        "chunks": [
+          "sites\\mimitv19.com\\shplay.php__77ff4e2fc4\\events_0001.jsonl",
+          "sites\\mimitv19.com\\shplay.php__77ff4e2fc4\\events_0002.jsonl",
+          "sites\\mimitv19.com\\shplay.php__77ff4e2fc4\\events_0003.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\mimitv19.com\\shplay.php__77ff4e2fc4\\events_0001.jsonl",
+            "first_sequence": 646,
+            "last_sequence": 907,
+            "event_count": 259,
+            "bytes": 524122
+          },
+          {
+            "file": "sites\\mimitv19.com\\shplay.php__77ff4e2fc4\\events_0002.jsonl",
+            "first_sequence": 908,
+            "last_sequence": 1118,
+            "event_count": 211,
+            "bytes": 611966
+          },
+          {
+            "file": "sites\\mimitv19.com\\shplay.php__77ff4e2fc4\\events_0003.jsonl",
+            "first_sequence": 1119,
+            "last_sequence": 1191,
+            "event_count": 73,
+            "bytes": 379713
+          }
+        ],
+        "total_events": 543,
+        "total_chunks": 3,
+        "max_bytes": 614400,
+        "max_events": 0
+      }
+    },
+    "codicebusiness.shinystat.com": {
+      "cgi-bin_getcod.cgi__166a4b59fb": {
+        "page_url": "https://codicebusiness.shinystat.com/cgi-bin/getcod.cgi?IFSSA=yes&AFF=0&IDS=56082357&SSA=a2777f99fb614039a43df59180cb2931&RF=https%3A%2F%2Fmimitv19.com%2Fshplay.php%3Fid%3D8556&HR=https%3A%2F%2Fmimitv19.com%2Fshow.php%3Ftid%3D42%26order_type%3D&FV=1&UV=0&US=0&NV=0&RM=1741351740",
+        "chunks": [
+          "sites\\codicebusiness.shinystat.com\\cgi-bin_getcod.cgi__166a4b59fb\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\codicebusiness.shinystat.com\\cgi-bin_getcod.cgi__166a4b59fb\\events_0001.jsonl",
+            "first_sequence": 298,
+            "last_sequence": 518,
+            "event_count": 19,
+            "bytes": 25529
+          }
+        ],
+        "total_events": 19,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      }
+    }
+  },
+  "chunks": [
+    {
+      "file": "events_0001.jsonl",
+      "first_sequence": 1,
+      "last_sequence": 1197,
+      "event_count": 14,
+      "bytes": 10124
+    }
+  ],
+  "storage_close_errors": [],
+  "storage_close_verified": true
+}

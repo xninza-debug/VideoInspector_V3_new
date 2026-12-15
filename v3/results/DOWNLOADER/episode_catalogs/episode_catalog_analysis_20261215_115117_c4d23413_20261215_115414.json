@@ -1,0 +1,47 @@
+{
+  "schema": "VideoInspector V3 episode download catalog v2",
+  "created_at_utc": "2026-12-15T02:54:14.956321+00:00",
+  "analysis_session": "analysis_20261215_115117_c4d23413",
+  "source_report": "G:\\VideoInspector_V3_Modular_V46\\VideoInspector_V3_Modular_V46\\results\\analysis_20261215_115117_c4d23413\\analysis\\separate_tab_analysis.json",
+  "episode_count": 1,
+  "mapped_episode_count": 0,
+  "unmapped_episode_count": 1,
+  "episodes": [
+    {
+      "episode_id": "EP0001",
+      "title": "영화",
+      "episode_number": 19,
+      "season": null,
+      "url": "https://mimitv19.com/show.php?tid=1&order_type=",
+      "page_key": "https://mimitv19.com/show.php",
+      "source_page": "https://mimitv19.com/shplay.php?id=8556",
+      "identity_status": "STRONG_CANDIDATE",
+      "source_event": {
+        "page_id": "page-00001",
+        "page_url": "https://mimitv19.com/shplay.php?id=8556",
+        "title": "사촌누나와 동거 (2017) - 무료 영화 드라마 예능 애니 OTT 다시보기 사이트 | 미미티비 - 티비 다시보기, 영화 다시보기, 드라마 다시보기",
+        "page_title": "사촌누나와 동거 (2017) - 무료 영화 드라마 예능 애니 OTT 다시보기 사이트 | 미미티비 - 티비 다시보기, 영화 다시보기, 드라마 다시보기",
+        "opener_page_id": null,
+        "opener_url": null,
+        "frame_id": "frame-000001",
+        "frame_url": "https://mimitv19.com/shplay.php?id=8556",
+        "is_main_frame": true,
+        "parent_frame_id": null,
+        "parent_frame_url": null,
+        "url": "https://mimitv19.com/show.php?tid=1&order_type=",
+        "label": "영화",
+        "context": "영화",
+        "episode_number_hint": 19,
+        "visible": true,
+        "discovery_method": "dom_anchor_with_parent_context",
+        "episode_identity_confirmed": false,
+        "episode_evidence_score": 3,
+        "episode_identity_status": "STRONG_CANDIDATE"
+      },
+      "media_mapping_status": "NOT_CAPTURED",
+      "media_candidates": []
+    }
+  ],
+  "mapping_rule": "Episode URL and observed media candidate page_url are matched by scheme/host/path; query strings are excluded from identity only. The original URLs remain preserved.",
+  "limitation": "An episode link without media observed on that episode page remains NOT_CAPTURED. Use the episode page scan workflow to open the page in the logged-in browser context and observe playback requests."
+}

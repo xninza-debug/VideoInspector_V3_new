@@ -1,0 +1,1365 @@
+{
+  "schema_version": "1.1",
+  "producer": "VideoInspector V3",
+  "build": "v21",
+  "overall_status": "REVIEW_REQUIRED",
+  "source_of_truth": "원본 events_*.jsonl 전체 파일. 이 보고서는 해당 파일을 분석기가 실제로 읽은 범위와 분석 결과를 기록함.",
+  "raw_file_coverage": {
+    "files_found": 30,
+    "files_read": 30,
+    "parsed_events": 6409,
+    "raw_bytes": 14547674,
+    "line_count_including_blank": 6409,
+    "file_details": [
+      {
+        "file": "events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 19960,
+        "line_count_including_blank": 20
+      },
+      {
+        "file": "sites\\cokcok33.com\\s2-e5__a3b98c2b97\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 102993,
+        "line_count_including_blank": 143
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-2026_06__82877b250c\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 614530,
+        "line_count_including_blank": 356
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-2026_06__82877b250c\\events_0002.jsonl",
+        "read_status": "READ",
+        "size_bytes": 584684,
+        "line_count_including_blank": 240
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-_-2025__59d29d6365\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 613073,
+        "line_count_including_blank": 353
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-_-2025__59d29d6365\\events_0002.jsonl",
+        "read_status": "READ",
+        "size_bytes": 609625,
+        "line_count_including_blank": 171
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-_-2025__59d29d6365\\events_0003.jsonl",
+        "read_status": "READ",
+        "size_bytes": 608237,
+        "line_count_including_blank": 172
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-_-2025__59d29d6365\\events_0004.jsonl",
+        "read_status": "READ",
+        "size_bytes": 262784,
+        "line_count_including_blank": 91
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-_-2025__6a884b5d78\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 614368,
+        "line_count_including_blank": 314
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-_-2025__6a884b5d78\\events_0002.jsonl",
+        "read_status": "READ",
+        "size_bytes": 435698,
+        "line_count_including_blank": 100
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-_-2026_2_-261207__02ab27dc99\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 612764,
+        "line_count_including_blank": 331
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-_-2026_2_-261207__02ab27dc99\\events_0002.jsonl",
+        "read_status": "READ",
+        "size_bytes": 614383,
+        "line_count_including_blank": 162
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-_-2026_2_-261207__02ab27dc99\\events_0003.jsonl",
+        "read_status": "READ",
+        "size_bytes": 382385,
+        "line_count_including_blank": 91
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-_-2026_4_-261214__28062a07a4\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 614667,
+        "line_count_including_blank": 345
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-_-2026_4_-261214__28062a07a4\\events_0002.jsonl",
+        "read_status": "READ",
+        "size_bytes": 612200,
+        "line_count_including_blank": 147
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-_-2026_4_-261214__28062a07a4\\events_0003.jsonl",
+        "read_status": "READ",
+        "size_bytes": 360799,
+        "line_count_including_blank": 86
+      },
+      {
+        "file": "sites\\mvking19.org\\video_365_-2020__e3f6fa5c32\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 545072,
+        "line_count_including_blank": 339
+      },
+      {
+        "file": "sites\\mvking19.org\\video_365_-2020__e3f6fa5c32\\events_0002.jsonl",
+        "read_status": "READ",
+        "size_bytes": 599596,
+        "line_count_including_blank": 160
+      },
+      {
+        "file": "sites\\mvking19.org\\video_365_-2020__e3f6fa5c32\\events_0003.jsonl",
+        "read_status": "READ",
+        "size_bytes": 610086,
+        "line_count_including_blank": 128
+      },
+      {
+        "file": "sites\\mvking19.org\\video_365_-2020__e3f6fa5c32\\events_0004.jsonl",
+        "read_status": "READ",
+        "size_bytes": 303862,
+        "line_count_including_blank": 123
+      },
+      {
+        "file": "sites\\mvking19.org\\video__5608fd2440\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 614655,
+        "line_count_including_blank": 357
+      },
+      {
+        "file": "sites\\mvking19.org\\video__5608fd2440\\events_0002.jsonl",
+        "read_status": "READ",
+        "size_bytes": 575134,
+        "line_count_including_blank": 340
+      },
+      {
+        "file": "sites\\mvking19.org\\video__d54a0c20f3\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 613418,
+        "line_count_including_blank": 400
+      },
+      {
+        "file": "sites\\mvking19.org\\video__d54a0c20f3\\events_0002.jsonl",
+        "read_status": "READ",
+        "size_bytes": 454936,
+        "line_count_including_blank": 277
+      },
+      {
+        "file": "sites\\mvking19.org\\video__e60c132c0c\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 609186,
+        "line_count_including_blank": 376
+      },
+      {
+        "file": "sites\\mvking19.org\\video__f93a1c7cf2\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 612863,
+        "line_count_including_blank": 352
+      },
+      {
+        "file": "sites\\mvking19.org\\video__f93a1c7cf2\\events_0002.jsonl",
+        "read_status": "READ",
+        "size_bytes": 117308,
+        "line_count_including_blank": 64
+      },
+      {
+        "file": "sites\\new-tab-page\\root__fa3357e8b4\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 284564,
+        "line_count_including_blank": 240
+      },
+      {
+        "file": "sites\\player-v2.pongping.top\\player_v3_eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIn0..bl-Ztft8KO9IRMTL.IgF_8Hv8lHN3__3eed231ebf\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 400353,
+        "line_count_including_blank": 58
+      },
+      {
+        "file": "sites\\player-v2.pongping.top\\player_v3_eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIn0..cg5QhVMZwc2UkA04.hbbnaQBNEulg__682d54d750\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 543491,
+        "line_count_including_blank": 73
+      }
+    ],
+    "parse_errors": []
+  },
+  "analysis_items": [
+    {
+      "item": "원본 JSONL 파일 읽기",
+      "status": "COMPLETE",
+      "files_found": 30,
+      "files_read": 30,
+      "events_parsed": 6409,
+      "bytes_read_from_files": 14547674,
+      "line_count_including_blank": 6409
+    },
+    {
+      "item": "JSON 파싱",
+      "status": "COMPLETE",
+      "errors": 0
+    },
+    {
+      "item": "이벤트 순서/중복 검증",
+      "status": "COMPLETE",
+      "sequence_gaps": 0,
+      "duplicate_sequence_values": 0,
+      "events_without_sequence": 0
+    },
+    {
+      "item": "네트워크 요청·응답 상관관계",
+      "status": "PARTIAL",
+      "requests": 1703,
+      "responses": 1701
+    },
+    {
+      "item": "플레이어 및 Manifest 분석",
+      "status": "COMPLETE",
+      "players": 12,
+      "manifest_count": 8,
+      "parsed_manifests": 8
+    },
+    {
+      "item": "실제 파일 바이트/무결성 검증",
+      "status": "NOT_PERFORMED",
+      "reason": "V19/V20 관찰 데이터에는 미디어 세그먼트 본문 및 완성 파일 바이트 검증이 포함되지 않음"
+    },
+    {
+      "item": "실제 다운로드 실행",
+      "status": "NOT_PERFORMED",
+      "reason": "분석 단계에서는 다운로드 실행 여부를 검증하지 않음"
+    }
+  ],
+  "event_integrity": {
+    "sequence_gaps": [],
+    "duplicate_sequences": [],
+    "events_without_sequence": 0
+  },
+  "media_summary": {
+    "category_counts": {
+      "MEDIA_MANIFEST": 8,
+      "MEDIA_SEGMENT": 38
+    },
+    "direct_file_candidates": 0,
+    "manifest_candidates": 8,
+    "segment_candidates": 38,
+    "media_data_candidates": 0,
+    "actual_download_tests": 0,
+    "video_file_details": [
+      {
+        "title_or_page_title": "휴머노이드 러브 (2025) - 본편 - 무비킹",
+        "file_name": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzMwNTIyMiwiZXhwIjoxNzk3MzA1NTIyLCJpZCI6NDA0MzA4LCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTEvMTUvMTE5ZTE4ZDYtOTkyYy00YWU3LThmYjktOTI3NjM0NjQ3ZjBlL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjAuMC4wLjApIn0.wCZ0wuEVxJXTUrtQr-6a0IrLFuLoimUWh2Vcpye4FmI",
+        "url": "https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzMwNTIyMiwiZXhwIjoxNzk3MzA1NTIyLCJpZCI6NDA0MzA4LCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTEvMTUvMTE5ZTE4ZDYtOTkyYy00YWU3LThmYjktOTI3NjM0NjQ3ZjBlL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjAuMC4wLjApIn0.wCZ0wuEVxJXTUrtQr-6a0IrLFuLoimUWh2Vcpye4FmI",
+        "url_path": "/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzMwNTIyMiwiZXhwIjoxNzk3MzA1NTIyLCJpZCI6NDA0MzA4LCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTEvMTUvMTE5ZTE4ZDYtOTkyYy00YWU3LThmYjktOTI3NjM0NjQ3ZjBlL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjAuMC4wLjApIn0.wCZ0wuEVxJXTUrtQr-6a0IrLFuLoimUWh2Vcpye4FmI",
+        "category": "MEDIA_MANIFEST",
+        "extension": ".wcz0wuevxjxturtqr-6a0irlfuloimuwh2vcpye4fmi",
+        "content_type": "application/vnd.apple.mpegurl",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-d56fbb40115cdb40",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "MANIFEST_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "365일 (2020) - 본편 - 무비킹",
+        "file_name": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzMwNTI0NCwiZXhwIjoxNzk3MzA1NTQ0LCJpZCI6MjkwMywicGF0aCI6Ii92aWRlb3MvMjAyMzA3LzI4LzY0YzNiMDM0OTU3MzI4NzhlZWE4NDNlZS9iYjlnZmMvaW5kZXgubTN1OCIsImlwIjoiMS4yMzkuMjQ0LjE0NCIsInVhIjoiQ2hyb21lKDE2MC4wLjAuMCkifQ.WM_YtxKTYgDzPkZixwrgH6xlEc9q6Nk6OQTjZ-GDvSk",
+        "url": "https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzMwNTI0NCwiZXhwIjoxNzk3MzA1NTQ0LCJpZCI6MjkwMywicGF0aCI6Ii92aWRlb3MvMjAyMzA3LzI4LzY0YzNiMDM0OTU3MzI4NzhlZWE4NDNlZS9iYjlnZmMvaW5kZXgubTN1OCIsImlwIjoiMS4yMzkuMjQ0LjE0NCIsInVhIjoiQ2hyb21lKDE2MC4wLjAuMCkifQ.WM_YtxKTYgDzPkZixwrgH6xlEc9q6Nk6OQTjZ-GDvSk",
+        "url_path": "/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzMwNTI0NCwiZXhwIjoxNzk3MzA1NTQ0LCJpZCI6MjkwMywicGF0aCI6Ii92aWRlb3MvMjAyMzA3LzI4LzY0YzNiMDM0OTU3MzI4NzhlZWE4NDNlZS9iYjlnZmMvaW5kZXgubTN1OCIsImlwIjoiMS4yMzkuMjQ0LjE0NCIsInVhIjoiQ2hyb21lKDE2MC4wLjAuMCkifQ.WM_YtxKTYgDzPkZixwrgH6xlEc9q6Nk6OQTjZ-GDvSk",
+        "category": "MEDIA_MANIFEST",
+        "extension": ".wm_ytxktygdzpkzixwrgh6xlec9q6nk6oqtjz-gdvsk",
+        "content_type": "application/vnd.apple.mpegurl",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-488204b2838ef65c",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "MANIFEST_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "365일 (2020) - 본편 - 무비킹",
+        "file_name": "indexBFe2dd508fAfEBFC.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexBFe2dd508fAfEBFC.ts",
+        "url_path": "/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexBFe2dd508fAfEBFC.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "application/octet-stream",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-488204b2838ef65c",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "WEAK_CANDIDATE",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "365일 (2020) - 본편 - 무비킹",
+        "file_name": "indexf5g3Gdg7E20b4CG2.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexf5g3Gdg7E20b4CG2.ts",
+        "url_path": "/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexf5g3Gdg7E20b4CG2.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "application/octet-stream",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-488204b2838ef65c",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "WEAK_CANDIDATE",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "365일 (2020) - 본편 - 무비킹",
+        "file_name": "index214f29EE8fba4cGG.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/index214f29EE8fba4cGG.ts",
+        "url_path": "/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/index214f29EE8fba4cGG.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "application/octet-stream",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-488204b2838ef65c",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "WEAK_CANDIDATE",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "365일 (2020) - 본편 - 무비킹",
+        "file_name": "indexAe090C4dGFF5F659.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexAe090C4dGFF5F659.ts",
+        "url_path": "/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexAe090C4dGFF5F659.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "application/octet-stream",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-488204b2838ef65c",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "WEAK_CANDIDATE",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "365일 (2020) - 본편 - 무비킹",
+        "file_name": "indexC47fc94DA09490bG.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexC47fc94DA09490bG.ts",
+        "url_path": "/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexC47fc94DA09490bG.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "application/octet-stream",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-488204b2838ef65c",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "WEAK_CANDIDATE",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": null,
+        "file_name": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzMwNTI0NiwiZXhwIjoxNzk3MzA1NTQ2LCJpZCI6MjkwMywicGF0aCI6Ii92aWRlb3MvMjAyMzA3LzI4LzY0YzNiMDM0OTU3MzI4NzhlZWE4NDNlZS9iYjlnZmMvaW5kZXgubTN1OCIsImlwIjoiMS4yMzkuMjQ0LjE0NCIsInVhIjoiQ2hyb21lKDE2MC4wLjAuMCkifQ.X5Iw3hBJtS7AX2ujfe98ifjS70Ccd4cVvcxeQT2tDSA",
+        "url": "https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzMwNTI0NiwiZXhwIjoxNzk3MzA1NTQ2LCJpZCI6MjkwMywicGF0aCI6Ii92aWRlb3MvMjAyMzA3LzI4LzY0YzNiMDM0OTU3MzI4NzhlZWE4NDNlZS9iYjlnZmMvaW5kZXgubTN1OCIsImlwIjoiMS4yMzkuMjQ0LjE0NCIsInVhIjoiQ2hyb21lKDE2MC4wLjAuMCkifQ.X5Iw3hBJtS7AX2ujfe98ifjS70Ccd4cVvcxeQT2tDSA",
+        "url_path": "/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzMwNTI0NiwiZXhwIjoxNzk3MzA1NTQ2LCJpZCI6MjkwMywicGF0aCI6Ii92aWRlb3MvMjAyMzA3LzI4LzY0YzNiMDM0OTU3MzI4NzhlZWE4NDNlZS9iYjlnZmMvaW5kZXgubTN1OCIsImlwIjoiMS4yMzkuMjQ0LjE0NCIsInVhIjoiQ2hyb21lKDE2MC4wLjAuMCkifQ.X5Iw3hBJtS7AX2ujfe98ifjS70Ccd4cVvcxeQT2tDSA",
+        "category": "MEDIA_MANIFEST",
+        "extension": ".x5iw3hbjts7ax2ujfe98ifjs70ccd4cvvcxeqt2tdsa",
+        "content_type": "application/vnd.apple.mpegurl",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-83060fea7047991e",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "MANIFEST_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": null,
+        "file_name": "indexBFe2dd508fAfEBFC.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexBFe2dd508fAfEBFC.ts",
+        "url_path": "/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexBFe2dd508fAfEBFC.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "application/octet-stream",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-83060fea7047991e",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "WEAK_CANDIDATE",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": null,
+        "file_name": "indexf5g3Gdg7E20b4CG2.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexf5g3Gdg7E20b4CG2.ts",
+        "url_path": "/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexf5g3Gdg7E20b4CG2.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "application/octet-stream",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-83060fea7047991e",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "WEAK_CANDIDATE",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": null,
+        "file_name": "index214f29EE8fba4cGG.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/index214f29EE8fba4cGG.ts",
+        "url_path": "/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/index214f29EE8fba4cGG.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "application/octet-stream",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-83060fea7047991e",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "WEAK_CANDIDATE",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": null,
+        "file_name": "indexAe090C4dGFF5F659.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexAe090C4dGFF5F659.ts",
+        "url_path": "/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexAe090C4dGFF5F659.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "application/octet-stream",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-83060fea7047991e",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "WEAK_CANDIDATE",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": null,
+        "file_name": "indexC47fc94DA09490bG.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexC47fc94DA09490bG.ts",
+        "url_path": "/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexC47fc94DA09490bG.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "application/octet-stream",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-83060fea7047991e",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "WEAK_CANDIDATE",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": null,
+        "file_name": "indexEGA450174603Ee4B.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexEGA450174603Ee4B.ts",
+        "url_path": "/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexEGA450174603Ee4B.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "application/octet-stream",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-83060fea7047991e",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "WEAK_CANDIDATE",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": null,
+        "file_name": "indexB4E9A67DGBCd95FA.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexB4E9A67DGBCd95FA.ts",
+        "url_path": "/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexB4E9A67DGBCd95FA.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "application/octet-stream",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-83060fea7047991e",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "WEAK_CANDIDATE",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "365일 (2020) - 본편 - 무비킹",
+        "file_name": "indexEGA450174603Ee4B.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexEGA450174603Ee4B.ts",
+        "url_path": "/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexEGA450174603Ee4B.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": null,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-488204b2838ef65c",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "WEAK_CANDIDATE",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "365일 (2020) - 본편 - 무비킹",
+        "file_name": "indexE3be8CEBdE156092.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexE3be8CEBdE156092.ts",
+        "url_path": "/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexE3be8CEBdE156092.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "application/octet-stream",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-488204b2838ef65c",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "WEAK_CANDIDATE",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "365일 (2020) - 본편 - 무비킹",
+        "file_name": "index649F4E2bF8ceBcCc.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/index649F4E2bF8ceBcCc.ts",
+        "url_path": "/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/index649F4E2bF8ceBcCc.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "application/octet-stream",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-488204b2838ef65c",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "WEAK_CANDIDATE",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "365일 (2020) - 본편 - 무비킹",
+        "file_name": "indexEDG504Da638G78ae.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexEDG504Da638G78ae.ts",
+        "url_path": "/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexEDG504Da638G78ae.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "application/octet-stream",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-488204b2838ef65c",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "WEAK_CANDIDATE",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "365일 (2020) - 본편 - 무비킹",
+        "file_name": "indexGFCDCB39384FEG63.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexGFCDCB39384FEG63.ts",
+        "url_path": "/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexGFCDCB39384FEG63.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "application/octet-stream",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-488204b2838ef65c",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "WEAK_CANDIDATE",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "365일 (2020) - 본편 - 무비킹",
+        "file_name": "index8g13C4061169e6dB.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/index8g13C4061169e6dB.ts",
+        "url_path": "/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/index8g13C4061169e6dB.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "application/octet-stream",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-488204b2838ef65c",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "WEAK_CANDIDATE",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "365일 (2020) - 본편 - 무비킹",
+        "file_name": "indexcdECgeA3C2b2eDF3.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexcdECgeA3C2b2eDF3.ts",
+        "url_path": "/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexcdECgeA3C2b2eDF3.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "application/octet-stream",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-488204b2838ef65c",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "WEAK_CANDIDATE",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "365일 (2020) - 본편 - 무비킹",
+        "file_name": "indexff37G20cEAg5eg1c.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexff37G20cEAg5eg1c.ts",
+        "url_path": "/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexff37G20cEAg5eg1c.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "application/octet-stream",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-488204b2838ef65c",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "WEAK_CANDIDATE",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "365일 (2020) - 본편 - 무비킹",
+        "file_name": "index761Gea8A8A35a4D5.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/index761Gea8A8A35a4D5.ts",
+        "url_path": "/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/index761Gea8A8A35a4D5.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "application/octet-stream",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-488204b2838ef65c",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "WEAK_CANDIDATE",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "365일 (2020) - 본편 - 무비킹",
+        "file_name": "index7d580dB06e91d9D1.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/index7d580dB06e91d9D1.ts",
+        "url_path": "/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/index7d580dB06e91d9D1.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "application/octet-stream",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-488204b2838ef65c",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "WEAK_CANDIDATE",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "365일 (2020) - 본편 - 무비킹",
+        "file_name": "index97CG7GA1CBaF4D60.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/index97CG7GA1CBaF4D60.ts",
+        "url_path": "/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/index97CG7GA1CBaF4D60.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "application/octet-stream",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-488204b2838ef65c",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "WEAK_CANDIDATE",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "365일 (2020) - 본편 - 무비킹",
+        "file_name": "index34c5DACC3CE0FeBg.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/index34c5DACC3CE0FeBg.ts",
+        "url_path": "/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/index34c5DACC3CE0FeBg.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "application/octet-stream",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-488204b2838ef65c",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "WEAK_CANDIDATE",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "365일 (2020) - 본편 - 무비킹",
+        "file_name": "indexfCGEggC8a3A977af.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexfCGEggC8a3A977af.ts",
+        "url_path": "/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexfCGEggC8a3A977af.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "application/octet-stream",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-488204b2838ef65c",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "WEAK_CANDIDATE",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "365일 (2020) - 본편 - 무비킹",
+        "file_name": "index0FFAeAa3EaE18eB4.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/index0FFAeAa3EaE18eB4.ts",
+        "url_path": "/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/index0FFAeAa3EaE18eB4.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "application/octet-stream",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-488204b2838ef65c",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "WEAK_CANDIDATE",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "365일 (2020) - 본편 - 무비킹",
+        "file_name": "index1fc06eadBDa8bf97.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/index1fc06eadBDa8bf97.ts",
+        "url_path": "/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/index1fc06eadBDa8bf97.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "application/octet-stream",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-488204b2838ef65c",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "WEAK_CANDIDATE",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "365일 (2020) - 본편 - 무비킹",
+        "file_name": "indexcbe5F8DB6ABCC5c4.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexcbe5F8DB6ABCC5c4.ts",
+        "url_path": "/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexcbe5F8DB6ABCC5c4.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "application/octet-stream",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-488204b2838ef65c",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "WEAK_CANDIDATE",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "365일 (2020) - 본편 - 무비킹",
+        "file_name": "index4ggcdg2Cc9GdEA70.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/index4ggcdg2Cc9GdEA70.ts",
+        "url_path": "/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/index4ggcdg2Cc9GdEA70.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "application/octet-stream",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-488204b2838ef65c",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "WEAK_CANDIDATE",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "365일 (2020) - 본편 - 무비킹",
+        "file_name": "index65g7D5C1d5598910.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/index65g7D5C1d5598910.ts",
+        "url_path": "/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/index65g7D5C1d5598910.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "application/octet-stream",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-488204b2838ef65c",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "WEAK_CANDIDATE",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "365일 (2020) - 본편 - 무비킹",
+        "file_name": "index19C68C5efEAdGaEB.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/index19C68C5efEAdGaEB.ts",
+        "url_path": "/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/index19C68C5efEAdGaEB.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "application/octet-stream",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-488204b2838ef65c",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "WEAK_CANDIDATE",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "365일 (2020) - 본편 - 무비킹",
+        "file_name": "indexe2b4F4GDFBfd9C2c.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexe2b4F4GDFBfd9C2c.ts",
+        "url_path": "/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexe2b4F4GDFBfd9C2c.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "application/octet-stream",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-488204b2838ef65c",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "WEAK_CANDIDATE",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "365일 (2020) - 본편 - 무비킹",
+        "file_name": "indexA1fA8ea3AfA97fC0.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexA1fA8ea3AfA97fC0.ts",
+        "url_path": "/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexA1fA8ea3AfA97fC0.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "application/octet-stream",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-488204b2838ef65c",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "WEAK_CANDIDATE",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "365일 (2020) - 본편 - 무비킹",
+        "file_name": "index28ff8cD442C6cgb4.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/index28ff8cD442C6cgb4.ts",
+        "url_path": "/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/index28ff8cD442C6cgb4.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "application/octet-stream",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-488204b2838ef65c",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "WEAK_CANDIDATE",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "365일 (2020) - 본편 - 무비킹",
+        "file_name": "index48BfEG86Ged65a1D.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/index48BfEG86Ged65a1D.ts",
+        "url_path": "/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/index48BfEG86Ged65a1D.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "application/octet-stream",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-488204b2838ef65c",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "WEAK_CANDIDATE",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "365일 (2020) - 본편 - 무비킹",
+        "file_name": "indexEca82F6922ba180E.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexEca82F6922ba180E.ts",
+        "url_path": "/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexEca82F6922ba180E.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "application/octet-stream",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-488204b2838ef65c",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "WEAK_CANDIDATE",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "365일 (2020) - 본편 - 무비킹",
+        "file_name": "index32dcCa3aD03gcCGD.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/index32dcCa3aD03gcCGD.ts",
+        "url_path": "/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/index32dcCa3aD03gcCGD.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "application/octet-stream",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-488204b2838ef65c",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "WEAK_CANDIDATE",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "365일 (2020) - 본편 - 무비킹",
+        "file_name": "indexFg288B5DbbDE74a4.ts",
+        "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexFg288B5DbbDE74a4.ts",
+        "url_path": "/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexFg288B5DbbDE74a4.ts",
+        "category": "MEDIA_SEGMENT",
+        "extension": ".ts",
+        "content_type": "application/octet-stream",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-488204b2838ef65c",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "WEAK_CANDIDATE",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "차라리 죽여 (2025) - 본편 - 무비킹",
+        "file_name": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzMwNTMxMSwiZXhwIjoxNzk3MzA1NjExLCJpZCI6MjEzNDExLCJwYXRoIjoiL3ZpZGVvcy8yMDI1MDMvMTUvOGQ1YzAyOGQtZmYzYS00Mzc5LTlkNTEtZjgwY2EzNmJhYWMyL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjAuMC4wLjApIn0.GcOMeI-QnUIQjcnHfAZYTy9S1J_0AofNeyjaa5BmEM0",
+        "url": "https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzMwNTMxMSwiZXhwIjoxNzk3MzA1NjExLCJpZCI6MjEzNDExLCJwYXRoIjoiL3ZpZGVvcy8yMDI1MDMvMTUvOGQ1YzAyOGQtZmYzYS00Mzc5LTlkNTEtZjgwY2EzNmJhYWMyL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjAuMC4wLjApIn0.GcOMeI-QnUIQjcnHfAZYTy9S1J_0AofNeyjaa5BmEM0",
+        "url_path": "/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzMwNTMxMSwiZXhwIjoxNzk3MzA1NjExLCJpZCI6MjEzNDExLCJwYXRoIjoiL3ZpZGVvcy8yMDI1MDMvMTUvOGQ1YzAyOGQtZmYzYS00Mzc5LTlkNTEtZjgwY2EzNmJhYWMyL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjAuMC4wLjApIn0.GcOMeI-QnUIQjcnHfAZYTy9S1J_0AofNeyjaa5BmEM0",
+        "category": "MEDIA_MANIFEST",
+        "extension": ".gcomei-qnuiqjcnhfazyty9s1j_0aofneyjaa5bmem0",
+        "content_type": "application/vnd.apple.mpegurl",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-d17b525e88ee1da2",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "MANIFEST_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": null,
+        "file_name": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzMwNTMxMywiZXhwIjoxNzk3MzA1NjEzLCJpZCI6MjEzNDExLCJwYXRoIjoiL3ZpZGVvcy8yMDI1MDMvMTUvOGQ1YzAyOGQtZmYzYS00Mzc5LTlkNTEtZjgwY2EzNmJhYWMyL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjAuMC4wLjApIn0.KIL76sxPnMNanBZ0hrilAzWvEheSKpKOkDl2OHRcdXc",
+        "url": "https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzMwNTMxMywiZXhwIjoxNzk3MzA1NjEzLCJpZCI6MjEzNDExLCJwYXRoIjoiL3ZpZGVvcy8yMDI1MDMvMTUvOGQ1YzAyOGQtZmYzYS00Mzc5LTlkNTEtZjgwY2EzNmJhYWMyL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjAuMC4wLjApIn0.KIL76sxPnMNanBZ0hrilAzWvEheSKpKOkDl2OHRcdXc",
+        "url_path": "/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzMwNTMxMywiZXhwIjoxNzk3MzA1NjEzLCJpZCI6MjEzNDExLCJwYXRoIjoiL3ZpZGVvcy8yMDI1MDMvMTUvOGQ1YzAyOGQtZmYzYS00Mzc5LTlkNTEtZjgwY2EzNmJhYWMyL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjAuMC4wLjApIn0.KIL76sxPnMNanBZ0hrilAzWvEheSKpKOkDl2OHRcdXc",
+        "category": "MEDIA_MANIFEST",
+        "extension": ".kil76sxpnmnanbz0hrilazwveheskpkokdl2ohrcdxc",
+        "content_type": "application/vnd.apple.mpegurl",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-cb26ce1aeee57997",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "MANIFEST_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "두번째 시그널 (2026) - 제4회 261214 - 무비킹",
+        "file_name": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzMwNTM4MywiZXhwIjoxNzk3MzA1NjgzLCJpZCI6NDE1MzQzLCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTIvMTUvMWM2NTI2ZTctNDBiZC00M2FjLWFjMDEtZDdjZWM3ZTA2NTkxL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjAuMC4wLjApIn0.vpOoiXaQWlIcRgHJNdKXBg1vxqETiFCGqz-ihP0lda0",
+        "url": "https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzMwNTM4MywiZXhwIjoxNzk3MzA1NjgzLCJpZCI6NDE1MzQzLCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTIvMTUvMWM2NTI2ZTctNDBiZC00M2FjLWFjMDEtZDdjZWM3ZTA2NTkxL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjAuMC4wLjApIn0.vpOoiXaQWlIcRgHJNdKXBg1vxqETiFCGqz-ihP0lda0",
+        "url_path": "/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzMwNTM4MywiZXhwIjoxNzk3MzA1NjgzLCJpZCI6NDE1MzQzLCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTIvMTUvMWM2NTI2ZTctNDBiZC00M2FjLWFjMDEtZDdjZWM3ZTA2NTkxL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjAuMC4wLjApIn0.vpOoiXaQWlIcRgHJNdKXBg1vxqETiFCGqz-ihP0lda0",
+        "category": "MEDIA_MANIFEST",
+        "extension": ".vpooixaqwlicrghjndkxbg1vxqetifcgqz-ihp0lda0",
+        "content_type": "application/vnd.apple.mpegurl",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-0a64e267e8c60b8a",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "MANIFEST_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "두번째 시그널 (2026) - 제2회 261207 - 무비킹",
+        "file_name": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzMwNTQwOSwiZXhwIjoxNzk3MzA1NzA5LCJpZCI6NDEzMDY5LCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTIvMDgvNDQ0ZjRiMGQtMzNjNi00ZGVhLWI4NTItOGU2NGI4ZWFkMzY2L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjAuMC4wLjApIn0.em3jTTN53uYvtpJA6GoPLmxBHamC97s-sUkAxghnv1k",
+        "url": "https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzMwNTQwOSwiZXhwIjoxNzk3MzA1NzA5LCJpZCI6NDEzMDY5LCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTIvMDgvNDQ0ZjRiMGQtMzNjNi00ZGVhLWI4NTItOGU2NGI4ZWFkMzY2L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjAuMC4wLjApIn0.em3jTTN53uYvtpJA6GoPLmxBHamC97s-sUkAxghnv1k",
+        "url_path": "/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzMwNTQwOSwiZXhwIjoxNzk3MzA1NzA5LCJpZCI6NDEzMDY5LCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTIvMDgvNDQ0ZjRiMGQtMzNjNi00ZGVhLWI4NTItOGU2NGI4ZWFkMzY2L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjAuMC4wLjApIn0.em3jTTN53uYvtpJA6GoPLmxBHamC97s-sUkAxghnv1k",
+        "category": "MEDIA_MANIFEST",
+        "extension": ".em3jttn53uyvtpja6goplmxbhamc97s-sukaxghnv1k",
+        "content_type": "application/vnd.apple.mpegurl",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-647e28b29a38285c",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "MANIFEST_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "동절기 (2026) - 제06회 - 무비킹",
+        "file_name": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzMwNTQ1NiwiZXhwIjoxNzk3MzA1NzU2LCJpZCI6NDE0MTgyLCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTIvMTEvMDNjYmRhNTAtNDVhZC00OTVhLTg1OTMtMGMxMWI1NWNkY2NiL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjAuMC4wLjApIn0.LO3Ntq2NWIfyn0iUXSl6YGMDp8l5llxnBmQob66kzK8",
+        "url": "https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzMwNTQ1NiwiZXhwIjoxNzk3MzA1NzU2LCJpZCI6NDE0MTgyLCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTIvMTEvMDNjYmRhNTAtNDVhZC00OTVhLTg1OTMtMGMxMWI1NWNkY2NiL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjAuMC4wLjApIn0.LO3Ntq2NWIfyn0iUXSl6YGMDp8l5llxnBmQob66kzK8",
+        "url_path": "/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzMwNTQ1NiwiZXhwIjoxNzk3MzA1NzU2LCJpZCI6NDE0MTgyLCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTIvMTEvMDNjYmRhNTAtNDVhZC00OTVhLTg1OTMtMGMxMWI1NWNkY2NiL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjAuMC4wLjApIn0.LO3Ntq2NWIfyn0iUXSl6YGMDp8l5llxnBmQob66kzK8",
+        "category": "MEDIA_MANIFEST",
+        "extension": ".lo3ntq2nwifyn0iuxsl6ygmdp8l5llxnbmqob66kzk8",
+        "content_type": "application/vnd.apple.mpegurl",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-b3d2ea20f66c566f",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "MANIFEST_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      }
+    ]
+  },
+  "issues_and_errors": [
+    {
+      "severity": "MEDIUM",
+      "issue": "REQUEST_WITHOUT_RESPONSE",
+      "count": 2,
+      "meaning": "요청은 기록됐지만 응답이 연결되지 않음",
+      "next_required": "실패 이벤트, 타임아웃, 탭 종료 및 수집 경계 이벤트 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 1766,
+      "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexEGA450174603Ee4B.ts",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 3472,
+      "url": "https://cdn-bm.pongping.top/videos/202503/15/8d5c028d-ff3a-4379-9d51-f80ca36baac2/segment_list_159.png",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 4788,
+      "url": "https://cdn-bm.pongping.top/videos/202612/15/1c6526e7-40bd-43ac-ac01-d7cec7e06591/segment_list_64.png",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 5319,
+      "url": "https://cdn-bm.pongping.top/videos/202612/08/444f4b0d-33c6-4dea-b852-8e64b8ead366/segment_list_5.png",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 6038,
+      "url": "https://cdn-bm.pongping.top/videos/202612/11/03cbda50-45ad-495a-8593-0c11b55cdccb/segment_list_57.png",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    }
+  ],
+  "site_protection_indicators": {
+    "detected": false,
+    "markers": [],
+    "events": []
+  },
+  "analysis_needed": [
+    {
+      "priority": "HIGH",
+      "current_evidence": "Manifest가 수집/파싱됨",
+      "missing_or_uncertain": "Manifest 선언 리소스 8485개 중 미관측 8271개; 응답 MIME은 바이트 서명 검증이 아님",
+      "next_data_needed": [
+        "선언된 하위 리소스 URL과 실제 네트워크 요청 대조",
+        "각 리소스의 상태·MIME·Content-Length·Content-Range",
+        "리다이렉트 및 요청 ID 연결 정보"
+      ],
+      "follow_on_checks": [
+        "미관측 리소스가 수집 시간 범위 밖인지 확인",
+        "세그먼트 순서와 플레이어/프레임 관계 확인",
+        "초기화 세그먼트 및 변형 스트림 관계 확인"
+      ]
+    },
+    {
+      "priority": "HIGH",
+      "current_evidence": "직접 파일형 MEDIA_FILE 후보가 관측되지 않음",
+      "missing_or_uncertain": "Manifest/세그먼트/확장자 없는 미디어 요청 형태일 수 있어 직접 파일명과 전체 크기 확정 불가",
+      "next_data_needed": [
+        "Manifest 하위 리소스 관측",
+        "응답 MIME 및 길이/범위 정보",
+        "플레이어 currentSrc와 네트워크 요청의 시간·프레임 연결"
+      ],
+      "follow_on_checks": [
+        "개별 리소스가 영상 본체인지 보조 데이터인지 분류",
+        "세그먼트 전체 집합과 총량 추정 가능 여부 검증"
+      ]
+    }
+  ],
+  "scope_notes": [
+    "다운로드 후보 점수/HTTP 응답 성공은 완전한 파일 다운로드 성공을 의미하지 않음.",
+    "Content-Length는 해당 응답의 크기이며 전체 영상 크기와 동일하다고 단정하지 않음.",
+    "HLS/DASH 세그먼트 크기의 합은 미관측 세그먼트·중복·암호화·컨테이너 오버헤드 때문에 전체 영상 크기와 다를 수 있음.",
+    "코덱·해상도·프레임레이트는 실제 미디어 바이트나 신뢰할 수 있는 메타데이터가 없으면 UNKNOWN으로 둠.",
+    "GOOD 수집 품질은 기본 이벤트 무결성만 뜻하며 모든 미디어 경로의 관측 완전성을 보장하지 않음."
+  ]
+}

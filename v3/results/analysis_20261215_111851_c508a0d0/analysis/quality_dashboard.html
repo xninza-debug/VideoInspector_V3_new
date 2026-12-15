@@ -1,0 +1,392 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><style>body{font-family:Arial,sans-serif;max-width:1400px;margin:28px auto;padding:0 18px;line-height:1.5}nav a{margin-right:18px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #bbb;padding:8px;text-align:left;vertical-align:top}.review{color:#9a5700}.pass{color:#16723b}.card{display:inline-block;padding:12px;margin:5px;border:1px solid #bbb;min-width:140px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f5f5f5;padding:12px}</style><body><nav><a href="quality_dashboard.html">전체 현황</a><a href="quality_verification.html">기능 검증</a><a href="quality_improvements.html">보완 과제</a><a href="separate_tab_analysis.html">독립 탭/회차 분석</a><a href="request_context_audit.html">요청 맥락 진단</a><a href="download_failure_analysis.html">다운로드 실패 분석</a><a href="report.html">기존 분석</a></nav><h1>V43 전체 현황</h1><div class="card"><b>이벤트</b><br>825</div><div class="card"><b>미디어 후보</b><br>2</div><div class="card"><b>검증 항목</b><br>17</div><div class="card"><b>검토 필요</b><br>2</div><div class="card"><b>보완 과제</b><br>3</div><h2>분석 분포</h2><pre>{
+  &quot;category&quot;: {
+    &quot;MEDIA_MANIFEST&quot;: 1,
+    &quot;SCRIPT&quot;: 1
+  },
+  &quot;protection&quot;: {
+    &quot;NOT_ATTACHED&quot;: 2
+  }
+}</pre><h2>다운로드 배치 처리 현황</h2><p>사용자 제외(SKIPPED_BY_USER)는 실패가 아닌 의도적 제외로 분리합니다.</p><pre>{
+  &quot;batches&quot;: [
+    {
+      &quot;path&quot;: &quot;G:\\VideoInspector_V3_Modular_V46\\VideoInspector_V3_Modular_V46\\downloads\\_batches\\download_batch_261215_114942_01.json&quot;,
+      &quot;batch_number&quot;: 1,
+      &quot;candidate_count&quot;: 3,
+      &quot;excluded_by_user_count&quot;: 0,
+      &quot;success_count&quot;: 0,
+      &quot;other_or_failed_count&quot;: 3,
+      &quot;items&quot;: [
+        {
+          &quot;site&quot;: &quot;mimitv19.com&quot;,
+          &quot;page_title&quot;: &quot;바람난 아내 - 무료 영화 드라마 예능 애니 OTT 다시보기 사이트 | 미미티비 - 티비 다시보기, 영화 다시보기, 드라마 다시보기&quot;,
+          &quot;page_url&quot;: &quot;https://mimitv19.com/shplay.php?id=8571&quot;,
+          &quot;media_host&quot;: &quot;wiselife.blog&quot;,
+          &quot;media_url&quot;: &quot;https://wiselife.blog/hls/6b1fbd739c8ee3aae5880610.m3u8?t=6b20a902&amp;n=DsrzbR2suh9pfFF0vzC1eQf4iR8RgYIX&amp;s=1310dd694aa30fc0823e08ef5c21e708&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261215_114152_67465708&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261215_114152_67465708&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_FAILED&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;FileNotFoundError: [Errno 2] No such file or directory: &#x27;G:\\\\VideoInspector_V3_Modular_V46\\\\VideoInspector_V3_Modular_V46\\\\downloads\\\\analysis_20261215_114152_67465708\\\\mimitv19.com\\\\바람난 아내 - 무료 영화 드라마 예능 애니 OTT 다시보기 사이트 _ 미미티비 - 티비 다시보기, 영화 다시보기, 드라마 다시보기__001\\\\바람난 아내 - 무료 영화 드라마 예능 애니 OTT 다시보기 사이트 _ 미미티비 - 티비 다시보기, 영화 다시보기, 드라마 다시보기.ts.part&#x27;&quot;
+        },
+        {
+          &quot;site&quot;: &quot;mimitv19.com&quot;,
+          &quot;page_title&quot;: &quot;블랙머니 - 무료 영화 드라마 예능 애니 OTT 다시보기 사이트 | 미미티비 - 티비 다시보기, 영화 다시보기, 드라마 다시보기&quot;,
+          &quot;page_url&quot;: &quot;https://mimitv19.com/shplay.php?id=8567&quot;,
+          &quot;media_host&quot;: &quot;wiselife.blog&quot;,
+          &quot;media_url&quot;: &quot;https://wiselife.blog/hls/6b1ed63d9c8ee3aae58805fb.m3u8?t=6b20a3c6&amp;n=fxn3AEUtpvVPm09ZWnT2Ez7g35QdvUsy&amp;s=1743497c6d1523819b2d6aaacd673eff&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261215_111851_c508a0d0&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261215_111851_c508a0d0&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_FAILED&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;FileNotFoundError: [Errno 2] No such file or directory: &#x27;G:\\\\VideoInspector_V3_Modular_V46\\\\VideoInspector_V3_Modular_V46\\\\downloads\\\\analysis_20261215_111851_c508a0d0\\\\mimitv19.com\\\\블랙머니 - 무료 영화 드라마 예능 애니 OTT 다시보기 사이트 _ 미미티비 - 티비 다시보기, 영화 다시보기, 드라마 다시보기__002\\\\블랙머니 - 무료 영화 드라마 예능 애니 OTT 다시보기 사이트 _ 미미티비 - 티비 다시보기, 영화 다시보기, 드라마 다시보기.ts.part&#x27;&quot;
+        },
+        {
+          &quot;site&quot;: &quot;mimitv19.com&quot;,
+          &quot;page_title&quot;: &quot;사촌누나와 동거 (2017) - 무료 영화 드라마 예능 애니 OTT 다시보기 사이트 | 미미티비 - 티비 다시보기, 영화 다시보기, 드라마 다시보기&quot;,
+          &quot;page_url&quot;: &quot;https://mimitv19.com/shplay.php?id=8556&quot;,
+          &quot;media_host&quot;: &quot;wiselife.blog&quot;,
+          &quot;media_url&quot;: &quot;https://wiselife.blog/hls/6b1d359e9c8ee3aae5880571.m3u8?t=6b20a91d&amp;n=Pnpy3LPRkcmZ8zeBoEEozV8GXlb4pT6h&amp;s=594d769fadaaaddbd3a3910ba7873010&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261215_114152_67465708&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261215_114152_67465708&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_FAILED&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;FileNotFoundError: [Errno 2] No such file or directory: &#x27;G:\\\\VideoInspector_V3_Modular_V46\\\\VideoInspector_V3_Modular_V46\\\\downloads\\\\analysis_20261215_114152_67465708\\\\mimitv19.com\\\\사촌누나와 동거 (2017) - 무료 영화 드라마 예능 애니 OTT 다시보기 사이트 _ 미미티비 - 티비 다시보기, 영화 다시보기, 드라마 다시보기__003\\\\사촌누나와 동거 (2017) - 무료 영화 드라마 예능 애니 OTT 다시보기 사이트 _ 미미티비 - 티비 다시보기, 영화 다시보기, 드라마 다시보기.ts.part&#x27;&quot;
+        }
+      ]
+    },
+    {
+      &quot;path&quot;: &quot;G:\\VideoInspector_V3_Modular_V46\\VideoInspector_V3_Modular_V46\\downloads\\_batches\\download_batch_261215_115801_01.json&quot;,
+      &quot;batch_number&quot;: 1,
+      &quot;candidate_count&quot;: 3,
+      &quot;excluded_by_user_count&quot;: 3,
+      &quot;success_count&quot;: 0,
+      &quot;other_or_failed_count&quot;: 3,
+      &quot;items&quot;: [
+        {
+          &quot;site&quot;: &quot;mimitv19.com&quot;,
+          &quot;page_title&quot;: &quot;바람난 아내 - 무료 영화 드라마 예능 애니 OTT 다시보기 사이트 | 미미티비 - 티비 다시보기, 영화 다시보기, 드라마 다시보기&quot;,
+          &quot;page_url&quot;: &quot;https://mimitv19.com/shplay.php?id=8571&quot;,
+          &quot;media_host&quot;: &quot;wiselife.blog&quot;,
+          &quot;media_url&quot;: &quot;https://wiselife.blog/hls/6b1fbd739c8ee3aae5880610.m3u8?t=6b20a902&amp;n=DsrzbR2suh9pfFF0vzC1eQf4iR8RgYIX&amp;s=1310dd694aa30fc0823e08ef5c21e708&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261215_114152_67465708&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261215_114152_67465708&quot;
+          ],
+          &quot;status&quot;: &quot;SKIPPED_BY_USER&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;사용자가 선택 메뉴에서 제외한 후보&quot;
+        },
+        {
+          &quot;site&quot;: &quot;mimitv19.com&quot;,
+          &quot;page_title&quot;: &quot;블랙머니 - 무료 영화 드라마 예능 애니 OTT 다시보기 사이트 | 미미티비 - 티비 다시보기, 영화 다시보기, 드라마 다시보기&quot;,
+          &quot;page_url&quot;: &quot;https://mimitv19.com/shplay.php?id=8567&quot;,
+          &quot;media_host&quot;: &quot;wiselife.blog&quot;,
+          &quot;media_url&quot;: &quot;https://wiselife.blog/hls/6b1ed63d9c8ee3aae58805fb.m3u8?t=6b20a3c6&amp;n=fxn3AEUtpvVPm09ZWnT2Ez7g35QdvUsy&amp;s=1743497c6d1523819b2d6aaacd673eff&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261215_111851_c508a0d0&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261215_111851_c508a0d0&quot;
+          ],
+          &quot;status&quot;: &quot;SKIPPED_BY_USER&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;사용자가 선택 메뉴에서 제외한 후보&quot;
+        },
+        {
+          &quot;site&quot;: &quot;mimitv19.com&quot;,
+          &quot;page_title&quot;: &quot;사촌누나와 동거 (2017) - 무료 영화 드라마 예능 애니 OTT 다시보기 사이트 | 미미티비 - 티비 다시보기, 영화 다시보기, 드라마 다시보기&quot;,
+          &quot;page_url&quot;: &quot;https://mimitv19.com/shplay.php?id=8556&quot;,
+          &quot;media_host&quot;: &quot;wiselife.blog&quot;,
+          &quot;media_url&quot;: &quot;https://wiselife.blog/hls/6b1d359e9c8ee3aae5880571.m3u8?t=6b20a91d&amp;n=Pnpy3LPRkcmZ8zeBoEEozV8GXlb4pT6h&amp;s=594d769fadaaaddbd3a3910ba7873010&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261215_114152_67465708&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261215_114152_67465708&quot;
+          ],
+          &quot;status&quot;: &quot;SKIPPED_BY_USER&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;사용자가 선택 메뉴에서 제외한 후보&quot;
+        },
+        {
+          &quot;site&quot;: &quot;mimitv19.com&quot;,
+          &quot;page_title&quot;: &quot;문무 - 무료 영화 드라마 예능 애니 OTT 다시보기 사이트 | 미미티비 - 티비 다시보기, 영화 다시보기, 드라마 다시보기&quot;,
+          &quot;page_url&quot;: &quot;https://mimitv19.com/shplay.php?id=8373&quot;,
+          &quot;media_host&quot;: &quot;wiselife.blog&quot;,
+          &quot;media_url&quot;: &quot;https://wiselife.blog/hls/6b1ea8989c8ee3aae58805d8.m3u8?t=6b20ab47&amp;n=iO8NDc9no4OY3Ecz13qAPIaHSYYz0X7T&amp;s=7abdc5c0153327e307459eb63db80c0b&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261215_115117_c4d23413&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261215_115117_c4d23413&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_FAILED&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;FileNotFoundError: [Errno 2] No such file or directory: &#x27;G:\\\\VideoInspector_V3_Modular_V46\\\\VideoInspector_V3_Modular_V46\\\\downloads\\\\analysis_20261215_115117_c4d23413\\\\mimitv19.com\\\\문무 - 무료 영화 드라마 예능 애니 OTT 다시보기 사이트 _ 미미티비 - 티비 다시보기, 영화 다시보기, 드라마 다시보기__001\\\\문무 - 무료 영화 드라마 예능 애니 OTT 다시보기 사이트 _ 미미티비 - 티비 다시보기, 영화 다시보기, 드라마 다시보기.ts.part&#x27;&quot;
+        },
+        {
+          &quot;site&quot;: &quot;mimitv19.com&quot;,
+          &quot;page_title&quot;: &quot;문무 - 무료 영화 드라마 예능 애니 OTT 다시보기 사이트 | 미미티비 - 티비 다시보기, 영화 다시보기, 드라마 다시보기&quot;,
+          &quot;page_url&quot;: &quot;https://mimitv19.com/shplay.php?id=8373&quot;,
+          &quot;media_host&quot;: &quot;wiselife.blog&quot;,
+          &quot;media_url&quot;: &quot;https://wiselife.blog/hls/6b15681d9c8ee3aae58803bf.m3u8?t=6b20ab63&amp;n=Lh1JtgcIr1j8tEDAQjG9lqQViY7OQUiW&amp;s=e52e7a95a921c7c1a602c54976845af1&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261215_115117_c4d23413&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261215_115117_c4d23413&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_FAILED&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;FileNotFoundError: [Errno 2] No such file or directory: &#x27;G:\\\\VideoInspector_V3_Modular_V46\\\\VideoInspector_V3_Modular_V46\\\\downloads\\\\analysis_20261215_115117_c4d23413\\\\mimitv19.com\\\\문무 - 무료 영화 드라마 예능 애니 OTT 다시보기 사이트 _ 미미티비 - 티비 다시보기, 영화 다시보기, 드라마 다시보기__002\\\\문무 - 무료 영화 드라마 예능 애니 OTT 다시보기 사이트 _ 미미티비 - 티비 다시보기, 영화 다시보기, 드라마 다시보기.ts.part&#x27;&quot;
+        },
+        {
+          &quot;site&quot;: &quot;mimitv19.com&quot;,
+          &quot;page_title&quot;: &quot;문무 - 무료 영화 드라마 예능 애니 OTT 다시보기 사이트 | 미미티비 - 티비 다시보기, 영화 다시보기, 드라마 다시보기&quot;,
+          &quot;page_url&quot;: &quot;https://mimitv19.com/shplay.php?id=8373&quot;,
+          &quot;media_host&quot;: &quot;wiselife.blog&quot;,
+          &quot;media_url&quot;: &quot;https://wiselife.blog/hls/6b0c6f119c8ee3aae588019a.m3u8?t=6b20ab7c&amp;n=j1gb2UE8ItaCp3gMNpflJH5MMLbFzW0Y&amp;s=4279590d110b0685dab008cdffd6e116&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261215_115117_c4d23413&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261215_115117_c4d23413&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_FAILED&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;FileNotFoundError: [Errno 2] No such file or directory: &#x27;G:\\\\VideoInspector_V3_Modular_V46\\\\VideoInspector_V3_Modular_V46\\\\downloads\\\\analysis_20261215_115117_c4d23413\\\\mimitv19.com\\\\문무 - 무료 영화 드라마 예능 애니 OTT 다시보기 사이트 _ 미미티비 - 티비 다시보기, 영화 다시보기, 드라마 다시보기__003\\\\문무 - 무료 영화 드라마 예능 애니 OTT 다시보기 사이트 _ 미미티비 - 티비 다시보기, 영화 다시보기, 드라마 다시보기.ts.part&#x27;&quot;
+        }
+      ]
+    },
+    {
+      &quot;path&quot;: &quot;G:\\VideoInspector_V3_Modular_V46\\VideoInspector_V3_Modular_V46\\downloads\\_batches\\download_batch_261215_123646_01.json&quot;,
+      &quot;batch_number&quot;: 1,
+      &quot;candidate_count&quot;: 8,
+      &quot;excluded_by_user_count&quot;: 6,
+      &quot;success_count&quot;: 0,
+      &quot;other_or_failed_count&quot;: 8,
+      &quot;items&quot;: [
+        {
+          &quot;site&quot;: &quot;mimitv19.com&quot;,
+          &quot;page_title&quot;: &quot;바람난 아내 - 무료 영화 드라마 예능 애니 OTT 다시보기 사이트 | 미미티비 - 티비 다시보기, 영화 다시보기, 드라마 다시보기&quot;,
+          &quot;page_url&quot;: &quot;https://mimitv19.com/shplay.php?id=8571&quot;,
+          &quot;media_host&quot;: &quot;wiselife.blog&quot;,
+          &quot;media_url&quot;: &quot;https://wiselife.blog/hls/6b1fbd739c8ee3aae5880610.m3u8?t=6b20a902&amp;n=DsrzbR2suh9pfFF0vzC1eQf4iR8RgYIX&amp;s=1310dd694aa30fc0823e08ef5c21e708&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261215_114152_67465708&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261215_114152_67465708&quot;
+          ],
+          &quot;status&quot;: &quot;SKIPPED_BY_USER&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;사용자가 선택 메뉴에서 제외한 후보&quot;
+        },
+        {
+          &quot;site&quot;: &quot;mimitv19.com&quot;,
+          &quot;page_title&quot;: &quot;문무 - 무료 영화 드라마 예능 애니 OTT 다시보기 사이트 | 미미티비 - 티비 다시보기, 영화 다시보기, 드라마 다시보기&quot;,
+          &quot;page_url&quot;: &quot;https://mimitv19.com/shplay.php?id=8373&quot;,
+          &quot;media_host&quot;: &quot;wiselife.blog&quot;,
+          &quot;media_url&quot;: &quot;https://wiselife.blog/hls/6b1ea8989c8ee3aae58805d8.m3u8?t=6b20ab47&amp;n=iO8NDc9no4OY3Ecz13qAPIaHSYYz0X7T&amp;s=7abdc5c0153327e307459eb63db80c0b&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261215_115117_c4d23413&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261215_115117_c4d23413&quot;
+          ],
+          &quot;status&quot;: &quot;SKIPPED_BY_USER&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;사용자가 선택 메뉴에서 제외한 후보&quot;
+        },
+        {
+          &quot;site&quot;: &quot;mimitv19.com&quot;,
+          &quot;page_title&quot;: &quot;문무 - 무료 영화 드라마 예능 애니 OTT 다시보기 사이트 | 미미티비 - 티비 다시보기, 영화 다시보기, 드라마 다시보기&quot;,
+          &quot;page_url&quot;: &quot;https://mimitv19.com/shplay.php?id=8373&quot;,
+          &quot;media_host&quot;: &quot;wiselife.blog&quot;,
+          &quot;media_url&quot;: &quot;https://wiselife.blog/hls/6b15681d9c8ee3aae58803bf.m3u8?t=6b20ab63&amp;n=Lh1JtgcIr1j8tEDAQjG9lqQViY7OQUiW&amp;s=e52e7a95a921c7c1a602c54976845af1&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261215_115117_c4d23413&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261215_115117_c4d23413&quot;
+          ],
+          &quot;status&quot;: &quot;SKIPPED_BY_USER&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;사용자가 선택 메뉴에서 제외한 후보&quot;
+        },
+        {
+          &quot;site&quot;: &quot;mimitv19.com&quot;,
+          &quot;page_title&quot;: &quot;문무 - 무료 영화 드라마 예능 애니 OTT 다시보기 사이트 | 미미티비 - 티비 다시보기, 영화 다시보기, 드라마 다시보기&quot;,
+          &quot;page_url&quot;: &quot;https://mimitv19.com/shplay.php?id=8373&quot;,
+          &quot;media_host&quot;: &quot;wiselife.blog&quot;,
+          &quot;media_url&quot;: &quot;https://wiselife.blog/hls/6b0c6f119c8ee3aae588019a.m3u8?t=6b20ab7c&amp;n=j1gb2UE8ItaCp3gMNpflJH5MMLbFzW0Y&amp;s=4279590d110b0685dab008cdffd6e116&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261215_115117_c4d23413&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261215_115117_c4d23413&quot;
+          ],
+          &quot;status&quot;: &quot;SKIPPED_BY_USER&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;사용자가 선택 메뉴에서 제외한 후보&quot;
+        },
+        {
+          &quot;site&quot;: &quot;mimitv19.com&quot;,
+          &quot;page_title&quot;: &quot;블랙머니 - 무료 영화 드라마 예능 애니 OTT 다시보기 사이트 | 미미티비 - 티비 다시보기, 영화 다시보기, 드라마 다시보기&quot;,
+          &quot;page_url&quot;: &quot;https://mimitv19.com/shplay.php?id=8567&quot;,
+          &quot;media_host&quot;: &quot;wiselife.blog&quot;,
+          &quot;media_url&quot;: &quot;https://wiselife.blog/hls/6b1ed63d9c8ee3aae58805fb.m3u8?t=6b20a3c6&amp;n=fxn3AEUtpvVPm09ZWnT2Ez7g35QdvUsy&amp;s=1743497c6d1523819b2d6aaacd673eff&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261215_111851_c508a0d0&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261215_111851_c508a0d0&quot;
+          ],
+          &quot;status&quot;: &quot;SKIPPED_BY_USER&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;사용자가 선택 메뉴에서 제외한 후보&quot;
+        },
+        {
+          &quot;site&quot;: &quot;mimitv19.com&quot;,
+          &quot;page_title&quot;: &quot;사촌누나와 동거 (2017) - 무료 영화 드라마 예능 애니 OTT 다시보기 사이트 | 미미티비 - 티비 다시보기, 영화 다시보기, 드라마 다시보기&quot;,
+          &quot;page_url&quot;: &quot;https://mimitv19.com/shplay.php?id=8556&quot;,
+          &quot;media_host&quot;: &quot;wiselife.blog&quot;,
+          &quot;media_url&quot;: &quot;https://wiselife.blog/hls/6b1d359e9c8ee3aae5880571.m3u8?t=6b20a91d&amp;n=Pnpy3LPRkcmZ8zeBoEEozV8GXlb4pT6h&amp;s=594d769fadaaaddbd3a3910ba7873010&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261215_114152_67465708&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261215_114152_67465708&quot;
+          ],
+          &quot;status&quot;: &quot;SKIPPED_BY_USER&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;사용자가 선택 메뉴에서 제외한 후보&quot;
+        },
+        {
+          &quot;site&quot;: &quot;mvking19.org&quot;,
+          &quot;page_title&quot;: &quot;휴머노이드 러브 (2025) - 본편 - 무비킹&quot;,
+          &quot;page_url&quot;: &quot;https://mvking19.org/video/%ED%9C%B4%EB%A8%B8%EB%85%B8%EC%9D%B4%EB%93%9C-%EB%9F%AC%EB%B8%8C-2025/%EB%B3%B8%ED%8E%B8&quot;,
+          &quot;media_host&quot;: &quot;player.pongping.top&quot;,
+          &quot;media_url&quot;: &quot;https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzMwNTIyMiwiZXhwIjoxNzk3MzA1NTIyLCJpZCI6NDA0MzA4LCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTEvMTUvMTE5ZTE4ZDYtOTkyYy00YWU3LThmYjktOTI3NjM0NjQ3ZjBlL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjAuMC4wLjApIn0.wCZ0wuEVxJXTUrtQr-6a0IrLFuLoimUWh2Vcpye4FmI&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261215_122612_b18b161f&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261215_122612_b18b161f&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_BLOCKED&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 403: Forbidden&quot;
+        },
+        {
+          &quot;site&quot;: &quot;mvking19.org&quot;,
+          &quot;page_title&quot;: &quot;365일 (2020) - 본편 - 무비킹&quot;,
+          &quot;page_url&quot;: &quot;https://mvking19.org/video/365%EC%9D%BC-2020/%EB%B3%B8%ED%8E%B8&quot;,
+          &quot;media_host&quot;: &quot;player.pongping.top&quot;,
+          &quot;media_url&quot;: &quot;https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzMwNTI0NCwiZXhwIjoxNzk3MzA1NTQ0LCJpZCI6MjkwMywicGF0aCI6Ii92aWRlb3MvMjAyMzA3LzI4LzY0YzNiMDM0OTU3MzI4NzhlZWE4NDNlZS9iYjlnZmMvaW5kZXgubTN1OCIsImlwIjoiMS4yMzkuMjQ0LjE0NCIsInVhIjoiQ2hyb21lKDE2MC4wLjAuMCkifQ.WM_YtxKTYgDzPkZixwrgH6xlEc9q6Nk6OQTjZ-GDvSk&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261215_122612_b18b161f&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261215_122612_b18b161f&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_BLOCKED&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 403: Forbidden&quot;
+        },
+        {
+          &quot;site&quot;: &quot;player-v2.pongping.top&quot;,
+          &quot;page_title&quot;: &quot;영상 후보 9&quot;,
+          &quot;page_url&quot;: &quot;https://player-v2.pongping.top/player/v3/eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIn0..cg5QhVMZwc2UkA04.hbbnaQBNEulgYuBMH3XSXZUWuAKbX0j7A6niYeIsmW8fp-bAD4z7Uhe_qKwNra0CSVocjLqv25eYXqI1uEgHOWVvOs5XicVvxxBeYMTGD7dg_TByCbesAgXkCzs2IR3RtAH4l4ACv-Cmomtb1XAgcVRv9mcDzcp0_l9DxejyvJbRvW-73ZQ44qYWaSL8JiV45BV28XvYYBqy6oJVrQ.nbhB_LI8t-c1Y33d20_w-w&quot;,
+          &quot;media_host&quot;: &quot;player.pongping.top&quot;,
+          &quot;media_url&quot;: &quot;https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzMwNTI0NiwiZXhwIjoxNzk3MzA1NTQ2LCJpZCI6MjkwMywicGF0aCI6Ii92aWRlb3MvMjAyMzA3LzI4LzY0YzNiMDM0OTU3MzI4NzhlZWE4NDNlZS9iYjlnZmMvaW5kZXgubTN1OCIsImlwIjoiMS4yMzkuMjQ0LjE0NCIsInVhIjoiQ2hyb21lKDE2MC4wLjAuMCkifQ.X5Iw3hBJtS7AX2ujfe98ifjS70Ccd4cVvcxeQT2tDSA&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261215_122612_b18b161f&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261215_122612_b18b161f&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_BLOCKED&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 403: Forbidden&quot;
+        },
+        {
+          &quot;site&quot;: &quot;mvking19.org&quot;,
+          &quot;page_title&quot;: &quot;차라리 죽여 (2025) - 본편 - 무비킹&quot;,
+          &quot;page_url&quot;: &quot;https://mvking19.org/video/%EC%B0%A8%EB%9D%BC%EB%A6%AC-%EC%A3%BD%EC%97%AC-2025/%EB%B3%B8%ED%8E%B8&quot;,
+          &quot;media_host&quot;: &quot;player.pongping.top&quot;,
+          &quot;media_url&quot;: &quot;https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzMwNTMxMSwiZXhwIjoxNzk3MzA1NjExLCJpZCI6MjEzNDExLCJwYXRoIjoiL3ZpZGVvcy8yMDI1MDMvMTUvOGQ1YzAyOGQtZmYzYS00Mzc5LTlkNTEtZjgwY2EzNmJhYWMyL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjAuMC4wLjApIn0.GcOMeI-QnUIQjcnHfAZYTy9S1J_0AofNeyjaa5BmEM0&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261215_122612_b18b161f&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261215_122612_b18b161f&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_BLOCKED&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 403: Forbidden&quot;
+        },
+        {
+          &quot;site&quot;: &quot;player-v2.pongping.top&quot;,
+          &quot;page_title&quot;: &quot;영상 후보 11&quot;,
+          &quot;page_url&quot;: &quot;https://player-v2.pongping.top/player/v3/eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIn0..bl-Ztft8KO9IRMTL.IgF_8Hv8lHN38sNvvsuB_kAxbUYXliNQxLMymTN6qLgPzJIzljT5vMfUDqYidh-Zwmtff9dICCLGF4Yoh7d3jPzIDcUbqMdtUiJLCfuL9DG46-39PCFNMPEEkg8GbwWCNuYQPuhcNfeTzRA8WX1recUFWehiXQoQKX2Q7Y5nWGZRQUNtWk5XRzc-zIZIlHv0JYcYR6sTSFQhzFZJ9dIqANf8nA.n9WCsX6uSPjbZNgQrD1Emw&quot;,
+          &quot;media_host&quot;: &quot;player.pongping.top&quot;,
+          &quot;media_url&quot;: &quot;https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzMwNTMxMywiZXhwIjoxNzk3MzA1NjEzLCJpZCI6MjEzNDExLCJwYXRoIjoiL3ZpZGVvcy8yMDI1MDMvMTUvOGQ1YzAyOGQtZmYzYS00Mzc5LTlkNTEtZjgwY2EzNmJhYWMyL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjAuMC4wLjApIn0.KIL76sxPnMNanBZ0hrilAzWvEheSKpKOkDl2OHRcdXc&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261215_122612_b18b161f&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261215_122612_b18b161f&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_BLOCKED&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 403: Forbidden&quot;
+        },
+        {
+          &quot;site&quot;: &quot;mvking19.org&quot;,
+          &quot;page_title&quot;: &quot;E19 - 제4회 261214&quot;,
+          &quot;page_url&quot;: &quot;https://mvking19.org/video/%EB%91%90%EB%B2%88%EC%A7%B8-%EC%8B%9C%EA%B7%B8%EB%84%90-2026/%EC%A0%9C4%ED%9A%8C-261214&quot;,
+          &quot;media_host&quot;: &quot;player.pongping.top&quot;,
+          &quot;media_url&quot;: &quot;https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzMwNTM4MywiZXhwIjoxNzk3MzA1NjgzLCJpZCI6NDE1MzQzLCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTIvMTUvMWM2NTI2ZTctNDBiZC00M2FjLWFjMDEtZDdjZWM3ZTA2NTkxL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjAuMC4wLjApIn0.vpOoiXaQWlIcRgHJNdKXBg1vxqETiFCGqz-ihP0lda0&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261215_122612_b18b161f&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261215_122612_b18b161f&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_BLOCKED&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 403: Forbidden&quot;
+        },
+        {
+          &quot;site&quot;: &quot;mvking19.org&quot;,
+          &quot;page_title&quot;: &quot;E19 - 제2회 261207&quot;,
+          &quot;page_url&quot;: &quot;https://mvking19.org/video/%EB%91%90%EB%B2%88%EC%A7%B8-%EC%8B%9C%EA%B7%B8%EB%84%90-2026/%EC%A0%9C2%ED%9A%8C-261207&quot;,
+          &quot;media_host&quot;: &quot;player.pongping.top&quot;,
+          &quot;media_url&quot;: &quot;https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzMwNTQwOSwiZXhwIjoxNzk3MzA1NzA5LCJpZCI6NDEzMDY5LCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTIvMDgvNDQ0ZjRiMGQtMzNjNi00ZGVhLWI4NTItOGU2NGI4ZWFkMzY2L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjAuMC4wLjApIn0.em3jTTN53uYvtpJA6GoPLmxBHamC97s-sUkAxghnv1k&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261215_122612_b18b161f&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261215_122612_b18b161f&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_BLOCKED&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 403: Forbidden&quot;
+        },
+        {
+          &quot;site&quot;: &quot;mvking19.org&quot;,
+          &quot;page_title&quot;: &quot;E19 - 제06회&quot;,
+          &quot;page_url&quot;: &quot;https://mvking19.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C06%ED%9A%8C&quot;,
+          &quot;media_host&quot;: &quot;player.pongping.top&quot;,
+          &quot;media_url&quot;: &quot;https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzMwNTQ1NiwiZXhwIjoxNzk3MzA1NzU2LCJpZCI6NDE0MTgyLCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTIvMTEvMDNjYmRhNTAtNDVhZC00OTVhLTg1OTMtMGMxMWI1NWNkY2NiL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjAuMC4wLjApIn0.LO3Ntq2NWIfyn0iUXSl6YGMDp8l5llxnBmQob66kzK8&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261215_122612_b18b161f&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261215_122612_b18b161f&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_BLOCKED&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 403: Forbidden&quot;
+        }
+      ]
+    }
+  ],
+  &quot;status_counts&quot;: {
+    &quot;DOWNLOAD_FAILED&quot;: 6,
+    &quot;SKIPPED_BY_USER&quot;: 9,
+    &quot;DOWNLOAD_BLOCKED&quot;: 8
+  }
+}</pre><h2>해석상 제한</h2><ul><li>정적 산출물 내부 점검이며 실제 사이트/브라우저 작동 보증이 아님</li><li>응답 상태·Content-Length·매니페스트 관측은 파일 무결성 또는 재생 성공의 증명이 아님</li><li>서비스 약관 및 권리자의 다운로드 허용 여부는 네트워크 관찰만으로 판정하지 않음</li></ul></body></html>

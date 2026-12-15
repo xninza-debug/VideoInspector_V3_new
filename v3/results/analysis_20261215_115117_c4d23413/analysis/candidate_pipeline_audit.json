@@ -1,0 +1,134 @@
+{
+  "schema": "VideoInspector V3 candidate pipeline audit v1",
+  "session": "analysis_20261215_115117_c4d23413",
+  "created_at_utc": "2026-12-15T03:33:35.096504+00:00",
+  "analysis_objects_with_url": 13,
+  "analysis_objects_passing_candidate_rule": 3,
+  "downloader_candidates_after_source_merge": 3,
+  "raw_event_count": 1197,
+  "raw_event_types": {
+    "SESSION_START": 1,
+    "BROWSER_CONNECTED": 1,
+    "SEPARATE_TAB_ANALYSIS_CONFIG": 1,
+    "PAGE_ATTACHED": 2,
+    "FRAME_SEEN": 4,
+    "NETWORK_REQUEST": 329,
+    "PAGE_CREATED": 1,
+    "NETWORK_RESPONSE": 326,
+    "SESSION_STOP_REQUESTED": 1,
+    "BROWSER_DETACH": 1,
+    "COLLECTOR_SHUTDOWN_STARTED": 1,
+    "COLLECTOR_SHUTDOWN_COMPLETE": 1,
+    "SESSION_END": 1,
+    "DATA_FLUSH_STARTED": 1,
+    "FRAME_NAVIGATED": 11,
+    "NETWORK_REQUEST_FINISHED": 326,
+    "PAGE_FOCUS_CHANGED": 45,
+    "PLAYER_OBSERVATION": 20,
+    "PLAYER_STATE": 66,
+    "FRAME_ATTACHED": 6,
+    "PAGE_DOMCONTENTLOADED": 3,
+    "VIDEO_FRAME_CANDIDATE": 6,
+    "EPISODE_LINK_CANDIDATE": 9,
+    "PLAYER_EXECUTION_STRATEGY_SELECTED": 5,
+    "SEPARATE_TAB_OPEN_REQUESTED": 1,
+    "SEPARATE_TAB_OPEN_RESULT": 1,
+    "SEPARATE_TAB_PLAYBACK_STATUS": 4,
+    "ORIGINAL_VS_SEPARATE_TAB_PLAYBACK_COMPARISON": 2,
+    "PAGE_LOAD": 3,
+    "NETWORK_REQUEST_FAILED": 2,
+    "PLAYER_FRAME_NAVIGATION_SKIPPED": 4,
+    "FRAME_DETACHED": 6,
+    "PAGE_VISIBILITY_OBSERVED": 2,
+    "PAGE_FOCUS_OBSERVED": 2,
+    "PAGE_MEDIA_ELEMENT_SOURCE": 1,
+    "PAGE_CLOSED": 1
+  },
+  "media_signal_counts": {
+    "http_url_with_media_mime": 3,
+    "http_url_with_media_extension": 3,
+    "non_http_or_invalid_url": 10
+  },
+  "not_available_reason": null,
+  "examples": [
+    {
+      "url": "https://wiselife.blog/hls/6b1ea8989c8ee3aae58805d8.m3u8?[query-redacted]",
+      "mime": "application/x-mpegurl",
+      "category": "MEDIA_MANIFEST",
+      "status": 200
+    },
+    {
+      "url": "blob:https://xiaoca.top/9c8d5b64-73a9-404e-bbe8-d1430cae0493",
+      "mime": "text/vtt",
+      "category": "SUBTITLE",
+      "status": 200
+    },
+    {
+      "url": "blob:https://xiaoca.top/aa9b4960-8ad3-454c-9165-85d3374d9ce9",
+      "mime": "text/javascript",
+      "category": "SCRIPT",
+      "status": 200
+    },
+    {
+      "url": "https://wiselife.blog/hls/6b15681d9c8ee3aae58803bf.m3u8?[query-redacted]",
+      "mime": "application/x-mpegurl",
+      "category": "MEDIA_MANIFEST",
+      "status": 200
+    },
+    {
+      "url": "blob:https://xiaoca.top/051458de-c516-427e-9ef2-51197d017918",
+      "mime": "text/javascript",
+      "category": "SCRIPT",
+      "status": 200
+    },
+    {
+      "url": "https://wiselife.blog/hls/6b0c6f119c8ee3aae588019a.m3u8?[query-redacted]",
+      "mime": "application/x-mpegurl",
+      "category": "MEDIA_MANIFEST",
+      "status": 200
+    },
+    {
+      "url": "blob:https://xiaoca.top/13aa21bd-b62b-4f14-8743-20f0db3ab081",
+      "mime": "text/vtt",
+      "category": "SUBTITLE",
+      "status": 200
+    },
+    {
+      "url": "blob:https://xiaoca.top/846172ec-b790-44bd-8e64-1c57011fa1a0",
+      "mime": "text/javascript",
+      "category": "SCRIPT",
+      "status": 200
+    },
+    {
+      "url": "blob:https://xiaoca.top/9c8d5b64-73a9-404e-bbe8-d1430cae0493",
+      "mime": "text/vtt",
+      "category": "SUBTITLE",
+      "status": 200
+    },
+    {
+      "url": "blob:https://xiaoca.top/aa9b4960-8ad3-454c-9165-85d3374d9ce9",
+      "mime": "text/javascript",
+      "category": "SCRIPT",
+      "status": 200
+    },
+    {
+      "url": "blob:https://xiaoca.top/051458de-c516-427e-9ef2-51197d017918",
+      "mime": "text/javascript",
+      "category": "SCRIPT",
+      "status": 200
+    },
+    {
+      "url": "blob:https://xiaoca.top/13aa21bd-b62b-4f14-8743-20f0db3ab081",
+      "mime": "text/vtt",
+      "category": "SUBTITLE",
+      "status": 200
+    },
+    {
+      "url": "blob:https://xiaoca.top/846172ec-b790-44bd-8e64-1c57011fa1a0",
+      "mime": "text/javascript",
+      "category": "SCRIPT",
+      "status": 200
+    }
+  ],
+  "interpretation": "이 감사는 분석 결과에서 후보 추출 규칙이 통과/탈락한 흔적을 보여줍니다. RAW 이벤트에 미디어 본문이 저장되었다는 뜻은 아닙니다."
+}

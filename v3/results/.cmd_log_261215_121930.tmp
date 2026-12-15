@@ -1,0 +1,2932 @@
+================================================================
+          VideoInspector V3
+ 2026-12-15-v46-shutdown-and-download-integrity
+ Browser Observation & Collection Audit
+================================================================
+
+CDP endpoint 확인: http://127.0.0.1:9222
+브라우저: Chrome/160.0.8195.19
+
+현재 Chrome Beta 대상:
+  [1] 문무 - 무료 영화 드라마 예능 애니 OTT 다시보기 사이트 | 미미티비 - 티비 다시보기, 영화 다시보기, 드라마 다시보기 | 
+
+연결 및 관찰을 시작했습니다.
+분석할 사이트는 수집기 실행 전에 Chrome Beta에서 열어 두세요.
+이제 영상 재생을 진행하세요. 필수 광고가 있으면 정상적인 재생 흐름도 관찰합니다.
+초기 페이지 접근 전 네트워크 요청은 기록되지 않으며, 현재 페이지/플레이어 상태부터 관찰합니다.
+광고 탭은 자동으로 닫지 않습니다. 필요한 관찰 후 Enter로 수집을 종료하세요.
+수집 중 CMD에 이벤트 수·증가 속도·저장 용량·이벤트 유형이 표시됩니다.
+독립 영상 탭 분석: 원본 페이지 우선, 방해 징후가 확인될 때만 별도 플레이어 탭으로 전환
+
+수집 중입니다. Enter를 누르면 현재 세션을 종료합니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:01
+전체 이벤트        : 30
+이벤트 증가 속도   : 14.3 events/sec
+누적 저장 용량     : 40.4 KB
+  페이지 이벤트    : 27 / 39.5 KB
+  세션 이벤트      : 3 / 947.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                               6
+  PLAYER_OBSERVATION                         4
+  FRAME_SEEN                                 3
+  PAGE_FOCUS_CHANGED                         3
+  VIDEO_FRAME_CANDIDATE                      3
+  EPISODE_LINK_CANDIDATE                     3
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv19.com | 27 events | 39.5 KB
+    https://mimitv19.com/shplay.php?id=8373
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:03
+전체 이벤트        : 38
+이벤트 증가 속도   : 4.9 events/sec
+누적 저장 용량     : 43.8 KB
+  페이지 이벤트    : 35 / 42.8 KB
+  세션 이벤트      : 3 / 947.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                              10
+  PAGE_FOCUS_CHANGED                         7
+  PLAYER_OBSERVATION                         4
+  FRAME_SEEN                                 3
+  VIDEO_FRAME_CANDIDATE                      3
+  EPISODE_LINK_CANDIDATE                     3
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv19.com | 35 events | 42.8 KB
+    https://mimitv19.com/shplay.php?id=8373
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:04
+전체 이벤트        : 42
+이벤트 증가 속도   : 2.6 events/sec
+누적 저장 용량     : 45.4 KB
+  페이지 이벤트    : 39 / 44.5 KB
+  세션 이벤트      : 3 / 947.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                              12
+  PAGE_FOCUS_CHANGED                         9
+  PLAYER_OBSERVATION                         4
+  FRAME_SEEN                                 3
+  VIDEO_FRAME_CANDIDATE                      3
+  EPISODE_LINK_CANDIDATE                     3
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv19.com | 39 events | 44.5 KB
+    https://mimitv19.com/shplay.php?id=8373
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:06
+전체 이벤트        : 51
+이벤트 증가 속도   : 5.9 events/sec
+누적 저장 용량     : 49.8 KB
+  페이지 이벤트    : 48 / 48.9 KB
+  세션 이벤트      : 3 / 947.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                              16
+  PAGE_FOCUS_CHANGED                        13
+  PLAYER_OBSERVATION                         4
+  FRAME_SEEN                                 3
+  VIDEO_FRAME_CANDIDATE                      3
+  EPISODE_LINK_CANDIDATE                     3
+  PLAYER_EXECUTION_STRATEGY_SELECTED         2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv19.com | 48 events | 48.9 KB
+    https://mimitv19.com/shplay.php?id=8373
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:07
+전체 이벤트        : 55
+이벤트 증가 속도   : 2.6 events/sec
+누적 저장 용량     : 51.5 KB
+  페이지 이벤트    : 52 / 50.6 KB
+  세션 이벤트      : 3 / 947.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                              18
+  PAGE_FOCUS_CHANGED                        15
+  PLAYER_OBSERVATION                         4
+  FRAME_SEEN                                 3
+  VIDEO_FRAME_CANDIDATE                      3
+  EPISODE_LINK_CANDIDATE                     3
+  PLAYER_EXECUTION_STRATEGY_SELECTED         2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv19.com | 52 events | 50.6 KB
+    https://mimitv19.com/shplay.php?id=8373
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:09
+전체 이벤트        : 110
+이벤트 증가 속도   : 34.7 events/sec
+누적 저장 용량     : 110.7 KB
+  페이지 이벤트    : 107 / 109.7 KB
+  세션 이벤트      : 3 / 947.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                              21
+  PAGE_FOCUS_CHANGED                        17
+  NETWORK_REQUEST                           11
+  FRAME_NAVIGATED                            8
+  PLAYER_OBSERVATION                         7
+  NETWORK_RESPONSE                           7
+  NETWORK_REQUEST_FINISHED                   7
+  FRAME_DETACHED                             7
+  FRAME_ATTACHED                             5
+  FRAME_SEEN                                 3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv19.com | 61 events | 62.8 KB
+    https://mimitv19.com/shplay.php?id=8373
+  cokcok33.com | 38 events | 39.2 KB
+    https://cokcok33.com/
+  cokcok33.com | 8 events | 7.8 KB
+    https://cokcok33.com/?__cf_chl_rt_tk=CsFxcSdqHwmxbRVKojPvGaW23K0qiK_wyf4q40...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:11
+전체 이벤트        : 142
+이벤트 증가 속도   : 20.0 events/sec
+누적 저장 용량     : 149.4 KB
+  페이지 이벤트    : 139 / 148.5 KB
+  세션 이벤트      : 3 / 947.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                              23
+  PAGE_FOCUS_CHANGED                        19
+  NETWORK_REQUEST                           17
+  NETWORK_RESPONSE                          12
+  NETWORK_REQUEST_FINISHED                  12
+  FRAME_NAVIGATED                           12
+  FRAME_DETACHED                            10
+  FRAME_ATTACHED                             9
+  PLAYER_OBSERVATION                         7
+  FRAME_SEEN                                 3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 70 events | 78.0 KB
+    https://cokcok33.com/
+  mimitv19.com | 61 events | 62.8 KB
+    https://mimitv19.com/shplay.php?id=8373
+  cokcok33.com | 8 events | 7.8 KB
+    https://cokcok33.com/?__cf_chl_rt_tk=CsFxcSdqHwmxbRVKojPvGaW23K0qiK_wyf4q40...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:12
+전체 이벤트        : 162
+이벤트 증가 속도   : 12.9 events/sec
+누적 저장 용량     : 162.1 KB
+  페이지 이벤트    : 159 / 161.2 KB
+  세션 이벤트      : 3 / 947.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                              27
+  PAGE_FOCUS_CHANGED                        23
+  NETWORK_REQUEST                           17
+  FRAME_NAVIGATED                           15
+  FRAME_DETACHED                            14
+  NETWORK_RESPONSE                          13
+  NETWORK_REQUEST_FINISHED                  13
+  FRAME_ATTACHED                            12
+  PLAYER_OBSERVATION                         7
+  FRAME_SEEN                                 3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 90 events | 90.6 KB
+    https://cokcok33.com/
+  mimitv19.com | 61 events | 62.8 KB
+    https://mimitv19.com/shplay.php?id=8373
+  cokcok33.com | 8 events | 7.8 KB
+    https://cokcok33.com/?__cf_chl_rt_tk=CsFxcSdqHwmxbRVKojPvGaW23K0qiK_wyf4q40...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:14
+전체 이벤트        : 228
+이벤트 증가 속도   : 36.5 events/sec
+누적 저장 용량     : 324.9 KB
+  페이지 이벤트    : 225 / 323.9 KB
+  세션 이벤트      : 3 / 947.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           37
+  NETWORK_RESPONSE                          33
+  NETWORK_REQUEST_FINISHED                  33
+  PLAYER_STATE                              28
+  PAGE_FOCUS_CHANGED                        24
+  FRAME_NAVIGATED                           17
+  FRAME_DETACHED                            15
+  FRAME_ATTACHED                            12
+  PLAYER_OBSERVATION                         8
+  FRAME_SEEN                                 3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 152 events | 245.4 KB
+    https://cokcok33.com/
+  mimitv19.com | 61 events | 62.8 KB
+    https://mimitv19.com/shplay.php?id=8373
+  cokcok33.com | 4 events | 8.1 KB
+    https://cokcok33.com/?__cf_chl_tk=CsFxcSdqHwmxbRVKojPvGaW23K0qiK_wyf4q40dLS...
+  cokcok33.com | 8 events | 7.8 KB
+    https://cokcok33.com/?__cf_chl_rt_tk=CsFxcSdqHwmxbRVKojPvGaW23K0qiK_wyf4q40...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:16
+전체 이벤트        : 404
+이벤트 증가 속도   : 108.2 events/sec
+누적 저장 용량     : 709.9 KB
+  페이지 이벤트    : 401 / 708.9 KB
+  세션 이벤트      : 3 / 947.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           92
+  NETWORK_RESPONSE                          88
+  NETWORK_REQUEST_FINISHED                  88
+  PLAYER_STATE                              30
+  PAGE_FOCUS_CHANGED                        24
+  FRAME_NAVIGATED                           17
+  FRAME_DETACHED                            15
+  FRAME_ATTACHED                            12
+  PLAYER_OBSERVATION                        10
+  EPISODE_LINK_CANDIDATE                     8
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 328 events | 630.3 KB
+    https://cokcok33.com/
+  mimitv19.com | 61 events | 62.8 KB
+    https://mimitv19.com/shplay.php?id=8373
+  cokcok33.com | 4 events | 8.1 KB
+    https://cokcok33.com/?__cf_chl_tk=CsFxcSdqHwmxbRVKojPvGaW23K0qiK_wyf4q40dLS...
+  cokcok33.com | 8 events | 7.8 KB
+    https://cokcok33.com/?__cf_chl_rt_tk=CsFxcSdqHwmxbRVKojPvGaW23K0qiK_wyf4q40...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:17
+전체 이벤트        : 427
+이벤트 증가 속도   : 14.4 events/sec
+누적 저장 용량     : 800.3 KB
+  페이지 이벤트    : 424 / 799.3 KB
+  세션 이벤트      : 3 / 947.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           99
+  NETWORK_RESPONSE                          95
+  NETWORK_REQUEST_FINISHED                  95
+  PLAYER_STATE                              31
+  PAGE_FOCUS_CHANGED                        24
+  FRAME_NAVIGATED                           17
+  FRAME_DETACHED                            15
+  FRAME_ATTACHED                            12
+  PLAYER_OBSERVATION                        11
+  EPISODE_LINK_CANDIDATE                     8
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 351 events | 720.7 KB
+    https://cokcok33.com/
+  mimitv19.com | 61 events | 62.8 KB
+    https://mimitv19.com/shplay.php?id=8373
+  cokcok33.com | 4 events | 8.1 KB
+    https://cokcok33.com/?__cf_chl_tk=CsFxcSdqHwmxbRVKojPvGaW23K0qiK_wyf4q40dLS...
+  cokcok33.com | 8 events | 7.8 KB
+    https://cokcok33.com/?__cf_chl_rt_tk=CsFxcSdqHwmxbRVKojPvGaW23K0qiK_wyf4q40...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:19
+전체 이벤트        : 450
+이벤트 증가 속도   : 14.5 events/sec
+누적 저장 용량     : 944.4 KB
+  페이지 이벤트    : 447 / 943.5 KB
+  세션 이벤트      : 3 / 947.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          106
+  NETWORK_RESPONSE                         100
+  NETWORK_REQUEST_FINISHED                 100
+  PLAYER_STATE                              35
+  PAGE_FOCUS_CHANGED                        24
+  FRAME_NAVIGATED                           17
+  FRAME_DETACHED                            15
+  PLAYER_OBSERVATION                        13
+  FRAME_ATTACHED                            12
+  EPISODE_LINK_CANDIDATE                     8
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 374 events | 864.9 KB
+    https://cokcok33.com/
+  mimitv19.com | 61 events | 62.8 KB
+    https://mimitv19.com/shplay.php?id=8373
+  cokcok33.com | 4 events | 8.1 KB
+    https://cokcok33.com/?__cf_chl_tk=CsFxcSdqHwmxbRVKojPvGaW23K0qiK_wyf4q40dLS...
+  cokcok33.com | 8 events | 7.8 KB
+    https://cokcok33.com/?__cf_chl_rt_tk=CsFxcSdqHwmxbRVKojPvGaW23K0qiK_wyf4q40...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:20
+전체 이벤트        : 496
+이벤트 증가 속도   : 30.5 events/sec
+누적 저장 용량     : 1.0 MB
+  페이지 이벤트    : 493 / 1.0 MB
+  세션 이벤트      : 3 / 947.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          121
+  NETWORK_RESPONSE                         115
+  NETWORK_REQUEST_FINISHED                 115
+  PLAYER_STATE                              35
+  PAGE_FOCUS_CHANGED                        24
+  FRAME_NAVIGATED                           17
+  FRAME_DETACHED                            15
+  PLAYER_OBSERVATION                        14
+  FRAME_ATTACHED                            12
+  EPISODE_LINK_CANDIDATE                     8
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 420 events | 992.6 KB
+    https://cokcok33.com/
+  mimitv19.com | 61 events | 62.8 KB
+    https://mimitv19.com/shplay.php?id=8373
+  cokcok33.com | 4 events | 8.1 KB
+    https://cokcok33.com/?__cf_chl_tk=CsFxcSdqHwmxbRVKojPvGaW23K0qiK_wyf4q40dLS...
+  cokcok33.com | 8 events | 7.8 KB
+    https://cokcok33.com/?__cf_chl_rt_tk=CsFxcSdqHwmxbRVKojPvGaW23K0qiK_wyf4q40...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:22
+전체 이벤트        : 499
+이벤트 증가 속도   : 1.9 events/sec
+누적 저장 용량     : 1.1 MB
+  페이지 이벤트    : 496 / 1.1 MB
+  세션 이벤트      : 3 / 947.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          121
+  NETWORK_RESPONSE                         115
+  NETWORK_REQUEST_FINISHED                 115
+  PLAYER_STATE                              35
+  PAGE_FOCUS_CHANGED                        24
+  FRAME_NAVIGATED                           17
+  PLAYER_OBSERVATION                        15
+  FRAME_DETACHED                            15
+  FRAME_ATTACHED                            12
+  EPISODE_LINK_CANDIDATE                     8
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 423 events | 1.0 MB
+    https://cokcok33.com/
+  mimitv19.com | 61 events | 62.8 KB
+    https://mimitv19.com/shplay.php?id=8373
+  cokcok33.com | 4 events | 8.1 KB
+    https://cokcok33.com/?__cf_chl_tk=CsFxcSdqHwmxbRVKojPvGaW23K0qiK_wyf4q40dLS...
+  cokcok33.com | 8 events | 7.8 KB
+    https://cokcok33.com/?__cf_chl_rt_tk=CsFxcSdqHwmxbRVKojPvGaW23K0qiK_wyf4q40...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:23
+전체 이벤트        : 501
+이벤트 증가 속도   : 1.3 events/sec
+누적 저장 용량     : 1.1 MB
+  페이지 이벤트    : 498 / 1.1 MB
+  세션 이벤트      : 3 / 947.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          123
+  NETWORK_RESPONSE                         115
+  NETWORK_REQUEST_FINISHED                 115
+  PLAYER_STATE                              35
+  PAGE_FOCUS_CHANGED                        24
+  FRAME_NAVIGATED                           17
+  PLAYER_OBSERVATION                        15
+  FRAME_DETACHED                            15
+  FRAME_ATTACHED                            12
+  EPISODE_LINK_CANDIDATE                     8
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 425 events | 1.0 MB
+    https://cokcok33.com/
+  mimitv19.com | 61 events | 62.8 KB
+    https://mimitv19.com/shplay.php?id=8373
+  cokcok33.com | 4 events | 8.1 KB
+    https://cokcok33.com/?__cf_chl_tk=CsFxcSdqHwmxbRVKojPvGaW23K0qiK_wyf4q40dLS...
+  cokcok33.com | 8 events | 7.8 KB
+    https://cokcok33.com/?__cf_chl_rt_tk=CsFxcSdqHwmxbRVKojPvGaW23K0qiK_wyf4q40...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:25
+전체 이벤트        : 511
+이벤트 증가 속도   : 6.6 events/sec
+누적 저장 용량     : 1.2 MB
+  페이지 이벤트    : 508 / 1.2 MB
+  세션 이벤트      : 3 / 947.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          124
+  NETWORK_RESPONSE                         116
+  NETWORK_REQUEST_FINISHED                 116
+  PLAYER_STATE                              35
+  PAGE_FOCUS_CHANGED                        24
+  PLAYER_OBSERVATION                        17
+  FRAME_NAVIGATED                           17
+  FRAME_DETACHED                            15
+  FRAME_ATTACHED                            12
+  EPISODE_LINK_CANDIDATE                     8
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 434 events | 1.1 MB
+    https://cokcok33.com/
+  mimitv19.com | 62 events | 63.3 KB
+    https://mimitv19.com/shplay.php?id=8373
+  cokcok33.com | 4 events | 8.1 KB
+    https://cokcok33.com/?__cf_chl_tk=CsFxcSdqHwmxbRVKojPvGaW23K0qiK_wyf4q40dLS...
+  cokcok33.com | 8 events | 7.8 KB
+    https://cokcok33.com/?__cf_chl_rt_tk=CsFxcSdqHwmxbRVKojPvGaW23K0qiK_wyf4q40...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:27
+전체 이벤트        : 512
+이벤트 증가 속도   : 0.5 events/sec
+누적 저장 용량     : 1.2 MB
+  페이지 이벤트    : 509 / 1.2 MB
+  세션 이벤트      : 3 / 947.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          125
+  NETWORK_RESPONSE                         116
+  NETWORK_REQUEST_FINISHED                 116
+  PLAYER_STATE                              35
+  PAGE_FOCUS_CHANGED                        24
+  PLAYER_OBSERVATION                        17
+  FRAME_NAVIGATED                           17
+  FRAME_DETACHED                            15
+  FRAME_ATTACHED                            12
+  EPISODE_LINK_CANDIDATE                     8
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 435 events | 1.2 MB
+    https://cokcok33.com/
+  mimitv19.com | 62 events | 63.3 KB
+    https://mimitv19.com/shplay.php?id=8373
+  cokcok33.com | 4 events | 8.1 KB
+    https://cokcok33.com/?__cf_chl_tk=CsFxcSdqHwmxbRVKojPvGaW23K0qiK_wyf4q40dLS...
+  cokcok33.com | 8 events | 7.8 KB
+    https://cokcok33.com/?__cf_chl_rt_tk=CsFxcSdqHwmxbRVKojPvGaW23K0qiK_wyf4q40...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:28
+전체 이벤트        : 777
+이벤트 증가 속도   : 170.3 events/sec
+누적 저장 용량     : 1.7 MB
+  페이지 이벤트    : 774 / 1.7 MB
+  세션 이벤트      : 3 / 947.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          209
+  NETWORK_RESPONSE                         203
+  NETWORK_REQUEST_FINISHED                 203
+  PLAYER_STATE                              37
+  PAGE_FOCUS_CHANGED                        24
+  PLAYER_OBSERVATION                        19
+  FRAME_NAVIGATED                           18
+  FRAME_DETACHED                            15
+  FRAME_ATTACHED                            12
+  EPISODE_LINK_CANDIDATE                     8
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 264 events | 457.5 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD%EC%98%81%ED%99%94/
+  mimitv19.com | 62 events | 63.3 KB
+    https://mimitv19.com/shplay.php?id=8373
+  cokcok33.com | 4 events | 8.1 KB
+    https://cokcok33.com/?__cf_chl_tk=CsFxcSdqHwmxbRVKojPvGaW23K0qiK_wyf4q40dLS...
+  cokcok33.com | 8 events | 7.8 KB
+    https://cokcok33.com/?__cf_chl_rt_tk=CsFxcSdqHwmxbRVKojPvGaW23K0qiK_wyf4q40...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:30
+전체 이벤트        : 802
+이벤트 증가 속도   : 16.2 events/sec
+누적 저장 용량     : 1.7 MB
+  페이지 이벤트    : 799 / 1.7 MB
+  세션 이벤트      : 3 / 947.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          219
+  NETWORK_RESPONSE                         209
+  NETWORK_REQUEST_FINISHED                 209
+  PLAYER_STATE                              39
+  PAGE_FOCUS_CHANGED                        24
+  PLAYER_OBSERVATION                        20
+  FRAME_NAVIGATED                           18
+  FRAME_DETACHED                            15
+  FRAME_ATTACHED                            12
+  EPISODE_LINK_CANDIDATE                     8
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 289 events | 523.4 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD%EC%98%81%ED%99%94/
+  mimitv19.com | 62 events | 63.3 KB
+    https://mimitv19.com/shplay.php?id=8373
+  cokcok33.com | 4 events | 8.1 KB
+    https://cokcok33.com/?__cf_chl_tk=CsFxcSdqHwmxbRVKojPvGaW23K0qiK_wyf4q40dLS...
+  cokcok33.com | 8 events | 7.8 KB
+    https://cokcok33.com/?__cf_chl_rt_tk=CsFxcSdqHwmxbRVKojPvGaW23K0qiK_wyf4q40...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:32
+전체 이벤트        : 1,035
+이벤트 증가 속도   : 110.3 events/sec
+누적 저장 용량     : 2.1 MB
+  페이지 이벤트    : 1,032 / 2.1 MB
+  세션 이벤트      : 3 / 947.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_RESPONSE                         285
+  NETWORK_REQUEST_FINISHED                 285
+  NETWORK_REQUEST                          283
+  PLAYER_STATE                              41
+  PAGE_FOCUS_CHANGED                        25
+  PLAYER_OBSERVATION                        22
+  FRAME_NAVIGATED                           20
+  FRAME_DETACHED                            15
+  EPISODE_LINK_CANDIDATE                    14
+  FRAME_ATTACHED                            13
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 301 events | 540.0 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD%EC%98%81%ED%99%94/
+  cokcok33.com | 221 events | 367.0 KB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  mimitv19.com | 62 events | 63.3 KB
+    https://mimitv19.com/shplay.php?id=8373
+  cokcok33.com | 4 events | 8.1 KB
+    https://cokcok33.com/?__cf_chl_tk=CsFxcSdqHwmxbRVKojPvGaW23K0qiK_wyf4q40dLS...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:33
+전체 이벤트        : 1,092
+이벤트 증가 속도   : 37.1 events/sec
+누적 저장 용량     : 2.2 MB
+  페이지 이벤트    : 1,089 / 2.2 MB
+  세션 이벤트      : 3 / 947.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          310
+  NETWORK_RESPONSE                         298
+  NETWORK_REQUEST_FINISHED                 298
+  PLAYER_STATE                              42
+  PAGE_FOCUS_CHANGED                        27
+  PLAYER_OBSERVATION                        23
+  FRAME_NAVIGATED                           20
+  FRAME_DETACHED                            15
+  EPISODE_LINK_CANDIDATE                    14
+  FRAME_ATTACHED                            13
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 301 events | 540.0 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD%EC%98%81%ED%99%94/
+  cokcok33.com | 278 events | 484.0 KB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  mimitv19.com | 62 events | 63.3 KB
+    https://mimitv19.com/shplay.php?id=8373
+  cokcok33.com | 4 events | 8.1 KB
+    https://cokcok33.com/?__cf_chl_tk=CsFxcSdqHwmxbRVKojPvGaW23K0qiK_wyf4q40dLS...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:37
+전체 이벤트        : 1,190
+이벤트 증가 속도   : 29.4 events/sec
+누적 저장 용량     : 2.4 MB
+  페이지 이벤트    : 1,182 / 2.4 MB
+  세션 이벤트      : 8 / 6.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          329
+  NETWORK_RESPONSE                         315
+  NETWORK_REQUEST_FINISHED                 315
+  PLAYER_STATE                              46
+  PAGE_FOCUS_CHANGED                        31
+  PLAYER_OBSERVATION                        26
+  FRAME_NAVIGATED                           26
+  EPISODE_LINK_CANDIDATE                    19
+  FRAME_DETACHED                            17
+  FRAME_ATTACHED                            17
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 348 events | 612.9 KB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 301 events | 540.0 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD%EC%98%81%ED%99%94/
+  mimitv19.com | 62 events | 63.3 KB
+    https://mimitv19.com/shplay.php?id=8373
+  cokcok.stream | 23 events | 32.7 KB
+    https://cokcok.stream/play/YjJkZWM4MTEtZmU1ZS00ZWVhLWEyM2EtODk2YzI3MWFkZDM1
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:38
+전체 이벤트        : 1,228
+이벤트 증가 속도   : 25.1 events/sec
+누적 저장 용량     : 2.4 MB
+  페이지 이벤트    : 1,220 / 2.4 MB
+  세션 이벤트      : 8 / 6.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          333
+  NETWORK_RESPONSE                         319
+  NETWORK_REQUEST_FINISHED                 319
+  PLAYER_STATE                              50
+  PAGE_FOCUS_CHANGED                        38
+  PLAYER_OBSERVATION                        32
+  FRAME_NAVIGATED                           27
+  EPISODE_LINK_CANDIDATE                    19
+  FRAME_DETACHED                            18
+  FRAME_ATTACHED                            18
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 361 events | 626.4 KB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 301 events | 540.0 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD%EC%98%81%ED%99%94/
+  mimitv19.com | 62 events | 63.3 KB
+    https://mimitv19.com/shplay.php?id=8373
+  cokcok.stream | 48 events | 58.8 KB
+    https://cokcok.stream/play/YjJkZWM4MTEtZmU1ZS00ZWVhLWEyM2EtODk2YzI3MWFkZDM1
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:40
+전체 이벤트        : 1,240
+이벤트 증가 속도   : 7.8 events/sec
+누적 저장 용량     : 2.4 MB
+  페이지 이벤트    : 1,232 / 2.4 MB
+  세션 이벤트      : 8 / 6.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          333
+  NETWORK_RESPONSE                         319
+  NETWORK_REQUEST_FINISHED                 319
+  PLAYER_STATE                              52
+  PAGE_FOCUS_CHANGED                        42
+  PLAYER_OBSERVATION                        34
+  FRAME_NAVIGATED                           27
+  EPISODE_LINK_CANDIDATE                    19
+  FRAME_DETACHED                            18
+  FRAME_ATTACHED                            18
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 368 events | 633.9 KB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 301 events | 540.0 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD%EC%98%81%ED%99%94/
+  mimitv19.com | 62 events | 63.3 KB
+    https://mimitv19.com/shplay.php?id=8373
+  cokcok.stream | 53 events | 63.2 KB
+    https://cokcok.stream/play/YjJkZWM4MTEtZmU1ZS00ZWVhLWEyM2EtODk2YzI3MWFkZDM1
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:41
+전체 이벤트        : 1,277
+이벤트 증가 속도   : 24.6 events/sec
+누적 저장 용량     : 2.5 MB
+  페이지 이벤트    : 1,269 / 2.5 MB
+  세션 이벤트      : 8 / 6.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          338
+  NETWORK_RESPONSE                         322
+  NETWORK_REQUEST_FINISHED                 321
+  PLAYER_STATE                              57
+  PAGE_FOCUS_CHANGED                        50
+  PLAYER_OBSERVATION                        38
+  FRAME_NAVIGATED                           27
+  EPISODE_LINK_CANDIDATE                    19
+  FRAME_DETACHED                            18
+  FRAME_ATTACHED                            18
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 392 events | 705.5 KB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 301 events | 540.0 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD%EC%98%81%ED%99%94/
+  cokcok.stream | 66 events | 74.6 KB
+    https://cokcok.stream/play/YjJkZWM4MTEtZmU1ZS00ZWVhLWEyM2EtODk2YzI3MWFkZDM1
+  mimitv19.com | 62 events | 63.3 KB
+    https://mimitv19.com/shplay.php?id=8373
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:43
+전체 이벤트        : 1,318
+이벤트 증가 속도   : 26.1 events/sec
+누적 저장 용량     : 2.6 MB
+  페이지 이벤트    : 1,310 / 2.6 MB
+  세션 이벤트      : 8 / 6.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          349
+  NETWORK_RESPONSE                         331
+  NETWORK_REQUEST_FINISHED                 329
+  PLAYER_STATE                              59
+  PAGE_FOCUS_CHANGED                        54
+  PLAYER_OBSERVATION                        40
+  FRAME_NAVIGATED                           27
+  EPISODE_LINK_CANDIDATE                    19
+  FRAME_DETACHED                            18
+  FRAME_ATTACHED                            18
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 416 events | 741.7 KB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 301 events | 540.0 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD%EC%98%81%ED%99%94/
+  cokcok.stream | 83 events | 139.9 KB
+    https://cokcok.stream/play/YjJkZWM4MTEtZmU1ZS00ZWVhLWEyM2EtODk2YzI3MWFkZDM1
+  mimitv19.com | 62 events | 63.3 KB
+    https://mimitv19.com/shplay.php?id=8373
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:44
+전체 이벤트        : 1,357
+이벤트 증가 속도   : 25.5 events/sec
+누적 저장 용량     : 2.7 MB
+  페이지 이벤트    : 1,349 / 2.7 MB
+  세션 이벤트      : 8 / 6.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          355
+  NETWORK_RESPONSE                         336
+  NETWORK_REQUEST_FINISHED                 336
+  PLAYER_STATE                              63
+  PAGE_FOCUS_CHANGED                        62
+  PLAYER_OBSERVATION                        44
+  FRAME_NAVIGATED                           27
+  EPISODE_LINK_CANDIDATE                    19
+  FRAME_DETACHED                            18
+  FRAME_ATTACHED                            18
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 434 events | 765.2 KB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 301 events | 540.0 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD%EC%98%81%ED%99%94/
+  cokcok.stream | 104 events | 164.3 KB
+    https://cokcok.stream/play/YjJkZWM4MTEtZmU1ZS00ZWVhLWEyM2EtODk2YzI3MWFkZDM1
+  mimitv19.com | 62 events | 63.3 KB
+    https://mimitv19.com/shplay.php?id=8373
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:46
+전체 이벤트        : 1,378
+이벤트 증가 속도   : 13.3 events/sec
+누적 저장 용량     : 2.7 MB
+  페이지 이벤트    : 1,370 / 2.7 MB
+  세션 이벤트      : 8 / 6.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          356
+  NETWORK_RESPONSE                         337
+  NETWORK_REQUEST_FINISHED                 337
+  PAGE_FOCUS_CHANGED                        66
+  PLAYER_STATE                              65
+  PLAYER_OBSERVATION                        46
+  FRAME_NAVIGATED                           27
+  EPISODE_LINK_CANDIDATE                    19
+  FRAME_DETACHED                            18
+  FRAME_ATTACHED                            18
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 444 events | 775.2 KB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 303 events | 541.1 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD%EC%98%81%ED%99%94/
+  cokcok.stream | 113 events | 174.9 KB
+    https://cokcok.stream/play/YjJkZWM4MTEtZmU1ZS00ZWVhLWEyM2EtODk2YzI3MWFkZDM1
+  mimitv19.com | 62 events | 63.3 KB
+    https://mimitv19.com/shplay.php?id=8373
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:48
+전체 이벤트        : 1,397
+이벤트 증가 속도   : 12.5 events/sec
+누적 저장 용량     : 2.7 MB
+  페이지 이벤트    : 1,389 / 2.7 MB
+  세션 이벤트      : 8 / 6.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          359
+  NETWORK_RESPONSE                         337
+  NETWORK_REQUEST_FINISHED                 337
+  PAGE_FOCUS_CHANGED                        72
+  PLAYER_STATE                              68
+  PLAYER_OBSERVATION                        49
+  FRAME_NAVIGATED                           27
+  PLAYER_PLAYING                            20
+  EPISODE_LINK_CANDIDATE                    19
+  FRAME_DETACHED                            18
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 457 events | 790.5 KB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 303 events | 541.1 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD%EC%98%81%ED%99%94/
+  cokcok.stream | 119 events | 179.8 KB
+    https://cokcok.stream/play/YjJkZWM4MTEtZmU1ZS00ZWVhLWEyM2EtODk2YzI3MWFkZDM1
+  mimitv19.com | 62 events | 63.3 KB
+    https://mimitv19.com/shplay.php?id=8373
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:49
+전체 이벤트        : 1,406
+이벤트 증가 속도   : 5.7 events/sec
+누적 저장 용량     : 2.7 MB
+  페이지 이벤트    : 1,398 / 2.7 MB
+  세션 이벤트      : 8 / 6.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          359
+  NETWORK_RESPONSE                         337
+  NETWORK_REQUEST_FINISHED                 337
+  PAGE_FOCUS_CHANGED                        74
+  PLAYER_STATE                              69
+  PLAYER_OBSERVATION                        50
+  FRAME_NAVIGATED                           27
+  PLAYER_PLAYING                            21
+  EPISODE_LINK_CANDIDATE                    19
+  FRAME_DETACHED                            18
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 466 events | 798.5 KB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 303 events | 541.1 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD%EC%98%81%ED%99%94/
+  cokcok.stream | 119 events | 179.8 KB
+    https://cokcok.stream/play/YjJkZWM4MTEtZmU1ZS00ZWVhLWEyM2EtODk2YzI3MWFkZDM1
+  mimitv19.com | 62 events | 63.3 KB
+    https://mimitv19.com/shplay.php?id=8373
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:51
+전체 이벤트        : 1,442
+이벤트 증가 속도   : 22.8 events/sec
+누적 저장 용량     : 2.8 MB
+  페이지 이벤트    : 1,434 / 2.8 MB
+  세션 이벤트      : 8 / 6.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          367
+  NETWORK_RESPONSE                         345
+  NETWORK_REQUEST_FINISHED                 343
+  PAGE_FOCUS_CHANGED                        78
+  PLAYER_STATE                              73
+  PLAYER_OBSERVATION                        53
+  FRAME_NAVIGATED                           27
+  PLAYER_PLAYING                            22
+  EPISODE_LINK_CANDIDATE                    19
+  FRAME_DETACHED                            18
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 502 events | 876.2 KB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 303 events | 541.1 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD%EC%98%81%ED%99%94/
+  cokcok.stream | 119 events | 179.8 KB
+    https://cokcok.stream/play/YjJkZWM4MTEtZmU1ZS00ZWVhLWEyM2EtODk2YzI3MWFkZDM1
+  mimitv19.com | 62 events | 63.3 KB
+    https://mimitv19.com/shplay.php?id=8373
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:52
+전체 이벤트        : 1,474
+이벤트 증가 속도   : 20.9 events/sec
+누적 저장 용량     : 2.8 MB
+  페이지 이벤트    : 1,466 / 2.8 MB
+  세션 이벤트      : 8 / 6.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          375
+  NETWORK_RESPONSE                         353
+  NETWORK_REQUEST_FINISHED                 353
+  PAGE_FOCUS_CHANGED                        80
+  PLAYER_STATE                              74
+  PLAYER_OBSERVATION                        54
+  FRAME_NAVIGATED                           27
+  PLAYER_PLAYING                            22
+  EPISODE_LINK_CANDIDATE                    19
+  FRAME_DETACHED                            18
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 534 events | 928.5 KB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 303 events | 541.1 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD%EC%98%81%ED%99%94/
+  cokcok.stream | 119 events | 179.8 KB
+    https://cokcok.stream/play/YjJkZWM4MTEtZmU1ZS00ZWVhLWEyM2EtODk2YzI3MWFkZDM1
+  mimitv19.com | 62 events | 63.3 KB
+    https://mimitv19.com/shplay.php?id=8373
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:54
+전체 이벤트        : 1,484
+이벤트 증가 속도   : 6.3 events/sec
+누적 저장 용량     : 2.9 MB
+  페이지 이벤트    : 1,476 / 2.9 MB
+  세션 이벤트      : 8 / 6.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          375
+  NETWORK_RESPONSE                         353
+  NETWORK_REQUEST_FINISHED                 353
+  PAGE_FOCUS_CHANGED                        84
+  PLAYER_STATE                              76
+  PLAYER_OBSERVATION                        56
+  FRAME_NAVIGATED                           27
+  PLAYER_PLAYING                            24
+  EPISODE_LINK_CANDIDATE                    19
+  FRAME_DETACHED                            18
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 544 events | 938.0 KB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 303 events | 541.1 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD%EC%98%81%ED%99%94/
+  cokcok.stream | 119 events | 179.8 KB
+    https://cokcok.stream/play/YjJkZWM4MTEtZmU1ZS00ZWVhLWEyM2EtODk2YzI3MWFkZDM1
+  mimitv19.com | 62 events | 63.3 KB
+    https://mimitv19.com/shplay.php?id=8373
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:55
+전체 이벤트        : 1,491
+이벤트 증가 속도   : 4.6 events/sec
+누적 저장 용량     : 2.9 MB
+  페이지 이벤트    : 1,483 / 2.9 MB
+  세션 이벤트      : 8 / 6.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          375
+  NETWORK_RESPONSE                         353
+  NETWORK_REQUEST_FINISHED                 353
+  PAGE_FOCUS_CHANGED                        86
+  PLAYER_STATE                              77
+  PLAYER_OBSERVATION                        57
+  FRAME_NAVIGATED                           27
+  PLAYER_PLAYING                            25
+  EPISODE_LINK_CANDIDATE                    19
+  FRAME_DETACHED                            18
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 551 events | 944.9 KB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 303 events | 541.1 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD%EC%98%81%ED%99%94/
+  cokcok.stream | 119 events | 179.8 KB
+    https://cokcok.stream/play/YjJkZWM4MTEtZmU1ZS00ZWVhLWEyM2EtODk2YzI3MWFkZDM1
+  mimitv19.com | 62 events | 63.3 KB
+    https://mimitv19.com/shplay.php?id=8373
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:57
+전체 이벤트        : 1,500
+이벤트 증가 속도   : 5.6 events/sec
+누적 저장 용량     : 2.9 MB
+  페이지 이벤트    : 1,492 / 2.9 MB
+  세션 이벤트      : 8 / 6.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          375
+  NETWORK_RESPONSE                         353
+  NETWORK_REQUEST_FINISHED                 353
+  PAGE_FOCUS_CHANGED                        90
+  PLAYER_STATE                              80
+  PLAYER_OBSERVATION                        59
+  FRAME_NAVIGATED                           27
+  PLAYER_PLAYING                            25
+  EPISODE_LINK_CANDIDATE                    19
+  FRAME_DETACHED                            18
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 560 events | 972.5 KB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 303 events | 541.1 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD%EC%98%81%ED%99%94/
+  cokcok.stream | 119 events | 179.8 KB
+    https://cokcok.stream/play/YjJkZWM4MTEtZmU1ZS00ZWVhLWEyM2EtODk2YzI3MWFkZDM1
+  mimitv19.com | 62 events | 63.3 KB
+    https://mimitv19.com/shplay.php?id=8373
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:59
+전체 이벤트        : 1,510
+이벤트 증가 속도   : 6.7 events/sec
+누적 저장 용량     : 2.9 MB
+  페이지 이벤트    : 1,502 / 2.9 MB
+  세션 이벤트      : 8 / 6.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          377
+  NETWORK_RESPONSE                         355
+  NETWORK_REQUEST_FINISHED                 355
+  PAGE_FOCUS_CHANGED                        92
+  PLAYER_STATE                              81
+  PLAYER_OBSERVATION                        59
+  FRAME_NAVIGATED                           27
+  PLAYER_PLAYING                            25
+  EPISODE_LINK_CANDIDATE                    19
+  FRAME_DETACHED                            18
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 570 events | 985.9 KB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 303 events | 541.1 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD%EC%98%81%ED%99%94/
+  cokcok.stream | 119 events | 179.8 KB
+    https://cokcok.stream/play/YjJkZWM4MTEtZmU1ZS00ZWVhLWEyM2EtODk2YzI3MWFkZDM1
+  mimitv19.com | 62 events | 63.3 KB
+    https://mimitv19.com/shplay.php?id=8373
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:01
+전체 이벤트        : 1,781
+이벤트 증가 속도   : 99.4 events/sec
+누적 저장 용량     : 3.4 MB
+  페이지 이벤트    : 1,773 / 3.3 MB
+  세션 이벤트      : 8 / 6.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          460
+  NETWORK_RESPONSE                         438
+  NETWORK_REQUEST_FINISHED                 438
+  PAGE_FOCUS_CHANGED                        95
+  PLAYER_STATE                              83
+  PLAYER_OBSERVATION                        61
+  FRAME_NAVIGATED                           29
+  EPISODE_LINK_CANDIDATE                    25
+  PLAYER_PLAYING                            25
+  FRAME_DETACHED                            20
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 582 events | 1,022.0 KB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 303 events | 541.1 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD%EC%98%81%ED%99%94/
+  cokcok33.com | 259 events | 422.5 KB
+    https://cokcok33.com/%ec%b9%b4%ec%82%b0%eb%93%9c%eb%a1%9c/
+  cokcok.stream | 119 events | 179.8 KB
+    https://cokcok.stream/play/YjJkZWM4MTEtZmU1ZS00ZWVhLWEyM2EtODk2YzI3MWFkZDM1
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:03
+전체 이벤트        : 1,803
+이벤트 증가 속도   : 14.1 events/sec
+누적 저장 용량     : 3.4 MB
+  페이지 이벤트    : 1,795 / 3.4 MB
+  세션 이벤트      : 8 / 6.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          465
+  NETWORK_RESPONSE                         441
+  NETWORK_REQUEST_FINISHED                 441
+  PAGE_FOCUS_CHANGED                        98
+  PLAYER_STATE                              88
+  PLAYER_OBSERVATION                        64
+  FRAME_NAVIGATED                           29
+  EPISODE_LINK_CANDIDATE                    25
+  PLAYER_PLAYING                            25
+  FRAME_DETACHED                            20
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 582 events | 1,022.0 KB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 303 events | 541.1 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD%EC%98%81%ED%99%94/
+  cokcok33.com | 281 events | 482.5 KB
+    https://cokcok33.com/%ec%b9%b4%ec%82%b0%eb%93%9c%eb%a1%9c/
+  cokcok.stream | 119 events | 179.8 KB
+    https://cokcok.stream/play/YjJkZWM4MTEtZmU1ZS00ZWVhLWEyM2EtODk2YzI3MWFkZDM1
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:04
+전체 이벤트        : 1,815
+이벤트 증가 속도   : 7.9 events/sec
+누적 저장 용량     : 3.4 MB
+  페이지 이벤트    : 1,807 / 3.4 MB
+  세션 이벤트      : 8 / 6.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          467
+  NETWORK_RESPONSE                         442
+  NETWORK_REQUEST_FINISHED                 442
+  PAGE_FOCUS_CHANGED                       100
+  PLAYER_STATE                              89
+  PLAYER_OBSERVATION                        65
+  FRAME_NAVIGATED                           30
+  EPISODE_LINK_CANDIDATE                    25
+  PLAYER_PLAYING                            25
+  FRAME_DETACHED                            21
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 583 events | 1,023.2 KB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 303 events | 541.1 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD%EC%98%81%ED%99%94/
+  cokcok33.com | 292 events | 512.9 KB
+    https://cokcok33.com/%ec%b9%b4%ec%82%b0%eb%93%9c%eb%a1%9c/
+  cokcok.stream | 119 events | 179.8 KB
+    https://cokcok.stream/play/YjJkZWM4MTEtZmU1ZS00ZWVhLWEyM2EtODk2YzI3MWFkZDM1
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:15
+전체 이벤트        : 1,839
+이벤트 증가 속도   : 2.2 events/sec
+누적 저장 용량     : 3.5 MB
+  페이지 이벤트    : 1,826 / 3.5 MB
+  세션 이벤트      : 13 / 10.0 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          472
+  NETWORK_RESPONSE                         442
+  NETWORK_REQUEST_FINISHED                 442
+  PAGE_FOCUS_CHANGED                       102
+  PLAYER_STATE                              90
+  PLAYER_OBSERVATION                        65
+  FRAME_NAVIGATED                           30
+  EPISODE_LINK_CANDIDATE                    25
+  PLAYER_PLAYING                            25
+  NETWORK_REQUEST_FAILED                    24
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 584 events | 1.0 MB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 303 events | 541.1 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD%EC%98%81%ED%99%94/
+  cokcok33.com | 310 events | 531.1 KB
+    https://cokcok33.com/%ec%b9%b4%ec%82%b0%eb%93%9c%eb%a1%9c/
+  cokcok.stream | 119 events | 179.8 KB
+    https://cokcok.stream/play/YjJkZWM4MTEtZmU1ZS00ZWVhLWEyM2EtODk2YzI3MWFkZDM1
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:17
+전체 이벤트        : 1,849
+이벤트 증가 속도   : 6.6 events/sec
+누적 저장 용량     : 3.5 MB
+  페이지 이벤트    : 1,835 / 3.5 MB
+  세션 이벤트      : 14 / 10.3 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          474
+  NETWORK_RESPONSE                         442
+  NETWORK_REQUEST_FINISHED                 442
+  PAGE_FOCUS_CHANGED                       106
+  PLAYER_STATE                              92
+  PLAYER_OBSERVATION                        65
+  FRAME_NAVIGATED                           30
+  EPISODE_LINK_CANDIDATE                    25
+  PLAYER_PLAYING                            25
+  NETWORK_REQUEST_FAILED                    24
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 584 events | 1.0 MB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 303 events | 541.1 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD%EC%98%81%ED%99%94/
+  cokcok33.com | 319 events | 537.8 KB
+    https://cokcok33.com/%ec%b9%b4%ec%82%b0%eb%93%9c%eb%a1%9c/
+  cokcok.stream | 119 events | 179.8 KB
+    https://cokcok.stream/play/YjJkZWM4MTEtZmU1ZS00ZWVhLWEyM2EtODk2YzI3MWFkZDM1
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:18
+전체 이벤트        : 1,855
+이벤트 증가 속도   : 3.9 events/sec
+누적 저장 용량     : 3.5 MB
+  페이지 이벤트    : 1,841 / 3.5 MB
+  세션 이벤트      : 14 / 10.3 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          474
+  NETWORK_RESPONSE                         442
+  NETWORK_REQUEST_FINISHED                 442
+  PAGE_FOCUS_CHANGED                       108
+  PLAYER_STATE                              93
+  PLAYER_OBSERVATION                        66
+  FRAME_NAVIGATED                           30
+  EPISODE_LINK_CANDIDATE                    25
+  PLAYER_PLAYING                            25
+  NETWORK_REQUEST_FAILED                    24
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 585 events | 1.0 MB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 324 events | 560.4 KB
+    https://cokcok33.com/%ec%b9%b4%ec%82%b0%eb%93%9c%eb%a1%9c/
+  cokcok33.com | 303 events | 541.1 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD%EC%98%81%ED%99%94/
+  cokcok.stream | 119 events | 179.8 KB
+    https://cokcok.stream/play/YjJkZWM4MTEtZmU1ZS00ZWVhLWEyM2EtODk2YzI3MWFkZDM1
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:20
+전체 이벤트        : 1,866
+이벤트 증가 속도   : 7.0 events/sec
+누적 저장 용량     : 3.5 MB
+  페이지 이벤트    : 1,852 / 3.5 MB
+  세션 이벤트      : 14 / 10.3 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          474
+  NETWORK_RESPONSE                         442
+  NETWORK_REQUEST_FINISHED                 442
+  PAGE_FOCUS_CHANGED                       112
+  PLAYER_STATE                              95
+  PLAYER_OBSERVATION                        67
+  FRAME_NAVIGATED                           30
+  NETWORK_REQUEST_FAILED                    27
+  EPISODE_LINK_CANDIDATE                    25
+  PLAYER_PLAYING                            25
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 585 events | 1.0 MB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 335 events | 585.6 KB
+    https://cokcok33.com/%ec%b9%b4%ec%82%b0%eb%93%9c%eb%a1%9c/
+  cokcok33.com | 303 events | 541.1 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD%EC%98%81%ED%99%94/
+  cokcok.stream | 119 events | 179.8 KB
+    https://cokcok.stream/play/YjJkZWM4MTEtZmU1ZS00ZWVhLWEyM2EtODk2YzI3MWFkZDM1
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:21
+전체 이벤트        : 2,125
+이벤트 증가 속도   : 150.7 events/sec
+누적 저장 용량     : 3.9 MB
+  페이지 이벤트    : 2,111 / 3.9 MB
+  세션 이벤트      : 14 / 10.3 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          557
+  NETWORK_RESPONSE                         525
+  NETWORK_REQUEST_FINISHED                 525
+  PAGE_FOCUS_CHANGED                       113
+  PLAYER_STATE                              95
+  PLAYER_OBSERVATION                        68
+  FRAME_NAVIGATED                           32
+  NETWORK_REQUEST_FAILED                    27
+  EPISODE_LINK_CANDIDATE                    25
+  PLAYER_PLAYING                            25
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 586 events | 1.0 MB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 593 events | 1,006.7 KB
+    https://cokcok33.com/%ec%b9%b4%ec%82%b0%eb%93%9c%eb%a1%9c/
+  cokcok33.com | 303 events | 541.1 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD%EC%98%81%ED%99%94/
+  cokcok.stream | 119 events | 179.8 KB
+    https://cokcok.stream/play/YjJkZWM4MTEtZmU1ZS00ZWVhLWEyM2EtODk2YzI3MWFkZDM1
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:23
+전체 이벤트        : 2,152
+이벤트 증가 속도   : 17.0 events/sec
+누적 저장 용량     : 4.0 MB
+  페이지 이벤트    : 2,138 / 4.0 MB
+  세션 이벤트      : 14 / 10.3 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          563
+  NETWORK_RESPONSE                         529
+  NETWORK_REQUEST_FINISHED                 529
+  PAGE_FOCUS_CHANGED                       116
+  PLAYER_STATE                              99
+  PLAYER_OBSERVATION                        71
+  FRAME_NAVIGATED                           33
+  NETWORK_REQUEST_FAILED                    27
+  EPISODE_LINK_CANDIDATE                    25
+  PLAYER_PLAYING                            25
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 620 events | 1.0 MB
+    https://cokcok33.com/%ec%b9%b4%ec%82%b0%eb%93%9c%eb%a1%9c/
+  cokcok33.com | 586 events | 1.0 MB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 303 events | 541.1 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD%EC%98%81%ED%99%94/
+  cokcok.stream | 119 events | 179.8 KB
+    https://cokcok.stream/play/YjJkZWM4MTEtZmU1ZS00ZWVhLWEyM2EtODk2YzI3MWFkZDM1
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:25
+전체 이벤트        : 2,161
+이벤트 증가 속도   : 5.9 events/sec
+누적 저장 용량     : 4.0 MB
+  페이지 이벤트    : 2,147 / 4.0 MB
+  세션 이벤트      : 14 / 10.3 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          564
+  NETWORK_RESPONSE                         529
+  NETWORK_REQUEST_FINISHED                 529
+  PAGE_FOCUS_CHANGED                       118
+  PLAYER_STATE                             100
+  PLAYER_OBSERVATION                        72
+  FRAME_NAVIGATED                           34
+  NETWORK_REQUEST_FAILED                    28
+  EPISODE_LINK_CANDIDATE                    25
+  PLAYER_PLAYING                            25
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 628 events | 1.1 MB
+    https://cokcok33.com/%ec%b9%b4%ec%82%b0%eb%93%9c%eb%a1%9c/
+  cokcok33.com | 587 events | 1.0 MB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 303 events | 541.1 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD%EC%98%81%ED%99%94/
+  cokcok.stream | 119 events | 179.8 KB
+    https://cokcok.stream/play/YjJkZWM4MTEtZmU1ZS00ZWVhLWEyM2EtODk2YzI3MWFkZDM1
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:26
+전체 이벤트        : 2,171
+이벤트 증가 속도   : 6.5 events/sec
+누적 저장 용량     : 4.0 MB
+  페이지 이벤트    : 2,157 / 4.0 MB
+  세션 이벤트      : 14 / 10.3 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          564
+  NETWORK_RESPONSE                         529
+  NETWORK_REQUEST_FINISHED                 529
+  PAGE_FOCUS_CHANGED                       122
+  PLAYER_STATE                             102
+  PLAYER_OBSERVATION                        73
+  FRAME_NAVIGATED                           34
+  NETWORK_REQUEST_FAILED                    30
+  EPISODE_LINK_CANDIDATE                    25
+  PLAYER_PLAYING                            25
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 638 events | 1.1 MB
+    https://cokcok33.com/%ec%b9%b4%ec%82%b0%eb%93%9c%eb%a1%9c/
+  cokcok33.com | 587 events | 1.0 MB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 303 events | 541.1 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD%EC%98%81%ED%99%94/
+  cokcok.stream | 119 events | 179.8 KB
+    https://cokcok.stream/play/YjJkZWM4MTEtZmU1ZS00ZWVhLWEyM2EtODk2YzI3MWFkZDM1
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:28
+전체 이벤트        : 2,178
+이벤트 증가 속도   : 4.6 events/sec
+누적 저장 용량     : 4.0 MB
+  페이지 이벤트    : 2,164 / 4.0 MB
+  세션 이벤트      : 14 / 10.3 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          566
+  NETWORK_RESPONSE                         529
+  NETWORK_REQUEST_FINISHED                 529
+  PAGE_FOCUS_CHANGED                       124
+  PLAYER_STATE                             103
+  PLAYER_OBSERVATION                        73
+  FRAME_NAVIGATED                           34
+  NETWORK_REQUEST_FAILED                    30
+  EPISODE_LINK_CANDIDATE                    25
+  PLAYER_PLAYING                            25
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 644 events | 1.1 MB
+    https://cokcok33.com/%ec%b9%b4%ec%82%b0%eb%93%9c%eb%a1%9c/
+  cokcok33.com | 588 events | 1.0 MB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 303 events | 541.1 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD%EC%98%81%ED%99%94/
+  cokcok.stream | 119 events | 179.8 KB
+    https://cokcok.stream/play/YjJkZWM4MTEtZmU1ZS00ZWVhLWEyM2EtODk2YzI3MWFkZDM1
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:29
+전체 이벤트        : 2,187
+이벤트 증가 속도   : 5.8 events/sec
+누적 저장 용량     : 4.1 MB
+  페이지 이벤트    : 2,173 / 4.1 MB
+  세션 이벤트      : 14 / 10.3 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          566
+  NETWORK_RESPONSE                         529
+  NETWORK_REQUEST_FINISHED                 529
+  PAGE_FOCUS_CHANGED                       128
+  PLAYER_STATE                             105
+  PLAYER_OBSERVATION                        74
+  FRAME_NAVIGATED                           34
+  NETWORK_REQUEST_FAILED                    32
+  EPISODE_LINK_CANDIDATE                    25
+  PLAYER_PLAYING                            25
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 653 events | 1.1 MB
+    https://cokcok33.com/%ec%b9%b4%ec%82%b0%eb%93%9c%eb%a1%9c/
+  cokcok33.com | 588 events | 1.0 MB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 303 events | 541.1 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD%EC%98%81%ED%99%94/
+  cokcok.stream | 119 events | 179.8 KB
+    https://cokcok.stream/play/YjJkZWM4MTEtZmU1ZS00ZWVhLWEyM2EtODk2YzI3MWFkZDM1
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:31
+전체 이벤트        : 2,198
+이벤트 증가 속도   : 6.6 events/sec
+누적 저장 용량     : 4.1 MB
+  페이지 이벤트    : 2,184 / 4.1 MB
+  세션 이벤트      : 14 / 10.3 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          570
+  NETWORK_RESPONSE                         531
+  NETWORK_REQUEST_FINISHED                 530
+  PAGE_FOCUS_CHANGED                       128
+  PLAYER_STATE                             105
+  PLAYER_OBSERVATION                        74
+  FRAME_NAVIGATED                           34
+  NETWORK_REQUEST_FAILED                    32
+  EPISODE_LINK_CANDIDATE                    25
+  PLAYER_PLAYING                            25
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 662 events | 1.1 MB
+    https://cokcok33.com/%ec%b9%b4%ec%82%b0%eb%93%9c%eb%a1%9c/
+  cokcok33.com | 589 events | 1.0 MB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 303 events | 541.1 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD%EC%98%81%ED%99%94/
+  cokcok.stream | 119 events | 179.8 KB
+    https://cokcok.stream/play/YjJkZWM4MTEtZmU1ZS00ZWVhLWEyM2EtODk2YzI3MWFkZDM1
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:32
+전체 이벤트        : 2,464
+이벤트 증가 속도   : 170.9 events/sec
+누적 저장 용량     : 4.5 MB
+  페이지 이벤트    : 2,450 / 4.5 MB
+  세션 이벤트      : 14 / 10.3 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          651
+  NETWORK_RESPONSE                         612
+  NETWORK_REQUEST_FINISHED                 612
+  PAGE_FOCUS_CHANGED                       132
+  PLAYER_STATE                             108
+  PLAYER_OBSERVATION                        77
+  FRAME_NAVIGATED                           36
+  NETWORK_REQUEST_FAILED                    32
+  EPISODE_LINK_CANDIDATE                    30
+  PLAYER_PLAYING                            25
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 663 events | 1.1 MB
+    https://cokcok33.com/%ec%b9%b4%ec%82%b0%eb%93%9c%eb%a1%9c/
+  cokcok33.com | 589 events | 1.0 MB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 303 events | 541.1 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD%EC%98%81%ED%99%94/
+  cokcok33.com | 266 events | 424.4 KB
+    https://cokcok33.com/%ed%95%ab-%eb%b4%87/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:34
+전체 이벤트        : 2,491
+이벤트 증가 속도   : 17.4 events/sec
+누적 저장 용량     : 4.5 MB
+  페이지 이벤트    : 2,477 / 4.5 MB
+  세션 이벤트      : 14 / 10.3 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          658
+  NETWORK_RESPONSE                         616
+  NETWORK_REQUEST_FINISHED                 616
+  PAGE_FOCUS_CHANGED                       134
+  PLAYER_STATE                             112
+  PLAYER_OBSERVATION                        78
+  FRAME_NAVIGATED                           37
+  NETWORK_REQUEST_FAILED                    32
+  EPISODE_LINK_CANDIDATE                    30
+  FRAME_DETACHED                            25
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 664 events | 1.1 MB
+    https://cokcok33.com/%ec%b9%b4%ec%82%b0%eb%93%9c%eb%a1%9c/
+  cokcok33.com | 590 events | 1.0 MB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 303 events | 541.1 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD%EC%98%81%ED%99%94/
+  cokcok33.com | 291 events | 472.8 KB
+    https://cokcok33.com/%ed%95%ab-%eb%b4%87/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:35
+전체 이벤트        : 2,522
+이벤트 증가 속도   : 19.7 events/sec
+누적 저장 용량     : 4.6 MB
+  페이지 이벤트    : 2,508 / 4.6 MB
+  세션 이벤트      : 14 / 10.3 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          664
+  NETWORK_RESPONSE                         623
+  NETWORK_REQUEST_FINISHED                 623
+  PAGE_FOCUS_CHANGED                       138
+  PLAYER_STATE                             113
+  PLAYER_OBSERVATION                        80
+  FRAME_NAVIGATED                           38
+  NETWORK_REQUEST_FAILED                    34
+  EPISODE_LINK_CANDIDATE                    30
+  PLAYER_PLAYING                            26
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 664 events | 1.1 MB
+    https://cokcok33.com/%ec%b9%b4%ec%82%b0%eb%93%9c%eb%a1%9c/
+  cokcok33.com | 590 events | 1.0 MB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 303 events | 541.1 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD%EC%98%81%ED%99%94/
+  cokcok33.com | 322 events | 533.3 KB
+    https://cokcok33.com/%ed%95%ab-%eb%b4%87/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:37
+전체 이벤트        : 2,531
+이벤트 증가 속도   : 5.8 events/sec
+누적 저장 용량     : 4.6 MB
+  페이지 이벤트    : 2,517 / 4.6 MB
+  세션 이벤트      : 14 / 10.3 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          664
+  NETWORK_RESPONSE                         623
+  NETWORK_REQUEST_FINISHED                 623
+  PAGE_FOCUS_CHANGED                       140
+  PLAYER_STATE                             113
+  PLAYER_OBSERVATION                        81
+  FRAME_NAVIGATED                           38
+  NETWORK_REQUEST_FAILED                    34
+  EPISODE_LINK_CANDIDATE                    30
+  PLAYER_PLAYING                            27
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 665 events | 1.1 MB
+    https://cokcok33.com/%ec%b9%b4%ec%82%b0%eb%93%9c%eb%a1%9c/
+  cokcok33.com | 591 events | 1.0 MB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 303 events | 541.1 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD%EC%98%81%ED%99%94/
+  cokcok33.com | 329 events | 539.8 KB
+    https://cokcok33.com/%ed%95%ab-%eb%b4%87/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:39
+전체 이벤트        : 2,541
+이벤트 증가 속도   : 6.6 events/sec
+누적 저장 용량     : 4.6 MB
+  페이지 이벤트    : 2,527 / 4.6 MB
+  세션 이벤트      : 14 / 10.3 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          666
+  NETWORK_RESPONSE                         623
+  NETWORK_REQUEST_FINISHED                 623
+  PAGE_FOCUS_CHANGED                       144
+  PLAYER_STATE                             113
+  PLAYER_OBSERVATION                        83
+  FRAME_NAVIGATED                           38
+  NETWORK_REQUEST_FAILED                    34
+  EPISODE_LINK_CANDIDATE                    30
+  PLAYER_PLAYING                            29
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 665 events | 1.1 MB
+    https://cokcok33.com/%ec%b9%b4%ec%82%b0%eb%93%9c%eb%a1%9c/
+  cokcok33.com | 591 events | 1.0 MB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 339 events | 550.9 KB
+    https://cokcok33.com/%ed%95%ab-%eb%b4%87/
+  cokcok33.com | 303 events | 541.1 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD%EC%98%81%ED%99%94/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:40
+전체 이벤트        : 2,552
+이벤트 증가 속도   : 7.2 events/sec
+누적 저장 용량     : 4.6 MB
+  페이지 이벤트    : 2,538 / 4.6 MB
+  세션 이벤트      : 14 / 10.3 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          668
+  NETWORK_RESPONSE                         623
+  NETWORK_REQUEST_FINISHED                 623
+  PAGE_FOCUS_CHANGED                       146
+  PLAYER_STATE                             113
+  PLAYER_OBSERVATION                        84
+  FRAME_NAVIGATED                           38
+  NETWORK_REQUEST_FAILED                    37
+  EPISODE_LINK_CANDIDATE                    30
+  PLAYER_PLAYING                            30
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 666 events | 1.1 MB
+    https://cokcok33.com/%ec%b9%b4%ec%82%b0%eb%93%9c%eb%a1%9c/
+  cokcok33.com | 592 events | 1.0 MB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 348 events | 560.9 KB
+    https://cokcok33.com/%ed%95%ab-%eb%b4%87/
+  cokcok33.com | 303 events | 541.1 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD%EC%98%81%ED%99%94/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:42
+전체 이벤트        : 2,567
+이벤트 증가 속도   : 9.6 events/sec
+누적 저장 용량     : 4.7 MB
+  페이지 이벤트    : 2,553 / 4.7 MB
+  세션 이벤트      : 14 / 10.3 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          671
+  NETWORK_RESPONSE                         625
+  NETWORK_REQUEST_FINISHED                 625
+  PAGE_FOCUS_CHANGED                       150
+  PLAYER_STATE                             115
+  PLAYER_OBSERVATION                        86
+  FRAME_NAVIGATED                           38
+  NETWORK_REQUEST_FAILED                    37
+  EPISODE_LINK_CANDIDATE                    30
+  PLAYER_PLAYING                            30
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 666 events | 1.1 MB
+    https://cokcok33.com/%ec%b9%b4%ec%82%b0%eb%93%9c%eb%a1%9c/
+  cokcok33.com | 592 events | 1.0 MB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 363 events | 638.8 KB
+    https://cokcok33.com/%ed%95%ab-%eb%b4%87/
+  cokcok33.com | 303 events | 541.1 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD%EC%98%81%ED%99%94/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:43
+전체 이벤트        : 2,598
+이벤트 증가 속도   : 20.0 events/sec
+누적 저장 용량     : 4.8 MB
+  페이지 이벤트    : 2,584 / 4.8 MB
+  세션 이벤트      : 14 / 10.3 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          678
+  NETWORK_RESPONSE                         631
+  NETWORK_REQUEST_FINISHED                 631
+  PAGE_FOCUS_CHANGED                       151
+  PLAYER_STATE                             117
+  PLAYER_OBSERVATION                        88
+  NETWORK_REQUEST_FAILED                    40
+  FRAME_NAVIGATED                           38
+  PLAYER_PLAYING                            31
+  EPISODE_LINK_CANDIDATE                    30
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 667 events | 1.1 MB
+    https://cokcok33.com/%ec%b9%b4%ec%82%b0%eb%93%9c%eb%a1%9c/
+  cokcok33.com | 593 events | 1.0 MB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 392 events | 699.6 KB
+    https://cokcok33.com/%ed%95%ab-%eb%b4%87/
+  cokcok33.com | 303 events | 541.1 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD%EC%98%81%ED%99%94/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:45
+전체 이벤트        : 2,606
+이벤트 증가 속도   : 5.0 events/sec
+누적 저장 용량     : 4.8 MB
+  페이지 이벤트    : 2,592 / 4.8 MB
+  세션 이벤트      : 14 / 10.3 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          681
+  NETWORK_RESPONSE                         631
+  NETWORK_REQUEST_FINISHED                 631
+  PAGE_FOCUS_CHANGED                       151
+  PLAYER_STATE                             117
+  PLAYER_OBSERVATION                        90
+  NETWORK_REQUEST_FAILED                    41
+  FRAME_NAVIGATED                           38
+  PLAYER_PLAYING                            32
+  EPISODE_LINK_CANDIDATE                    30
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 667 events | 1.1 MB
+    https://cokcok33.com/%ec%b9%b4%ec%82%b0%eb%93%9c%eb%a1%9c/
+  cokcok33.com | 593 events | 1.0 MB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 400 events | 713.4 KB
+    https://cokcok33.com/%ed%95%ab-%eb%b4%87/
+  cokcok33.com | 303 events | 541.1 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD%EC%98%81%ED%99%94/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:46
+전체 이벤트        : 2,624
+이벤트 증가 속도   : 11.5 events/sec
+누적 저장 용량     : 4.8 MB
+  페이지 이벤트    : 2,610 / 4.8 MB
+  세션 이벤트      : 14 / 10.3 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          684
+  NETWORK_RESPONSE                         636
+  NETWORK_REQUEST_FINISHED                 635
+  PAGE_FOCUS_CHANGED                       151
+  PLAYER_STATE                             117
+  PLAYER_OBSERVATION                        91
+  NETWORK_REQUEST_FAILED                    41
+  FRAME_NAVIGATED                           38
+  SEPARATE_TAB_PLAYBACK_STATUS              32
+  PLAYER_PLAYING                            32
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 670 events | 1.1 MB
+    https://cokcok33.com/%ec%b9%b4%ec%82%b0%eb%93%9c%eb%a1%9c/
+  cokcok33.com | 594 events | 1.0 MB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 414 events | 738.4 KB
+    https://cokcok33.com/%ed%95%ab-%eb%b4%87/
+  cokcok33.com | 303 events | 541.1 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD%EC%98%81%ED%99%94/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:48
+전체 이벤트        : 2,630
+이벤트 증가 속도   : 4.0 events/sec
+누적 저장 용량     : 4.8 MB
+  페이지 이벤트    : 2,616 / 4.8 MB
+  세션 이벤트      : 14 / 10.3 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          684
+  NETWORK_RESPONSE                         636
+  NETWORK_REQUEST_FINISHED                 636
+  PAGE_FOCUS_CHANGED                       151
+  PLAYER_STATE                             117
+  PLAYER_OBSERVATION                        93
+  NETWORK_REQUEST_FAILED                    41
+  FRAME_NAVIGATED                           38
+  PLAYER_PLAYING                            34
+  SEPARATE_TAB_PLAYBACK_STATUS              32
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 670 events | 1.1 MB
+    https://cokcok33.com/%ec%b9%b4%ec%82%b0%eb%93%9c%eb%a1%9c/
+  cokcok33.com | 594 events | 1.0 MB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 420 events | 746.8 KB
+    https://cokcok33.com/%ed%95%ab-%eb%b4%87/
+  cokcok33.com | 303 events | 541.1 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD%EC%98%81%ED%99%94/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:49
+전체 이벤트        : 2,635
+이벤트 증가 속도   : 3.3 events/sec
+누적 저장 용량     : 4.8 MB
+  페이지 이벤트    : 2,621 / 4.8 MB
+  세션 이벤트      : 14 / 10.3 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          685
+  NETWORK_RESPONSE                         636
+  NETWORK_REQUEST_FINISHED                 636
+  PAGE_FOCUS_CHANGED                       151
+  PLAYER_STATE                             117
+  PLAYER_OBSERVATION                        94
+  NETWORK_REQUEST_FAILED                    41
+  FRAME_NAVIGATED                           38
+  PLAYER_PLAYING                            35
+  SEPARATE_TAB_PLAYBACK_STATUS              34
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 671 events | 1.1 MB
+    https://cokcok33.com/%ec%b9%b4%ec%82%b0%eb%93%9c%eb%a1%9c/
+  cokcok33.com | 595 events | 1.0 MB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 423 events | 752.3 KB
+    https://cokcok33.com/%ed%95%ab-%eb%b4%87/
+  cokcok33.com | 303 events | 541.1 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD%EC%98%81%ED%99%94/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:51
+전체 이벤트        : 2,651
+이벤트 증가 속도   : 10.2 events/sec
+누적 저장 용량     : 4.9 MB
+  페이지 이벤트    : 2,637 / 4.9 MB
+  세션 이벤트      : 14 / 10.3 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          689
+  NETWORK_RESPONSE                         641
+  NETWORK_REQUEST_FINISHED                 639
+  PAGE_FOCUS_CHANGED                       151
+  PLAYER_STATE                             117
+  PLAYER_OBSERVATION                        96
+  NETWORK_REQUEST_FAILED                    41
+  FRAME_NAVIGATED                           38
+  PLAYER_PLAYING                            37
+  SEPARATE_TAB_PLAYBACK_STATUS              34
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 671 events | 1.1 MB
+    https://cokcok33.com/%ec%b9%b4%ec%82%b0%eb%93%9c%eb%a1%9c/
+  cokcok33.com | 595 events | 1.0 MB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 439 events | 782.1 KB
+    https://cokcok33.com/%ed%95%ab-%eb%b4%87/
+  cokcok33.com | 303 events | 541.1 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD%EC%98%81%ED%99%94/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:53
+전체 이벤트        : 2,663
+이벤트 증가 속도   : 7.6 events/sec
+누적 저장 용량     : 4.9 MB
+  페이지 이벤트    : 2,649 / 4.9 MB
+  세션 이벤트      : 14 / 10.3 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          692
+  NETWORK_RESPONSE                         642
+  NETWORK_REQUEST_FINISHED                 641
+  PAGE_FOCUS_CHANGED                       151
+  PLAYER_STATE                             117
+  PLAYER_OBSERVATION                        97
+  NETWORK_REQUEST_FAILED                    42
+  FRAME_NAVIGATED                           38
+  PLAYER_PLAYING                            38
+  SEPARATE_TAB_PLAYBACK_STATUS              36
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 672 events | 1.1 MB
+    https://cokcok33.com/%ec%b9%b4%ec%82%b0%eb%93%9c%eb%a1%9c/
+  cokcok33.com | 596 events | 1.0 MB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 449 events | 797.5 KB
+    https://cokcok33.com/%ed%95%ab-%eb%b4%87/
+  cokcok33.com | 303 events | 541.1 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD%EC%98%81%ED%99%94/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:54
+전체 이벤트        : 2,674
+이벤트 증가 속도   : 7.0 events/sec
+누적 저장 용량     : 4.9 MB
+  페이지 이벤트    : 2,660 / 4.9 MB
+  세션 이벤트      : 14 / 10.3 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          694
+  NETWORK_RESPONSE                         645
+  NETWORK_REQUEST_FINISHED                 643
+  PAGE_FOCUS_CHANGED                       151
+  PLAYER_STATE                             117
+  PLAYER_OBSERVATION                        99
+  NETWORK_REQUEST_FAILED                    42
+  PLAYER_PLAYING                            39
+  FRAME_NAVIGATED                           38
+  SEPARATE_TAB_PLAYBACK_STATUS              36
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 672 events | 1.1 MB
+    https://cokcok33.com/%ec%b9%b4%ec%82%b0%eb%93%9c%eb%a1%9c/
+  cokcok33.com | 596 events | 1.0 MB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 460 events | 817.6 KB
+    https://cokcok33.com/%ed%95%ab-%eb%b4%87/
+  cokcok33.com | 303 events | 541.1 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD%EC%98%81%ED%99%94/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:56
+전체 이벤트        : 2,684
+이벤트 증가 속도   : 6.5 events/sec
+누적 저장 용량     : 4.9 MB
+  페이지 이벤트    : 2,670 / 4.9 MB
+  세션 이벤트      : 14 / 10.3 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          695
+  NETWORK_RESPONSE                         647
+  NETWORK_REQUEST_FINISHED                 646
+  PAGE_FOCUS_CHANGED                       151
+  PLAYER_STATE                             117
+  PLAYER_OBSERVATION                       100
+  NETWORK_REQUEST_FAILED                    42
+  PLAYER_PLAYING                            40
+  FRAME_NAVIGATED                           38
+  SEPARATE_TAB_PLAYBACK_STATUS              38
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 673 events | 1.1 MB
+    https://cokcok33.com/%ec%b9%b4%ec%82%b0%eb%93%9c%eb%a1%9c/
+  cokcok33.com | 597 events | 1.0 MB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 468 events | 830.3 KB
+    https://cokcok33.com/%ed%95%ab-%eb%b4%87/
+  cokcok33.com | 303 events | 541.1 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD%EC%98%81%ED%99%94/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:57
+전체 이벤트        : 2,692
+이벤트 증가 속도   : 5.0 events/sec
+누적 저장 용량     : 4.9 MB
+  페이지 이벤트    : 2,678 / 4.9 MB
+  세션 이벤트      : 14 / 10.3 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          696
+  NETWORK_RESPONSE                         648
+  NETWORK_REQUEST_FINISHED                 647
+  PAGE_FOCUS_CHANGED                       151
+  PLAYER_STATE                             118
+  PLAYER_OBSERVATION                       102
+  NETWORK_REQUEST_FAILED                    42
+  PLAYER_PLAYING                            41
+  FRAME_NAVIGATED                           38
+  SEPARATE_TAB_PLAYBACK_STATUS              38
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 673 events | 1.1 MB
+    https://cokcok33.com/%ec%b9%b4%ec%82%b0%eb%93%9c%eb%a1%9c/
+  cokcok33.com | 597 events | 1.0 MB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 476 events | 843.5 KB
+    https://cokcok33.com/%ed%95%ab-%eb%b4%87/
+  cokcok33.com | 303 events | 541.1 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD%EC%98%81%ED%99%94/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:59
+전체 이벤트        : 2,697
+이벤트 증가 속도   : 3.3 events/sec
+누적 저장 용량     : 5.0 MB
+  페이지 이벤트    : 2,683 / 4.9 MB
+  세션 이벤트      : 14 / 10.3 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          696
+  NETWORK_RESPONSE                         648
+  NETWORK_REQUEST_FINISHED                 647
+  PAGE_FOCUS_CHANGED                       151
+  PLAYER_STATE                             119
+  PLAYER_OBSERVATION                       104
+  NETWORK_REQUEST_FAILED                    42
+  PLAYER_PLAYING                            41
+  SEPARATE_TAB_PLAYBACK_STATUS              40
+  FRAME_NAVIGATED                           38
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 674 events | 1.1 MB
+    https://cokcok33.com/%ec%b9%b4%ec%82%b0%eb%93%9c%eb%a1%9c/
+  cokcok33.com | 598 events | 1.0 MB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 479 events | 867.4 KB
+    https://cokcok33.com/%ed%95%ab-%eb%b4%87/
+  cokcok33.com | 303 events | 541.1 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD%EC%98%81%ED%99%94/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 02:00
+전체 이벤트        : 2,698
+이벤트 증가 속도   : 0.7 events/sec
+누적 저장 용량     : 5.0 MB
+  페이지 이벤트    : 2,684 / 5.0 MB
+  세션 이벤트      : 14 / 10.3 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          696
+  NETWORK_RESPONSE                         648
+  NETWORK_REQUEST_FINISHED                 647
+  PAGE_FOCUS_CHANGED                       151
+  PLAYER_STATE                             119
+  PLAYER_OBSERVATION                       105
+  NETWORK_REQUEST_FAILED                    42
+  PLAYER_PLAYING                            41
+  SEPARATE_TAB_PLAYBACK_STATUS              40
+  FRAME_NAVIGATED                           38
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 674 events | 1.1 MB
+    https://cokcok33.com/%ec%b9%b4%ec%82%b0%eb%93%9c%eb%a1%9c/
+  cokcok33.com | 598 events | 1.0 MB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 480 events | 887.8 KB
+    https://cokcok33.com/%ed%95%ab-%eb%b4%87/
+  cokcok33.com | 303 events | 541.1 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD%EC%98%81%ED%99%94/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 02:03
+전체 이벤트        : 2,962
+이벤트 증가 속도   : 110.9 events/sec
+누적 저장 용량     : 5.4 MB
+  페이지 이벤트    : 2,948 / 5.4 MB
+  세션 이벤트      : 14 / 10.3 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          776
+  NETWORK_RESPONSE                         733
+  NETWORK_REQUEST_FINISHED                 732
+  PAGE_FOCUS_CHANGED                       151
+  PLAYER_STATE                             120
+  PLAYER_OBSERVATION                       106
+  NETWORK_REQUEST_FAILED                    42
+  SEPARATE_TAB_PLAYBACK_STATUS              42
+  PLAYER_PLAYING                            41
+  FRAME_NAVIGATED                           39
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 675 events | 1.1 MB
+    https://cokcok33.com/%ec%b9%b4%ec%82%b0%eb%93%9c%eb%a1%9c/
+  cokcok33.com | 599 events | 1.0 MB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 489 events | 900.9 KB
+    https://cokcok33.com/%ed%95%ab-%eb%b4%87/
+  cokcok33.com | 303 events | 541.1 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD%EC%98%81%ED%99%94/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 02:04
+전체 이벤트        : 2,997
+이벤트 증가 속도   : 22.3 events/sec
+누적 저장 용량     : 5.5 MB
+  페이지 이벤트    : 2,983 / 5.5 MB
+  세션 이벤트      : 14 / 10.3 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          792
+  NETWORK_RESPONSE                         740
+  NETWORK_REQUEST_FINISHED                 739
+  PAGE_FOCUS_CHANGED                       151
+  PLAYER_STATE                             123
+  PLAYER_OBSERVATION                       108
+  NETWORK_REQUEST_FAILED                    42
+  SEPARATE_TAB_PLAYBACK_STATUS              42
+  PLAYER_PLAYING                            41
+  FRAME_NAVIGATED                           39
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 675 events | 1.1 MB
+    https://cokcok33.com/%ec%b9%b4%ec%82%b0%eb%93%9c%eb%a1%9c/
+  cokcok33.com | 599 events | 1.0 MB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 489 events | 900.9 KB
+    https://cokcok33.com/%ed%95%ab-%eb%b4%87/
+  cokcok33.com | 288 events | 555.5 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD-%EB%93%9C%EB%9D%BC%EB%A7%88%EC%98%8...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 02:06
+전체 이벤트        : 3,000
+이벤트 증가 속도   : 2.0 events/sec
+누적 저장 용량     : 5.6 MB
+  페이지 이벤트    : 2,986 / 5.5 MB
+  세션 이벤트      : 14 / 10.3 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          792
+  NETWORK_RESPONSE                         740
+  NETWORK_REQUEST_FINISHED                 739
+  PAGE_FOCUS_CHANGED                       151
+  PLAYER_STATE                             123
+  PLAYER_OBSERVATION                       109
+  SEPARATE_TAB_PLAYBACK_STATUS              44
+  NETWORK_REQUEST_FAILED                    42
+  PLAYER_PLAYING                            41
+  FRAME_NAVIGATED                           39
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 676 events | 1.1 MB
+    https://cokcok33.com/%ec%b9%b4%ec%82%b0%eb%93%9c%eb%a1%9c/
+  cokcok33.com | 600 events | 1.0 MB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 489 events | 900.9 KB
+    https://cokcok33.com/%ed%95%ab-%eb%b4%87/
+  cokcok33.com | 289 events | 582.2 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD-%EB%93%9C%EB%9D%BC%EB%A7%88%EC%98%8...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 02:07
+전체 이벤트        : 3,002
+이벤트 증가 속도   : 1.3 events/sec
+누적 저장 용량     : 5.6 MB
+  페이지 이벤트    : 2,988 / 5.6 MB
+  세션 이벤트      : 14 / 10.3 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          792
+  NETWORK_RESPONSE                         740
+  NETWORK_REQUEST_FINISHED                 739
+  PAGE_FOCUS_CHANGED                       151
+  PLAYER_STATE                             123
+  PLAYER_OBSERVATION                       109
+  NETWORK_REQUEST_FAILED                    44
+  SEPARATE_TAB_PLAYBACK_STATUS              44
+  PLAYER_PLAYING                            41
+  FRAME_NAVIGATED                           39
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 676 events | 1.1 MB
+    https://cokcok33.com/%ec%b9%b4%ec%82%b0%eb%93%9c%eb%a1%9c/
+  cokcok33.com | 600 events | 1.0 MB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 489 events | 900.9 KB
+    https://cokcok33.com/%ed%95%ab-%eb%b4%87/
+  cokcok33.com | 291 events | 583.6 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD-%EB%93%9C%EB%9D%BC%EB%A7%88%EC%98%8...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 02:09
+전체 이벤트        : 3,006
+이벤트 증가 속도   : 2.6 events/sec
+누적 저장 용량     : 5.6 MB
+  페이지 이벤트    : 2,992 / 5.6 MB
+  세션 이벤트      : 14 / 10.3 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          794
+  NETWORK_RESPONSE                         740
+  NETWORK_REQUEST_FINISHED                 739
+  PAGE_FOCUS_CHANGED                       151
+  PLAYER_STATE                             123
+  PLAYER_OBSERVATION                       109
+  SEPARATE_TAB_PLAYBACK_STATUS              46
+  NETWORK_REQUEST_FAILED                    44
+  PLAYER_PLAYING                            41
+  FRAME_NAVIGATED                           39
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 677 events | 1.1 MB
+    https://cokcok33.com/%ec%b9%b4%ec%82%b0%eb%93%9c%eb%a1%9c/
+  cokcok33.com | 601 events | 1.0 MB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 489 events | 900.9 KB
+    https://cokcok33.com/%ed%95%ab-%eb%b4%87/
+  cokcok33.com | 293 events | 587.6 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD-%EB%93%9C%EB%9D%BC%EB%A7%88%EC%98%8...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 02:10
+전체 이벤트        : 3,008
+이벤트 증가 속도   : 1.3 events/sec
+누적 저장 용량     : 5.6 MB
+  페이지 이벤트    : 2,994 / 5.6 MB
+  세션 이벤트      : 14 / 10.3 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          794
+  NETWORK_RESPONSE                         740
+  NETWORK_REQUEST_FINISHED                 739
+  PAGE_FOCUS_CHANGED                       151
+  PLAYER_STATE                             123
+  PLAYER_OBSERVATION                       111
+  SEPARATE_TAB_PLAYBACK_STATUS              46
+  NETWORK_REQUEST_FAILED                    44
+  PLAYER_PLAYING                            41
+  FRAME_NAVIGATED                           39
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 677 events | 1.1 MB
+    https://cokcok33.com/%ec%b9%b4%ec%82%b0%eb%93%9c%eb%a1%9c/
+  cokcok33.com | 601 events | 1.0 MB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 489 events | 900.9 KB
+    https://cokcok33.com/%ed%95%ab-%eb%b4%87/
+  cokcok33.com | 295 events | 640.9 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD-%EB%93%9C%EB%9D%BC%EB%A7%88%EC%98%8...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 02:12
+전체 이벤트        : 3,013
+이벤트 증가 속도   : 3.3 events/sec
+누적 저장 용량     : 5.6 MB
+  페이지 이벤트    : 2,999 / 5.6 MB
+  세션 이벤트      : 14 / 10.3 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          794
+  NETWORK_RESPONSE                         740
+  NETWORK_REQUEST_FINISHED                 739
+  PAGE_FOCUS_CHANGED                       151
+  PLAYER_STATE                             123
+  PLAYER_OBSERVATION                       112
+  SEPARATE_TAB_PLAYBACK_STATUS              48
+  NETWORK_REQUEST_FAILED                    46
+  PLAYER_PLAYING                            41
+  FRAME_NAVIGATED                           39
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 678 events | 1.1 MB
+    https://cokcok33.com/%ec%b9%b4%ec%82%b0%eb%93%9c%eb%a1%9c/
+  cokcok33.com | 602 events | 1.0 MB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 489 events | 900.9 KB
+    https://cokcok33.com/%ed%95%ab-%eb%b4%87/
+  cokcok33.com | 298 events | 668.7 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD-%EB%93%9C%EB%9D%BC%EB%A7%88%EC%98%8...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 02:13
+전체 이벤트        : 3,016
+이벤트 증가 속도   : 1.9 events/sec
+누적 저장 용량     : 5.7 MB
+  페이지 이벤트    : 3,002 / 5.7 MB
+  세션 이벤트      : 14 / 10.3 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          796
+  NETWORK_RESPONSE                         740
+  NETWORK_REQUEST_FINISHED                 739
+  PAGE_FOCUS_CHANGED                       151
+  PLAYER_STATE                             123
+  PLAYER_OBSERVATION                       113
+  SEPARATE_TAB_PLAYBACK_STATUS              48
+  NETWORK_REQUEST_FAILED                    46
+  PLAYER_PLAYING                            41
+  FRAME_NAVIGATED                           39
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 678 events | 1.1 MB
+    https://cokcok33.com/%ec%b9%b4%ec%82%b0%eb%93%9c%eb%a1%9c/
+  cokcok33.com | 602 events | 1.0 MB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 489 events | 900.9 KB
+    https://cokcok33.com/%ed%95%ab-%eb%b4%87/
+  cokcok33.com | 301 events | 698.8 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD-%EB%93%9C%EB%9D%BC%EB%A7%88%EC%98%8...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 02:15
+전체 이벤트        : 3,019
+이벤트 증가 속도   : 2.0 events/sec
+누적 저장 용량     : 5.7 MB
+  페이지 이벤트    : 3,005 / 5.7 MB
+  세션 이벤트      : 14 / 10.3 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          796
+  NETWORK_RESPONSE                         740
+  NETWORK_REQUEST_FINISHED                 739
+  PAGE_FOCUS_CHANGED                       151
+  PLAYER_STATE                             123
+  PLAYER_OBSERVATION                       114
+  SEPARATE_TAB_PLAYBACK_STATUS              50
+  NETWORK_REQUEST_FAILED                    46
+  PLAYER_PLAYING                            41
+  FRAME_NAVIGATED                           39
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 679 events | 1.2 MB
+    https://cokcok33.com/%ec%b9%b4%ec%82%b0%eb%93%9c%eb%a1%9c/
+  cokcok33.com | 603 events | 1.0 MB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 489 events | 900.9 KB
+    https://cokcok33.com/%ed%95%ab-%eb%b4%87/
+  cokcok33.com | 302 events | 724.8 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD-%EB%93%9C%EB%9D%BC%EB%A7%88%EC%98%8...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 02:17
+전체 이벤트        : 3,023
+이벤트 증가 속도   : 2.6 events/sec
+누적 저장 용량     : 5.8 MB
+  페이지 이벤트    : 3,009 / 5.7 MB
+  세션 이벤트      : 14 / 10.3 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          796
+  NETWORK_RESPONSE                         740
+  NETWORK_REQUEST_FINISHED                 739
+  PAGE_FOCUS_CHANGED                       151
+  PLAYER_STATE                             123
+  PLAYER_OBSERVATION                       116
+  SEPARATE_TAB_PLAYBACK_STATUS              50
+  NETWORK_REQUEST_FAILED                    48
+  PLAYER_PLAYING                            41
+  FRAME_NAVIGATED                           39
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok33.com | 436 events | 1.2 MB
+    https://cokcok33.com/
+  cokcok33.com | 679 events | 1.2 MB
+    https://cokcok33.com/%ec%b9%b4%ec%82%b0%eb%93%9c%eb%a1%9c/
+  cokcok33.com | 603 events | 1.0 MB
+    https://cokcok33.com/%eb%b0%94%eb%9e%8c%eb%82%9c-%ec%95%84%eb%82%b4/
+  cokcok33.com | 489 events | 900.9 KB
+    https://cokcok33.com/%ed%95%ab-%eb%b4%87/
+  cokcok33.com | 306 events | 778.4 KB
+    https://cokcok33.com/%ED%95%9C%EA%B5%AD-%EB%93%9C%EB%9D%BC%EB%A7%88%EC%98%8...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+
+[1/6] Ctrl+C 사용자 중단 요청을 기록했습니다.
+
+================================================
+[Ctrl+C 사용자 중단 요청 접수]
+종료 절차를 시작합니다. 잠시 기다려 주세요.
+예상 남은 시간: 작업량 확인 전에는 계산할 수 없습니다.
+CMD 창을 닫지 마세요.
+[종료 진행] 관찰기 종료 | 경과 00:00 | PlayerObserver 및 브라우저 리스너 정리
+
+---------------- 종료 처리 시작 ----------------
+[2/6] PlayerObserver 종료 완료.
+[종료 진행] 브라우저 리스너 분리 | 경과 00:00 | Chrome Beta는 유지하고 V3 연결만 정리
+[3/6] Chrome Beta 브라우저는 종료하지 않고 V3 리스너만 분리합니다.
+[3/6] V3 리스너 분리 완료. (진행 중 callback=0)
+[3/6] 진행 중 네트워크 callback 정리 완료.
+[종료 진행] RAW 이벤트 저장 | 경과 00:00 | 수집기 종료 및 이벤트 flush
+[4/6] Collector 종료 처리 완료.
+Playwright 연결 종료 완료. callback 정리 완료.
+[5/6] 이벤트 flush, manifest.json 및 summary.json 저장 완료.
+[종료 진행] ANALYSIS / 보고서 생성 | 경과 00:00 | 오프라인 분석 실행 중
+[6/6] 수집 결과 오프라인 분석 및 보고서 생성 중...
+[종료 대기] 현재 단계=ANALYSIS / 보고서 생성 | 경과=00:05 | 예상 남은 시간=계산 중
+[분석 진행 중] 5초 경과 | 보고서 생성 중
+[종료 대기] 현재 단계=ANALYSIS / 보고서 생성 | 경과=00:10 | 예상 남은 시간=계산 중
+[분석 진행 중] 10초 경과 | 보고서 생성 중
+[종료 대기] 현재 단계=ANALYSIS / 보고서 생성 | 경과=00:15 | 예상 남은 시간=계산 중
+[분석 진행 중] 15초 경과 | 보고서 생성 중
+[종료 대기] 현재 단계=ANALYSIS / 보고서 생성 | 경과=00:20 | 예상 남은 시간=계산 중
+[분석 진행 중] 20초 경과 | 보고서 생성 중
+[종료 대기] 현재 단계=ANALYSIS / 보고서 생성 | 경과=00:25 | 예상 남은 시간=계산 중
+[분석 진행 중] 25초 경과 | 보고서 생성 중
+[종료 대기] 현재 단계=ANALYSIS / 보고서 생성 | 경과=00:30 | 예상 남은 시간=계산 중
+[분석 진행 중] 30초 경과 | 보고서 생성 중
+[종료 대기] 현재 단계=ANALYSIS / 보고서 생성 | 경과=00:35 | 예상 남은 시간=계산 중 | [주의] 동일 단계 30초 이상 지속
+[분석 진행 중] 35초 경과 | 보고서 생성 중
+[종료 대기] 현재 단계=ANALYSIS / 보고서 생성 | 경과=00:40 | 예상 남은 시간=계산 중 | [주의] 동일 단계 30초 이상 지속
+[분석 진행 중] 40초 경과 | 보고서 생성 중
+[종료 대기] 현재 단계=ANALYSIS / 보고서 생성 | 경과=00:45 | 예상 남은 시간=계산 중 | [주의] 동일 단계 30초 이상 지속
+[분석 진행 중] 45초 경과 | 보고서 생성 중
+[종료 대기] 현재 단계=ANALYSIS / 보고서 생성 | 경과=00:50 | 예상 남은 시간=계산 중 | [주의] 동일 단계 30초 이상 지속
+[분석 진행 중] 50초 경과 | 보고서 생성 중
+[종료 대기] 현재 단계=ANALYSIS / 보고서 생성 | 경과=00:55 | 예상 남은 시간=계산 중 | [주의] 동일 단계 30초 이상 지속
+[분석 진행 중] 55초 경과 | 보고서 생성 중
+Traceback (most recent call last):
+  File [35m"G:\VideoInspector_V3_Modular_V46\VideoInspector_V3_Modular_V46\01_ANALYZER\main.py"[0m, line [35m399[0m, in [35m<module>[0m
+    raise SystemExit([31mmain[0m[1;31m()[0m)
+                     [31m~~~~[0m[1;31m^^[0m
+  File [35m"G:\VideoInspector_V3_Modular_V46\VideoInspector_V3_Modular_V46\01_ANALYZER\main.py"[0m, line [35m327[0m, in [35mmain[0m
+    analysis_dir, analysis_summary = [31manalyze_session[0m[1;31m(session_dir)[0m
+                                     [31m~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^^[0m
+  File [35m"G:\VideoInspector_V3_Modular_V46\VideoInspector_V3_Modular_V46\01_ANALYZER\analyze_results.py"[0m, line [35m596[0m, in [35manalyze[0m
+    if [1;31m"blob-url" in signals[0m:
+       [1;31m^^^^^^^^^^^^^^^^^^^^^[0m
+[1;35mKeyboardInterrupt[0m
+Future exception was never retrieved
+future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed')>
+playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed

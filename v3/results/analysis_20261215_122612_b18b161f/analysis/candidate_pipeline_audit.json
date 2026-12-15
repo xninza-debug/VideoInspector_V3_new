@@ -1,0 +1,239 @@
+{
+  "schema": "VideoInspector V3 candidate pipeline audit v1",
+  "session": "analysis_20261215_122612_b18b161f",
+  "created_at_utc": "2026-12-15T03:33:35.319093+00:00",
+  "analysis_objects_with_url": 46,
+  "analysis_objects_passing_candidate_rule": 46,
+  "downloader_candidates_after_source_merge": 40,
+  "raw_event_count": 6409,
+  "raw_event_types": {
+    "SESSION_START": 1,
+    "BROWSER_CONNECTED": 1,
+    "SEPARATE_TAB_ANALYSIS_CONFIG": 1,
+    "PAGE_ATTACHED": 4,
+    "FRAME_SEEN": 6,
+    "NETWORK_REQUEST": 1703,
+    "PAGE_CREATED": 3,
+    "NETWORK_RESPONSE": 1701,
+    "SESSION_STOP_REQUESTED": 1,
+    "BROWSER_DETACH": 1,
+    "COLLECTOR_SHUTDOWN_STARTED": 1,
+    "COLLECTOR_SHUTDOWN_COMPLETE": 1,
+    "SESSION_END": 1,
+    "DATA_FLUSH_STARTED": 1,
+    "FRAME_NAVIGATED": 24,
+    "NETWORK_REQUEST_FINISHED": 1697,
+    "PAGE_DOMCONTENTLOADED": 15,
+    "PAGE_LOAD": 15,
+    "PAGE_VISIBILITY_OBSERVED": 4,
+    "PAGE_FOCUS_OBSERVED": 4,
+    "PLAYER_OBSERVATION": 196,
+    "PLAYER_STATE": 313,
+    "PAGE_CLOSED": 3,
+    "PLAYER_PLAYING": 118,
+    "FRAME_ATTACHED": 8,
+    "PAGE_FOCUS_CHANGED": 286,
+    "VIDEO_FRAME_CANDIDATE": 8,
+    "EPISODE_LINK_CANDIDATE": 52,
+    "PLAYER_EXECUTION_STRATEGY_SELECTED": 53,
+    "NETWORK_REQUEST_FAILED": 5,
+    "SEPARATE_TAB_OPEN_REQUESTED": 2,
+    "SEPARATE_TAB_OPEN_RESULT": 2,
+    "SEPARATE_TAB_PLAYBACK_STATUS": 139,
+    "ORIGINAL_VS_SEPARATE_TAB_PLAYBACK_COMPARISON": 11,
+    "PLAYER_SEEKING": 1,
+    "PLAYER_FRAME_NAVIGATION_SKIPPED": 17,
+    "FRAME_DETACHED": 7,
+    "NETWORK_REQUEST_STALLED": 1,
+    "SEPARATE_TAB_SCAN_FAILED": 1,
+    "PAGE_MEDIA_ELEMENT_SOURCE": 1
+  },
+  "media_signal_counts": {
+    "http_url_with_media_mime": 8,
+    "http_url_with_media_extension": 38
+  },
+  "not_available_reason": null,
+  "examples": [
+    {
+      "url": "https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzMwNTIyMiwiZXhwIjoxNzk3MzA1NTIyLCJpZCI6NDA0MzA4LCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTEvMTUvMTE5ZTE4ZDYtOTkyYy00YWU3LThmYjktOTI3NjM0NjQ3ZjBlL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjAuMC4wLjApIn0.wCZ0wuEVxJXTUrtQr-6a0IrLFuLoimUWh2Vcpye4FmI",
+      "mime": "application/vnd.apple.mpegurl",
+      "category": "MEDIA_MANIFEST",
+      "status": 200
+    },
+    {
+      "url": "https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzMwNTI0NCwiZXhwIjoxNzk3MzA1NTQ0LCJpZCI6MjkwMywicGF0aCI6Ii92aWRlb3MvMjAyMzA3LzI4LzY0YzNiMDM0OTU3MzI4NzhlZWE4NDNlZS9iYjlnZmMvaW5kZXgubTN1OCIsImlwIjoiMS4yMzkuMjQ0LjE0NCIsInVhIjoiQ2hyb21lKDE2MC4wLjAuMCkifQ.WM_YtxKTYgDzPkZixwrgH6xlEc9q6Nk6OQTjZ-GDvSk",
+      "mime": "application/vnd.apple.mpegurl",
+      "category": "MEDIA_MANIFEST",
+      "status": 200
+    },
+    {
+      "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexBFe2dd508fAfEBFC.ts",
+      "mime": "application/octet-stream",
+      "category": "MEDIA_SEGMENT",
+      "status": 200
+    },
+    {
+      "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexf5g3Gdg7E20b4CG2.ts",
+      "mime": "application/octet-stream",
+      "category": "MEDIA_SEGMENT",
+      "status": 200
+    },
+    {
+      "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/index214f29EE8fba4cGG.ts",
+      "mime": "application/octet-stream",
+      "category": "MEDIA_SEGMENT",
+      "status": 200
+    },
+    {
+      "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexAe090C4dGFF5F659.ts",
+      "mime": "application/octet-stream",
+      "category": "MEDIA_SEGMENT",
+      "status": 200
+    },
+    {
+      "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexC47fc94DA09490bG.ts",
+      "mime": "application/octet-stream",
+      "category": "MEDIA_SEGMENT",
+      "status": 200
+    },
+    {
+      "url": "https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzMwNTI0NiwiZXhwIjoxNzk3MzA1NTQ2LCJpZCI6MjkwMywicGF0aCI6Ii92aWRlb3MvMjAyMzA3LzI4LzY0YzNiMDM0OTU3MzI4NzhlZWE4NDNlZS9iYjlnZmMvaW5kZXgubTN1OCIsImlwIjoiMS4yMzkuMjQ0LjE0NCIsInVhIjoiQ2hyb21lKDE2MC4wLjAuMCkifQ.X5Iw3hBJtS7AX2ujfe98ifjS70Ccd4cVvcxeQT2tDSA",
+      "mime": "application/vnd.apple.mpegurl",
+      "category": "MEDIA_MANIFEST",
+      "status": 200
+    },
+    {
+      "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexBFe2dd508fAfEBFC.ts",
+      "mime": "application/octet-stream",
+      "category": "MEDIA_SEGMENT",
+      "status": 200
+    },
+    {
+      "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexf5g3Gdg7E20b4CG2.ts",
+      "mime": "application/octet-stream",
+      "category": "MEDIA_SEGMENT",
+      "status": 200
+    },
+    {
+      "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/index214f29EE8fba4cGG.ts",
+      "mime": "application/octet-stream",
+      "category": "MEDIA_SEGMENT",
+      "status": 200
+    },
+    {
+      "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexAe090C4dGFF5F659.ts",
+      "mime": "application/octet-stream",
+      "category": "MEDIA_SEGMENT",
+      "status": 200
+    },
+    {
+      "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexC47fc94DA09490bG.ts",
+      "mime": "application/octet-stream",
+      "category": "MEDIA_SEGMENT",
+      "status": 200
+    },
+    {
+      "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexEGA450174603Ee4B.ts",
+      "mime": "application/octet-stream",
+      "category": "MEDIA_SEGMENT",
+      "status": 200
+    },
+    {
+      "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexB4E9A67DGBCd95FA.ts",
+      "mime": "application/octet-stream",
+      "category": "MEDIA_SEGMENT",
+      "status": 200
+    },
+    {
+      "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexEGA450174603Ee4B.ts",
+      "mime": "",
+      "category": "MEDIA_SEGMENT",
+      "status": null
+    },
+    {
+      "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexE3be8CEBdE156092.ts",
+      "mime": "application/octet-stream",
+      "category": "MEDIA_SEGMENT",
+      "status": 200
+    },
+    {
+      "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/index649F4E2bF8ceBcCc.ts",
+      "mime": "application/octet-stream",
+      "category": "MEDIA_SEGMENT",
+      "status": 200
+    },
+    {
+      "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexEDG504Da638G78ae.ts",
+      "mime": "application/octet-stream",
+      "category": "MEDIA_SEGMENT",
+      "status": 200
+    },
+    {
+      "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexGFCDCB39384FEG63.ts",
+      "mime": "application/octet-stream",
+      "category": "MEDIA_SEGMENT",
+      "status": 200
+    },
+    {
+      "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/index8g13C4061169e6dB.ts",
+      "mime": "application/octet-stream",
+      "category": "MEDIA_SEGMENT",
+      "status": 200
+    },
+    {
+      "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexcdECgeA3C2b2eDF3.ts",
+      "mime": "application/octet-stream",
+      "category": "MEDIA_SEGMENT",
+      "status": 200
+    },
+    {
+      "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexff37G20cEAg5eg1c.ts",
+      "mime": "application/octet-stream",
+      "category": "MEDIA_SEGMENT",
+      "status": 200
+    },
+    {
+      "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/index761Gea8A8A35a4D5.ts",
+      "mime": "application/octet-stream",
+      "category": "MEDIA_SEGMENT",
+      "status": 200
+    },
+    {
+      "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/index7d580dB06e91d9D1.ts",
+      "mime": "application/octet-stream",
+      "category": "MEDIA_SEGMENT",
+      "status": 200
+    },
+    {
+      "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/index97CG7GA1CBaF4D60.ts",
+      "mime": "application/octet-stream",
+      "category": "MEDIA_SEGMENT",
+      "status": 200
+    },
+    {
+      "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/index34c5DACC3CE0FeBg.ts",
+      "mime": "application/octet-stream",
+      "category": "MEDIA_SEGMENT",
+      "status": 200
+    },
+    {
+      "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/indexfCGEggC8a3A977af.ts",
+      "mime": "application/octet-stream",
+      "category": "MEDIA_SEGMENT",
+      "status": 200
+    },
+    {
+      "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/index0FFAeAa3EaE18eB4.ts",
+      "mime": "application/octet-stream",
+      "category": "MEDIA_SEGMENT",
+      "status": 200
+    },
+    {
+      "url": "https://cdn-bm.pongping.top/videos/202307/28/64c3b03495732878eea843ee/bb9gfc/index1fc06eadBDa8bf97.ts",
+      "mime": "application/octet-stream",
+      "category": "MEDIA_SEGMENT",
+      "status": 200
+    }
+  ],
+  "interpretation": "이 감사는 분석 결과에서 후보 추출 규칙이 통과/탈락한 흔적을 보여줍니다. RAW 이벤트에 미디어 본문이 저장되었다는 뜻은 아닙니다."
+}
