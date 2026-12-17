@@ -1,0 +1,472 @@
+{
+  "session_id": "0fa5c8ed408740228926a90f86571bf5",
+  "lossless_raw_events": true,
+  "aggregation_or_drop_in_raw_stream": false,
+  "chunking_enabled": true,
+  "max_bytes": 614400,
+  "max_events": 0,
+  "chunk_size_policy": "614400 byte limit; max_events disabled by default",
+  "total_chunks": 1,
+  "total_events": 5637,
+  "root_event_count": 9,
+  "page_attributed_event_count": 5628,
+  "root_stream_contains_page_event_copies": false,
+  "site_page_event_files": {
+    "mimitv20.com": {
+      "root__7450af0eb2": [
+        "sites\\mimitv20.com\\root__7450af0eb2\\events_0001.jsonl",
+        "sites\\mimitv20.com\\root__7450af0eb2\\events_0002.jsonl",
+        "sites\\mimitv20.com\\root__7450af0eb2\\events_0003.jsonl"
+      ],
+      "show.php__96547bba67": [
+        "sites\\mimitv20.com\\show.php__96547bba67\\events_0001.jsonl",
+        "sites\\mimitv20.com\\show.php__96547bba67\\events_0002.jsonl"
+      ],
+      "show.php__14b7b0314d": [
+        "sites\\mimitv20.com\\show.php__14b7b0314d\\events_0001.jsonl",
+        "sites\\mimitv20.com\\show.php__14b7b0314d\\events_0002.jsonl",
+        "sites\\mimitv20.com\\show.php__14b7b0314d\\events_0003.jsonl",
+        "sites\\mimitv20.com\\show.php__14b7b0314d\\events_0004.jsonl"
+      ],
+      "shplay.php__e29fad45ee": [
+        "sites\\mimitv20.com\\shplay.php__e29fad45ee\\events_0001.jsonl",
+        "sites\\mimitv20.com\\shplay.php__e29fad45ee\\events_0002.jsonl",
+        "sites\\mimitv20.com\\shplay.php__e29fad45ee\\events_0003.jsonl",
+        "sites\\mimitv20.com\\shplay.php__e29fad45ee\\events_0004.jsonl"
+      ],
+      "shplay.php__d3468f31b9": [
+        "sites\\mimitv20.com\\shplay.php__d3468f31b9\\events_0001.jsonl",
+        "sites\\mimitv20.com\\shplay.php__d3468f31b9\\events_0002.jsonl"
+      ],
+      "show.php__32568c35eb": [
+        "sites\\mimitv20.com\\show.php__32568c35eb\\events_0001.jsonl",
+        "sites\\mimitv20.com\\show.php__32568c35eb\\events_0002.jsonl"
+      ],
+      "show.php__21defbb6b7": [
+        "sites\\mimitv20.com\\show.php__21defbb6b7\\events_0001.jsonl"
+      ],
+      "show.php__1600306f80": [
+        "sites\\mimitv20.com\\show.php__1600306f80\\events_0001.jsonl",
+        "sites\\mimitv20.com\\show.php__1600306f80\\events_0002.jsonl"
+      ],
+      "show.php__7876383495": [
+        "sites\\mimitv20.com\\show.php__7876383495\\events_0001.jsonl",
+        "sites\\mimitv20.com\\show.php__7876383495\\events_0002.jsonl"
+      ],
+      "show.php__de501873e6": [
+        "sites\\mimitv20.com\\show.php__de501873e6\\events_0001.jsonl"
+      ],
+      "show.php__2a8df685e0": [
+        "sites\\mimitv20.com\\show.php__2a8df685e0\\events_0001.jsonl"
+      ],
+      "shplay.php__54dce1bc17": [
+        "sites\\mimitv20.com\\shplay.php__54dce1bc17\\events_0001.jsonl",
+        "sites\\mimitv20.com\\shplay.php__54dce1bc17\\events_0002.jsonl",
+        "sites\\mimitv20.com\\shplay.php__54dce1bc17\\events_0003.jsonl"
+      ],
+      "shplay.php__e696beeccd": [
+        "sites\\mimitv20.com\\shplay.php__e696beeccd\\events_0001.jsonl",
+        "sites\\mimitv20.com\\shplay.php__e696beeccd\\events_0002.jsonl",
+        "sites\\mimitv20.com\\shplay.php__e696beeccd\\events_0003.jsonl"
+      ]
+    }
+  },
+  "site_page_event_chunks": {
+    "mimitv20.com": {
+      "root__7450af0eb2": {
+        "page_url": "https://mimitv20.com/",
+        "chunks": [
+          "sites\\mimitv20.com\\root__7450af0eb2\\events_0001.jsonl",
+          "sites\\mimitv20.com\\root__7450af0eb2\\events_0002.jsonl",
+          "sites\\mimitv20.com\\root__7450af0eb2\\events_0003.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\mimitv20.com\\root__7450af0eb2\\events_0001.jsonl",
+            "first_sequence": 2,
+            "last_sequence": 147,
+            "event_count": 144,
+            "bytes": 586307
+          },
+          {
+            "file": "sites\\mimitv20.com\\root__7450af0eb2\\events_0002.jsonl",
+            "first_sequence": 148,
+            "last_sequence": 304,
+            "event_count": 157,
+            "bytes": 613080
+          },
+          {
+            "file": "sites\\mimitv20.com\\root__7450af0eb2\\events_0003.jsonl",
+            "first_sequence": 305,
+            "last_sequence": 976,
+            "event_count": 52,
+            "bytes": 322104
+          }
+        ],
+        "total_events": 353,
+        "total_chunks": 3,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "show.php__96547bba67": {
+        "page_url": "https://mimitv20.com/show.php?tid=40&order_type=",
+        "chunks": [
+          "sites\\mimitv20.com\\show.php__96547bba67\\events_0001.jsonl",
+          "sites\\mimitv20.com\\show.php__96547bba67\\events_0002.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\mimitv20.com\\show.php__96547bba67\\events_0001.jsonl",
+            "first_sequence": 352,
+            "last_sequence": 2883,
+            "event_count": 337,
+            "bytes": 613700
+          },
+          {
+            "file": "sites\\mimitv20.com\\show.php__96547bba67\\events_0002.jsonl",
+            "first_sequence": 2884,
+            "last_sequence": 3761,
+            "event_count": 251,
+            "bytes": 473333
+          }
+        ],
+        "total_events": 588,
+        "total_chunks": 2,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "show.php__14b7b0314d": {
+        "page_url": "https://mimitv20.com/show.php?tid=41&order_type=",
+        "chunks": [
+          "sites\\mimitv20.com\\show.php__14b7b0314d\\events_0001.jsonl",
+          "sites\\mimitv20.com\\show.php__14b7b0314d\\events_0002.jsonl",
+          "sites\\mimitv20.com\\show.php__14b7b0314d\\events_0003.jsonl",
+          "sites\\mimitv20.com\\show.php__14b7b0314d\\events_0004.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\mimitv20.com\\show.php__14b7b0314d\\events_0001.jsonl",
+            "first_sequence": 628,
+            "last_sequence": 944,
+            "event_count": 317,
+            "bytes": 613233
+          },
+          {
+            "file": "sites\\mimitv20.com\\show.php__14b7b0314d\\events_0002.jsonl",
+            "first_sequence": 945,
+            "last_sequence": 1702,
+            "event_count": 335,
+            "bytes": 601541
+          },
+          {
+            "file": "sites\\mimitv20.com\\show.php__14b7b0314d\\events_0003.jsonl",
+            "first_sequence": 1703,
+            "last_sequence": 2435,
+            "event_count": 326,
+            "bytes": 612254
+          },
+          {
+            "file": "sites\\mimitv20.com\\show.php__14b7b0314d\\events_0004.jsonl",
+            "first_sequence": 2436,
+            "last_sequence": 3126,
+            "event_count": 49,
+            "bytes": 100668
+          }
+        ],
+        "total_events": 1027,
+        "total_chunks": 4,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "shplay.php__e29fad45ee": {
+        "page_url": "https://mimitv20.com/shplay.php?id=8529",
+        "chunks": [
+          "sites\\mimitv20.com\\shplay.php__e29fad45ee\\events_0001.jsonl",
+          "sites\\mimitv20.com\\shplay.php__e29fad45ee\\events_0002.jsonl",
+          "sites\\mimitv20.com\\shplay.php__e29fad45ee\\events_0003.jsonl",
+          "sites\\mimitv20.com\\shplay.php__e29fad45ee\\events_0004.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\mimitv20.com\\shplay.php__e29fad45ee\\events_0001.jsonl",
+            "first_sequence": 988,
+            "last_sequence": 1255,
+            "event_count": 262,
+            "bytes": 503653
+          },
+          {
+            "file": "sites\\mimitv20.com\\shplay.php__e29fad45ee\\events_0002.jsonl",
+            "first_sequence": 1256,
+            "last_sequence": 1263,
+            "event_count": 8,
+            "bytes": 197628
+          },
+          {
+            "file": "sites\\mimitv20.com\\shplay.php__e29fad45ee\\events_0003.jsonl",
+            "first_sequence": 1264,
+            "last_sequence": 1341,
+            "event_count": 78,
+            "bytes": 613187
+          },
+          {
+            "file": "sites\\mimitv20.com\\shplay.php__e29fad45ee\\events_0004.jsonl",
+            "first_sequence": 1342,
+            "last_sequence": 2171,
+            "event_count": 66,
+            "bytes": 151172
+          }
+        ],
+        "total_events": 414,
+        "total_chunks": 4,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "shplay.php__d3468f31b9": {
+        "page_url": "https://mimitv20.com/shplay.php?id=8544",
+        "chunks": [
+          "sites\\mimitv20.com\\shplay.php__d3468f31b9\\events_0001.jsonl",
+          "sites\\mimitv20.com\\shplay.php__d3468f31b9\\events_0002.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\mimitv20.com\\shplay.php__d3468f31b9\\events_0001.jsonl",
+            "first_sequence": 1765,
+            "last_sequence": 2019,
+            "event_count": 254,
+            "bytes": 466107
+          },
+          {
+            "file": "sites\\mimitv20.com\\shplay.php__d3468f31b9\\events_0002.jsonl",
+            "first_sequence": 2020,
+            "last_sequence": 2823,
+            "event_count": 153,
+            "bytes": 496681
+          }
+        ],
+        "total_events": 407,
+        "total_chunks": 2,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "show.php__32568c35eb": {
+        "page_url": "https://mimitv20.com/show.php?tid=41&order_type=&limit=24&page=2",
+        "chunks": [
+          "sites\\mimitv20.com\\show.php__32568c35eb\\events_0001.jsonl",
+          "sites\\mimitv20.com\\show.php__32568c35eb\\events_0002.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\mimitv20.com\\show.php__32568c35eb\\events_0001.jsonl",
+            "first_sequence": 2484,
+            "last_sequence": 2795,
+            "event_count": 312,
+            "bytes": 614120
+          },
+          {
+            "file": "sites\\mimitv20.com\\show.php__32568c35eb\\events_0002.jsonl",
+            "first_sequence": 2796,
+            "last_sequence": 3744,
+            "event_count": 32,
+            "bytes": 79085
+          }
+        ],
+        "total_events": 344,
+        "total_chunks": 2,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "show.php__21defbb6b7": {
+        "page_url": "https://mimitv20.com/show.php?tid=40&order_type=&limit=24&page=2",
+        "chunks": [
+          "sites\\mimitv20.com\\show.php__21defbb6b7\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\mimitv20.com\\show.php__21defbb6b7\\events_0001.jsonl",
+            "first_sequence": 3135,
+            "last_sequence": 4056,
+            "event_count": 308,
+            "bytes": 613370
+          }
+        ],
+        "total_events": 308,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "show.php__1600306f80": {
+        "page_url": "https://mimitv20.com/show.php?tid=40&order_type=&limit=24&page=4",
+        "chunks": [
+          "sites\\mimitv20.com\\show.php__1600306f80\\events_0001.jsonl",
+          "sites\\mimitv20.com\\show.php__1600306f80\\events_0002.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\mimitv20.com\\show.php__1600306f80\\events_0001.jsonl",
+            "first_sequence": 3442,
+            "last_sequence": 3747,
+            "event_count": 305,
+            "bytes": 613623
+          },
+          {
+            "file": "sites\\mimitv20.com\\show.php__1600306f80\\events_0002.jsonl",
+            "first_sequence": 3748,
+            "last_sequence": 4301,
+            "event_count": 22,
+            "bytes": 16959
+          }
+        ],
+        "total_events": 327,
+        "total_chunks": 2,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "show.php__7876383495": {
+        "page_url": "https://mimitv20.com/show.php?tid=40&order_type=&limit=24&page=6",
+        "chunks": [
+          "sites\\mimitv20.com\\show.php__7876383495\\events_0001.jsonl",
+          "sites\\mimitv20.com\\show.php__7876383495\\events_0002.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\mimitv20.com\\show.php__7876383495\\events_0001.jsonl",
+            "first_sequence": 3770,
+            "last_sequence": 4096,
+            "event_count": 326,
+            "bytes": 600152
+          },
+          {
+            "file": "sites\\mimitv20.com\\show.php__7876383495\\events_0002.jsonl",
+            "first_sequence": 4097,
+            "last_sequence": 5153,
+            "event_count": 14,
+            "bytes": 37604
+          }
+        ],
+        "total_events": 340,
+        "total_chunks": 2,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "show.php__de501873e6": {
+        "page_url": "https://mimitv20.com/show.php?tid=44&order_type=",
+        "chunks": [
+          "sites\\mimitv20.com\\show.php__de501873e6\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\mimitv20.com\\show.php__de501873e6\\events_0001.jsonl",
+            "first_sequence": 4109,
+            "last_sequence": 5154,
+            "event_count": 235,
+            "bytes": 392955
+          }
+        ],
+        "total_events": 235,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "show.php__2a8df685e0": {
+        "page_url": "https://mimitv20.com/show.php?tid=2&order_type=",
+        "chunks": [
+          "sites\\mimitv20.com\\show.php__2a8df685e0\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\mimitv20.com\\show.php__2a8df685e0\\events_0001.jsonl",
+            "first_sequence": 4344,
+            "last_sequence": 4640,
+            "event_count": 296,
+            "bytes": 573904
+          }
+        ],
+        "total_events": 296,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "shplay.php__54dce1bc17": {
+        "page_url": "https://mimitv20.com/shplay.php?id=8536",
+        "chunks": [
+          "sites\\mimitv20.com\\shplay.php__54dce1bc17\\events_0001.jsonl",
+          "sites\\mimitv20.com\\shplay.php__54dce1bc17\\events_0002.jsonl",
+          "sites\\mimitv20.com\\shplay.php__54dce1bc17\\events_0003.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\mimitv20.com\\shplay.php__54dce1bc17\\events_0001.jsonl",
+            "first_sequence": 4641,
+            "last_sequence": 4933,
+            "event_count": 293,
+            "bytes": 611614
+          },
+          {
+            "file": "sites\\mimitv20.com\\shplay.php__54dce1bc17\\events_0002.jsonl",
+            "first_sequence": 4934,
+            "last_sequence": 5106,
+            "event_count": 173,
+            "bytes": 562913
+          },
+          {
+            "file": "sites\\mimitv20.com\\shplay.php__54dce1bc17\\events_0003.jsonl",
+            "first_sequence": 5107,
+            "last_sequence": 5157,
+            "event_count": 48,
+            "bytes": 256995
+          }
+        ],
+        "total_events": 514,
+        "total_chunks": 3,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "shplay.php__e696beeccd": {
+        "page_url": "https://mimitv20.com/shplay.php?id=8189",
+        "chunks": [
+          "sites\\mimitv20.com\\shplay.php__e696beeccd\\events_0001.jsonl",
+          "sites\\mimitv20.com\\shplay.php__e696beeccd\\events_0002.jsonl",
+          "sites\\mimitv20.com\\shplay.php__e696beeccd\\events_0003.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\mimitv20.com\\shplay.php__e696beeccd\\events_0001.jsonl",
+            "first_sequence": 5152,
+            "last_sequence": 5410,
+            "event_count": 254,
+            "bytes": 526112
+          },
+          {
+            "file": "sites\\mimitv20.com\\shplay.php__e696beeccd\\events_0002.jsonl",
+            "first_sequence": 5411,
+            "last_sequence": 5541,
+            "event_count": 131,
+            "bytes": 613296
+          },
+          {
+            "file": "sites\\mimitv20.com\\shplay.php__e696beeccd\\events_0003.jsonl",
+            "first_sequence": 5542,
+            "last_sequence": 5631,
+            "event_count": 90,
+            "bytes": 365151
+          }
+        ],
+        "total_events": 475,
+        "total_chunks": 3,
+        "max_bytes": 614400,
+        "max_events": 0
+      }
+    }
+  },
+  "chunks": [
+    {
+      "file": "events_0001.jsonl",
+      "first_sequence": 1,
+      "last_sequence": 5637,
+      "event_count": 9,
+      "bytes": 2450
+    }
+  ],
+  "storage_close_errors": [],
+  "storage_close_verified": true
+}

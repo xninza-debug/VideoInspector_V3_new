@@ -1,0 +1,146 @@
+{
+  "session_dir": "G:\\VideoInspector_V3\\results\\analysis_20261217_111453_0fa5c8ed",
+  "monitored_site_coverage": {
+    "COKCOK": {
+      "status": "NOT_OBSERVED",
+      "matched_hosts": [],
+      "note": "NOT_OBSERVED는 이번 세션의 원본 이벤트에서 사이트를 확인하지 못했다는 뜻이며, 사이트 접속 실패와 동일하지 않습니다."
+    },
+    "MVKING": {
+      "status": "NOT_OBSERVED",
+      "matched_hosts": [],
+      "note": "NOT_OBSERVED는 이번 세션의 원본 이벤트에서 사이트를 확인하지 못했다는 뜻이며, 사이트 접속 실패와 동일하지 않습니다."
+    },
+    "MIMITV": {
+      "status": "OBSERVED",
+      "matched_hosts": [
+        "mimitv20.com"
+      ],
+      "note": "NOT_OBSERVED는 이번 세션의 원본 이벤트에서 사이트를 확인하지 못했다는 뜻이며, 사이트 접속 실패와 동일하지 않습니다."
+    },
+    "AV19": {
+      "status": "NOT_OBSERVED",
+      "matched_hosts": [],
+      "note": "NOT_OBSERVED는 이번 세션의 원본 이벤트에서 사이트를 확인하지 못했다는 뜻이며, 사이트 접속 실패와 동일하지 않습니다."
+    },
+    "TVMON": {
+      "status": "NOT_OBSERVED",
+      "matched_hosts": [],
+      "note": "NOT_OBSERVED는 이번 세션의 원본 이벤트에서 사이트를 확인하지 못했다는 뜻이며, 사이트 접속 실패와 동일하지 않습니다."
+    }
+  },
+  "monitored_site_count": 5,
+  "monitored_site_observed_count": 1,
+  "event_count": 5637,
+  "event_type_counts": {
+    "SESSION_START": 1,
+    "PAGE_ATTACHED": 1,
+    "FRAME_SEEN": 3,
+    "BROWSER_CONNECTED": 1,
+    "SEPARATE_TAB_ANALYSIS_CONFIG": 1,
+    "PAGE_VISIBILITY_OBSERVED": 1,
+    "PAGE_FOCUS_OBSERVED": 1,
+    "PLAYER_OBSERVATION": 104,
+    "PLAYER_STATE": 292,
+    "PAGE_FOCUS_CHANGED": 217,
+    "NETWORK_REQUEST": 1634,
+    "NETWORK_RESPONSE": 1609,
+    "NETWORK_REQUEST_FINISHED": 1607,
+    "PLAYER_FRAME_NAVIGATION_SKIPPED": 15,
+    "FRAME_DETACHED": 23,
+    "FRAME_NAVIGATED": 42,
+    "FRAME_ATTACHED": 23,
+    "PAGE_DOMCONTENTLOADED": 15,
+    "PAGE_LOAD": 14,
+    "NETWORK_REQUEST_STALLED": 21,
+    "NETWORK_REQUEST_FAILED": 6,
+    "SESSION_STOP_REQUESTED": 1,
+    "BROWSER_DETACH": 1,
+    "COLLECTOR_SHUTDOWN_STARTED": 1,
+    "COLLECTOR_SHUTDOWN_COMPLETE": 1,
+    "SESSION_END": 1,
+    "DATA_FLUSH_STARTED": 1
+  },
+  "chunk_files": [
+    "events_0001.jsonl",
+    "events_0001.jsonl",
+    "events_0002.jsonl",
+    "events_0003.jsonl",
+    "events_0001.jsonl",
+    "events_0002.jsonl",
+    "events_0003.jsonl",
+    "events_0004.jsonl",
+    "events_0001.jsonl",
+    "events_0002.jsonl",
+    "events_0001.jsonl",
+    "events_0001.jsonl",
+    "events_0001.jsonl",
+    "events_0002.jsonl",
+    "events_0001.jsonl",
+    "events_0002.jsonl",
+    "events_0001.jsonl",
+    "events_0002.jsonl",
+    "events_0001.jsonl",
+    "events_0001.jsonl",
+    "events_0002.jsonl",
+    "events_0003.jsonl",
+    "events_0001.jsonl",
+    "events_0002.jsonl",
+    "events_0001.jsonl",
+    "events_0002.jsonl",
+    "events_0003.jsonl",
+    "events_0004.jsonl",
+    "events_0001.jsonl",
+    "events_0002.jsonl",
+    "events_0003.jsonl"
+  ],
+  "parse_errors": [],
+  "sequence_gaps": [],
+  "sites": [
+    "mimitv20.com"
+  ],
+  "external_site_count": 1,
+  "pages": 1,
+  "tab_count": 1,
+  "unique_page_url_count": 1,
+  "internal_browser_page_count": 0,
+  "frames": 27,
+  "players": 4,
+  "media_request_candidates": 22,
+  "resource_inventory_count": 1634,
+  "captured_manifest_count": 8,
+  "resource_inventory_category_counts": {
+    "IMAGE": 953,
+    "UNKNOWN": 19,
+    "TEXT_RESOURCE": 52,
+    "STYLE": 113,
+    "FONT": 44,
+    "SCRIPT": 433,
+    "SUBTITLE": 12,
+    "MEDIA_MANIFEST": 8
+  },
+  "response_only_media_candidates": 0,
+  "failed_requests": 6,
+  "failed_request_events": 6,
+  "failed_request_unique_ids": 6,
+  "failed_request_events_without_id": 0,
+  "page_visibility_events": 1,
+  "page_focus_events": 218,
+  "download_analysis": {
+    "manifest_count": 8,
+    "parsed_manifest_count": 8,
+    "player_linked_manifest_count": 5,
+    "media_mime_supported_resource_count": 0,
+    "non_media_resource_count": 113,
+    "byte_signature_verified_count": 0,
+    "note": "V16 records browser-observed response metadata; it does not capture media segment bodies or claim byte-signature verification."
+  },
+  "analysis_status": {
+    "overall_status": "REVIEW_REQUIRED",
+    "raw_files_read": 31,
+    "raw_files_found": 31,
+    "parsed_events": 5637,
+    "issues_count": 8,
+    "follow_up_items": 2
+  }
+}

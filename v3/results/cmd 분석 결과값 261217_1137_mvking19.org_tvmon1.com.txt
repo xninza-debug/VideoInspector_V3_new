@@ -1,0 +1,388 @@
+================================================================
+          VideoInspector V3
+ 2026-12-15-v50-evidence-matrix-analysis-recovery
+ Browser Observation & Collection Audit
+================================================================
+
+CDP endpoint 확인: http://127.0.0.1:9222
+브라우저: Chrome/161.0.8219.4
+
+현재 Chrome Beta 대상:
+  [1] 가족관계증명서 102화 다시보기 - 티비몬 | 
+  [2] 새 탭 | 
+
+연결 및 관찰을 시작했습니다.
+분석할 사이트는 수집기 실행 전에 Chrome Beta에서 열어 두세요.
+이제 영상 재생을 진행하세요. 필수 광고가 있으면 정상적인 재생 흐름도 관찰합니다.
+초기 페이지 접근 전 네트워크 요청은 기록되지 않으며, 현재 페이지/플레이어 상태부터 관찰합니다.
+광고 탭은 자동으로 닫지 않습니다. 필요한 관찰 후 Enter로 수집을 종료하세요.
+수집 중 CMD에 이벤트 수·증가 속도·저장 용량·이벤트 유형이 표시됩니다.
+탭 관찰: 사이트가 직접 연 탭만 관찰합니다. V3는 새 탭을 만들거나 이동시키지 않습니다.
+
+수집 중입니다. Enter를 누르면 현재 세션을 종료합니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:00
+전체 이벤트        : 1,333
+이벤트 증가 속도   : 0.0 events/sec
+누적 저장 용량     : 1.8 MB
+  페이지 이벤트    : 1,330 / 1.8 MB
+  세션 이벤트      : 3 / 833.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_RESPONSE                         466
+  NETWORK_REQUEST_FINISHED                 463
+  NETWORK_REQUEST                          319
+  NETWORK_REQUEST_FAILED                    50
+  FRAME_NAVIGATED                            9
+  FRAME_ATTACHED                             7
+  FRAME_DETACHED                             7
+  PAGE_DOMCONTENTLOADED                      3
+  PAGE_ATTACHED                              2
+  FRAME_SEEN                                 2
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvmon1.com | 445 events | 615.9 KB
+    https://tvmon1.com/drama/4103/406799191
+  new-tab-page | 329 events | 436.1 KB
+    chrome://new-tab-page/
+  tvmon1.com | 276 events | 371.1 KB
+    https://tvmon1.com/drama
+  tvmon1.com | 269 events | 361.3 KB
+    https://tvmon1.com/drama/4103/406792182
+  tvmon1.com | 6 events | 9.0 KB
+    https://tvmon1.com/drama/4103/406768260
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:04
+전체 이벤트        : 2,270
+이벤트 증가 속도   : 209.1 events/sec
+누적 저장 용량     : 3.1 MB
+  페이지 이벤트    : 2,267 / 3.1 MB
+  세션 이벤트      : 3 / 833.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_RESPONSE                         749
+  NETWORK_REQUEST_FINISHED                 746
+  NETWORK_REQUEST                          650
+  NETWORK_REQUEST_FAILED                    53
+  FRAME_NAVIGATED                           14
+  FRAME_ATTACHED                             9
+  FRAME_DETACHED                             9
+  PLAYER_STATE                               8
+  PAGE_DOMCONTENTLOADED                      6
+  PAGE_LOAD                                  5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvmon1.com | 469 events | 713.2 KB
+    https://tvmon1.com/drama
+  tvmon1.com | 432 events | 654.0 KB
+    https://tvmon1.com/kor_movie/35927/406799042
+  tvmon1.com | 445 events | 615.9 KB
+    https://tvmon1.com/drama/4103/406799191
+  new-tab-page | 350 events | 459.1 KB
+    chrome://new-tab-page/
+  tvmon1.com | 296 events | 406.3 KB
+    https://tvmon1.com/kor_movie
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:08
+전체 이벤트        : 3,207
+이벤트 증가 속도   : 234.6 events/sec
+누적 저장 용량     : 4.6 MB
+  페이지 이벤트    : 3,204 / 4.5 MB
+  세션 이벤트      : 3 / 833.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_RESPONSE                       1,061
+  NETWORK_REQUEST_FINISHED               1,058
+  NETWORK_REQUEST                          945
+  NETWORK_REQUEST_FAILED                    53
+  FRAME_NAVIGATED                           16
+  PLAYER_STATE                              16
+  FRAME_ATTACHED                             9
+  FRAME_DETACHED                             9
+  PAGE_DOMCONTENTLOADED                      7
+  PLAYER_OBSERVATION                         7
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvmon1.com | 469 events | 713.2 KB
+    https://tvmon1.com/drama
+  tvmon1.com | 453 events | 688.6 KB
+    https://tvmon1.com/kor_movie
+  tvmon1.com | 432 events | 654.0 KB
+    https://tvmon1.com/kor_movie/35927/406799042
+  tvmon1.com | 428 events | 648.4 KB
+    https://tvmon1.com/movie
+  tvmon1.com | 445 events | 615.9 KB
+    https://tvmon1.com/drama/4103/406799191
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:10
+전체 이벤트        : 3,706
+이벤트 증가 속도   : 264.3 events/sec
+누적 저장 용량     : 5.5 MB
+  페이지 이벤트    : 3,703 / 5.5 MB
+  세션 이벤트      : 3 / 833.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                        1,217
+  NETWORK_RESPONSE                       1,162
+  NETWORK_REQUEST_FINISHED               1,159
+  NETWORK_REQUEST_FAILED                    54
+  PLAYER_STATE                              25
+  FRAME_NAVIGATED                           18
+  PAGE_FOCUS_CHANGED                        12
+  FRAME_ATTACHED                            10
+  PLAYER_OBSERVATION                        10
+  FRAME_DETACHED                             9
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvmon1.com | 516 events | 833.7 KB
+    https://tvmon1.com/
+  tvmon1.com | 469 events | 713.2 KB
+    https://tvmon1.com/drama
+  tvmon1.com | 453 events | 688.6 KB
+    https://tvmon1.com/kor_movie
+  mvking19.org | 315 events | 655.0 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%95%BD%ED%98%BC%E...
+  tvmon1.com | 432 events | 654.0 KB
+    https://tvmon1.com/kor_movie/35927/406799042
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:11
+전체 이벤트        : 3,742
+이벤트 증가 속도   : 23.3 events/sec
+누적 저장 용량     : 5.6 MB
+  페이지 이벤트    : 3,739 / 5.6 MB
+  세션 이벤트      : 3 / 833.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                        1,226
+  NETWORK_RESPONSE                       1,170
+  NETWORK_REQUEST_FINISHED               1,166
+  NETWORK_REQUEST_FAILED                    54
+  PLAYER_STATE                              30
+  FRAME_NAVIGATED                           18
+  PAGE_FOCUS_CHANGED                        16
+  PLAYER_OBSERVATION                        12
+  FRAME_ATTACHED                            10
+  FRAME_DETACHED                             9
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvmon1.com | 516 events | 833.7 KB
+    https://tvmon1.com/
+  mvking19.org | 345 events | 758.0 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%95%BD%ED%98%BC%E...
+  tvmon1.com | 469 events | 713.2 KB
+    https://tvmon1.com/drama
+  tvmon1.com | 453 events | 688.6 KB
+    https://tvmon1.com/kor_movie
+  tvmon1.com | 432 events | 654.0 KB
+    https://tvmon1.com/kor_movie/35927/406799042
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:13
+전체 이벤트        : 3,770
+이벤트 증가 속도   : 17.9 events/sec
+누적 저장 용량     : 5.7 MB
+  페이지 이벤트    : 3,767 / 5.7 MB
+  세션 이벤트      : 3 / 833.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                        1,229
+  NETWORK_RESPONSE                       1,172
+  NETWORK_REQUEST_FINISHED               1,169
+  NETWORK_REQUEST_FAILED                    54
+  PLAYER_STATE                              40
+  PAGE_FOCUS_CHANGED                        24
+  FRAME_NAVIGATED                           18
+  PLAYER_OBSERVATION                        14
+  FRAME_ATTACHED                            10
+  FRAME_DETACHED                             9
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvmon1.com | 516 events | 833.7 KB
+    https://tvmon1.com/
+  mvking19.org | 363 events | 813.6 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%95%BD%ED%98%BC%E...
+  tvmon1.com | 469 events | 713.2 KB
+    https://tvmon1.com/drama
+  tvmon1.com | 453 events | 688.6 KB
+    https://tvmon1.com/kor_movie
+  tvmon1.com | 432 events | 654.0 KB
+    https://tvmon1.com/kor_movie/35927/406799042
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:15
+전체 이벤트        : 3,785
+이벤트 증가 속도   : 9.7 events/sec
+누적 저장 용량     : 5.7 MB
+  페이지 이벤트    : 3,782 / 5.7 MB
+  세션 이벤트      : 3 / 833.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                        1,230
+  NETWORK_RESPONSE                       1,174
+  NETWORK_REQUEST_FINISHED               1,171
+  NETWORK_REQUEST_FAILED                    54
+  PLAYER_STATE                              44
+  PAGE_FOCUS_CHANGED                        28
+  FRAME_NAVIGATED                           18
+  PLAYER_OBSERVATION                        15
+  FRAME_ATTACHED                            10
+  FRAME_DETACHED                             9
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 372 events | 841.3 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%95%BD%ED%98%BC%E...
+  tvmon1.com | 516 events | 833.7 KB
+    https://tvmon1.com/
+  tvmon1.com | 469 events | 713.2 KB
+    https://tvmon1.com/drama
+  tvmon1.com | 453 events | 688.6 KB
+    https://tvmon1.com/kor_movie
+  tvmon1.com | 432 events | 654.0 KB
+    https://tvmon1.com/kor_movie/35927/406799042
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:16
+전체 이벤트        : 3,791
+이벤트 증가 속도   : 3.9 events/sec
+누적 저장 용량     : 5.7 MB
+  페이지 이벤트    : 3,788 / 5.7 MB
+  세션 이벤트      : 3 / 833.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                        1,230
+  NETWORK_RESPONSE                       1,174
+  NETWORK_REQUEST_FINISHED               1,171
+  NETWORK_REQUEST_FAILED                    54
+  PLAYER_STATE                              46
+  PAGE_FOCUS_CHANGED                        32
+  FRAME_NAVIGATED                           18
+  PLAYER_OBSERVATION                        15
+  FRAME_ATTACHED                            10
+  FRAME_DETACHED                             9
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 378 events | 844.3 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%95%BD%ED%98%BC%E...
+  tvmon1.com | 516 events | 833.7 KB
+    https://tvmon1.com/
+  tvmon1.com | 469 events | 713.2 KB
+    https://tvmon1.com/drama
+  tvmon1.com | 453 events | 688.6 KB
+    https://tvmon1.com/kor_movie
+  tvmon1.com | 432 events | 654.0 KB
+    https://tvmon1.com/kor_movie/35927/406799042
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:18
+전체 이벤트        : 3,795
+이벤트 증가 속도   : 2.6 events/sec
+누적 저장 용량     : 5.7 MB
+  페이지 이벤트    : 3,792 / 5.7 MB
+  세션 이벤트      : 3 / 833.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                        1,231
+  NETWORK_RESPONSE                       1,174
+  NETWORK_REQUEST_FINISHED               1,171
+  NETWORK_REQUEST_FAILED                    54
+  PLAYER_STATE                              47
+  PAGE_FOCUS_CHANGED                        34
+  FRAME_NAVIGATED                           18
+  PLAYER_OBSERVATION                        15
+  FRAME_ATTACHED                            10
+  FRAME_DETACHED                             9
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 382 events | 848.4 KB
+    https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%95%BD%ED%98%BC%E...
+  tvmon1.com | 516 events | 833.7 KB
+    https://tvmon1.com/
+  tvmon1.com | 469 events | 713.2 KB
+    https://tvmon1.com/drama
+  tvmon1.com | 453 events | 688.6 KB
+    https://tvmon1.com/kor_movie
+  tvmon1.com | 432 events | 654.0 KB
+    https://tvmon1.com/kor_movie/35927/406799042
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+
+[1/6] Enter 정상 종료 요청을 기록했습니다.
+
+================================================
+[Enter 정상 종료 요청 접수]
+종료 절차를 시작합니다. 잠시 기다려 주세요.
+예상 남은 시간: 작업량 확인 전에는 계산할 수 없습니다.
+CMD 창을 닫지 마세요.
+[종료 진행] 관찰기 종료 | 경과 00:00 | PlayerObserver 및 브라우저 리스너 정리
+
+---------------- 종료 처리 시작 ----------------
+[2/6] PlayerObserver 종료 완료.
+[종료 진행] 브라우저 리스너 분리 | 경과 00:00 | Chrome Beta는 유지하고 V3 연결만 정리
+[3/6] Chrome Beta 브라우저는 종료하지 않고 V3 리스너만 분리합니다.
+[3/6] V3 리스너 분리 완료. (진행 중 callback=0)
+[3/6] 진행 중 네트워크 callback 정리 완료.
+[종료 진행] RAW 이벤트 저장 | 경과 00:00 | 수집기 종료 및 이벤트 flush
+[4/6] Collector 종료 처리 완료.
+Playwright 연결 종료 완료. callback 정리 완료.
+[5/6] 이벤트 flush, manifest.json 및 summary.json 저장 완료.
+[종료 진행] ANALYSIS / 보고서 생성 | 경과 00:00 | 오프라인 분석 실행 중
+[6/6] 수집 결과 오프라인 분석 및 보고서 생성 중...
+V50 사이트별 영화/드라마 증거표 저장: G:\VideoInspector_V3\results\analysis_20261217_113722_7f9feab4\analysis\site_media_matrix.json
+V37 품질 검증: 16개 항목 / 검토 3개
+검증 페이지: G:\VideoInspector_V3\results\analysis_20261217_113722_7f9feab4\analysis\quality_dashboard.html
+[6/6] 분석 완료: G:\VideoInspector_V3\results\analysis_20261217_113722_7f9feab4\analysis
+       HTML 보고서: G:\VideoInspector_V3\results\analysis_20261217_113722_7f9feab4\analysis\report.html
+       Markdown 보고서: G:\VideoInspector_V3\results\analysis_20261217_113722_7f9feab4\analysis\report.md
+       이벤트=3812 / 사이트=2 / Player=1 / 미디어 후보=2
+[종료 진행] 최종 결과 저장 | 경과 00:00 | SUMMARY 및 실행 manifest 기록
+-----------------------------------------------
+분석 종료: 정상
+결과 폴더: G:\VideoInspector_V3\results\analysis_20261217_113722_7f9feab4

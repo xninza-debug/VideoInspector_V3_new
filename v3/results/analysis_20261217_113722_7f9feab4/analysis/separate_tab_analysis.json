@@ -1,0 +1,29 @@
+{
+  "schema": "VideoInspector V3 V43 adaptive separate-tab analysis",
+  "event_counts": {},
+  "video_frame_candidates": [],
+  "episode_link_candidates": [],
+  "separate_tab_results": [],
+  "playback_observations": [],
+  "original_vs_separate_comparisons": [],
+  "execution_strategy_diagnostics": [],
+  "failures": [],
+  "summary": {
+    "video_frame_candidates": 0,
+    "episode_link_candidates": 0,
+    "tabs_opened": 0,
+    "playback_observations": 0,
+    "playback_progress_confirmed": 0,
+    "playing_observations": 0,
+    "strategy_diagnoses": 0,
+    "failures": 0
+  },
+  "limitations": [
+    "iframe URL 후보 발견은 실제 영상임을 보증하지 않음",
+    "새 탭은 동일 BrowserContext를 사용하며, Referer는 원래 브라우저 요청에서 정확히 관측된 경우에만 재사용하고 관측되지 않은 값은 만들지 않음",
+    "부모 페이지 postMessage, JS 상태 및 사이트별 재생 전제는 별도 탭에서 보존되지 않을 수 있음",
+    "재생 성공은 currentTime 증가가 두 번의 관찰에서 확인된 경우에만 PLAYBACK_PROGRESS_CONFIRMED로 판정",
+    "회차 링크는 텍스트/URL 휴리스틱 후보이며 실제 회차 여부는 별도 확인 필요",
+    "회차 자동 실행은 기본 비활성화; 후보 수집만 수행"
+  ]
+}

@@ -1,0 +1,324 @@
+{
+  "session_id": "7f9feab43f804f00a09b9ca3ac031790",
+  "lossless_raw_events": true,
+  "aggregation_or_drop_in_raw_stream": false,
+  "chunking_enabled": true,
+  "max_bytes": 614400,
+  "max_events": 0,
+  "chunk_size_policy": "614400 byte limit; max_events disabled by default",
+  "total_chunks": 1,
+  "total_events": 3812,
+  "root_event_count": 9,
+  "page_attributed_event_count": 3803,
+  "root_stream_contains_page_event_copies": false,
+  "site_page_event_files": {
+    "tvmon1.com": {
+      "drama_4103_406792182__8a55f93f0a": [
+        "sites\\tvmon1.com\\drama_4103_406792182__8a55f93f0a\\events_0001.jsonl"
+      ],
+      "drama_4103_406768260__54b3cb016e": [
+        "sites\\tvmon1.com\\drama_4103_406768260__54b3cb016e\\events_0001.jsonl"
+      ],
+      "kor_movie__52024b7c77": [
+        "sites\\tvmon1.com\\kor_movie__52024b7c77\\events_0001.jsonl",
+        "sites\\tvmon1.com\\kor_movie__52024b7c77\\events_0002.jsonl"
+      ],
+      "drama_4103_406799191__b0de7c6dfb": [
+        "sites\\tvmon1.com\\drama_4103_406799191__b0de7c6dfb\\events_0001.jsonl",
+        "sites\\tvmon1.com\\drama_4103_406799191__b0de7c6dfb\\events_0002.jsonl"
+      ],
+      "drama__4bfaefef37": [
+        "sites\\tvmon1.com\\drama__4bfaefef37\\events_0001.jsonl",
+        "sites\\tvmon1.com\\drama__4bfaefef37\\events_0002.jsonl"
+      ],
+      "kor_movie_35927_406799042__f60cd56823": [
+        "sites\\tvmon1.com\\kor_movie_35927_406799042__f60cd56823\\events_0001.jsonl",
+        "sites\\tvmon1.com\\kor_movie_35927_406799042__f60cd56823\\events_0002.jsonl"
+      ],
+      "movie__40bb086500": [
+        "sites\\tvmon1.com\\movie__40bb086500\\events_0001.jsonl",
+        "sites\\tvmon1.com\\movie__40bb086500\\events_0002.jsonl"
+      ],
+      "root__676b71beab": [
+        "sites\\tvmon1.com\\root__676b71beab\\events_0001.jsonl",
+        "sites\\tvmon1.com\\root__676b71beab\\events_0002.jsonl"
+      ]
+    },
+    "new-tab-page": {
+      "root__fa3357e8b4": [
+        "sites\\new-tab-page\\root__fa3357e8b4\\events_0001.jsonl"
+      ]
+    },
+    "mvking19.org": {
+      "video_-_-_-2025_45__9851313f11": [
+        "sites\\mvking19.org\\video_-_-_-2025_45__9851313f11\\events_0001.jsonl",
+        "sites\\mvking19.org\\video_-_-_-2025_45__9851313f11\\events_0002.jsonl"
+      ]
+    }
+  },
+  "site_page_event_chunks": {
+    "tvmon1.com": {
+      "drama_4103_406792182__8a55f93f0a": {
+        "page_url": "https://tvmon1.com/drama/4103/406792182",
+        "chunks": [
+          "sites\\tvmon1.com\\drama_4103_406792182__8a55f93f0a\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\tvmon1.com\\drama_4103_406792182__8a55f93f0a\\events_0001.jsonl",
+            "first_sequence": 2,
+            "last_sequence": 544,
+            "event_count": 269,
+            "bytes": 369941
+          }
+        ],
+        "total_events": 269,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "drama_4103_406768260__54b3cb016e": {
+        "page_url": "https://tvmon1.com/drama/4103/406768260",
+        "chunks": [
+          "sites\\tvmon1.com\\drama_4103_406768260__54b3cb016e\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\tvmon1.com\\drama_4103_406768260__54b3cb016e\\events_0001.jsonl",
+            "first_sequence": 11,
+            "last_sequence": 16,
+            "event_count": 6,
+            "bytes": 9190
+          }
+        ],
+        "total_events": 6,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "kor_movie__52024b7c77": {
+        "page_url": "https://tvmon1.com/kor_movie",
+        "chunks": [
+          "sites\\tvmon1.com\\kor_movie__52024b7c77\\events_0001.jsonl",
+          "sites\\tvmon1.com\\kor_movie__52024b7c77\\events_0002.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\tvmon1.com\\kor_movie__52024b7c77\\events_0001.jsonl",
+            "first_sequence": 17,
+            "last_sequence": 2385,
+            "event_count": 411,
+            "bytes": 612936
+          },
+          {
+            "file": "sites\\tvmon1.com\\kor_movie__52024b7c77\\events_0002.jsonl",
+            "first_sequence": 2386,
+            "last_sequence": 3806,
+            "event_count": 48,
+            "bytes": 95694
+          }
+        ],
+        "total_events": 459,
+        "total_chunks": 2,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "drama_4103_406799191__b0de7c6dfb": {
+        "page_url": "https://tvmon1.com/drama/4103/406799191",
+        "chunks": [
+          "sites\\tvmon1.com\\drama_4103_406799191__b0de7c6dfb\\events_0001.jsonl",
+          "sites\\tvmon1.com\\drama_4103_406799191__b0de7c6dfb\\events_0002.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\tvmon1.com\\drama_4103_406799191__b0de7c6dfb\\events_0001.jsonl",
+            "first_sequence": 272,
+            "last_sequence": 983,
+            "event_count": 434,
+            "bytes": 613835
+          },
+          {
+            "file": "sites\\tvmon1.com\\drama_4103_406799191__b0de7c6dfb\\events_0002.jsonl",
+            "first_sequence": 984,
+            "last_sequence": 994,
+            "event_count": 11,
+            "bytes": 16889
+          }
+        ],
+        "total_events": 445,
+        "total_chunks": 2,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "drama__4bfaefef37": {
+        "page_url": "https://tvmon1.com/drama",
+        "chunks": [
+          "sites\\tvmon1.com\\drama__4bfaefef37\\events_0001.jsonl",
+          "sites\\tvmon1.com\\drama__4bfaefef37\\events_0002.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\tvmon1.com\\drama__4bfaefef37\\events_0001.jsonl",
+            "first_sequence": 995,
+            "last_sequence": 1473,
+            "event_count": 409,
+            "bytes": 613929
+          },
+          {
+            "file": "sites\\tvmon1.com\\drama__4bfaefef37\\events_0002.jsonl",
+            "first_sequence": 1474,
+            "last_sequence": 1542,
+            "event_count": 60,
+            "bytes": 116367
+          }
+        ],
+        "total_events": 469,
+        "total_chunks": 2,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "kor_movie_35927_406799042__f60cd56823": {
+        "page_url": "https://tvmon1.com/kor_movie/35927/406799042",
+        "chunks": [
+          "sites\\tvmon1.com\\kor_movie_35927_406799042__f60cd56823\\events_0001.jsonl",
+          "sites\\tvmon1.com\\kor_movie_35927_406799042__f60cd56823\\events_0002.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\tvmon1.com\\kor_movie_35927_406799042__f60cd56823\\events_0001.jsonl",
+            "first_sequence": 1543,
+            "last_sequence": 1944,
+            "event_count": 399,
+            "bytes": 613092
+          },
+          {
+            "file": "sites\\tvmon1.com\\kor_movie_35927_406799042__f60cd56823\\events_0002.jsonl",
+            "first_sequence": 1945,
+            "last_sequence": 2253,
+            "event_count": 33,
+            "bytes": 56562
+          }
+        ],
+        "total_events": 432,
+        "total_chunks": 2,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "movie__40bb086500": {
+        "page_url": "https://tvmon1.com/movie",
+        "chunks": [
+          "sites\\tvmon1.com\\movie__40bb086500\\events_0001.jsonl",
+          "sites\\tvmon1.com\\movie__40bb086500\\events_0002.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\tvmon1.com\\movie__40bb086500\\events_0001.jsonl",
+            "first_sequence": 2433,
+            "last_sequence": 2837,
+            "event_count": 401,
+            "bytes": 613728
+          },
+          {
+            "file": "sites\\tvmon1.com\\movie__40bb086500\\events_0002.jsonl",
+            "first_sequence": 2838,
+            "last_sequence": 2864,
+            "event_count": 27,
+            "bytes": 50186
+          }
+        ],
+        "total_events": 428,
+        "total_chunks": 2,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "root__676b71beab": {
+        "page_url": "https://tvmon1.com/",
+        "chunks": [
+          "sites\\tvmon1.com\\root__676b71beab\\events_0001.jsonl",
+          "sites\\tvmon1.com\\root__676b71beab\\events_0002.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\tvmon1.com\\root__676b71beab\\events_0001.jsonl",
+            "first_sequence": 2865,
+            "last_sequence": 3258,
+            "event_count": 393,
+            "bytes": 613964
+          },
+          {
+            "file": "sites\\tvmon1.com\\root__676b71beab\\events_0002.jsonl",
+            "first_sequence": 3259,
+            "last_sequence": 3381,
+            "event_count": 123,
+            "bytes": 239748
+          }
+        ],
+        "total_events": 516,
+        "total_chunks": 2,
+        "max_bytes": 614400,
+        "max_events": 0
+      }
+    },
+    "new-tab-page": {
+      "root__fa3357e8b4": {
+        "page_url": "chrome://new-tab-page/",
+        "chunks": [
+          "sites\\new-tab-page\\root__fa3357e8b4\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\new-tab-page\\root__fa3357e8b4\\events_0001.jsonl",
+            "first_sequence": 545,
+            "last_sequence": 3782,
+            "event_count": 392,
+            "bytes": 485896
+          }
+        ],
+        "total_events": 392,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      }
+    },
+    "mvking19.org": {
+      "video_-_-_-2025_45__9851313f11": {
+        "page_url": "https://mvking19.org/video/%ED%8F%AD%EA%B5%B0%EC%9D%98-%EC%95%BD%ED%98%BC%EB%85%80%EA%B0%80-%EB%90%98%EA%B2%A0%EC%8A%B5%EB%8B%88%EB%8B%A4-2025/%EC%A0%9C45%ED%9A%8C",
+        "chunks": [
+          "sites\\mvking19.org\\video_-_-_-2025_45__9851313f11\\events_0001.jsonl",
+          "sites\\mvking19.org\\video_-_-_-2025_45__9851313f11\\events_0002.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\mvking19.org\\video_-_-_-2025_45__9851313f11\\events_0001.jsonl",
+            "first_sequence": 3382,
+            "last_sequence": 3674,
+            "event_count": 286,
+            "bytes": 613743
+          },
+          {
+            "file": "sites\\mvking19.org\\video_-_-_-2025_45__9851313f11\\events_0002.jsonl",
+            "first_sequence": 3675,
+            "last_sequence": 3800,
+            "event_count": 101,
+            "bytes": 259413
+          }
+        ],
+        "total_events": 387,
+        "total_chunks": 2,
+        "max_bytes": 614400,
+        "max_events": 0
+      }
+    }
+  },
+  "chunks": [
+    {
+      "file": "events_0001.jsonl",
+      "first_sequence": 1,
+      "last_sequence": 3812,
+      "event_count": 9,
+      "bytes": 2426
+    }
+  ],
+  "storage_close_errors": [],
+  "storage_close_verified": true
+}
