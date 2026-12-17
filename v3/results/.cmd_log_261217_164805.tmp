@@ -1,0 +1,2367 @@
+================================================================
+          VideoInspector V3
+ 2026-12-17-v51-traceable-results
+ Browser Observation & Collection Audit
+================================================================
+
+CDP endpoint 확인: http://127.0.0.1:9222
+브라우저: Chrome/161.0.8219.4
+
+현재 Chrome Beta 대상:
+  [1] 아웃랜더 - 피로 이어진 운명 시즌2 (2026) - 제3회 - 무비킹 | 
+
+연결 및 관찰을 시작했습니다.
+분석할 사이트는 수집기 실행 전에 Chrome Beta에서 열어 두세요.
+이제 영상 재생을 진행하세요. 필수 광고가 있으면 정상적인 재생 흐름도 관찰합니다.
+초기 페이지 접근 전 네트워크 요청은 기록되지 않으며, 현재 페이지/플레이어 상태부터 관찰합니다.
+광고 탭은 자동으로 닫지 않습니다. 필요한 관찰 후 Enter로 수집을 종료하세요.
+수집 중 CMD에 이벤트 수·증가 속도·저장 용량·이벤트 유형이 표시됩니다.
+탭 관찰: 사이트가 직접 연 탭만 관찰합니다. V3는 새 탭을 만들거나 이동시키지 않습니다.
+
+수집 중입니다. Enter를 누르면 현재 세션을 종료합니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:00
+전체 이벤트        : 11
+이벤트 증가 속도   : 0.0 events/sec
+누적 저장 용량     : 8.1 KB
+  페이지 이벤트    : 2 / 1.3 KB
+  세션 이벤트      : 9 / 6.7 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  BROWSER_TARGET_CREATED                     4
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+  BROWSER_TARGET_SNAPSHOT                    1
+  BROWSER_TARGET_DISCOVERY_STARTED           1
+  BROWSER_CONNECTED                          1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 2 events | 1.3 KB
+    https://mvking19.org/video/%EC%95%84%EC%9B%83%EB%9E%9C%EB%8D%94-%ED%94%BC%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:01
+전체 이벤트        : 21
+이벤트 증가 속도   : 6.4 events/sec
+누적 저장 용량     : 43.8 KB
+  페이지 이벤트    : 12 / 37.1 KB
+  세션 이벤트      : 9 / 6.7 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  BROWSER_TARGET_CREATED                     4
+  PLAYER_STATE                               3
+  PAGE_FOCUS_CHANGED                         3
+  PLAYER_OBSERVATION                         2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+  BROWSER_TARGET_SNAPSHOT                    1
+  BROWSER_TARGET_DISCOVERY_STARTED           1
+  BROWSER_CONNECTED                          1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 12 events | 37.1 KB
+    https://mvking19.org/video/%EC%95%84%EC%9B%83%EB%9E%9C%EB%8D%94-%ED%94%BC%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:03
+전체 이벤트        : 24
+이벤트 증가 속도   : 2.0 events/sec
+누적 저장 용량     : 45.3 KB
+  페이지 이벤트    : 15 / 38.6 KB
+  세션 이벤트      : 9 / 6.7 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PAGE_FOCUS_CHANGED                         5
+  BROWSER_TARGET_CREATED                     4
+  PLAYER_STATE                               4
+  PLAYER_OBSERVATION                         2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+  BROWSER_TARGET_SNAPSHOT                    1
+  BROWSER_TARGET_DISCOVERY_STARTED           1
+  BROWSER_CONNECTED                          1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 15 events | 38.6 KB
+    https://mvking19.org/video/%EC%95%84%EC%9B%83%EB%9E%9C%EB%8D%94-%ED%94%BC%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:04
+전체 이벤트        : 30
+이벤트 증가 속도   : 3.9 events/sec
+누적 저장 용량     : 48.4 KB
+  페이지 이벤트    : 21 / 41.7 KB
+  세션 이벤트      : 9 / 6.7 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PAGE_FOCUS_CHANGED                         9
+  PLAYER_STATE                               6
+  BROWSER_TARGET_CREATED                     4
+  PLAYER_OBSERVATION                         2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+  BROWSER_TARGET_SNAPSHOT                    1
+  BROWSER_TARGET_DISCOVERY_STARTED           1
+  BROWSER_CONNECTED                          1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 21 events | 41.7 KB
+    https://mvking19.org/video/%EC%95%84%EC%9B%83%EB%9E%9C%EB%8D%94-%ED%94%BC%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:06
+전체 이벤트        : 34
+이벤트 증가 속도   : 2.6 events/sec
+누적 저장 용량     : 52.5 KB
+  페이지 이벤트    : 25 / 45.8 KB
+  세션 이벤트      : 9 / 6.7 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PAGE_FOCUS_CHANGED                        11
+  PLAYER_STATE                               7
+  BROWSER_TARGET_CREATED                     4
+  PLAYER_OBSERVATION                         2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+  BROWSER_TARGET_SNAPSHOT                    1
+  BROWSER_TARGET_DISCOVERY_STARTED           1
+  BROWSER_CONNECTED                          1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 25 events | 45.8 KB
+    https://mvking19.org/video/%EC%95%84%EC%9B%83%EB%9E%9C%EB%8D%94-%ED%94%BC%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:07
+전체 이벤트        : 42
+이벤트 증가 속도   : 5.2 events/sec
+누적 저장 용량     : 58.5 KB
+  페이지 이벤트    : 33 / 51.8 KB
+  세션 이벤트      : 9 / 6.7 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PAGE_FOCUS_CHANGED                        15
+  PLAYER_STATE                               9
+  BROWSER_TARGET_CREATED                     4
+  PLAYER_OBSERVATION                         2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+  BROWSER_TARGET_SNAPSHOT                    1
+  BROWSER_TARGET_DISCOVERY_STARTED           1
+  BROWSER_CONNECTED                          1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 33 events | 51.8 KB
+    https://mvking19.org/video/%EC%95%84%EC%9B%83%EB%9E%9C%EB%8D%94-%ED%94%BC%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:09
+전체 이벤트        : 45
+이벤트 증가 속도   : 2.0 events/sec
+누적 저장 용량     : 60.1 KB
+  페이지 이벤트    : 36 / 53.3 KB
+  세션 이벤트      : 9 / 6.7 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PAGE_FOCUS_CHANGED                        17
+  PLAYER_STATE                              10
+  BROWSER_TARGET_CREATED                     4
+  PLAYER_OBSERVATION                         2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+  BROWSER_TARGET_SNAPSHOT                    1
+  BROWSER_TARGET_DISCOVERY_STARTED           1
+  BROWSER_CONNECTED                          1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 36 events | 53.3 KB
+    https://mvking19.org/video/%EC%95%84%EC%9B%83%EB%9E%9C%EB%8D%94-%ED%94%BC%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:10
+전체 이벤트        : 48
+이벤트 증가 속도   : 2.0 events/sec
+누적 저장 용량     : 61.6 KB
+  페이지 이벤트    : 39 / 54.9 KB
+  세션 이벤트      : 9 / 6.7 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PAGE_FOCUS_CHANGED                        19
+  PLAYER_STATE                              11
+  BROWSER_TARGET_CREATED                     4
+  PLAYER_OBSERVATION                         2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+  BROWSER_TARGET_SNAPSHOT                    1
+  BROWSER_TARGET_DISCOVERY_STARTED           1
+  BROWSER_CONNECTED                          1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 39 events | 54.9 KB
+    https://mvking19.org/video/%EC%95%84%EC%9B%83%EB%9E%9C%EB%8D%94-%ED%94%BC%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:12
+전체 이벤트        : 54
+이벤트 증가 속도   : 3.9 events/sec
+누적 저장 용량     : 64.7 KB
+  페이지 이벤트    : 45 / 57.9 KB
+  세션 이벤트      : 9 / 6.7 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PAGE_FOCUS_CHANGED                        23
+  PLAYER_STATE                              13
+  BROWSER_TARGET_CREATED                     4
+  PLAYER_OBSERVATION                         2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+  BROWSER_TARGET_SNAPSHOT                    1
+  BROWSER_TARGET_DISCOVERY_STARTED           1
+  BROWSER_CONNECTED                          1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 45 events | 57.9 KB
+    https://mvking19.org/video/%EC%95%84%EC%9B%83%EB%9E%9C%EB%8D%94-%ED%94%BC%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:13
+전체 이벤트        : 57
+이벤트 증가 속도   : 2.0 events/sec
+누적 저장 용량     : 66.2 KB
+  페이지 이벤트    : 48 / 59.5 KB
+  세션 이벤트      : 9 / 6.7 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PAGE_FOCUS_CHANGED                        25
+  PLAYER_STATE                              14
+  BROWSER_TARGET_CREATED                     4
+  PLAYER_OBSERVATION                         2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+  BROWSER_TARGET_SNAPSHOT                    1
+  BROWSER_TARGET_DISCOVERY_STARTED           1
+  BROWSER_CONNECTED                          1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 48 events | 59.5 KB
+    https://mvking19.org/video/%EC%95%84%EC%9B%83%EB%9E%9C%EB%8D%94-%ED%94%BC%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:15
+전체 이벤트        : 63
+이벤트 증가 속도   : 3.9 events/sec
+누적 저장 용량     : 69.3 KB
+  페이지 이벤트    : 54 / 62.5 KB
+  세션 이벤트      : 9 / 6.7 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PAGE_FOCUS_CHANGED                        29
+  PLAYER_STATE                              16
+  BROWSER_TARGET_CREATED                     4
+  PLAYER_OBSERVATION                         2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+  BROWSER_TARGET_SNAPSHOT                    1
+  BROWSER_TARGET_DISCOVERY_STARTED           1
+  BROWSER_CONNECTED                          1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 54 events | 62.5 KB
+    https://mvking19.org/video/%EC%95%84%EC%9B%83%EB%9E%9C%EB%8D%94-%ED%94%BC%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:16
+전체 이벤트        : 66
+이벤트 증가 속도   : 2.0 events/sec
+누적 저장 용량     : 70.8 KB
+  페이지 이벤트    : 57 / 64.1 KB
+  세션 이벤트      : 9 / 6.7 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PAGE_FOCUS_CHANGED                        31
+  PLAYER_STATE                              17
+  BROWSER_TARGET_CREATED                     4
+  PLAYER_OBSERVATION                         2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+  BROWSER_TARGET_SNAPSHOT                    1
+  BROWSER_TARGET_DISCOVERY_STARTED           1
+  BROWSER_CONNECTED                          1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 57 events | 64.1 KB
+    https://mvking19.org/video/%EC%95%84%EC%9B%83%EB%9E%9C%EB%8D%94-%ED%94%BC%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:18
+전체 이벤트        : 72
+이벤트 증가 속도   : 3.9 events/sec
+누적 저장 용량     : 73.9 KB
+  페이지 이벤트    : 63 / 67.1 KB
+  세션 이벤트      : 9 / 6.7 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PAGE_FOCUS_CHANGED                        35
+  PLAYER_STATE                              19
+  BROWSER_TARGET_CREATED                     4
+  PLAYER_OBSERVATION                         2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+  BROWSER_TARGET_SNAPSHOT                    1
+  BROWSER_TARGET_DISCOVERY_STARTED           1
+  BROWSER_CONNECTED                          1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 63 events | 67.1 KB
+    https://mvking19.org/video/%EC%95%84%EC%9B%83%EB%9E%9C%EB%8D%94-%ED%94%BC%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:19
+전체 이벤트        : 75
+이벤트 증가 속도   : 2.0 events/sec
+누적 저장 용량     : 75.4 KB
+  페이지 이벤트    : 66 / 68.7 KB
+  세션 이벤트      : 9 / 6.7 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PAGE_FOCUS_CHANGED                        37
+  PLAYER_STATE                              20
+  BROWSER_TARGET_CREATED                     4
+  PLAYER_OBSERVATION                         2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+  BROWSER_TARGET_SNAPSHOT                    1
+  BROWSER_TARGET_DISCOVERY_STARTED           1
+  BROWSER_CONNECTED                          1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 66 events | 68.7 KB
+    https://mvking19.org/video/%EC%95%84%EC%9B%83%EB%9E%9C%EB%8D%94-%ED%94%BC%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:21
+전체 이벤트        : 78
+이벤트 증가 속도   : 2.0 events/sec
+누적 저장 용량     : 76.9 KB
+  페이지 이벤트    : 69 / 70.2 KB
+  세션 이벤트      : 9 / 6.7 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PAGE_FOCUS_CHANGED                        39
+  PLAYER_STATE                              21
+  BROWSER_TARGET_CREATED                     4
+  PLAYER_OBSERVATION                         2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+  BROWSER_TARGET_SNAPSHOT                    1
+  BROWSER_TARGET_DISCOVERY_STARTED           1
+  BROWSER_CONNECTED                          1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 69 events | 70.2 KB
+    https://mvking19.org/video/%EC%95%84%EC%9B%83%EB%9E%9C%EB%8D%94-%ED%94%BC%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:23
+전체 이벤트        : 111
+이벤트 증가 속도   : 20.9 events/sec
+누적 저장 용량     : 123.6 KB
+  페이지 이벤트    : 100 / 115.2 KB
+  세션 이벤트      : 11 / 8.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PAGE_FOCUS_CHANGED                        41
+  PLAYER_STATE                              22
+  NETWORK_REQUEST                           10
+  NETWORK_RESPONSE                           9
+  NETWORK_REQUEST_FINISHED                   8
+  BROWSER_TARGET_CREATED                     4
+  PLAYER_OBSERVATION                         2
+  BROWSER_TARGET_INFO_CHANGED                2
+  PLAYER_FRAME_NAVIGATION_SKIPPED            2
+  SESSION_START                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 76 events | 78.3 KB
+    https://mvking19.org/video/%EC%95%84%EC%9B%83%EB%9E%9C%EB%8D%94-%ED%94%BC%E...
+  mimitv20.com | 24 events | 36.9 KB
+    https://mimitv20.com/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:24
+전체 이벤트        : 195
+이벤트 증가 속도   : 53.7 events/sec
+누적 저장 용량     : 311.7 KB
+  페이지 이벤트    : 184 / 303.3 KB
+  세션 이벤트      : 11 / 8.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PAGE_FOCUS_CHANGED                        42
+  NETWORK_REQUEST                           37
+  NETWORK_RESPONSE                          37
+  NETWORK_REQUEST_FINISHED                  34
+  PLAYER_STATE                              23
+  BROWSER_TARGET_CREATED                     4
+  PLAYER_OBSERVATION                         3
+  BROWSER_TARGET_INFO_CHANGED                2
+  PLAYER_FRAME_NAVIGATION_SKIPPED            2
+  SESSION_START                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv20.com | 108 events | 225.0 KB
+    https://mimitv20.com/
+  mvking19.org | 76 events | 78.3 KB
+    https://mvking19.org/video/%EC%95%84%EC%9B%83%EB%9E%9C%EB%8D%94-%ED%94%BC%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:26
+전체 이벤트        : 296
+이벤트 증가 속도   : 64.1 events/sec
+누적 저장 용량     : 597.4 KB
+  페이지 이벤트    : 282 / 587.2 KB
+  세션 이벤트      : 14 / 10.3 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           69
+  NETWORK_RESPONSE                          64
+  NETWORK_REQUEST_FINISHED                  63
+  PAGE_FOCUS_CHANGED                        43
+  PLAYER_STATE                              26
+  PLAYER_OBSERVATION                         6
+  BROWSER_TARGET_CREATED                     5
+  BROWSER_TARGET_INFO_CHANGED                4
+  PLAYER_FRAME_NAVIGATION_SKIPPED            2
+  FRAME_NAVIGATED                            2
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv20.com | 206 events | 508.8 KB
+    https://mimitv20.com/
+  mvking19.org | 76 events | 78.3 KB
+    https://mvking19.org/video/%EC%95%84%EC%9B%83%EB%9E%9C%EB%8D%94-%ED%94%BC%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:27
+전체 이벤트        : 335
+이벤트 증가 속도   : 24.8 events/sec
+누적 저장 용량     : 718.3 KB
+  페이지 이벤트    : 321 / 708.1 KB
+  세션 이벤트      : 14 / 10.3 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           76
+  NETWORK_RESPONSE                          76
+  NETWORK_REQUEST_FINISHED                  76
+  PAGE_FOCUS_CHANGED                        45
+  PLAYER_STATE                              28
+  PLAYER_OBSERVATION                         8
+  BROWSER_TARGET_CREATED                     5
+  BROWSER_TARGET_INFO_CHANGED                4
+  PLAYER_FRAME_NAVIGATION_SKIPPED            2
+  FRAME_NAVIGATED                            2
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv20.com | 245 events | 629.7 KB
+    https://mimitv20.com/
+  mvking19.org | 76 events | 78.3 KB
+    https://mvking19.org/video/%EC%95%84%EC%9B%83%EB%9E%9C%EB%8D%94-%ED%94%BC%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:29
+전체 이벤트        : 455
+이벤트 증가 속도   : 75.4 events/sec
+누적 저장 용량     : 915.1 KB
+  페이지 이벤트    : 439 / 903.3 KB
+  세션 이벤트      : 16 / 11.7 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          114
+  NETWORK_RESPONSE                         113
+  NETWORK_REQUEST_FINISHED                 112
+  PAGE_FOCUS_CHANGED                        46
+  PLAYER_STATE                              29
+  PLAYER_OBSERVATION                         9
+  BROWSER_TARGET_INFO_CHANGED                6
+  BROWSER_TARGET_CREATED                     5
+  PLAYER_FRAME_NAVIGATION_SKIPPED            4
+  FRAME_NAVIGATED                            3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv20.com | 250 events | 636.9 KB
+    https://mimitv20.com/
+  mimitv20.com | 113 events | 188.1 KB
+    https://mimitv20.com/show.php?tid=40&order_type=
+  mvking19.org | 76 events | 78.3 KB
+    https://mvking19.org/video/%EC%95%84%EC%9B%83%EB%9E%9C%EB%8D%94-%ED%94%BC%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:30
+전체 이벤트        : 575
+이벤트 증가 속도   : 77.6 events/sec
+누적 저장 용량     : 1.1 MB
+  페이지 이벤트    : 556 / 1.1 MB
+  세션 이벤트      : 19 / 13.7 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          153
+  NETWORK_RESPONSE                         149
+  NETWORK_REQUEST_FINISHED                 149
+  PAGE_FOCUS_CHANGED                        46
+  PLAYER_STATE                              30
+  PLAYER_OBSERVATION                        10
+  BROWSER_TARGET_INFO_CHANGED                8
+  BROWSER_TARGET_CREATED                     6
+  PLAYER_FRAME_NAVIGATION_SKIPPED            4
+  FRAME_NAVIGATED                            4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv20.com | 250 events | 636.9 KB
+    https://mimitv20.com/
+  mimitv20.com | 230 events | 401.5 KB
+    https://mimitv20.com/show.php?tid=40&order_type=
+  mvking19.org | 76 events | 78.3 KB
+    https://mvking19.org/video/%EC%95%84%EC%9B%83%EB%9E%9C%EB%8D%94-%ED%94%BC%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:32
+전체 이벤트        : 613
+이벤트 증가 속도   : 24.1 events/sec
+누적 저장 용량     : 1.2 MB
+  페이지 이벤트    : 594 / 1.2 MB
+  세션 이벤트      : 19 / 13.7 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          160
+  NETWORK_RESPONSE                         159
+  NETWORK_REQUEST_FINISHED                 159
+  PAGE_FOCUS_CHANGED                        49
+  PLAYER_STATE                              34
+  PLAYER_OBSERVATION                        13
+  BROWSER_TARGET_INFO_CHANGED                8
+  BROWSER_TARGET_CREATED                     6
+  PLAYER_FRAME_NAVIGATION_SKIPPED            4
+  FRAME_NAVIGATED                            4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv20.com | 250 events | 636.9 KB
+    https://mimitv20.com/
+  mimitv20.com | 268 events | 496.3 KB
+    https://mimitv20.com/show.php?tid=40&order_type=
+  mvking19.org | 76 events | 78.3 KB
+    https://mvking19.org/video/%EC%95%84%EC%9B%83%EB%9E%9C%EB%8D%94-%ED%94%BC%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:33
+전체 이벤트        : 617
+이벤트 증가 속도   : 2.6 events/sec
+누적 저장 용량     : 1.2 MB
+  페이지 이벤트    : 598 / 1.2 MB
+  세션 이벤트      : 19 / 13.7 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          160
+  NETWORK_RESPONSE                         159
+  NETWORK_REQUEST_FINISHED                 159
+  PAGE_FOCUS_CHANGED                        51
+  PLAYER_STATE                              36
+  PLAYER_OBSERVATION                        13
+  BROWSER_TARGET_INFO_CHANGED                8
+  BROWSER_TARGET_CREATED                     6
+  PLAYER_FRAME_NAVIGATION_SKIPPED            4
+  FRAME_NAVIGATED                            4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv20.com | 250 events | 636.9 KB
+    https://mimitv20.com/
+  mimitv20.com | 272 events | 498.0 KB
+    https://mimitv20.com/show.php?tid=40&order_type=
+  mvking19.org | 76 events | 78.3 KB
+    https://mvking19.org/video/%EC%95%84%EC%9B%83%EB%9E%9C%EB%8D%94-%ED%94%BC%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:35
+전체 이벤트        : 625
+이벤트 증가 속도   : 5.2 events/sec
+누적 저장 용량     : 1.2 MB
+  페이지 이벤트    : 606 / 1.2 MB
+  세션 이벤트      : 19 / 13.7 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          160
+  NETWORK_RESPONSE                         159
+  NETWORK_REQUEST_FINISHED                 159
+  PAGE_FOCUS_CHANGED                        55
+  PLAYER_STATE                              40
+  PLAYER_OBSERVATION                        13
+  BROWSER_TARGET_INFO_CHANGED                8
+  BROWSER_TARGET_CREATED                     6
+  PLAYER_FRAME_NAVIGATION_SKIPPED            4
+  FRAME_NAVIGATED                            4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv20.com | 250 events | 636.9 KB
+    https://mimitv20.com/
+  mimitv20.com | 280 events | 501.5 KB
+    https://mimitv20.com/show.php?tid=40&order_type=
+  mvking19.org | 76 events | 78.3 KB
+    https://mvking19.org/video/%EC%95%84%EC%9B%83%EB%9E%9C%EB%8D%94-%ED%94%BC%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:37
+전체 이벤트        : 629
+이벤트 증가 속도   : 2.6 events/sec
+누적 저장 용량     : 1.2 MB
+  페이지 이벤트    : 610 / 1.2 MB
+  세션 이벤트      : 19 / 13.7 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          160
+  NETWORK_RESPONSE                         159
+  NETWORK_REQUEST_FINISHED                 159
+  PAGE_FOCUS_CHANGED                        57
+  PLAYER_STATE                              42
+  PLAYER_OBSERVATION                        13
+  BROWSER_TARGET_INFO_CHANGED                8
+  BROWSER_TARGET_CREATED                     6
+  PLAYER_FRAME_NAVIGATION_SKIPPED            4
+  FRAME_NAVIGATED                            4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv20.com | 250 events | 636.9 KB
+    https://mimitv20.com/
+  mimitv20.com | 284 events | 503.2 KB
+    https://mimitv20.com/show.php?tid=40&order_type=
+  mvking19.org | 76 events | 78.3 KB
+    https://mvking19.org/video/%EC%95%84%EC%9B%83%EB%9E%9C%EB%8D%94-%ED%94%BC%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:38
+전체 이벤트        : 636
+이벤트 증가 속도   : 4.4 events/sec
+누적 저장 용량     : 1.2 MB
+  페이지 이벤트    : 615 / 1.2 MB
+  세션 이벤트      : 21 / 15.3 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          162
+  NETWORK_RESPONSE                         160
+  NETWORK_REQUEST_FINISHED                 159
+  PAGE_FOCUS_CHANGED                        57
+  PLAYER_STATE                              42
+  PLAYER_OBSERVATION                        13
+  BROWSER_TARGET_INFO_CHANGED               10
+  BROWSER_TARGET_CREATED                     6
+  PLAYER_FRAME_NAVIGATION_SKIPPED            6
+  FRAME_NAVIGATED                            4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv20.com | 250 events | 636.9 KB
+    https://mimitv20.com/
+  mimitv20.com | 288 events | 510.3 KB
+    https://mimitv20.com/show.php?tid=40&order_type=
+  mvking19.org | 76 events | 78.3 KB
+    https://mvking19.org/video/%EC%95%84%EC%9B%83%EB%9E%9C%EB%8D%94-%ED%94%BC%E...
+  mimitv20.com | 1 events | 678.0 B
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:40
+전체 이벤트        : 808
+이벤트 증가 속도   : 109.4 events/sec
+누적 저장 용량     : 1.5 MB
+  페이지 이벤트    : 787 / 1.5 MB
+  세션 이벤트      : 21 / 15.3 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          228
+  NETWORK_RESPONSE                         210
+  NETWORK_REQUEST_FINISHED                 208
+  PAGE_FOCUS_CHANGED                        58
+  PLAYER_STATE                              44
+  PLAYER_OBSERVATION                        15
+  BROWSER_TARGET_INFO_CHANGED               10
+  BROWSER_TARGET_CREATED                     6
+  PLAYER_FRAME_NAVIGATION_SKIPPED            6
+  FRAME_NAVIGATED                            5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv20.com | 250 events | 636.9 KB
+    https://mimitv20.com/
+  mimitv20.com | 289 events | 511.0 KB
+    https://mimitv20.com/show.php?tid=40&order_type=
+  mimitv20.com | 172 events | 329.0 KB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits
+  mvking19.org | 76 events | 78.3 KB
+    https://mvking19.org/video/%EC%95%84%EC%9B%83%EB%9E%9C%EB%8D%94-%ED%94%BC%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:41
+전체 이벤트        : 867
+이벤트 증가 속도   : 33.6 events/sec
+누적 저장 용량     : 1.6 MB
+  페이지 이벤트    : 843 / 1.6 MB
+  세션 이벤트      : 24 / 17.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          234
+  NETWORK_RESPONSE                         230
+  NETWORK_REQUEST_FINISHED                 230
+  PAGE_FOCUS_CHANGED                        59
+  PLAYER_STATE                              46
+  PLAYER_OBSERVATION                        17
+  BROWSER_TARGET_INFO_CHANGED               12
+  BROWSER_TARGET_CREATED                     7
+  PLAYER_FRAME_NAVIGATION_SKIPPED            6
+  FRAME_NAVIGATED                            6
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv20.com | 250 events | 636.9 KB
+    https://mimitv20.com/
+  mimitv20.com | 289 events | 511.0 KB
+    https://mimitv20.com/show.php?tid=40&order_type=
+  mimitv20.com | 228 events | 431.8 KB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits
+  mvking19.org | 76 events | 78.3 KB
+    https://mvking19.org/video/%EC%95%84%EC%9B%83%EB%9E%9C%EB%8D%94-%ED%94%BC%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:43
+전체 이벤트        : 912
+이벤트 증가 속도   : 28.6 events/sec
+누적 저장 용량     : 1.8 MB
+  페이지 이벤트    : 888 / 1.7 MB
+  세션 이벤트      : 24 / 17.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          246
+  NETWORK_RESPONSE                         241
+  NETWORK_REQUEST_FINISHED                 241
+  PAGE_FOCUS_CHANGED                        63
+  PLAYER_STATE                              50
+  PLAYER_OBSERVATION                        20
+  BROWSER_TARGET_INFO_CHANGED               12
+  BROWSER_TARGET_CREATED                     7
+  PLAYER_FRAME_NAVIGATION_SKIPPED            6
+  FRAME_NAVIGATED                            6
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv20.com | 250 events | 636.9 KB
+    https://mimitv20.com/
+  mimitv20.com | 273 events | 550.7 KB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits
+  mimitv20.com | 289 events | 511.0 KB
+    https://mimitv20.com/show.php?tid=40&order_type=
+  mvking19.org | 76 events | 78.3 KB
+    https://mvking19.org/video/%EC%95%84%EC%9B%83%EB%9E%9C%EB%8D%94-%ED%94%BC%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:45
+전체 이벤트        : 928
+이벤트 증가 속도   : 10.6 events/sec
+누적 저장 용량     : 1.8 MB
+  페이지 이벤트    : 904 / 1.8 MB
+  세션 이벤트      : 24 / 17.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          247
+  NETWORK_RESPONSE                         245
+  NETWORK_REQUEST_FINISHED                 245
+  PAGE_FOCUS_CHANGED                        65
+  PLAYER_STATE                              52
+  PLAYER_OBSERVATION                        21
+  BROWSER_TARGET_INFO_CHANGED               12
+  BROWSER_TARGET_CREATED                     7
+  PLAYER_FRAME_NAVIGATION_SKIPPED            6
+  FRAME_NAVIGATED                            6
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv20.com | 251 events | 637.4 KB
+    https://mimitv20.com/
+  mimitv20.com | 288 events | 590.5 KB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits
+  mimitv20.com | 289 events | 511.0 KB
+    https://mimitv20.com/show.php?tid=40&order_type=
+  mvking19.org | 76 events | 78.3 KB
+    https://mvking19.org/video/%EC%95%84%EC%9B%83%EB%9E%9C%EB%8D%94-%ED%94%BC%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:46
+전체 이벤트        : 937
+이벤트 증가 속도   : 5.8 events/sec
+누적 저장 용량     : 1.8 MB
+  페이지 이벤트    : 913 / 1.8 MB
+  세션 이벤트      : 24 / 17.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          247
+  NETWORK_RESPONSE                         245
+  NETWORK_REQUEST_FINISHED                 245
+  PAGE_FOCUS_CHANGED                        69
+  PLAYER_STATE                              56
+  PLAYER_OBSERVATION                        22
+  BROWSER_TARGET_INFO_CHANGED               12
+  BROWSER_TARGET_CREATED                     7
+  PLAYER_FRAME_NAVIGATION_SKIPPED            6
+  FRAME_NAVIGATED                            6
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv20.com | 251 events | 637.4 KB
+    https://mimitv20.com/
+  mimitv20.com | 297 events | 619.0 KB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits
+  mimitv20.com | 289 events | 511.0 KB
+    https://mimitv20.com/show.php?tid=40&order_type=
+  mvking19.org | 76 events | 78.3 KB
+    https://mvking19.org/video/%EC%95%84%EC%9B%83%EB%9E%9C%EB%8D%94-%ED%94%BC%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:48
+전체 이벤트        : 941
+이벤트 증가 속도   : 2.6 events/sec
+누적 저장 용량     : 1.8 MB
+  페이지 이벤트    : 917 / 1.8 MB
+  세션 이벤트      : 24 / 17.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          247
+  NETWORK_RESPONSE                         245
+  NETWORK_REQUEST_FINISHED                 245
+  PAGE_FOCUS_CHANGED                        71
+  PLAYER_STATE                              58
+  PLAYER_OBSERVATION                        22
+  BROWSER_TARGET_INFO_CHANGED               12
+  BROWSER_TARGET_CREATED                     7
+  PLAYER_FRAME_NAVIGATION_SKIPPED            6
+  FRAME_NAVIGATED                            6
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv20.com | 251 events | 637.4 KB
+    https://mimitv20.com/
+  mimitv20.com | 301 events | 620.8 KB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits
+  mimitv20.com | 289 events | 511.0 KB
+    https://mimitv20.com/show.php?tid=40&order_type=
+  mvking19.org | 76 events | 78.3 KB
+    https://mvking19.org/video/%EC%95%84%EC%9B%83%EB%9E%9C%EB%8D%94-%ED%94%BC%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:49
+전체 이벤트        : 964
+이벤트 증가 속도   : 15.0 events/sec
+누적 저장 용량     : 1.9 MB
+  페이지 이벤트    : 940 / 1.9 MB
+  세션 이벤트      : 24 / 17.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          253
+  NETWORK_RESPONSE                         251
+  NETWORK_REQUEST_FINISHED                 251
+  PAGE_FOCUS_CHANGED                        73
+  PLAYER_STATE                              60
+  PLAYER_OBSERVATION                        23
+  BROWSER_TARGET_INFO_CHANGED               12
+  BROWSER_TARGET_CREATED                     7
+  PLAYER_FRAME_NAVIGATION_SKIPPED            6
+  FRAME_NAVIGATED                            6
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv20.com | 324 events | 678.2 KB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits
+  mimitv20.com | 251 events | 637.4 KB
+    https://mimitv20.com/
+  mimitv20.com | 289 events | 511.0 KB
+    https://mimitv20.com/show.php?tid=40&order_type=
+  mvking19.org | 76 events | 78.3 KB
+    https://mvking19.org/video/%EC%95%84%EC%9B%83%EB%9E%9C%EB%8D%94-%ED%94%BC%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:51
+전체 이벤트        : 973
+이벤트 증가 속도   : 5.8 events/sec
+누적 저장 용량     : 1.9 MB
+  페이지 이벤트    : 949 / 1.9 MB
+  세션 이벤트      : 24 / 17.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          253
+  NETWORK_RESPONSE                         251
+  NETWORK_REQUEST_FINISHED                 251
+  PAGE_FOCUS_CHANGED                        77
+  PLAYER_STATE                              64
+  PLAYER_OBSERVATION                        24
+  BROWSER_TARGET_INFO_CHANGED               12
+  BROWSER_TARGET_CREATED                     7
+  PLAYER_FRAME_NAVIGATION_SKIPPED            6
+  FRAME_NAVIGATED                            6
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv20.com | 333 events | 706.3 KB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits
+  mimitv20.com | 251 events | 637.4 KB
+    https://mimitv20.com/
+  mimitv20.com | 289 events | 511.0 KB
+    https://mimitv20.com/show.php?tid=40&order_type=
+  mvking19.org | 76 events | 78.3 KB
+    https://mvking19.org/video/%EC%95%84%EC%9B%83%EB%9E%9C%EB%8D%94-%ED%94%BC%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:52
+전체 이벤트        : 977
+이벤트 증가 속도   : 2.6 events/sec
+누적 저장 용량     : 1.9 MB
+  페이지 이벤트    : 953 / 1.9 MB
+  세션 이벤트      : 24 / 17.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          253
+  NETWORK_RESPONSE                         251
+  NETWORK_REQUEST_FINISHED                 251
+  PAGE_FOCUS_CHANGED                        79
+  PLAYER_STATE                              66
+  PLAYER_OBSERVATION                        24
+  BROWSER_TARGET_INFO_CHANGED               12
+  BROWSER_TARGET_CREATED                     7
+  PLAYER_FRAME_NAVIGATION_SKIPPED            6
+  FRAME_NAVIGATED                            6
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv20.com | 337 events | 708.1 KB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits
+  mimitv20.com | 251 events | 637.4 KB
+    https://mimitv20.com/
+  mimitv20.com | 289 events | 511.0 KB
+    https://mimitv20.com/show.php?tid=40&order_type=
+  mvking19.org | 76 events | 78.3 KB
+    https://mvking19.org/video/%EC%95%84%EC%9B%83%EB%9E%9C%EB%8D%94-%ED%94%BC%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:54
+전체 이벤트        : 985
+이벤트 증가 속도   : 5.2 events/sec
+누적 저장 용량     : 1.9 MB
+  페이지 이벤트    : 961 / 1.9 MB
+  세션 이벤트      : 24 / 17.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          253
+  NETWORK_RESPONSE                         251
+  NETWORK_REQUEST_FINISHED                 251
+  PAGE_FOCUS_CHANGED                        83
+  PLAYER_STATE                              70
+  PLAYER_OBSERVATION                        24
+  BROWSER_TARGET_INFO_CHANGED               12
+  BROWSER_TARGET_CREATED                     7
+  PLAYER_FRAME_NAVIGATION_SKIPPED            6
+  FRAME_NAVIGATED                            6
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv20.com | 345 events | 711.8 KB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits
+  mimitv20.com | 251 events | 637.4 KB
+    https://mimitv20.com/
+  mimitv20.com | 289 events | 511.0 KB
+    https://mimitv20.com/show.php?tid=40&order_type=
+  mvking19.org | 76 events | 78.3 KB
+    https://mvking19.org/video/%EC%95%84%EC%9B%83%EB%9E%9C%EB%8D%94-%ED%94%BC%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:55
+전체 이벤트        : 990
+이벤트 증가 속도   : 3.3 events/sec
+누적 저장 용량     : 1.9 MB
+  페이지 이벤트    : 966 / 1.9 MB
+  세션 이벤트      : 24 / 17.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          253
+  NETWORK_RESPONSE                         251
+  NETWORK_REQUEST_FINISHED                 251
+  PAGE_FOCUS_CHANGED                        85
+  PLAYER_STATE                              72
+  PLAYER_OBSERVATION                        24
+  BROWSER_TARGET_INFO_CHANGED               12
+  BROWSER_TARGET_CREATED                     7
+  PLAYER_FRAME_NAVIGATION_SKIPPED            6
+  FRAME_NAVIGATED                            6
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv20.com | 349 events | 713.7 KB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits
+  mimitv20.com | 251 events | 637.4 KB
+    https://mimitv20.com/
+  mimitv20.com | 290 events | 511.6 KB
+    https://mimitv20.com/show.php?tid=40&order_type=
+  mvking19.org | 76 events | 78.3 KB
+    https://mvking19.org/video/%EC%95%84%EC%9B%83%EB%9E%9C%EB%8D%94-%ED%94%BC%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:57
+전체 이벤트        : 995
+이벤트 증가 속도   : 3.3 events/sec
+누적 저장 용량     : 1.9 MB
+  페이지 이벤트    : 971 / 1.9 MB
+  세션 이벤트      : 24 / 17.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          253
+  NETWORK_RESPONSE                         251
+  NETWORK_REQUEST_FINISHED                 251
+  PAGE_FOCUS_CHANGED                        87
+  PLAYER_STATE                              74
+  PLAYER_OBSERVATION                        25
+  BROWSER_TARGET_INFO_CHANGED               12
+  BROWSER_TARGET_CREATED                     7
+  PLAYER_FRAME_NAVIGATION_SKIPPED            6
+  FRAME_NAVIGATED                            6
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv20.com | 354 events | 740.0 KB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits
+  mimitv20.com | 251 events | 637.4 KB
+    https://mimitv20.com/
+  mimitv20.com | 290 events | 511.6 KB
+    https://mimitv20.com/show.php?tid=40&order_type=
+  mvking19.org | 76 events | 78.3 KB
+    https://mvking19.org/video/%EC%95%84%EC%9B%83%EB%9E%9C%EB%8D%94-%ED%94%BC%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 00:58
+전체 이벤트        : 1,003
+이벤트 증가 속도   : 5.2 events/sec
+누적 저장 용량     : 1.9 MB
+  페이지 이벤트    : 979 / 1.9 MB
+  세션 이벤트      : 24 / 17.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          253
+  NETWORK_RESPONSE                         251
+  NETWORK_REQUEST_FINISHED                 251
+  PAGE_FOCUS_CHANGED                        91
+  PLAYER_STATE                              78
+  PLAYER_OBSERVATION                        25
+  BROWSER_TARGET_INFO_CHANGED               12
+  BROWSER_TARGET_CREATED                     7
+  PLAYER_FRAME_NAVIGATION_SKIPPED            6
+  FRAME_NAVIGATED                            6
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv20.com | 362 events | 743.7 KB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits
+  mimitv20.com | 251 events | 637.4 KB
+    https://mimitv20.com/
+  mimitv20.com | 290 events | 511.6 KB
+    https://mimitv20.com/show.php?tid=40&order_type=
+  mvking19.org | 76 events | 78.3 KB
+    https://mvking19.org/video/%EC%95%84%EC%9B%83%EB%9E%9C%EB%8D%94-%ED%94%BC%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:00
+전체 이벤트        : 1,007
+이벤트 증가 속도   : 2.6 events/sec
+누적 저장 용량     : 1.9 MB
+  페이지 이벤트    : 983 / 1.9 MB
+  세션 이벤트      : 24 / 17.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          253
+  NETWORK_RESPONSE                         251
+  NETWORK_REQUEST_FINISHED                 251
+  PAGE_FOCUS_CHANGED                        93
+  PLAYER_STATE                              80
+  PLAYER_OBSERVATION                        25
+  BROWSER_TARGET_INFO_CHANGED               12
+  BROWSER_TARGET_CREATED                     7
+  PLAYER_FRAME_NAVIGATION_SKIPPED            6
+  FRAME_NAVIGATED                            6
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv20.com | 366 events | 745.5 KB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits
+  mimitv20.com | 251 events | 637.4 KB
+    https://mimitv20.com/
+  mimitv20.com | 290 events | 511.6 KB
+    https://mimitv20.com/show.php?tid=40&order_type=
+  mvking19.org | 76 events | 78.3 KB
+    https://mvking19.org/video/%EC%95%84%EC%9B%83%EB%9E%9C%EB%8D%94-%ED%94%BC%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:01
+전체 이벤트        : 1,015
+이벤트 증가 속도   : 5.2 events/sec
+누적 저장 용량     : 1.9 MB
+  페이지 이벤트    : 991 / 1.9 MB
+  세션 이벤트      : 24 / 17.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          253
+  NETWORK_RESPONSE                         251
+  NETWORK_REQUEST_FINISHED                 251
+  PAGE_FOCUS_CHANGED                        97
+  PLAYER_STATE                              84
+  PLAYER_OBSERVATION                        25
+  BROWSER_TARGET_INFO_CHANGED               12
+  BROWSER_TARGET_CREATED                     7
+  PLAYER_FRAME_NAVIGATION_SKIPPED            6
+  FRAME_NAVIGATED                            6
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv20.com | 374 events | 749.2 KB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits
+  mimitv20.com | 251 events | 637.4 KB
+    https://mimitv20.com/
+  mimitv20.com | 290 events | 511.6 KB
+    https://mimitv20.com/show.php?tid=40&order_type=
+  mvking19.org | 76 events | 78.3 KB
+    https://mvking19.org/video/%EC%95%84%EC%9B%83%EB%9E%9C%EB%8D%94-%ED%94%BC%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:03
+전체 이벤트        : 1,022
+이벤트 증가 속도   : 4.6 events/sec
+누적 저장 용량     : 2.0 MB
+  페이지 이벤트    : 998 / 1.9 MB
+  세션 이벤트      : 24 / 17.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          254
+  NETWORK_RESPONSE                         252
+  NETWORK_REQUEST_FINISHED                 252
+  PAGE_FOCUS_CHANGED                        99
+  PLAYER_STATE                              86
+  PLAYER_OBSERVATION                        25
+  BROWSER_TARGET_INFO_CHANGED               12
+  BROWSER_TARGET_CREATED                     7
+  PLAYER_FRAME_NAVIGATION_SKIPPED            6
+  FRAME_NAVIGATED                            6
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv20.com | 381 events | 755.7 KB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits
+  mimitv20.com | 251 events | 637.4 KB
+    https://mimitv20.com/
+  mimitv20.com | 290 events | 511.6 KB
+    https://mimitv20.com/show.php?tid=40&order_type=
+  mvking19.org | 76 events | 78.3 KB
+    https://mvking19.org/video/%EC%95%84%EC%9B%83%EB%9E%9C%EB%8D%94-%ED%94%BC%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:05
+전체 이벤트        : 1,257
+이벤트 증가 속도   : 123.1 events/sec
+누적 저장 용량     : 2.4 MB
+  페이지 이벤트    : 1,227 / 2.3 MB
+  세션 이벤트      : 30 / 21.6 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          329
+  NETWORK_RESPONSE                         323
+  NETWORK_REQUEST_FINISHED                 322
+  PAGE_FOCUS_CHANGED                       101
+  PLAYER_STATE                              88
+  PLAYER_OBSERVATION                        27
+  BROWSER_TARGET_INFO_CHANGED               16
+  BROWSER_TARGET_CREATED                     8
+  PLAYER_FRAME_NAVIGATION_SKIPPED            8
+  FRAME_NAVIGATED                            8
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv20.com | 386 events | 764.1 KB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits
+  mimitv20.com | 251 events | 637.4 KB
+    https://mimitv20.com/
+  mimitv20.com | 290 events | 511.6 KB
+    https://mimitv20.com/show.php?tid=40&order_type=
+  mimitv20.com | 224 events | 399.7 KB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits&limit=24&pa...
+  mvking19.org | 76 events | 78.3 KB
+    https://mvking19.org/video/%EC%95%84%EC%9B%83%EB%9E%9C%EB%8D%94-%ED%94%BC%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:06
+전체 이벤트        : 1,300
+이벤트 증가 속도   : 28.2 events/sec
+누적 저장 용량     : 2.4 MB
+  페이지 이벤트    : 1,270 / 2.4 MB
+  세션 이벤트      : 30 / 21.6 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          340
+  NETWORK_RESPONSE                         336
+  NETWORK_REQUEST_FINISHED                 336
+  PAGE_FOCUS_CHANGED                       103
+  PLAYER_STATE                              90
+  PLAYER_OBSERVATION                        28
+  BROWSER_TARGET_INFO_CHANGED               16
+  BROWSER_TARGET_CREATED                     8
+  PLAYER_FRAME_NAVIGATION_SKIPPED            8
+  FRAME_NAVIGATED                            8
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv20.com | 386 events | 764.1 KB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits
+  mimitv20.com | 251 events | 637.4 KB
+    https://mimitv20.com/
+  mimitv20.com | 290 events | 511.6 KB
+    https://mimitv20.com/show.php?tid=40&order_type=
+  mimitv20.com | 267 events | 494.6 KB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits&limit=24&pa...
+  mvking19.org | 76 events | 78.3 KB
+    https://mvking19.org/video/%EC%95%84%EC%9B%83%EB%9E%9C%EB%8D%94-%ED%94%BC%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:08
+전체 이벤트        : 1,308
+이벤트 증가 속도   : 5.2 events/sec
+누적 저장 용량     : 2.5 MB
+  페이지 이벤트    : 1,278 / 2.4 MB
+  세션 이벤트      : 30 / 21.6 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          340
+  NETWORK_RESPONSE                         336
+  NETWORK_REQUEST_FINISHED                 336
+  PAGE_FOCUS_CHANGED                       107
+  PLAYER_STATE                              94
+  PLAYER_OBSERVATION                        28
+  BROWSER_TARGET_INFO_CHANGED               16
+  BROWSER_TARGET_CREATED                     8
+  PLAYER_FRAME_NAVIGATION_SKIPPED            8
+  FRAME_NAVIGATED                            8
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv20.com | 386 events | 764.1 KB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits
+  mimitv20.com | 251 events | 637.4 KB
+    https://mimitv20.com/
+  mimitv20.com | 290 events | 511.6 KB
+    https://mimitv20.com/show.php?tid=40&order_type=
+  mimitv20.com | 275 events | 498.6 KB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits&limit=24&pa...
+  mvking19.org | 76 events | 78.3 KB
+    https://mvking19.org/video/%EC%95%84%EC%9B%83%EB%9E%9C%EB%8D%94-%ED%94%BC%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:09
+전체 이벤트        : 1,312
+이벤트 증가 속도   : 2.6 events/sec
+누적 저장 용량     : 2.5 MB
+  페이지 이벤트    : 1,282 / 2.4 MB
+  세션 이벤트      : 30 / 21.6 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          340
+  NETWORK_RESPONSE                         336
+  NETWORK_REQUEST_FINISHED                 336
+  PAGE_FOCUS_CHANGED                       109
+  PLAYER_STATE                              96
+  PLAYER_OBSERVATION                        28
+  BROWSER_TARGET_INFO_CHANGED               16
+  BROWSER_TARGET_CREATED                     8
+  PLAYER_FRAME_NAVIGATION_SKIPPED            8
+  FRAME_NAVIGATED                            8
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv20.com | 386 events | 764.1 KB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits
+  mimitv20.com | 251 events | 637.4 KB
+    https://mimitv20.com/
+  mimitv20.com | 290 events | 511.6 KB
+    https://mimitv20.com/show.php?tid=40&order_type=
+  mimitv20.com | 279 events | 500.5 KB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits&limit=24&pa...
+  mvking19.org | 76 events | 78.3 KB
+    https://mvking19.org/video/%EC%95%84%EC%9B%83%EB%9E%9C%EB%8D%94-%ED%94%BC%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:11
+전체 이벤트        : 1,322
+이벤트 증가 속도   : 6.6 events/sec
+누적 저장 용량     : 2.5 MB
+  페이지 이벤트    : 1,292 / 2.4 MB
+  세션 이벤트      : 30 / 21.6 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          341
+  NETWORK_RESPONSE                         338
+  NETWORK_REQUEST_FINISHED                 338
+  PAGE_FOCUS_CHANGED                       111
+  PLAYER_STATE                              98
+  PLAYER_OBSERVATION                        28
+  BROWSER_TARGET_INFO_CHANGED               16
+  BROWSER_TARGET_CREATED                     8
+  PLAYER_FRAME_NAVIGATION_SKIPPED            8
+  FRAME_NAVIGATED                            8
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv20.com | 386 events | 764.1 KB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits
+  mimitv20.com | 251 events | 637.4 KB
+    https://mimitv20.com/
+  mimitv20.com | 289 events | 512.5 KB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits&limit=24&pa...
+  mimitv20.com | 290 events | 511.6 KB
+    https://mimitv20.com/show.php?tid=40&order_type=
+  mvking19.org | 76 events | 78.3 KB
+    https://mvking19.org/video/%EC%95%84%EC%9B%83%EB%9E%9C%EB%8D%94-%ED%94%BC%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:12
+전체 이벤트        : 1,332
+이벤트 증가 속도   : 6.5 events/sec
+누적 저장 용량     : 2.5 MB
+  페이지 이벤트    : 1,302 / 2.5 MB
+  세션 이벤트      : 30 / 21.6 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          341
+  NETWORK_RESPONSE                         338
+  NETWORK_REQUEST_FINISHED                 338
+  PAGE_FOCUS_CHANGED                       115
+  PLAYER_STATE                             102
+  PLAYER_OBSERVATION                        30
+  BROWSER_TARGET_INFO_CHANGED               16
+  BROWSER_TARGET_CREATED                     8
+  PLAYER_FRAME_NAVIGATION_SKIPPED            8
+  FRAME_NAVIGATED                            8
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv20.com | 386 events | 764.1 KB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits
+  mimitv20.com | 251 events | 637.4 KB
+    https://mimitv20.com/
+  mimitv20.com | 299 events | 542.4 KB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits&limit=24&pa...
+  mimitv20.com | 290 events | 511.6 KB
+    https://mimitv20.com/show.php?tid=40&order_type=
+  mvking19.org | 76 events | 78.3 KB
+    https://mvking19.org/video/%EC%95%84%EC%9B%83%EB%9E%9C%EB%8D%94-%ED%94%BC%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:14
+전체 이벤트        : 1,336
+이벤트 증가 속도   : 2.5 events/sec
+누적 저장 용량     : 2.5 MB
+  페이지 이벤트    : 1,306 / 2.5 MB
+  세션 이벤트      : 30 / 21.6 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          341
+  NETWORK_RESPONSE                         338
+  NETWORK_REQUEST_FINISHED                 338
+  PAGE_FOCUS_CHANGED                       117
+  PLAYER_STATE                             104
+  PLAYER_OBSERVATION                        30
+  BROWSER_TARGET_INFO_CHANGED               16
+  BROWSER_TARGET_CREATED                     8
+  PLAYER_FRAME_NAVIGATION_SKIPPED            8
+  FRAME_NAVIGATED                            8
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv20.com | 386 events | 764.1 KB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits
+  mimitv20.com | 251 events | 637.4 KB
+    https://mimitv20.com/
+  mimitv20.com | 303 events | 544.4 KB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits&limit=24&pa...
+  mimitv20.com | 290 events | 511.6 KB
+    https://mimitv20.com/show.php?tid=40&order_type=
+  mvking19.org | 76 events | 78.3 KB
+    https://mvking19.org/video/%EC%95%84%EC%9B%83%EB%9E%9C%EB%8D%94-%ED%94%BC%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:16
+전체 이벤트        : 1,345
+이벤트 증가 속도   : 5.8 events/sec
+누적 저장 용량     : 2.5 MB
+  페이지 이벤트    : 1,315 / 2.5 MB
+  세션 이벤트      : 30 / 21.6 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          341
+  NETWORK_RESPONSE                         338
+  NETWORK_REQUEST_FINISHED                 338
+  PAGE_FOCUS_CHANGED                       121
+  PLAYER_STATE                             108
+  PLAYER_OBSERVATION                        31
+  BROWSER_TARGET_INFO_CHANGED               16
+  BROWSER_TARGET_CREATED                     8
+  PLAYER_FRAME_NAVIGATION_SKIPPED            8
+  FRAME_NAVIGATED                            8
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv20.com | 386 events | 764.1 KB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits
+  mimitv20.com | 251 events | 637.4 KB
+    https://mimitv20.com/
+  mimitv20.com | 312 events | 573.0 KB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits&limit=24&pa...
+  mimitv20.com | 290 events | 511.6 KB
+    https://mimitv20.com/show.php?tid=40&order_type=
+  mvking19.org | 76 events | 78.3 KB
+    https://mvking19.org/video/%EC%95%84%EC%9B%83%EB%9E%9C%EB%8D%94-%ED%94%BC%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:17
+전체 이벤트        : 1,349
+이벤트 증가 속도   : 2.6 events/sec
+누적 저장 용량     : 2.5 MB
+  페이지 이벤트    : 1,319 / 2.5 MB
+  세션 이벤트      : 30 / 21.6 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          341
+  NETWORK_RESPONSE                         338
+  NETWORK_REQUEST_FINISHED                 338
+  PAGE_FOCUS_CHANGED                       123
+  PLAYER_STATE                             110
+  PLAYER_OBSERVATION                        31
+  BROWSER_TARGET_INFO_CHANGED               16
+  BROWSER_TARGET_CREATED                     8
+  PLAYER_FRAME_NAVIGATION_SKIPPED            8
+  FRAME_NAVIGATED                            8
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv20.com | 386 events | 764.1 KB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits
+  mimitv20.com | 251 events | 637.4 KB
+    https://mimitv20.com/
+  mimitv20.com | 316 events | 575.0 KB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits&limit=24&pa...
+  mimitv20.com | 290 events | 511.6 KB
+    https://mimitv20.com/show.php?tid=40&order_type=
+  mvking19.org | 76 events | 78.3 KB
+    https://mvking19.org/video/%EC%95%84%EC%9B%83%EB%9E%9C%EB%8D%94-%ED%94%BC%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:19
+전체 이벤트        : 1,477
+이벤트 증가 속도   : 74.6 events/sec
+누적 저장 용량     : 2.7 MB
+  페이지 이벤트    : 1,444 / 2.7 MB
+  세션 이벤트      : 33 / 23.6 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          379
+  NETWORK_RESPONSE                         375
+  NETWORK_REQUEST_FINISHED                 374
+  PAGE_FOCUS_CHANGED                       127
+  PLAYER_STATE                             114
+  PLAYER_OBSERVATION                        33
+  BROWSER_TARGET_INFO_CHANGED               18
+  FRAME_NAVIGATED                           10
+  BROWSER_TARGET_CREATED                     8
+  PLAYER_FRAME_NAVIGATION_SKIPPED            8
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv20.com | 386 events | 764.1 KB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits
+  mimitv20.com | 251 events | 637.4 KB
+    https://mimitv20.com/
+  mimitv20.com | 324 events | 584.7 KB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits&limit=24&pa...
+  mimitv20.com | 290 events | 511.6 KB
+    https://mimitv20.com/show.php?tid=40&order_type=
+  mimitv20.com | 117 events | 203.9 KB
+    https://mimitv20.com/shplay.php?id=8294
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:33
+전체 이벤트        : 1,713
+이벤트 증가 속도   : 16.5 events/sec
+누적 저장 용량     : 3.3 MB
+  페이지 이벤트    : 1,667 / 3.3 MB
+  세션 이벤트      : 46 / 31.8 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          449
+  NETWORK_RESPONSE                         444
+  NETWORK_REQUEST_FINISHED                 443
+  PAGE_FOCUS_CHANGED                       129
+  PLAYER_STATE                             116
+  PLAYER_OBSERVATION                        35
+  BROWSER_TARGET_INFO_CHANGED               27
+  FRAME_NAVIGATED                           12
+  BROWSER_TARGET_CREATED                    11
+  PLAYER_FRAME_NAVIGATION_SKIPPED           10
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv20.com | 387 events | 764.6 KB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits
+  mimitv20.com | 337 events | 753.9 KB
+    https://mimitv20.com/shplay.php?id=8294
+  mimitv20.com | 251 events | 637.4 KB
+    https://mimitv20.com/
+  mimitv20.com | 326 events | 585.8 KB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits&limit=24&pa...
+  mimitv20.com | 290 events | 511.6 KB
+    https://mimitv20.com/show.php?tid=40&order_type=
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:35
+전체 이벤트        : 1,833
+이벤트 증가 속도   : 74.7 events/sec
+누적 저장 용량     : 3.5 MB
+  페이지 이벤트    : 1,787 / 3.5 MB
+  세션 이벤트      : 46 / 31.8 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          484
+  NETWORK_RESPONSE                         481
+  NETWORK_REQUEST_FINISHED                 481
+  PAGE_FOCUS_CHANGED                       130
+  PLAYER_STATE                             118
+  PLAYER_OBSERVATION                        37
+  BROWSER_TARGET_INFO_CHANGED               27
+  FRAME_NAVIGATED                           13
+  BROWSER_TARGET_CREATED                    11
+  PLAYER_FRAME_NAVIGATION_SKIPPED           10
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv20.com | 443 events | 791.6 KB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits&limit=24&pa...
+  mimitv20.com | 387 events | 764.6 KB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits
+  mimitv20.com | 340 events | 755.8 KB
+    https://mimitv20.com/shplay.php?id=8294
+  mimitv20.com | 251 events | 637.4 KB
+    https://mimitv20.com/
+  mimitv20.com | 290 events | 511.6 KB
+    https://mimitv20.com/show.php?tid=40&order_type=
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:36
+전체 이벤트        : 1,989
+이벤트 증가 속도   : 97.4 events/sec
+누적 저장 용량     : 3.8 MB
+  페이지 이벤트    : 1,940 / 3.7 MB
+  세션 이벤트      : 49 / 34.0 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          534
+  NETWORK_RESPONSE                         528
+  NETWORK_REQUEST_FINISHED                 528
+  PAGE_FOCUS_CHANGED                       131
+  PLAYER_STATE                             120
+  PLAYER_OBSERVATION                        39
+  BROWSER_TARGET_INFO_CHANGED               29
+  FRAME_NAVIGATED                           14
+  BROWSER_TARGET_CREATED                    12
+  PLAYER_FRAME_NAVIGATION_SKIPPED           10
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv20.com | 596 events | 1.0 MB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits&limit=24&pa...
+  mimitv20.com | 387 events | 764.6 KB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits
+  mimitv20.com | 340 events | 755.8 KB
+    https://mimitv20.com/shplay.php?id=8294
+  mimitv20.com | 251 events | 637.4 KB
+    https://mimitv20.com/
+  mimitv20.com | 290 events | 511.6 KB
+    https://mimitv20.com/show.php?tid=40&order_type=
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:38
+전체 이벤트        : 2,020
+이벤트 증가 속도   : 20.1 events/sec
+누적 저장 용량     : 3.9 MB
+  페이지 이벤트    : 1,971 / 3.8 MB
+  세션 이벤트      : 49 / 34.0 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          540
+  NETWORK_RESPONSE                         535
+  NETWORK_REQUEST_FINISHED                 535
+  PAGE_FOCUS_CHANGED                       135
+  PLAYER_STATE                             124
+  PLAYER_OBSERVATION                        42
+  BROWSER_TARGET_INFO_CHANGED               29
+  FRAME_NAVIGATED                           14
+  BROWSER_TARGET_CREATED                    12
+  PLAYER_FRAME_NAVIGATION_SKIPPED           10
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv20.com | 627 events | 1.1 MB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits&limit=24&pa...
+  mimitv20.com | 387 events | 764.6 KB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits
+  mimitv20.com | 340 events | 755.8 KB
+    https://mimitv20.com/shplay.php?id=8294
+  mimitv20.com | 251 events | 637.4 KB
+    https://mimitv20.com/
+  mimitv20.com | 290 events | 511.6 KB
+    https://mimitv20.com/show.php?tid=40&order_type=
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:39
+전체 이벤트        : 2,024
+이벤트 증가 속도   : 2.6 events/sec
+누적 저장 용량     : 3.9 MB
+  페이지 이벤트    : 1,975 / 3.8 MB
+  세션 이벤트      : 49 / 34.0 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          540
+  NETWORK_RESPONSE                         535
+  NETWORK_REQUEST_FINISHED                 535
+  PAGE_FOCUS_CHANGED                       137
+  PLAYER_STATE                             126
+  PLAYER_OBSERVATION                        42
+  BROWSER_TARGET_INFO_CHANGED               29
+  FRAME_NAVIGATED                           14
+  BROWSER_TARGET_CREATED                    12
+  PLAYER_FRAME_NAVIGATION_SKIPPED           10
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv20.com | 631 events | 1.1 MB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits&limit=24&pa...
+  mimitv20.com | 387 events | 764.6 KB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits
+  mimitv20.com | 340 events | 755.8 KB
+    https://mimitv20.com/shplay.php?id=8294
+  mimitv20.com | 251 events | 637.4 KB
+    https://mimitv20.com/
+  mimitv20.com | 290 events | 511.6 KB
+    https://mimitv20.com/show.php?tid=40&order_type=
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:41
+전체 이벤트        : 2,033
+이벤트 증가 속도   : 5.8 events/sec
+누적 저장 용량     : 3.9 MB
+  페이지 이벤트    : 1,984 / 3.8 MB
+  세션 이벤트      : 49 / 34.0 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          540
+  NETWORK_RESPONSE                         535
+  NETWORK_REQUEST_FINISHED                 535
+  PAGE_FOCUS_CHANGED                       141
+  PLAYER_STATE                             130
+  PLAYER_OBSERVATION                        43
+  BROWSER_TARGET_INFO_CHANGED               29
+  FRAME_NAVIGATED                           14
+  BROWSER_TARGET_CREATED                    12
+  PLAYER_FRAME_NAVIGATION_SKIPPED           10
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv20.com | 640 events | 1.2 MB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits&limit=24&pa...
+  mimitv20.com | 387 events | 764.6 KB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits
+  mimitv20.com | 340 events | 755.8 KB
+    https://mimitv20.com/shplay.php?id=8294
+  mimitv20.com | 251 events | 637.4 KB
+    https://mimitv20.com/
+  mimitv20.com | 290 events | 511.6 KB
+    https://mimitv20.com/show.php?tid=40&order_type=
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:42
+전체 이벤트        : 2,037
+이벤트 증가 속도   : 2.6 events/sec
+누적 저장 용량     : 3.9 MB
+  페이지 이벤트    : 1,988 / 3.9 MB
+  세션 이벤트      : 49 / 34.0 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          540
+  NETWORK_RESPONSE                         535
+  NETWORK_REQUEST_FINISHED                 535
+  PAGE_FOCUS_CHANGED                       143
+  PLAYER_STATE                             132
+  PLAYER_OBSERVATION                        43
+  BROWSER_TARGET_INFO_CHANGED               29
+  FRAME_NAVIGATED                           14
+  BROWSER_TARGET_CREATED                    12
+  PLAYER_FRAME_NAVIGATION_SKIPPED           10
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv20.com | 644 events | 1.2 MB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits&limit=24&pa...
+  mimitv20.com | 387 events | 764.6 KB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits
+  mimitv20.com | 340 events | 755.8 KB
+    https://mimitv20.com/shplay.php?id=8294
+  mimitv20.com | 251 events | 637.4 KB
+    https://mimitv20.com/
+  mimitv20.com | 290 events | 511.6 KB
+    https://mimitv20.com/show.php?tid=40&order_type=
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:44
+전체 이벤트        : 2,041
+이벤트 증가 속도   : 2.6 events/sec
+누적 저장 용량     : 3.9 MB
+  페이지 이벤트    : 1,992 / 3.9 MB
+  세션 이벤트      : 49 / 34.0 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          540
+  NETWORK_RESPONSE                         535
+  NETWORK_REQUEST_FINISHED                 535
+  PAGE_FOCUS_CHANGED                       145
+  PLAYER_STATE                             134
+  PLAYER_OBSERVATION                        43
+  BROWSER_TARGET_INFO_CHANGED               29
+  FRAME_NAVIGATED                           14
+  BROWSER_TARGET_CREATED                    12
+  PLAYER_FRAME_NAVIGATION_SKIPPED           10
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv20.com | 648 events | 1.2 MB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits&limit=24&pa...
+  mimitv20.com | 387 events | 764.6 KB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits
+  mimitv20.com | 340 events | 755.8 KB
+    https://mimitv20.com/shplay.php?id=8294
+  mimitv20.com | 251 events | 637.4 KB
+    https://mimitv20.com/
+  mimitv20.com | 290 events | 511.6 KB
+    https://mimitv20.com/show.php?tid=40&order_type=
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:46
+전체 이벤트        : 2,049
+이벤트 증가 속도   : 5.2 events/sec
+누적 저장 용량     : 3.9 MB
+  페이지 이벤트    : 2,000 / 3.9 MB
+  세션 이벤트      : 49 / 34.0 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          540
+  NETWORK_RESPONSE                         535
+  NETWORK_REQUEST_FINISHED                 535
+  PAGE_FOCUS_CHANGED                       149
+  PLAYER_STATE                             138
+  PLAYER_OBSERVATION                        43
+  BROWSER_TARGET_INFO_CHANGED               29
+  FRAME_NAVIGATED                           14
+  BROWSER_TARGET_CREATED                    12
+  PLAYER_FRAME_NAVIGATION_SKIPPED           10
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv20.com | 656 events | 1.2 MB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits&limit=24&pa...
+  mimitv20.com | 387 events | 764.6 KB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits
+  mimitv20.com | 340 events | 755.8 KB
+    https://mimitv20.com/shplay.php?id=8294
+  mimitv20.com | 251 events | 637.4 KB
+    https://mimitv20.com/
+  mimitv20.com | 290 events | 511.6 KB
+    https://mimitv20.com/show.php?tid=40&order_type=
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:47
+전체 이벤트        : 2,054
+이벤트 증가 속도   : 3.2 events/sec
+누적 저장 용량     : 3.9 MB
+  페이지 이벤트    : 2,005 / 3.9 MB
+  세션 이벤트      : 49 / 34.0 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          540
+  NETWORK_RESPONSE                         535
+  NETWORK_REQUEST_FINISHED                 535
+  PAGE_FOCUS_CHANGED                       151
+  PLAYER_STATE                             140
+  PLAYER_OBSERVATION                        44
+  BROWSER_TARGET_INFO_CHANGED               29
+  FRAME_NAVIGATED                           14
+  BROWSER_TARGET_CREATED                    12
+  PLAYER_FRAME_NAVIGATION_SKIPPED           10
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv20.com | 661 events | 1.2 MB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits&limit=24&pa...
+  mimitv20.com | 387 events | 764.6 KB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits
+  mimitv20.com | 340 events | 755.8 KB
+    https://mimitv20.com/shplay.php?id=8294
+  mimitv20.com | 251 events | 637.4 KB
+    https://mimitv20.com/
+  mimitv20.com | 290 events | 511.6 KB
+    https://mimitv20.com/show.php?tid=40&order_type=
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:49
+전체 이벤트        : 2,090
+이벤트 증가 속도   : 22.6 events/sec
+누적 저장 용량     : 4.0 MB
+  페이지 이벤트    : 2,038 / 3.9 MB
+  세션 이벤트      : 52 / 36.1 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          549
+  NETWORK_RESPONSE                         543
+  NETWORK_REQUEST_FINISHED                 542
+  PAGE_FOCUS_CHANGED                       154
+  PLAYER_STATE                             143
+  PLAYER_OBSERVATION                        45
+  BROWSER_TARGET_INFO_CHANGED               31
+  FRAME_NAVIGATED                           15
+  BROWSER_TARGET_CREATED                    12
+  PLAYER_FRAME_NAVIGATION_SKIPPED           10
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv20.com | 669 events | 1.2 MB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits&limit=24&pa...
+  mimitv20.com | 387 events | 764.6 KB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits
+  mimitv20.com | 340 events | 755.8 KB
+    https://mimitv20.com/shplay.php?id=8294
+  mimitv20.com | 251 events | 637.4 KB
+    https://mimitv20.com/
+  mimitv20.com | 290 events | 511.6 KB
+    https://mimitv20.com/show.php?tid=40&order_type=
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:50
+전체 이벤트        : 2,293
+이벤트 증가 속도   : 131.9 events/sec
+누적 저장 용량     : 4.3 MB
+  페이지 이벤트    : 2,238 / 4.3 MB
+  세션 이벤트      : 55 / 38.2 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          616
+  NETWORK_RESPONSE                         606
+  NETWORK_REQUEST_FINISHED                 606
+  PAGE_FOCUS_CHANGED                       154
+  PLAYER_STATE                             144
+  PLAYER_OBSERVATION                        46
+  BROWSER_TARGET_INFO_CHANGED               33
+  FRAME_NAVIGATED                           16
+  BROWSER_TARGET_CREATED                    13
+  PLAYER_FRAME_NAVIGATION_SKIPPED           10
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv20.com | 669 events | 1.2 MB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits&limit=24&pa...
+  mimitv20.com | 387 events | 764.6 KB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits
+  mimitv20.com | 341 events | 756.4 KB
+    https://mimitv20.com/shplay.php?id=8294
+  mimitv20.com | 251 events | 637.4 KB
+    https://mimitv20.com/
+  mimitv20.com | 290 events | 511.6 KB
+    https://mimitv20.com/show.php?tid=40&order_type=
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:52
+전체 이벤트        : 2,324
+이벤트 증가 속도   : 20.1 events/sec
+누적 저장 용량     : 4.4 MB
+  페이지 이벤트    : 2,269 / 4.3 MB
+  세션 이벤트      : 55 / 38.2 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          620
+  NETWORK_RESPONSE                         614
+  NETWORK_REQUEST_FINISHED                 614
+  PAGE_FOCUS_CHANGED                       157
+  PLAYER_STATE                             148
+  PLAYER_OBSERVATION                        49
+  BROWSER_TARGET_INFO_CHANGED               33
+  FRAME_NAVIGATED                           16
+  BROWSER_TARGET_CREATED                    13
+  PLAYER_FRAME_NAVIGATION_SKIPPED           10
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv20.com | 669 events | 1.2 MB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits&limit=24&pa...
+  mimitv20.com | 387 events | 764.6 KB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits
+  mimitv20.com | 341 events | 756.4 KB
+    https://mimitv20.com/shplay.php?id=8294
+  mimitv20.com | 251 events | 637.4 KB
+    https://mimitv20.com/
+  mimitv20.com | 290 events | 511.6 KB
+    https://mimitv20.com/show.php?tid=40&order_type=
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:53
+전체 이벤트        : 2,480
+이벤트 증가 속도   : 92.5 events/sec
+누적 저장 용량     : 4.6 MB
+  페이지 이벤트    : 2,422 / 4.6 MB
+  세션 이벤트      : 58 / 40.2 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_RESPONSE                         669
+  NETWORK_REQUEST_FINISHED                 669
+  NETWORK_REQUEST                          658
+  PAGE_FOCUS_CHANGED                       158
+  PLAYER_STATE                             149
+  PLAYER_OBSERVATION                        50
+  BROWSER_TARGET_INFO_CHANGED               35
+  FRAME_NAVIGATED                           17
+  BROWSER_TARGET_CREATED                    13
+  PLAYER_FRAME_NAVIGATION_SKIPPED           10
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv20.com | 669 events | 1.2 MB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits&limit=24&pa...
+  mimitv20.com | 387 events | 764.6 KB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits
+  mimitv20.com | 341 events | 756.4 KB
+    https://mimitv20.com/shplay.php?id=8294
+  mimitv20.com | 251 events | 637.4 KB
+    https://mimitv20.com/
+  mimitv20.com | 290 events | 511.6 KB
+    https://mimitv20.com/show.php?tid=40&order_type=
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:55
+전체 이벤트        : 2,608
+이벤트 증가 속도   : 79.7 events/sec
+누적 저장 용량     : 4.9 MB
+  페이지 이벤트    : 2,547 / 4.8 MB
+  세션 이벤트      : 61 / 42.3 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          709
+  NETWORK_RESPONSE                         699
+  NETWORK_REQUEST_FINISHED                 699
+  PAGE_FOCUS_CHANGED                       161
+  PLAYER_STATE                             153
+  PLAYER_OBSERVATION                        54
+  BROWSER_TARGET_INFO_CHANGED               37
+  FRAME_NAVIGATED                           18
+  BROWSER_TARGET_CREATED                    14
+  PLAYER_FRAME_NAVIGATION_SKIPPED           10
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv20.com | 669 events | 1.2 MB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits&limit=24&pa...
+  mimitv20.com | 387 events | 764.6 KB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits
+  mimitv20.com | 341 events | 756.4 KB
+    https://mimitv20.com/shplay.php?id=8294
+  mimitv20.com | 251 events | 637.4 KB
+    https://mimitv20.com/
+  mimitv20.com | 290 events | 511.6 KB
+    https://mimitv20.com/show.php?tid=40&order_type=
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION
+========================================================================
+경과 시간          : 01:57
+전체 이벤트        : 2,800
+이벤트 증가 속도   : 126.2 events/sec
+누적 저장 용량     : 5.2 MB
+  페이지 이벤트    : 2,734 / 5.1 MB
+  세션 이벤트      : 66 / 44.8 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          767
+  NETWORK_RESPONSE                         758
+  NETWORK_REQUEST_FINISHED                 758
+  PAGE_FOCUS_CHANGED                       163
+  PLAYER_STATE                             155
+  PLAYER_OBSERVATION                        56
+  BROWSER_TARGET_INFO_CHANGED               39
+  FRAME_NAVIGATED                           20
+  BROWSER_TARGET_CREATED                    14
+  FRAME_ATTACHED                            12
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv20.com | 669 events | 1.2 MB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits&limit=24&pa...
+  mimitv20.com | 387 events | 764.6 KB
+    https://mimitv20.com/show.php?tid=40&class=&order_type=vod_hits
+  mimitv20.com | 341 events | 756.4 KB
+    https://mimitv20.com/shplay.php?id=8294
+  mimitv20.com | 251 events | 637.4 KB
+    https://mimitv20.com/
+  mimitv20.com | 290 events | 511.6 KB
+    https://mimitv20.com/show.php?tid=40&order_type=
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+
+[1/6] Ctrl+C 사용자 중단 요청을 기록했습니다.
+
+================================================
+[Ctrl+C 사용자 중단 요청 접수]
+종료 절차를 시작합니다. 잠시 기다려 주세요.
+예상 남은 시간: 작업량 확인 전에는 계산할 수 없습니다.
+CMD 창을 닫지 마세요.
+[종료 진행] 관찰기 종료 | 경과 00:00 | PlayerObserver 및 브라우저 리스너 정리
+
+---------------- 종료 처리 시작 ----------------
+[2/6] PlayerObserver 종료 완료.
+[종료 진행] 브라우저 리스너 분리 | 경과 00:00 | Chrome Beta는 유지하고 V3 연결만 정리
+[3/6] Chrome Beta 브라우저는 종료하지 않고 V3 리스너만 분리합니다.
+[종료 대기] 현재 단계=브라우저 리스너 분리 | 경과=00:05 | 예상 남은 시간=계산 중
+[종료 대기] 현재 단계=브라우저 리스너 분리 | 경과=00:10 | 예상 남은 시간=계산 중
+[종료 대기] 현재 단계=브라우저 리스너 분리 | 경과=00:15 | 예상 남은 시간=계산 중
+Traceback (most recent call last):
+  File [35m"G:\VideoInspector_V3\01_ANALYZER\main.py"[0m, line [35m480[0m, in [35m<module>[0m
+    raise SystemExit([31mmain[0m[1;31m()[0m)
+                     [31m~~~~[0m[1;31m^^[0m
+  File [35m"G:\VideoInspector_V3\01_ANALYZER\main.py"[0m, line [35m310[0m, in [35mmain[0m
+    [31mmanager.close[0m[1;31m()[0m
+    [31m~~~~~~~~~~~~~[0m[1;31m^^[0m
+  File [35m"G:\VideoInspector_V3\01_ANALYZER\browser_manager.py"[0m, line [35m679[0m, in [35mclose[0m
+    [31mself._target_session.detach[0m[1;31m()[0m
+    [31m~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m[1;31m^^[0m
+  File [35m"C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\sync_api\_generated.py"[0m, line [35m15622[0m, in [35mdetach[0m
+    return mapping.from_maybe_impl([31mself._sync[0m[1;31m(self._impl_obj.detach())[0m)
+                                   [31m~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  File [35m"C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_sync_base.py"[0m, line [35m113[0m, in [35m_sync[0m
+    [31mself._dispatcher_fiber.switch[0m[1;31m()[0m
+    [31m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m[1;31m^^[0m
+[1;35mKeyboardInterrupt[0m

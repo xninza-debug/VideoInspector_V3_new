@@ -1,0 +1,590 @@
+{
+  "schema_version": "1.1",
+  "producer": "VideoInspector V3",
+  "build": "v21",
+  "overall_status": "REVIEW_REQUIRED",
+  "source_of_truth": "원본 events_*.jsonl 전체 파일. 이 보고서는 해당 파일을 분석기가 실제로 읽은 범위와 분석 결과를 기록함.",
+  "raw_file_coverage": {
+    "files_found": 39,
+    "files_read": 39,
+    "parsed_events": 8404,
+    "raw_bytes": 18587912,
+    "line_count_including_blank": 8404,
+    "file_details": [
+      {
+        "file": "events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 45807,
+        "line_count_including_blank": 70
+      },
+      {
+        "file": "sites\\mvking19.org\\root__ba8c6d76fd\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 85034,
+        "line_count_including_blank": 38
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-1994__c87d815c3a\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 603868,
+        "line_count_including_blank": 366
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-1994__c87d815c3a\\events_0002.jsonl",
+        "read_status": "READ",
+        "size_bytes": 613874,
+        "line_count_including_blank": 76
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-1994__c87d815c3a\\events_0003.jsonl",
+        "read_status": "READ",
+        "size_bytes": 359431,
+        "line_count_including_blank": 117
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-_-2022__8d303df39a\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 614642,
+        "line_count_including_blank": 337
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-_-2022__8d303df39a\\events_0002.jsonl",
+        "read_status": "READ",
+        "size_bytes": 613593,
+        "line_count_including_blank": 149
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-_-2022__8d303df39a\\events_0003.jsonl",
+        "read_status": "READ",
+        "size_bytes": 153805,
+        "line_count_including_blank": 44
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-_-_-2024_-240528__1f51eb7ef9\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 614072,
+        "line_count_including_blank": 328
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-_-_-2024_-240528__1f51eb7ef9\\events_0002.jsonl",
+        "read_status": "READ",
+        "size_bytes": 395637,
+        "line_count_including_blank": 110
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-_-_-2024_11_-240513__42e223ac29\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 613926,
+        "line_count_including_blank": 333
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-_-_-2024_11_-240513__42e223ac29\\events_0002.jsonl",
+        "read_status": "READ",
+        "size_bytes": 613714,
+        "line_count_including_blank": 191
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-_-_-2024_11_-240513__42e223ac29\\events_0003.jsonl",
+        "read_status": "READ",
+        "size_bytes": 608951,
+        "line_count_including_blank": 238
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-_-_-2024_11_-240513__42e223ac29\\events_0004.jsonl",
+        "read_status": "READ",
+        "size_bytes": 553025,
+        "line_count_including_blank": 137
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-_-_-2024_8_-240430__9b53420833\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 613632,
+        "line_count_including_blank": 335
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-_-_-2024_8_-240430__9b53420833\\events_0002.jsonl",
+        "read_status": "READ",
+        "size_bytes": 613198,
+        "line_count_including_blank": 138
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-_-_-2024_8_-240430__9b53420833\\events_0003.jsonl",
+        "read_status": "READ",
+        "size_bytes": 493610,
+        "line_count_including_blank": 136
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-_-_-_-_2-2026_1__fefea00bb2\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 614214,
+        "line_count_including_blank": 305
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-_-_-_-_2-2026_1__fefea00bb2\\events_0002.jsonl",
+        "read_status": "READ",
+        "size_bytes": 614072,
+        "line_count_including_blank": 155
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-_-_-_-_2-2026_1__fefea00bb2\\events_0003.jsonl",
+        "read_status": "READ",
+        "size_bytes": 340647,
+        "line_count_including_blank": 72
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-_-_-_-_2-2026_3__10bf247086\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 612204,
+        "line_count_including_blank": 307
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-_-_-_-_2-2026_3__10bf247086\\events_0002.jsonl",
+        "read_status": "READ",
+        "size_bytes": 613932,
+        "line_count_including_blank": 217
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-_-_-_-_2-2026_3__10bf247086\\events_0003.jsonl",
+        "read_status": "READ",
+        "size_bytes": 612534,
+        "line_count_including_blank": 283
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-_-_-_-_2-2026_3__10bf247086\\events_0004.jsonl",
+        "read_status": "READ",
+        "size_bytes": 612749,
+        "line_count_including_blank": 146
+      },
+      {
+        "file": "sites\\mvking19.org\\video__0f2e8ce699\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 614508,
+        "line_count_including_blank": 357
+      },
+      {
+        "file": "sites\\mvking19.org\\video__0f2e8ce699\\events_0002.jsonl",
+        "read_status": "READ",
+        "size_bytes": 96278,
+        "line_count_including_blank": 57
+      },
+      {
+        "file": "sites\\mvking19.org\\video__5608fd2440\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 579720,
+        "line_count_including_blank": 339
+      },
+      {
+        "file": "sites\\mvking19.org\\video__60373da1ca\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 613250,
+        "line_count_including_blank": 354
+      },
+      {
+        "file": "sites\\mvking19.org\\video__60373da1ca\\events_0002.jsonl",
+        "read_status": "READ",
+        "size_bytes": 105547,
+        "line_count_including_blank": 54
+      },
+      {
+        "file": "sites\\mvking19.org\\video__c467e7bd8c\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 613747,
+        "line_count_including_blank": 367
+      },
+      {
+        "file": "sites\\mvking19.org\\video__c467e7bd8c\\events_0002.jsonl",
+        "read_status": "READ",
+        "size_bytes": 585441,
+        "line_count_including_blank": 337
+      },
+      {
+        "file": "sites\\mvking19.org\\video__d54a0c20f3\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 511542,
+        "line_count_including_blank": 334
+      },
+      {
+        "file": "sites\\mvking19.org\\video__e60c132c0c\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 614256,
+        "line_count_including_blank": 385
+      },
+      {
+        "file": "sites\\mvking19.org\\video__e60c132c0c\\events_0002.jsonl",
+        "read_status": "READ",
+        "size_bytes": 614728,
+        "line_count_including_blank": 388
+      },
+      {
+        "file": "sites\\mvking19.org\\video__e60c132c0c\\events_0003.jsonl",
+        "read_status": "READ",
+        "size_bytes": 15081,
+        "line_count_including_blank": 12
+      },
+      {
+        "file": "sites\\mvking19.org\\video__f93a1c7cf2\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 613027,
+        "line_count_including_blank": 348
+      },
+      {
+        "file": "sites\\mvking19.org\\video__f93a1c7cf2\\events_0002.jsonl",
+        "read_status": "READ",
+        "size_bytes": 82192,
+        "line_count_including_blank": 39
+      },
+      {
+        "file": "sites\\mvking19.org\\video__fce89d115f\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 613246,
+        "line_count_including_blank": 357
+      },
+      {
+        "file": "sites\\mvking19.org\\video__fce89d115f\\events_0002.jsonl",
+        "read_status": "READ",
+        "size_bytes": 85178,
+        "line_count_including_blank": 48
+      }
+    ],
+    "parse_errors": []
+  },
+  "analysis_items": [
+    {
+      "item": "원본 JSONL 파일 읽기",
+      "status": "COMPLETE",
+      "files_found": 39,
+      "files_read": 39,
+      "events_parsed": 8404,
+      "bytes_read_from_files": 18587912,
+      "line_count_including_blank": 8404
+    },
+    {
+      "item": "JSON 파싱",
+      "status": "COMPLETE",
+      "errors": 0
+    },
+    {
+      "item": "이벤트 순서/중복 검증",
+      "status": "COMPLETE",
+      "sequence_gaps": 0,
+      "duplicate_sequence_values": 0,
+      "events_without_sequence": 0
+    },
+    {
+      "item": "네트워크 요청·응답 상관관계",
+      "status": "PARTIAL",
+      "requests": 2593,
+      "responses": 2585
+    },
+    {
+      "item": "플레이어 및 Manifest 분석",
+      "status": "COMPLETE",
+      "players": 8,
+      "manifest_count": 8,
+      "parsed_manifests": 8
+    },
+    {
+      "item": "실제 파일 바이트/무결성 검증",
+      "status": "NOT_PERFORMED",
+      "reason": "V19/V20 관찰 데이터에는 미디어 세그먼트 본문 및 완성 파일 바이트 검증이 포함되지 않음"
+    },
+    {
+      "item": "실제 다운로드 실행",
+      "status": "NOT_PERFORMED",
+      "reason": "분석 단계에서는 다운로드 실행 여부를 검증하지 않음"
+    }
+  ],
+  "event_integrity": {
+    "sequence_gaps": [],
+    "duplicate_sequences": [],
+    "events_without_sequence": 0
+  },
+  "media_summary": {
+    "category_counts": {
+      "MEDIA_MANIFEST": 8
+    },
+    "direct_file_candidates": 0,
+    "manifest_candidates": 8,
+    "segment_candidates": 0,
+    "media_data_candidates": 0,
+    "actual_download_tests": 0,
+    "video_file_details": [
+      {
+        "title_or_page_title": "여교수와 남제자 (2022) - 본편 - 무비킹",
+        "file_name": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzQ5MzMwMSwiZXhwIjoxNzk3NDkzNjAxLCJpZCI6MjU4NjMwLCJwYXRoIjoiL3ZpZGVvcy8yMDI1MDgvMTgvOTA1MGRjZDUtZWQ3ZC00ZDEwLTgwZWItNTc2YTI0NWM4ODdmL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.l6JAqgrT4-vLflEx29HYFQgIkqC9h_IeeX2GE28ndFI",
+        "url": "https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzQ5MzMwMSwiZXhwIjoxNzk3NDkzNjAxLCJpZCI6MjU4NjMwLCJwYXRoIjoiL3ZpZGVvcy8yMDI1MDgvMTgvOTA1MGRjZDUtZWQ3ZC00ZDEwLTgwZWItNTc2YTI0NWM4ODdmL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.l6JAqgrT4-vLflEx29HYFQgIkqC9h_IeeX2GE28ndFI",
+        "url_path": "/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzQ5MzMwMSwiZXhwIjoxNzk3NDkzNjAxLCJpZCI6MjU4NjMwLCJwYXRoIjoiL3ZpZGVvcy8yMDI1MDgvMTgvOTA1MGRjZDUtZWQ3ZC00ZDEwLTgwZWItNTc2YTI0NWM4ODdmL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.l6JAqgrT4-vLflEx29HYFQgIkqC9h_IeeX2GE28ndFI",
+        "category": "MEDIA_MANIFEST",
+        "extension": ".l6jaqgrt4-vlflex29hyfqgikqc9h_ieex2ge28ndfi",
+        "content_type": "application/vnd.apple.mpegurl",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-2d992a39b31fb0e5",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "MANIFEST_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "지옥 (1994) - 본편 - 무비킹",
+        "file_name": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzQ5MzMzNSwiZXhwIjoxNzk3NDkzNjM1LCJpZCI6MTQ0NDI0LCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDMvMjMvOWIwNzNmM2UtMDA0OS00ZGQ3LTk2NmMtNTVkZmQ1ODJiMWJlL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.lGKFyCDKvvuqRMj51GZqxAsfPh1-u0icKWg2ZvKEUrQ",
+        "url": "https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzQ5MzMzNSwiZXhwIjoxNzk3NDkzNjM1LCJpZCI6MTQ0NDI0LCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDMvMjMvOWIwNzNmM2UtMDA0OS00ZGQ3LTk2NmMtNTVkZmQ1ODJiMWJlL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.lGKFyCDKvvuqRMj51GZqxAsfPh1-u0icKWg2ZvKEUrQ",
+        "url_path": "/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzQ5MzMzNSwiZXhwIjoxNzk3NDkzNjM1LCJpZCI6MTQ0NDI0LCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDMvMjMvOWIwNzNmM2UtMDA0OS00ZGQ3LTk2NmMtNTVkZmQ1ODJiMWJlL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.lGKFyCDKvvuqRMj51GZqxAsfPh1-u0icKWg2ZvKEUrQ",
+        "category": "MEDIA_MANIFEST",
+        "extension": ".lgkfycdkvvuqrmj51gzqxasfph1-u0ickwg2zvkeurq",
+        "content_type": "application/vnd.apple.mpegurl",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-897d5dd4fc25b037",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "MANIFEST_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "선재 업고 튀어 (2024) - 최종회 240528 - 무비킹",
+        "file_name": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzQ5MzM3MCwiZXhwIjoxNzk3NDkzNjcwLCJpZCI6MTUzOTU5LCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDUvMjgvZTA2NDU5NTMtMDgzMS00MDBlLTg4NWMtMmMzNmEyZWYwNzZkL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.Vesho5BbzECZipBI9c_Np73GBfcGli8ikMpSY7Xf5O0",
+        "url": "https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzQ5MzM3MCwiZXhwIjoxNzk3NDkzNjcwLCJpZCI6MTUzOTU5LCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDUvMjgvZTA2NDU5NTMtMDgzMS00MDBlLTg4NWMtMmMzNmEyZWYwNzZkL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.Vesho5BbzECZipBI9c_Np73GBfcGli8ikMpSY7Xf5O0",
+        "url_path": "/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzQ5MzM3MCwiZXhwIjoxNzk3NDkzNjcwLCJpZCI6MTUzOTU5LCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDUvMjgvZTA2NDU5NTMtMDgzMS00MDBlLTg4NWMtMmMzNmEyZWYwNzZkL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.Vesho5BbzECZipBI9c_Np73GBfcGli8ikMpSY7Xf5O0",
+        "category": "MEDIA_MANIFEST",
+        "extension": ".vesho5bbzeczipbi9c_np73gbfcgli8ikmpsy7xf5o0",
+        "content_type": "application/vnd.apple.mpegurl",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-d56fbb40115cdb40",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "MANIFEST_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "선재 업고 튀어 (2024) - 제8회 240430 - 무비킹",
+        "file_name": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzQ5MzM3NiwiZXhwIjoxNzk3NDkzNjc2LCJpZCI6MTUwNTA3LCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDQvMzAvM2MyNzNjMDAtZGE3ZS00NGYzLTg5NGQtOGJhMDk0MzgxODViL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.FHhfMvZ1I3Mo-yYNt-9F2fSit4o8O7Xj9EFmwukca-U",
+        "url": "https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzQ5MzM3NiwiZXhwIjoxNzk3NDkzNjc2LCJpZCI6MTUwNTA3LCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDQvMzAvM2MyNzNjMDAtZGE3ZS00NGYzLTg5NGQtOGJhMDk0MzgxODViL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.FHhfMvZ1I3Mo-yYNt-9F2fSit4o8O7Xj9EFmwukca-U",
+        "url_path": "/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzQ5MzM3NiwiZXhwIjoxNzk3NDkzNjc2LCJpZCI6MTUwNTA3LCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDQvMzAvM2MyNzNjMDAtZGE3ZS00NGYzLTg5NGQtOGJhMDk0MzgxODViL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.FHhfMvZ1I3Mo-yYNt-9F2fSit4o8O7Xj9EFmwukca-U",
+        "category": "MEDIA_MANIFEST",
+        "extension": ".fhhfmvz1i3mo-yynt-9f2fsit4o8o7xj9efmwukca-u",
+        "content_type": "application/vnd.apple.mpegurl",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-488204b2838ef65c",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "MANIFEST_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "선재 업고 튀어 (2024) - 제11회 240513 - 무비킹",
+        "file_name": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzQ5MzM5NSwiZXhwIjoxNzk3NDkzNjk1LCJpZCI6MTUyNDYyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDUvMTMvOWI5Y2I1ZTAtYTBlYy00YTA4LWFhNTAtMTM0MTAzMzA2YzNhL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.XYDisWxPHzBpdmTGCyN_9xTDJOB1i5C6RFrFZhlFJqw",
+        "url": "https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzQ5MzM5NSwiZXhwIjoxNzk3NDkzNjk1LCJpZCI6MTUyNDYyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDUvMTMvOWI5Y2I1ZTAtYTBlYy00YTA4LWFhNTAtMTM0MTAzMzA2YzNhL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.XYDisWxPHzBpdmTGCyN_9xTDJOB1i5C6RFrFZhlFJqw",
+        "url_path": "/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzQ5MzM5NSwiZXhwIjoxNzk3NDkzNjk1LCJpZCI6MTUyNDYyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDUvMTMvOWI5Y2I1ZTAtYTBlYy00YTA4LWFhNTAtMTM0MTAzMzA2YzNhL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.XYDisWxPHzBpdmTGCyN_9xTDJOB1i5C6RFrFZhlFJqw",
+        "category": "MEDIA_MANIFEST",
+        "extension": ".xydiswxphzbpdmtgcyn_9xtdjob1i5c6rfrfzhlfjqw",
+        "content_type": "application/vnd.apple.mpegurl",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-80c820f3eb6f3e81",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "MANIFEST_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "아웃랜더 - 피로 이어진 운명 시즌2 (2026) - 제3회 - 무비킹",
+        "file_name": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzQ5MzQ4MywiZXhwIjoxNzk3NDkzNzgzLCJpZCI6NDE2MTUwLCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTIvMTcvOTljM2ZlZGItZTQwYy00MGIzLTg3OTAtNTdiOWExODhkNTZlL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.264xiAltS0YWn140GwKctP2fDUj2xmTlNb-fPW7dND8",
+        "url": "https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzQ5MzQ4MywiZXhwIjoxNzk3NDkzNzgzLCJpZCI6NDE2MTUwLCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTIvMTcvOTljM2ZlZGItZTQwYy00MGIzLTg3OTAtNTdiOWExODhkNTZlL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.264xiAltS0YWn140GwKctP2fDUj2xmTlNb-fPW7dND8",
+        "url_path": "/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzQ5MzQ4MywiZXhwIjoxNzk3NDkzNzgzLCJpZCI6NDE2MTUwLCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTIvMTcvOTljM2ZlZGItZTQwYy00MGIzLTg3OTAtNTdiOWExODhkNTZlL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.264xiAltS0YWn140GwKctP2fDUj2xmTlNb-fPW7dND8",
+        "category": "MEDIA_MANIFEST",
+        "extension": ".264xialts0ywn140gwkctp2fduj2xmtlnb-fpw7dnd8",
+        "content_type": "application/vnd.apple.mpegurl",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-d17b525e88ee1da2",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "MANIFEST_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "아웃랜더 - 피로 이어진 운명 시즌2 (2026) - 제1회 - 무비킹",
+        "file_name": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzQ5MzQ4OCwiZXhwIjoxNzk3NDkzNzg4LCJpZCI6NDE0MDE0LCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTIvMTEvZDEwMDgyYTYtZjkyNi00YzNjLWJiY2EtZGUwMDFhZmQyZTk0L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ems_t4UjNGeRrkEyZAcbREb7Gz5fGPjLAY5X0zxqCmA",
+        "url": "https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzQ5MzQ4OCwiZXhwIjoxNzk3NDkzNzg4LCJpZCI6NDE0MDE0LCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTIvMTEvZDEwMDgyYTYtZjkyNi00YzNjLWJiY2EtZGUwMDFhZmQyZTk0L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ems_t4UjNGeRrkEyZAcbREb7Gz5fGPjLAY5X0zxqCmA",
+        "url_path": "/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzQ5MzQ4OCwiZXhwIjoxNzk3NDkzNzg4LCJpZCI6NDE0MDE0LCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTIvMTEvZDEwMDgyYTYtZjkyNi00YzNjLWJiY2EtZGUwMDFhZmQyZTk0L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ems_t4UjNGeRrkEyZAcbREb7Gz5fGPjLAY5X0zxqCmA",
+        "category": "MEDIA_MANIFEST",
+        "extension": ".ems_t4ujngerrkeyzacbreb7gz5fgpjlay5x0zxqcma",
+        "content_type": "application/vnd.apple.mpegurl",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-5e8ba50b40729acf",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "MANIFEST_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "아웃랜더 - 피로 이어진 운명 시즌2 (2026) - 제3회 - 무비킹",
+        "file_name": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzQ5MzUyMSwiZXhwIjoxNzk3NDkzODIxLCJpZCI6NDE2MTUwLCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTIvMTcvOTljM2ZlZGItZTQwYy00MGIzLTg3OTAtNTdiOWExODhkNTZlL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.KSAkPaX7J6iBTtaGfjcsTjiKJ1KZJJMfxDNNz-YM5HE",
+        "url": "https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzQ5MzUyMSwiZXhwIjoxNzk3NDkzODIxLCJpZCI6NDE2MTUwLCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTIvMTcvOTljM2ZlZGItZTQwYy00MGIzLTg3OTAtNTdiOWExODhkNTZlL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.KSAkPaX7J6iBTtaGfjcsTjiKJ1KZJJMfxDNNz-YM5HE",
+        "url_path": "/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzQ5MzUyMSwiZXhwIjoxNzk3NDkzODIxLCJpZCI6NDE2MTUwLCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTIvMTcvOTljM2ZlZGItZTQwYy00MGIzLTg3OTAtNTdiOWExODhkNTZlL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.KSAkPaX7J6iBTtaGfjcsTjiKJ1KZJJMfxDNNz-YM5HE",
+        "category": "MEDIA_MANIFEST",
+        "extension": ".ksakpax7j6ibttagfjcstjikj1kzjjmfxdnnz-ym5he",
+        "content_type": "application/vnd.apple.mpegurl",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-0a64e267e8c60b8a",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "MANIFEST_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      }
+    ]
+  },
+  "issues_and_errors": [
+    {
+      "severity": "MEDIUM",
+      "issue": "REQUEST_WITHOUT_RESPONSE",
+      "count": 8,
+      "meaning": "요청은 기록됐지만 응답이 연결되지 않음",
+      "next_required": "실패 이벤트, 타임아웃, 탭 종료 및 수집 경계 이벤트 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 2345,
+      "url": "https://n.clarity.ms/collect",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 2347,
+      "url": "https://n.clarity.ms/collect",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 2362,
+      "url": "https://mvking19.org/video/%EC%A7%80%EC%98%A5-1994/%EB%B3%B8%ED%8E%B8",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 2849,
+      "url": "https://cdn-bm.pongping.top/videos/202403/23/9b073f3e-0049-4dd7-966c-55dfd582b1be/9b073f3e-0049-4dd7-966c-55dfd582b1be-350.png",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 7836,
+      "url": "https://cdn-bm.pongping.top/videos/202612/11/d10082a6-f926-4c3c-bbca-de001afd2e94/segment_list_3.png",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 7873,
+      "url": "https://cdn-bm.pongping.top/videos/202612/11/d10082a6-f926-4c3c-bbca-de001afd2e94/segment_list_496.png",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    }
+  ],
+  "site_protection_indicators": {
+    "detected": false,
+    "markers": [],
+    "events": []
+  },
+  "analysis_needed": [
+    {
+      "priority": "HIGH",
+      "current_evidence": "Manifest가 수집/파싱됨",
+      "missing_or_uncertain": "Manifest 선언 리소스 7415개 중 미관측 7225개; 응답 MIME은 바이트 서명 검증이 아님",
+      "next_data_needed": [
+        "선언된 하위 리소스 URL과 실제 네트워크 요청 대조",
+        "각 리소스의 상태·MIME·Content-Length·Content-Range",
+        "리다이렉트 및 요청 ID 연결 정보"
+      ],
+      "follow_on_checks": [
+        "미관측 리소스가 수집 시간 범위 밖인지 확인",
+        "세그먼트 순서와 플레이어/프레임 관계 확인",
+        "초기화 세그먼트 및 변형 스트림 관계 확인"
+      ]
+    },
+    {
+      "priority": "HIGH",
+      "current_evidence": "직접 파일형 MEDIA_FILE 후보가 관측되지 않음",
+      "missing_or_uncertain": "Manifest/세그먼트/확장자 없는 미디어 요청 형태일 수 있어 직접 파일명과 전체 크기 확정 불가",
+      "next_data_needed": [
+        "Manifest 하위 리소스 관측",
+        "응답 MIME 및 길이/범위 정보",
+        "플레이어 currentSrc와 네트워크 요청의 시간·프레임 연결"
+      ],
+      "follow_on_checks": [
+        "개별 리소스가 영상 본체인지 보조 데이터인지 분류",
+        "세그먼트 전체 집합과 총량 추정 가능 여부 검증"
+      ]
+    }
+  ],
+  "scope_notes": [
+    "다운로드 후보 점수/HTTP 응답 성공은 완전한 파일 다운로드 성공을 의미하지 않음.",
+    "Content-Length는 해당 응답의 크기이며 전체 영상 크기와 동일하다고 단정하지 않음.",
+    "HLS/DASH 세그먼트 크기의 합은 미관측 세그먼트·중복·암호화·컨테이너 오버헤드 때문에 전체 영상 크기와 다를 수 있음.",
+    "코덱·해상도·프레임레이트는 실제 미디어 바이트나 신뢰할 수 있는 메타데이터가 없으면 UNKNOWN으로 둠.",
+    "GOOD 수집 품질은 기본 이벤트 무결성만 뜻하며 모든 미디어 경로의 관측 완전성을 보장하지 않음."
+  ]
+}
