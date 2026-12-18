@@ -1,0 +1,94 @@
+{
+  "schema": "VideoInspector V3 candidate pipeline audit v1",
+  "session": "analysis_20261218_102442_3457c04c",
+  "created_at_utc": "2026-12-18T01:35:39.580810+00:00",
+  "analysis_objects_with_url": 8,
+  "analysis_objects_passing_candidate_rule": 8,
+  "downloader_candidates_after_source_merge": 4,
+  "raw_event_count": 2874,
+  "raw_event_types": {
+    "SESSION_START": 1,
+    "BROWSER_CONNECTED": 1,
+    "SEPARATE_TAB_ANALYSIS_CONFIG": 1,
+    "SESSION_STOP_REQUESTED": 1,
+    "BROWSER_DETACH": 1,
+    "COLLECTOR_SHUTDOWN_STARTED": 1,
+    "COLLECTOR_SHUTDOWN_COMPLETE": 1,
+    "SESSION_END": 1,
+    "DATA_FLUSH_STARTED": 1,
+    "PAGE_ATTACHED": 1,
+    "PAGE_VISIBILITY_OBSERVED": 1,
+    "PAGE_FOCUS_OBSERVED": 1,
+    "PLAYER_OBSERVATION": 83,
+    "PLAYER_STATE": 114,
+    "NETWORK_REQUEST": 853,
+    "NETWORK_RESPONSE": 851,
+    "NETWORK_REQUEST_FINISHED": 846,
+    "PLAYER_FRAME_NAVIGATION_SKIPPED": 9,
+    "FRAME_NAVIGATED": 10,
+    "FRAME_ATTACHED": 4,
+    "PAGE_DOMCONTENTLOADED": 6,
+    "PAGE_LOAD": 6,
+    "PAGE_FOCUS_CHANGED": 21,
+    "PLAYER_PLAYING": 44,
+    "NETWORK_REQUEST_FAILED": 6,
+    "PLAYER_SEEKING": 5,
+    "FRAME_DETACHED": 3,
+    "NETWORK_REQUEST_STALLED": 1
+  },
+  "media_signal_counts": {
+    "http_url_with_media_mime": 8
+  },
+  "not_available_reason": null,
+  "examples": [
+    {
+      "url": "https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzU1NzExMSwiZXhwIjoxNzk3NTU3NDExLCJpZCI6NDE2NTAzLCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTIvMTcvYzU4MzQzNzAtM2JmYi00Y2Q3LWEzZGUtNDc1YTA4ODk2N2NmL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.4T0FZkC23UfFLX-zQnQtB9SN4qZ-crdefXSWlppu06E",
+      "mime": "application/vnd.apple.mpegurl",
+      "category": "MEDIA_MANIFEST",
+      "status": 200
+    },
+    {
+      "url": "https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzU1NzExMSwiZXhwIjoxNzk3NTU3NDExLCJpZCI6NDE2NTAzLCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTIvMTcvYzU4MzQzNzAtM2JmYi00Y2Q3LWEzZGUtNDc1YTA4ODk2N2NmL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.4T0FZkC23UfFLX-zQnQtB9SN4qZ-crdefXSWlppu06E",
+      "mime": "application/vnd.apple.mpegurl",
+      "category": "MEDIA_MANIFEST",
+      "status": 200
+    },
+    {
+      "url": "https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzU1NzExNywiZXhwIjoxNzk3NTU3NDE3LCJpZCI6NDEzNzg2LCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTIvMDkvNmYwMTdlNjYtN2NiYi00M2FkLWI4YzItYjY5NzI2NDI5ZTJiL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.mgqxA4DUwVuvJQhgouT_i3ggqCkQ5uhYtCdPSu23iUU",
+      "mime": "application/vnd.apple.mpegurl",
+      "category": "MEDIA_MANIFEST",
+      "status": 200
+    },
+    {
+      "url": "https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzU1NzExNywiZXhwIjoxNzk3NTU3NDE3LCJpZCI6NDEzNzg2LCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTIvMDkvNmYwMTdlNjYtN2NiYi00M2FkLWI4YzItYjY5NzI2NDI5ZTJiL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.mgqxA4DUwVuvJQhgouT_i3ggqCkQ5uhYtCdPSu23iUU",
+      "mime": "application/vnd.apple.mpegurl",
+      "category": "MEDIA_MANIFEST",
+      "status": 200
+    },
+    {
+      "url": "https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzU1NzE0NywiZXhwIjoxNzk3NTU3NDQ3LCJpZCI6NDEwMjM5LCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTIvMDIvZDE0YTBiZGItMTE3OS00YjNhLThhZDctMmYxOTBkNjcyMjIyL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.kUwGK9aUEqyys4JgVNAaBMFTwGhswb2KJtV8BMh4TqI",
+      "mime": "application/vnd.apple.mpegurl",
+      "category": "MEDIA_MANIFEST",
+      "status": 200
+    },
+    {
+      "url": "https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzU1NzE0NywiZXhwIjoxNzk3NTU3NDQ3LCJpZCI6NDEwMjM5LCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTIvMDIvZDE0YTBiZGItMTE3OS00YjNhLThhZDctMmYxOTBkNjcyMjIyL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.kUwGK9aUEqyys4JgVNAaBMFTwGhswb2KJtV8BMh4TqI",
+      "mime": "application/vnd.apple.mpegurl",
+      "category": "MEDIA_MANIFEST",
+      "status": 200
+    },
+    {
+      "url": "https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzU1NzE3NywiZXhwIjoxNzk3NTU3NDc3LCJpZCI6NDE2NDg5LCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTIvMTcvZmY2ZjlhODUtMzQyMC00NDRkLTliZWItNjNiMjM5ZjQzNDU2L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.R1B1Z2M8vsEVnj9JxNVcaZnPbZbuWr_r8Xu_lfNb538",
+      "mime": "application/vnd.apple.mpegurl",
+      "category": "MEDIA_MANIFEST",
+      "status": 200
+    },
+    {
+      "url": "https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzU1NzE3NywiZXhwIjoxNzk3NTU3NDc3LCJpZCI6NDE2NDg5LCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTIvMTcvZmY2ZjlhODUtMzQyMC00NDRkLTliZWItNjNiMjM5ZjQzNDU2L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.R1B1Z2M8vsEVnj9JxNVcaZnPbZbuWr_r8Xu_lfNb538",
+      "mime": "application/vnd.apple.mpegurl",
+      "category": "MEDIA_MANIFEST",
+      "status": 200
+    }
+  ],
+  "interpretation": "이 감사는 분석 결과에서 후보 추출 규칙이 통과/탈락한 흔적을 보여줍니다. RAW 이벤트에 미디어 본문이 저장되었다는 뜻은 아닙니다."
+}

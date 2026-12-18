@@ -1,0 +1,77 @@
+{
+  "groups": [
+    {
+      "category": "PLAYER_NOT_OBSERVED",
+      "host": "",
+      "url": "",
+      "event_type": "PLAYER_OBSERVATION",
+      "occurrences": 4,
+      "issue_ids": [
+        "I-C81C7A5B55CA",
+        "I-5FA7EC3D2D4F",
+        "I-8856C373E768",
+        "I-58A21B069C08"
+      ]
+    },
+    {
+      "category": "PLAYER_NOT_OBSERVED",
+      "host": "",
+      "url": "",
+      "event_type": "PLAYER_STATE",
+      "occurrences": 5,
+      "issue_ids": [
+        "I-4170E9FE7816",
+        "I-EB3B5B3383E4",
+        "I-00C1D4A25A52",
+        "I-E72C9952897B",
+        "I-789223F9FFBD"
+      ]
+    },
+    {
+      "category": "PLAYER_FRAME_DETACHED",
+      "host": "",
+      "url": "",
+      "event_type": "FRAME_DETACHED",
+      "occurrences": 3,
+      "issue_ids": [
+        "I-0B5915A00957",
+        "I-B3E15863ED6F",
+        "I-3F97693E11ED"
+      ]
+    },
+    {
+      "category": "PROTECTION_INTERSTITIAL",
+      "host": "",
+      "url": "https://cdn.jsdelivr.net/npm/disable-devtool@latest",
+      "event_type": "NETWORK_RESPONSE",
+      "occurrences": 2,
+      "issue_ids": [
+        "I-3FF6C93937C0",
+        "I-299565D62DA5"
+      ]
+    },
+    {
+      "category": "PROTECTION_INTERSTITIAL",
+      "host": "",
+      "url": "https://cdn.jsdelivr.net/npm/disable-devtool@latest",
+      "event_type": "NETWORK_REQUEST_FINISHED",
+      "occurrences": 2,
+      "issue_ids": [
+        "I-7CF69E29ACBB",
+        "I-430CA0E341F6"
+      ]
+    },
+    {
+      "category": "PROTECTION_INTERSTITIAL",
+      "host": "",
+      "url": "https://cdn.jsdelivr.net/npm/disable-devtool@latest",
+      "event_type": "NETWORK_REQUEST",
+      "occurrences": 1,
+      "issue_ids": [
+        "I-D15B280ECA00"
+      ]
+    }
+  ],
+  "group_count": 6,
+  "raw_evidence_issue_count": 17
+}
