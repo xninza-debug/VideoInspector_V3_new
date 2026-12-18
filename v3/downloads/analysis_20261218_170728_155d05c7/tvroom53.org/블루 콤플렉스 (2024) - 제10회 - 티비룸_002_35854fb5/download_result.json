@@ -1,0 +1,286 @@
+{
+  "schema": "VideoInspector V3 HLS download v43",
+  "manifest_url": "https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzU4MTI3NSwiZXhwIjoxNzk3NTgxNTc1LCJpZCI6NDE2MzcwLCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTIvMTcvNTcyZDc1OGQtMzJjZC00ZTZlLTk4MjItZDczODhlN2QwYjQzL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.Wf2VAkNfvvNT201hr6IbnTu9kQzvf5IkAv0QyX-BAxI",
+  "source": {
+    "site": "tvroom53.org",
+    "page_title": "블루 콤플렉스 (2024) - 제10회 - 티비룸",
+    "page_url": "https://tvroom53.org/video/%EB%B8%94%EB%A3%A8-%EC%BD%A4%ED%94%8C%EB%A0%89%EC%8A%A4-2024/%EC%A0%9C10%ED%9A%8C",
+    "episode_id": "",
+    "episode_title": "",
+    "episode_number": null,
+    "season": null,
+    "episode_mapping_status": "",
+    "player_id": "player-d56fbb40115cdb40",
+    "player_confidence": "CONFIRMED",
+    "request_context": {
+      "cookie_present": false,
+      "cookie_count": 0,
+      "cookie_names": [],
+      "cookie_fingerprint_session_scoped": null,
+      "authorization_present": false,
+      "proxy_authorization_present": false,
+      "referer_present": true,
+      "referer": "https://player-v2.pongping.top/",
+      "origin_present": false,
+      "origin": null,
+      "user_agent_present": true,
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.0.0 Safari/537.36",
+      "accept_present": false,
+      "accept": null,
+      "range": null,
+      "sec_fetch_site": null,
+      "sec_fetch_mode": null,
+      "sec_fetch_dest": null
+    }
+  },
+  "policy": {
+    "browser_cookie_provider_available": true,
+    "browser_cookie_policy": "REQUEST_SCOPE_MATCHED_IN_MEMORY_ONLY",
+    "authorization_sent": false,
+    "credential_values_persisted": false,
+    "credential_extraction": false,
+    "drm_bypass": false,
+    "retries": 2,
+    "ordinary_identity_aes128": "manifest-declared key URI only; no browser credentials or license exchange"
+  },
+  "request_context_diagnostics": {
+    "browser_observed": {
+      "cookie_present": false,
+      "cookie_count": 0,
+      "cookie_names": [],
+      "cookie_fingerprint_session_scoped": null,
+      "authorization_present": false,
+      "proxy_authorization_present": false,
+      "referer_present": true,
+      "referer": "https://player-v2.pongping.top/",
+      "origin_present": false,
+      "origin": null,
+      "user_agent_present": true,
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.0.0 Safari/537.36",
+      "accept_present": false,
+      "accept": null,
+      "range": null,
+      "sec_fetch_site": null,
+      "sec_fetch_mode": null,
+      "sec_fetch_dest": null
+    },
+    "downloader_request": {
+      "cookie_provider_available": true,
+      "cookie_presence_per_request": "NOT_AGGREGATED",
+      "cookie_value_persisted": false,
+      "authorization_present": false,
+      "referer_present": false,
+      "origin_present": false
+    },
+    "note": "브라우저 요청 맥락과 비교하기 위한 진단. 쿠키/인증 값은 저장하거나 재전달하지 않음."
+  },
+  "result": {
+    "status": "AES128_KEY_RESPONSE_INVALID",
+    "segments_total": 23,
+    "segments_downloaded": 23,
+    "bytes": 0,
+    "output_path": null,
+    "error": "KeyResponseError: AES-128 key response is not a valid 16-byte key (received 65 bytes; TEXT_OR_ERROR_DOCUMENT)",
+    "validation": null,
+    "segment_log": [],
+    "path_preflight": {
+      "max_expected_path_chars": 173,
+      "limit_warning_at": 240,
+      "status": "PASS"
+    },
+    "master_playlist_depth": 0,
+    "separate_audio_playlist": null,
+    "init_segment_present": false,
+    "initialization_validation": {
+      "declared": false,
+      "status": "NOT_REQUIRED_FOR_TS"
+    },
+    "segment_file_validation": {
+      "declared_count": 23,
+      "received_count": 23,
+      "verified_nonempty_count": 23,
+      "missing_or_empty_indexes": [],
+      "status": "PASS",
+      "files": [
+        {
+          "index": 1,
+          "exists": true,
+          "bytes": 1998640,
+          "non_empty": true
+        },
+        {
+          "index": 2,
+          "exists": true,
+          "bytes": 898656,
+          "non_empty": true
+        },
+        {
+          "index": 3,
+          "exists": true,
+          "bytes": 962576,
+          "non_empty": true
+        },
+        {
+          "index": 4,
+          "exists": true,
+          "bytes": 776640,
+          "non_empty": true
+        },
+        {
+          "index": 5,
+          "exists": true,
+          "bytes": 1658544,
+          "non_empty": true
+        },
+        {
+          "index": 6,
+          "exists": true,
+          "bytes": 1061456,
+          "non_empty": true
+        },
+        {
+          "index": 7,
+          "exists": true,
+          "bytes": 1007872,
+          "non_empty": true
+        },
+        {
+          "index": 8,
+          "exists": true,
+          "bytes": 1047168,
+          "non_empty": true
+        },
+        {
+          "index": 9,
+          "exists": true,
+          "bytes": 1851616,
+          "non_empty": true
+        },
+        {
+          "index": 10,
+          "exists": true,
+          "bytes": 978736,
+          "non_empty": true
+        },
+        {
+          "index": 11,
+          "exists": true,
+          "bytes": 873088,
+          "non_empty": true
+        },
+        {
+          "index": 12,
+          "exists": true,
+          "bytes": 972160,
+          "non_empty": true
+        },
+        {
+          "index": 13,
+          "exists": true,
+          "bytes": 1790144,
+          "non_empty": true
+        },
+        {
+          "index": 14,
+          "exists": true,
+          "bytes": 990768,
+          "non_empty": true
+        },
+        {
+          "index": 15,
+          "exists": true,
+          "bytes": 920464,
+          "non_empty": true
+        },
+        {
+          "index": 16,
+          "exists": true,
+          "bytes": 981936,
+          "non_empty": true
+        },
+        {
+          "index": 17,
+          "exists": true,
+          "bytes": 1955392,
+          "non_empty": true
+        },
+        {
+          "index": 18,
+          "exists": true,
+          "bytes": 1126880,
+          "non_empty": true
+        },
+        {
+          "index": 19,
+          "exists": true,
+          "bytes": 1218816,
+          "non_empty": true
+        },
+        {
+          "index": 20,
+          "exists": true,
+          "bytes": 1225776,
+          "non_empty": true
+        },
+        {
+          "index": 21,
+          "exists": true,
+          "bytes": 2039056,
+          "non_empty": true
+        },
+        {
+          "index": 22,
+          "exists": true,
+          "bytes": 1109968,
+          "non_empty": true
+        },
+        {
+          "index": 23,
+          "exists": true,
+          "bytes": 527344,
+          "non_empty": true
+        }
+      ]
+    },
+    "key_audit": [
+      {
+        "key_uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzU4MTI3NSwiZXhwIjoxNzk3NTgxNTc1LCJpZCI6NDE2MzcwLCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTIvMTcvNTcyZDc1OGQtMzJjZC00ZTZlLTk4MjItZDczODhlN2QwYjQzL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.Wf2VAkNfvvNT201hr6IbnTu9kQzvf5IkAv0QyX-BAxI",
+        "key_uri_fingerprint": "0aa33723cfbd58ec",
+        "request_status": "HTTP_200_INVALID_KEY_BODY",
+        "key_bytes_persisted": false,
+        "response_diagnostics": {
+          "http_status": 200,
+          "content_type": "text/html",
+          "received_bytes": 65,
+          "expected_bytes": 16,
+          "body_kind": "TEXT_OR_ERROR_DOCUMENT",
+          "body_saved": false,
+          "key_material_saved": false
+        }
+      }
+    ],
+    "key_access_status": "HTTP_200_INVALID_KEY_BODY",
+    "key_response_diagnostics": {
+      "http_status": 200,
+      "content_type": "text/html",
+      "received_bytes": 65,
+      "expected_bytes": 16,
+      "body_kind": "TEXT_OR_ERROR_DOCUMENT",
+      "body_saved": false,
+      "key_material_saved": false
+    },
+    "merge": {
+      "attempted": false,
+      "status": "NOT_REACHED_OR_FAILED_BEFORE_MERGE",
+      "source_segments_preserved": true,
+      "source_segment_count": 23
+    },
+    "whole_file_playback_tested": false,
+    "playability_validation": "NOT_RUN",
+    "media_probe": {
+      "tool": "ffprobe",
+      "status": "NOT_RUN"
+    },
+    "elapsed_seconds": 4.383
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "schema": "VideoInspector V3 download batch summary v43",
+  "batch_number": 1,
+  "sessions_scanned": [
+    "analysis_tvmon_20261218_164533_26c4d36f",
+    "analysis_tvmon_20261218_164701_31468f0c",
+    "analysis_tvmon_20261218_165443_d82efc8f",
+    "analysis_tvmon_20261218_165612_4c27886b",
+    "analysis_tvmon_20261218_165728_01475afe"
+  ],
+  "sessions_with_candidates": [
+    "analysis_tvmon_20261218_164701_31468f0c",
+    "analysis_tvmon_20261218_165612_4c27886b",
+    "analysis_tvmon_20261218_165728_01475afe"
+  ],
+  "candidate_count": 3,
+  "excluded_by_user_count": 0,
+  "success_count": 0,
+  "other_or_failed_count": 3,
+  "items": [
+    {
+      "site": "bunny-video.com",
+      "page_title": "착한 처제",
+      "page_url": "https://bunny-video.com/v/7oCpidB?t=1797579887&sig=b1fd7caa8bf19c7a3a0ce0d03def1924",
+      "media_host": "every9.poorcdn.com",
+      "media_url": "https://every9.poorcdn.com/v/e/7977c795bec777314eb3f780b507f547/c.html?token=a6b7deed8ba1f336.EFPNNOrWKW9JarPOi640kVRTRCQ=&expires=1797580207&sid=mxsoqiij4g1y7zag8nm",
+      "analysis_session": "analysis_tvmon_20261218_164701_31468f0c",
+      "source_sessions": [
+        "analysis_tvmon_20261218_164701_31468f0c"
+      ],
+      "status": "DOWNLOAD_BLOCKED",
+      "output_path": null,
+      "bytes": 0,
+      "error": "HTTP 403: Forbidden"
+    },
+    {
+      "site": "bunny-video.com",
+      "page_title": "동절기 6화",
+      "page_url": "https://bunny-video.com/v/fFXAJ4U?t=1797580455&sig=5d6d67490b2896465645f10f6895fd8f",
+      "media_host": "every9.poorcdn.com",
+      "media_url": "https://every9.poorcdn.com/v/e/2b062947a64b7b0c4f3f530030761144/c.html?token=19ff7cd69afd1807.XHkr0fE0N-YShs6rnAEgzyk5Iok=&expires=1797580835&sid=mxsp3z1ai2z2a2mz4ns",
+      "analysis_session": "analysis_tvmon_20261218_165728_01475afe",
+      "source_sessions": [
+        "analysis_tvmon_20261218_165728_01475afe"
+      ],
+      "status": "AES128_KEY_RESPONSE_INVALID",
+      "output_path": null,
+      "bytes": 0,
+      "error": "KeyResponseError: AES-128 key response is not a valid 16-byte key (received 65 bytes; TEXT_OR_ERROR_DOCUMENT)"
+    },
+    {
+      "site": "bunny-video.com",
+      "page_title": "동절기 6화",
+      "page_url": "https://bunny-video.com/v/fFXAJ4U?t=1797580455&sig=5d6d67490b2896465645f10f6895fd8f",
+      "media_host": "every9.poorcdn.com",
+      "media_url": "https://every9.poorcdn.com/v/e/2b062947a64b7b0c4f3f530030761144/c.html?token=46e312f41a08b387.KtCbYBFXiHcI7XqDyXPIZFaV9pg=&expires=1797580765&sid=mxsp2gt6lm2wxp17c9m",
+      "analysis_session": "analysis_tvmon_20261218_165612_4c27886b",
+      "source_sessions": [
+        "analysis_tvmon_20261218_165612_4c27886b"
+      ],
+      "status": "DOWNLOAD_BLOCKED",
+      "output_path": null,
+      "bytes": 0,
+      "error": "HTTP 403: Forbidden"
+    }
+  ]
+}

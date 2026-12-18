@@ -1,0 +1,128 @@
+{
+  "session_dir": "G:\\VideoInspector_V3_V51_3_2_INTEGRATED\\results\\analysis_20261218_171405_86c13644",
+  "monitored_site_coverage": {
+    "COKCOK": {
+      "status": "NOT_OBSERVED",
+      "matched_hosts": [],
+      "note": "NOT_OBSERVED는 이번 세션의 원본 이벤트에서 사이트를 확인하지 못했다는 뜻이며, 사이트 접속 실패와 동일하지 않습니다."
+    },
+    "MVKING": {
+      "status": "NOT_OBSERVED",
+      "matched_hosts": [],
+      "note": "NOT_OBSERVED는 이번 세션의 원본 이벤트에서 사이트를 확인하지 못했다는 뜻이며, 사이트 접속 실패와 동일하지 않습니다."
+    },
+    "MIMITV": {
+      "status": "OBSERVED",
+      "matched_hosts": [
+        "mimitv20.com"
+      ],
+      "note": "NOT_OBSERVED는 이번 세션의 원본 이벤트에서 사이트를 확인하지 못했다는 뜻이며, 사이트 접속 실패와 동일하지 않습니다."
+    },
+    "AV19": {
+      "status": "NOT_OBSERVED",
+      "matched_hosts": [],
+      "note": "NOT_OBSERVED는 이번 세션의 원본 이벤트에서 사이트를 확인하지 못했다는 뜻이며, 사이트 접속 실패와 동일하지 않습니다."
+    },
+    "TVMON": {
+      "status": "NOT_OBSERVED",
+      "matched_hosts": [],
+      "note": "NOT_OBSERVED는 이번 세션의 원본 이벤트에서 사이트를 확인하지 못했다는 뜻이며, 사이트 접속 실패와 동일하지 않습니다."
+    }
+  },
+  "monitored_site_count": 5,
+  "monitored_site_observed_count": 1,
+  "event_count": 2048,
+  "event_type_counts": {
+    "SESSION_START": 1,
+    "PAGE_ATTACHED": 2,
+    "FRAME_SEEN": 3,
+    "BROWSER_CONNECTED": 1,
+    "SEPARATE_TAB_ANALYSIS_CONFIG": 1,
+    "PAGE_VISIBILITY_OBSERVED": 1,
+    "PAGE_FOCUS_OBSERVED": 1,
+    "PLAYER_OBSERVATION": 27,
+    "PLAYER_STATE": 67,
+    "PAGE_FOCUS_CHANGED": 63,
+    "NETWORK_REQUEST": 610,
+    "PLAYER_FRAME_NAVIGATION_SKIPPED": 4,
+    "NETWORK_RESPONSE": 604,
+    "FRAME_DETACHED": 7,
+    "FRAME_NAVIGATED": 18,
+    "NETWORK_REQUEST_FINISHED": 603,
+    "FRAME_ATTACHED": 11,
+    "PAGE_DOMCONTENTLOADED": 6,
+    "PAGE_LOAD": 6,
+    "NETWORK_REQUEST_STALLED": 3,
+    "NETWORK_REQUEST_FAILED": 1,
+    "PAGE_CREATED": 1,
+    "PAGE_CLOSED": 1,
+    "SESSION_STOP_REQUESTED": 1,
+    "BROWSER_DETACH": 1,
+    "COLLECTOR_SHUTDOWN_STARTED": 1,
+    "COLLECTOR_SHUTDOWN_COMPLETE": 1,
+    "SESSION_END": 1,
+    "DATA_FLUSH_STARTED": 1
+  },
+  "chunk_files": [
+    "events_0001.jsonl",
+    "events_0001.jsonl",
+    "events_0001.jsonl",
+    "events_0001.jsonl",
+    "events_0002.jsonl",
+    "events_0001.jsonl",
+    "events_0001.jsonl",
+    "events_0002.jsonl",
+    "events_0001.jsonl",
+    "events_0002.jsonl",
+    "events_0001.jsonl"
+  ],
+  "parse_errors": [],
+  "sequence_gaps": [],
+  "sites": [
+    "mimitv20.com"
+  ],
+  "external_site_count": 1,
+  "pages": 2,
+  "tab_count": 2,
+  "unique_page_url_count": 1,
+  "internal_browser_page_count": 1,
+  "frames": 14,
+  "players": 2,
+  "media_request_candidates": 8,
+  "resource_inventory_count": 610,
+  "captured_manifest_count": 4,
+  "resource_inventory_category_counts": {
+    "TEXT_RESOURCE": 21,
+    "UNKNOWN": 8,
+    "STYLE": 41,
+    "IMAGE": 317,
+    "FONT": 15,
+    "SCRIPT": 203,
+    "MEDIA_MANIFEST": 4,
+    "API_OR_JSON": 1
+  },
+  "response_only_media_candidates": 0,
+  "failed_requests": 1,
+  "failed_request_events": 1,
+  "failed_request_unique_ids": 1,
+  "failed_request_events_without_id": 0,
+  "page_visibility_events": 1,
+  "page_focus_events": 64,
+  "download_analysis": {
+    "manifest_count": 4,
+    "parsed_manifest_count": 4,
+    "player_linked_manifest_count": 1,
+    "media_mime_supported_resource_count": 0,
+    "non_media_resource_count": 33,
+    "byte_signature_verified_count": 0,
+    "note": "V16 records browser-observed response metadata; it does not capture media segment bodies or claim byte-signature verification."
+  },
+  "analysis_status": {
+    "overall_status": "REVIEW_REQUIRED",
+    "raw_files_read": 11,
+    "raw_files_found": 11,
+    "parsed_events": 2048,
+    "issues_count": 3,
+    "follow_up_items": 2
+  }
+}
