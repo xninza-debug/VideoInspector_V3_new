@@ -1,0 +1,398 @@
+{
+  "schema_version": "1.1",
+  "producer": "VideoInspector V3",
+  "build": "v21",
+  "overall_status": "REVIEW_REQUIRED",
+  "source_of_truth": "원본 events_*.jsonl 전체 파일. 이 보고서는 해당 파일을 분석기가 실제로 읽은 범위와 분석 결과를 기록함.",
+  "raw_file_coverage": {
+    "files_found": 19,
+    "files_read": 19,
+    "parsed_events": 4128,
+    "raw_bytes": 8597937,
+    "line_count_including_blank": 4128,
+    "file_details": [
+      {
+        "file": "events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 2430,
+        "line_count_including_blank": 9
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-_-_-2025__e064a26856\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 613130,
+        "line_count_including_blank": 326
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-_-_-2025__e064a26856\\events_0002.jsonl",
+        "read_status": "READ",
+        "size_bytes": 608806,
+        "line_count_including_blank": 119
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-_-_-2025__e064a26856\\events_0003.jsonl",
+        "read_status": "READ",
+        "size_bytes": 339482,
+        "line_count_including_blank": 79
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-_2-2026_03__0363331237\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 614186,
+        "line_count_including_blank": 337
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-_2-2026_03__0363331237\\events_0002.jsonl",
+        "read_status": "READ",
+        "size_bytes": 546802,
+        "line_count_including_blank": 137
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-_2-2026_12__580ab451b9\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 614554,
+        "line_count_including_blank": 335
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-_2-2026_12__580ab451b9\\events_0002.jsonl",
+        "read_status": "READ",
+        "size_bytes": 310233,
+        "line_count_including_blank": 77
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-_2-2026_7__8e2bf48ff7\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 614508,
+        "line_count_including_blank": 338
+      },
+      {
+        "file": "sites\\mvking19.org\\video_-_2-2026_7__8e2bf48ff7\\events_0002.jsonl",
+        "read_status": "READ",
+        "size_bytes": 490943,
+        "line_count_including_blank": 121
+      },
+      {
+        "file": "sites\\mvking19.org\\video__0f2e8ce699\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 613776,
+        "line_count_including_blank": 350
+      },
+      {
+        "file": "sites\\mvking19.org\\video__0f2e8ce699\\events_0002.jsonl",
+        "read_status": "READ",
+        "size_bytes": 34961,
+        "line_count_including_blank": 22
+      },
+      {
+        "file": "sites\\mvking19.org\\video__d54a0c20f3\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 521626,
+        "line_count_including_blank": 329
+      },
+      {
+        "file": "sites\\mvking19.org\\video__e60c132c0c\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 612825,
+        "line_count_including_blank": 382
+      },
+      {
+        "file": "sites\\mvking19.org\\video__e60c132c0c\\events_0002.jsonl",
+        "read_status": "READ",
+        "size_bytes": 575158,
+        "line_count_including_blank": 361
+      },
+      {
+        "file": "sites\\mvking19.org\\video__ff3f68c82f\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 257403,
+        "line_count_including_blank": 140
+      },
+      {
+        "file": "sites\\mvking19.org\\video_mr-_-2026_1__02eb5cb5e4\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 614728,
+        "line_count_including_blank": 334
+      },
+      {
+        "file": "sites\\mvking19.org\\video_mr-_-2026_1__02eb5cb5e4\\events_0002.jsonl",
+        "read_status": "READ",
+        "size_bytes": 5464,
+        "line_count_including_blank": 3
+      },
+      {
+        "file": "sites\\mvking19.org\\video_mr-_-2026_3__f4f3f53751\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 606922,
+        "line_count_including_blank": 329
+      }
+    ],
+    "parse_errors": []
+  },
+  "analysis_items": [
+    {
+      "item": "원본 JSONL 파일 읽기",
+      "status": "COMPLETE",
+      "files_found": 19,
+      "files_read": 19,
+      "events_parsed": 4128,
+      "bytes_read_from_files": 8597937,
+      "line_count_including_blank": 4128
+    },
+    {
+      "item": "JSON 파싱",
+      "status": "COMPLETE",
+      "errors": 0
+    },
+    {
+      "item": "이벤트 순서/중복 검증",
+      "status": "COMPLETE",
+      "sequence_gaps": 0,
+      "duplicate_sequence_values": 0,
+      "events_without_sequence": 0
+    },
+    {
+      "item": "네트워크 요청·응답 상관관계",
+      "status": "PARTIAL",
+      "requests": 1285,
+      "responses": 1279
+    },
+    {
+      "item": "플레이어 및 Manifest 분석",
+      "status": "COMPLETE",
+      "players": 4,
+      "manifest_count": 4,
+      "parsed_manifests": 4
+    },
+    {
+      "item": "실제 파일 바이트/무결성 검증",
+      "status": "NOT_PERFORMED",
+      "reason": "V19/V20 관찰 데이터에는 미디어 세그먼트 본문 및 완성 파일 바이트 검증이 포함되지 않음"
+    },
+    {
+      "item": "실제 다운로드 실행",
+      "status": "NOT_PERFORMED",
+      "reason": "분석 단계에서는 다운로드 실행 여부를 검증하지 않음"
+    }
+  ],
+  "event_integrity": {
+    "sequence_gaps": [],
+    "duplicate_sequences": [],
+    "events_without_sequence": 0
+  },
+  "media_summary": {
+    "category_counts": {
+      "MEDIA_MANIFEST": 4
+    },
+    "direct_file_candidates": 0,
+    "manifest_candidates": 4,
+    "segment_candidates": 0,
+    "media_data_candidates": 0,
+    "actual_download_tests": 0,
+    "video_file_details": [
+      {
+        "title_or_page_title": "암전- 지옥의 생중계 (2025) - 본편 - 무비킹",
+        "file_name": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzU3NTc5NCwiZXhwIjoxNzk3NTc2MDk0LCJpZCI6NDE2ODM3LCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTIvMTgvMDkwMTQzNTEtYWYxNi00NGRlLTlmNmYtYzc0ODQyZjgxYTM2L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.27NibbFLb-wNeQTCrrwdZyk-BU0xrg4199Eu0MLJJSE",
+        "url": "https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzU3NTc5NCwiZXhwIjoxNzk3NTc2MDk0LCJpZCI6NDE2ODM3LCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTIvMTgvMDkwMTQzNTEtYWYxNi00NGRlLTlmNmYtYzc0ODQyZjgxYTM2L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.27NibbFLb-wNeQTCrrwdZyk-BU0xrg4199Eu0MLJJSE",
+        "url_path": "/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzU3NTc5NCwiZXhwIjoxNzk3NTc2MDk0LCJpZCI6NDE2ODM3LCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTIvMTgvMDkwMTQzNTEtYWYxNi00NGRlLTlmNmYtYzc0ODQyZjgxYTM2L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.27NibbFLb-wNeQTCrrwdZyk-BU0xrg4199Eu0MLJJSE",
+        "category": "MEDIA_MANIFEST",
+        "extension": ".27nibbflb-wneqtcrrwdzyk-bu0xrg4199eu0mljjse",
+        "content_type": "application/vnd.apple.mpegurl",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-2d992a39b31fb0e5",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "MANIFEST_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "라이벌스 시즌2 (2026) - 제12회 - 무비킹",
+        "file_name": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzU3NTg1NSwiZXhwIjoxNzk3NTc2MTU1LCJpZCI6NDE2MDcxLCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTIvMTYvN2Y3ZjljNzAtNGQwZC00ZmJiLWI2ZDItODYwZDA5NzRlYTRhL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.UW57Ov5pEkA8MAVjTWFFFXjy_LA05A_btqqYub3LyfQ",
+        "url": "https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzU3NTg1NSwiZXhwIjoxNzk3NTc2MTU1LCJpZCI6NDE2MDcxLCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTIvMTYvN2Y3ZjljNzAtNGQwZC00ZmJiLWI2ZDItODYwZDA5NzRlYTRhL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.UW57Ov5pEkA8MAVjTWFFFXjy_LA05A_btqqYub3LyfQ",
+        "url_path": "/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzU3NTg1NSwiZXhwIjoxNzk3NTc2MTU1LCJpZCI6NDE2MDcxLCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTIvMTYvN2Y3ZjljNzAtNGQwZC00ZmJiLWI2ZDItODYwZDA5NzRlYTRhL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.UW57Ov5pEkA8MAVjTWFFFXjy_LA05A_btqqYub3LyfQ",
+        "category": "MEDIA_MANIFEST",
+        "extension": ".uw57ov5peka8mavjtwfffxjy_la05a_btqqyub3lyfq",
+        "content_type": "application/vnd.apple.mpegurl",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-488204b2838ef65c",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "MANIFEST_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "라이벌스 시즌2 (2026) - 제03회 - 무비킹",
+        "file_name": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzU3NTg1OSwiZXhwIjoxNzk3NTc2MTU5LCJpZCI6MzUxODMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI2MDUvMjQvZDE4ZmRlMjctOWU4OS00MjFiLTllMTItZDg2ZGJiMDc1ZGY3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.8HH7AlOgkM79VRftt4aZnrZ22GqgTYAc-xoYhFKEOqM",
+        "url": "https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzU3NTg1OSwiZXhwIjoxNzk3NTc2MTU5LCJpZCI6MzUxODMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI2MDUvMjQvZDE4ZmRlMjctOWU4OS00MjFiLTllMTItZDg2ZGJiMDc1ZGY3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.8HH7AlOgkM79VRftt4aZnrZ22GqgTYAc-xoYhFKEOqM",
+        "url_path": "/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzU3NTg1OSwiZXhwIjoxNzk3NTc2MTU5LCJpZCI6MzUxODMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI2MDUvMjQvZDE4ZmRlMjctOWU4OS00MjFiLTllMTItZDg2ZGJiMDc1ZGY3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.8HH7AlOgkM79VRftt4aZnrZ22GqgTYAc-xoYhFKEOqM",
+        "category": "MEDIA_MANIFEST",
+        "extension": ".8hh7alogkm79vrftt4aznrz22gqgtyac-xoyhfkeoqm",
+        "content_type": "application/vnd.apple.mpegurl",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-80c820f3eb6f3e81",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "MANIFEST_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "라이벌스 시즌2 (2026) - 제7회 - 무비킹",
+        "file_name": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzU3NTg3MiwiZXhwIjoxNzk3NTc2MTcyLCJpZCI6NDE2MDY2LCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTIvMTYvZTUxYWM4YzEtMDM3Ny00MGYzLThhYmMtMDRhMzI0ZWIyZjg4L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ecml6wD6Rn8XfJE29T66BZsUTwqHAv7ekypuYKgn-nA",
+        "url": "https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzU3NTg3MiwiZXhwIjoxNzk3NTc2MTcyLCJpZCI6NDE2MDY2LCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTIvMTYvZTUxYWM4YzEtMDM3Ny00MGYzLThhYmMtMDRhMzI0ZWIyZjg4L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ecml6wD6Rn8XfJE29T66BZsUTwqHAv7ekypuYKgn-nA",
+        "url_path": "/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzU3NTg3MiwiZXhwIjoxNzk3NTc2MTcyLCJpZCI6NDE2MDY2LCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTIvMTYvZTUxYWM4YzEtMDM3Ny00MGYzLThhYmMtMDRhMzI0ZWIyZjg4L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ecml6wD6Rn8XfJE29T66BZsUTwqHAv7ekypuYKgn-nA",
+        "category": "MEDIA_MANIFEST",
+        "extension": ".ecml6wd6rn8xfje29t66bzsutwqhav7ekypuykgn-na",
+        "content_type": "application/vnd.apple.mpegurl",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-d17b525e88ee1da2",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "MANIFEST_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      }
+    ]
+  },
+  "issues_and_errors": [
+    {
+      "severity": "MEDIUM",
+      "issue": "REQUEST_WITHOUT_RESPONSE",
+      "count": 6,
+      "meaning": "요청은 기록됐지만 응답이 연결되지 않음",
+      "next_required": "실패 이벤트, 타임아웃, 탭 종료 및 수집 경계 이벤트 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 952,
+      "url": "https://cdn-bm.pongping.top/videos/202612/18/09014351-af16-44de-9f6f-c74842f81a36/segment_list_366.png",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 1707,
+      "url": "https://player-v2.pongping.top/player/v3/eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIn0..aY3N-zHdZ5SBsQJI.AW-mXbV-OwLuLsD1k7fm-81oPVXLzQVzLnhtMctSC4FiGtqLMB38V-N5nSTPKrhQ2UOftHUomoDBW4IY_SymG2rb_VTIcwvMmuEhyum_oXyt0xfd2tGiUbsTzyo3TWzPOJpK7xZ-RplxYN5MVJI4sj-DsjgiohehpuJ5SPZs9io2lxmxlK9A7n74SjYV2HU3WBzFk7NnUqhzQ8yv7PRpJQjoKg.eRnWGWqE0JVg3b8sEmkyww",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 2044,
+      "url": "https://player-v2.pongping.top/player/v3/eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIn0..VhDp7cBGENxnLEGM.E6pz9C8tI_D8Rpflbc5MqHEDxIBs-LgSvV4Ehv1r0Dg6UKupGethkBFtbHb956UljrGasJOj7lbsCCoFC32OgLvvqFG_gFIkLdetVvByH-8Mgpp6l1CItOngTLWCm9G-AAQZBaul3JnVQLzQF2MiCFnkqnFm-wUsBY2MpV7CFs3YsS1CuvcqZw_Kl0iuc-7pE5Ukx5IevjAlC0Dbt4n1qU4Z-g.OFejiv1VlTCdwgofaaU3hQ",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 3609,
+      "url": "https://cdn-bm.pongping.top/videos/202605/24/d18fde27-9e89-421b-9e12-d86dbb075df7/segment_list_3.png",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 3628,
+      "url": "https://cdn-bm.pongping.top/videos/202605/24/d18fde27-9e89-421b-9e12-d86dbb075df7/segment_list_153.png",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 3658,
+      "url": "https://cdn-bm.pongping.top/videos/202605/24/d18fde27-9e89-421b-9e12-d86dbb075df7/segment_list_290.png",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 4077,
+      "url": "https://cdn-bm.pongping.top/videos/202612/16/e51ac8c1-0377-40f3-8abc-04a324eb2f88/segment_list_2.png",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 4092,
+      "url": "https://cdn-bm.pongping.top/videos/202612/16/e51ac8c1-0377-40f3-8abc-04a324eb2f88/segment_list_173.png",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    }
+  ],
+  "site_protection_indicators": {
+    "detected": false,
+    "markers": [],
+    "events": []
+  },
+  "analysis_needed": [
+    {
+      "priority": "HIGH",
+      "current_evidence": "Manifest가 수집/파싱됨",
+      "missing_or_uncertain": "Manifest 선언 리소스 3144개 중 미관측 3090개; 응답 MIME은 바이트 서명 검증이 아님",
+      "next_data_needed": [
+        "선언된 하위 리소스 URL과 실제 네트워크 요청 대조",
+        "각 리소스의 상태·MIME·Content-Length·Content-Range",
+        "리다이렉트 및 요청 ID 연결 정보"
+      ],
+      "follow_on_checks": [
+        "미관측 리소스가 수집 시간 범위 밖인지 확인",
+        "세그먼트 순서와 플레이어/프레임 관계 확인",
+        "초기화 세그먼트 및 변형 스트림 관계 확인"
+      ]
+    },
+    {
+      "priority": "HIGH",
+      "current_evidence": "직접 파일형 MEDIA_FILE 후보가 관측되지 않음",
+      "missing_or_uncertain": "Manifest/세그먼트/확장자 없는 미디어 요청 형태일 수 있어 직접 파일명과 전체 크기 확정 불가",
+      "next_data_needed": [
+        "Manifest 하위 리소스 관측",
+        "응답 MIME 및 길이/범위 정보",
+        "플레이어 currentSrc와 네트워크 요청의 시간·프레임 연결"
+      ],
+      "follow_on_checks": [
+        "개별 리소스가 영상 본체인지 보조 데이터인지 분류",
+        "세그먼트 전체 집합과 총량 추정 가능 여부 검증"
+      ]
+    }
+  ],
+  "scope_notes": [
+    "다운로드 후보 점수/HTTP 응답 성공은 완전한 파일 다운로드 성공을 의미하지 않음.",
+    "Content-Length는 해당 응답의 크기이며 전체 영상 크기와 동일하다고 단정하지 않음.",
+    "HLS/DASH 세그먼트 크기의 합은 미관측 세그먼트·중복·암호화·컨테이너 오버헤드 때문에 전체 영상 크기와 다를 수 있음.",
+    "코덱·해상도·프레임레이트는 실제 미디어 바이트나 신뢰할 수 있는 메타데이터가 없으면 UNKNOWN으로 둠.",
+    "GOOD 수집 품질은 기본 이벤트 무결성만 뜻하며 모든 미디어 경로의 관측 완전성을 보장하지 않음."
+  ]
+}
