@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PIA Access Controller</title>
+<style>
+body { width: 290px; padding: 12px; font: 13px "Malgun Gothic", sans-serif; }
+button { width: 100%; margin: 5px 0; padding: 9px; cursor: pointer; }
+#status { margin-top: 10px; white-space: pre-wrap; line-height: 1.45; }
+.small { color: #555; font-size: 11px; }
+</style>
+</head>
+<body>
+<h3>PIA Access Controller</h3>
+<button id="save">현재 탭을 기준 영상 페이지로 저장</button>
+<button id="restore">기준 영상 페이지로 복귀</button>
+<button id="show">기준 페이지 정보 확인</button>
+<div id="status">상태 확인 중...</div>
+<p class="small">복귀는 저장된 URL을 다시 여는 동작입니다. 플레이어 메모리 상태까지 복구하지는 않습니다.</p>
+<script src="popup.js"></script>
+</body>
+</html>
