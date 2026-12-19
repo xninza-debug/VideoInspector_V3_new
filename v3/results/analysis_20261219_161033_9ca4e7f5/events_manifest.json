@@ -1,0 +1,77 @@
+{
+  "session_id": "9ca4e7f5aba9479a85746396873b68c0",
+  "lossless_raw_events": true,
+  "aggregation_or_drop_in_raw_stream": false,
+  "chunking_enabled": true,
+  "max_bytes": 614400,
+  "max_events": 0,
+  "chunk_size_policy": "614400 byte limit; max_events disabled by default",
+  "total_chunks": 1,
+  "total_events": 79,
+  "root_event_count": 9,
+  "page_attributed_event_count": 70,
+  "root_stream_contains_page_event_copies": false,
+  "site_page_event_files": {
+    "av19c.com": {
+      "korea_109759__3baa7ae225": [
+        "sites\\av19c.com\\korea_109759__3baa7ae225\\events_0001.jsonl"
+      ],
+      "dg.html__7b7b096d71": [
+        "sites\\av19c.com\\dg.html__7b7b096d71\\events_0001.jsonl"
+      ]
+    }
+  },
+  "site_page_event_chunks": {
+    "av19c.com": {
+      "korea_109759__3baa7ae225": {
+        "page_url": "https://av19c.com/korea/109759",
+        "chunks": [
+          "sites\\av19c.com\\korea_109759__3baa7ae225\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\av19c.com\\korea_109759__3baa7ae225\\events_0001.jsonl",
+            "first_sequence": 2,
+            "last_sequence": 57,
+            "event_count": 51,
+            "bytes": 117697
+          }
+        ],
+        "total_events": 51,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "dg.html__7b7b096d71": {
+        "page_url": "https://av19c.com/dg.html?t=a&v=3&r=%2Fkorea%2F109759",
+        "chunks": [
+          "sites\\av19c.com\\dg.html__7b7b096d71\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\av19c.com\\dg.html__7b7b096d71\\events_0001.jsonl",
+            "first_sequence": 54,
+            "last_sequence": 73,
+            "event_count": 19,
+            "bytes": 16015
+          }
+        ],
+        "total_events": 19,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      }
+    }
+  },
+  "chunks": [
+    {
+      "file": "events_0001.jsonl",
+      "first_sequence": 1,
+      "last_sequence": 79,
+      "event_count": 9,
+      "bytes": 2403
+    }
+  ],
+  "storage_close_errors": [],
+  "storage_close_verified": true
+}

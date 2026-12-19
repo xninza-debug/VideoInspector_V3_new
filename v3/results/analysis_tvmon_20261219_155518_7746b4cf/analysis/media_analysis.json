@@ -1,0 +1,57 @@
+{
+  "schema": "VideoInspector V3 media analysis compatible v43",
+  "analysis_mode": "TVMON_DETACHED_PLAYER_ANALYZER",
+  "source": {
+    "site": "bunny-video.com",
+    "page_url": "https://bunny-video.com/v/vyO9QR7?t=1797663244&sig=f6ae2dba06f46641f05a4bfbfda293fb",
+    "page_title": "최종면접"
+  },
+  "player": {
+    "url": "https://bunny-video.com/v/vyO9QR7?t=1797663244&sig=f6ae2dba06f46641f05a4bfbfda293fb",
+    "title": "Loading https://bunny-video.com/v/vyO9QR7?t=1797663244&sig=f6ae2dba06f46641f05a4bfbfda293fb"
+  },
+  "summary": {
+    "event_count": 53,
+    "request": 27,
+    "response": 25,
+    "failed": 1,
+    "media_response": 1,
+    "candidate_count": 1
+  },
+  "candidates": [
+    {
+      "id": "TVMON_ab4e1a49a8c7",
+      "candidate": "TVMON_ab4e1a49a8c7",
+      "url": "https://every9.poorcdn.com/v/e/18a8a37c66ab9127c4c5eedcfbb9b319/c.html?token=22648aa30d091d5b.UukzbbtxKFHCU0iL4JOvGoGWbTE=&expires=1797663503&sid=mxu2bu9qcta0zmpmwlm",
+      "category": "MEDIA_MANIFEST",
+      "status": 200,
+      "http": 200,
+      "mime": "application/vnd.apple.mpegurl",
+      "size": null,
+      "page_url": "https://bunny-video.com/v/vyO9QR7?t=1797663244&sig=f6ae2dba06f46641f05a4bfbfda293fb",
+      "page_title": "최종면접",
+      "video_title": "최종면접",
+      "source_site": "bunny-video.com",
+      "player_id": "vyO9QR7",
+      "player_confidence": "OBSERVED_IN_DETACHED_PLAYER_TAB",
+      "frame_url": "https://bunny-video.com/v/vyO9QR7?t=1797663244&sig=f6ae2dba06f46641f05a4bfbfda293fb",
+      "request_context": {
+        "cookie_present": false,
+        "cookie_count": 0,
+        "cookie_names": [],
+        "authorization_present": false,
+        "referer_present": true,
+        "referer": "https://bunny-video.com/",
+        "origin_present": true,
+        "origin": "https://bunny-video.com",
+        "user_agent_present": true,
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.0.0 Safari/537.36",
+        "accept_present": true,
+        "accept": "*/*",
+        "range": null
+      },
+      "downloadability": "OBSERVED_MEDIA_REQUEST",
+      "source_mode": "TVMON_DETACHED_TAB_ANALYZER"
+    }
+  ]
+}

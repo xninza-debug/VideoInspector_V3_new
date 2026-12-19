@@ -1,0 +1,57 @@
+{
+  "schema": "VideoInspector V3 media analysis compatible v43",
+  "analysis_mode": "TVMON_DETACHED_PLAYER_ANALYZER",
+  "source": {
+    "site": "bunny-video.com",
+    "page_url": "https://bunny-video.com/v/Vd0sxNv?t=1797662935&sig=ae2109834c504350e2714ad3fa714cd3",
+    "page_title": "슬픈 열대"
+  },
+  "player": {
+    "url": "https://bunny-video.com/v/Vd0sxNv?t=1797662935&sig=ae2109834c504350e2714ad3fa714cd3",
+    "title": "Loading https://bunny-video.com/v/Vd0sxNv?t=1797662935&sig=ae2109834c504350e2714ad3fa714cd3"
+  },
+  "summary": {
+    "event_count": 40,
+    "request": 20,
+    "response": 19,
+    "failed": 1,
+    "media_response": 1,
+    "candidate_count": 1
+  },
+  "candidates": [
+    {
+      "id": "TVMON_245e03335d11",
+      "candidate": "TVMON_245e03335d11",
+      "url": "https://every9.poorcdn.com/v/e/3cab839f64b273eeb569a5f761babaf9/c.html?token=619c6844a75bdeb0.JjCZJf0OcXLHjAzKsaQjW9fQi1U=&expires=1797663316&sid=mxu27tx783u9uu31867",
+      "category": "MEDIA_MANIFEST",
+      "status": 200,
+      "http": 200,
+      "mime": "application/vnd.apple.mpegurl",
+      "size": null,
+      "page_url": "https://bunny-video.com/v/Vd0sxNv?t=1797662935&sig=ae2109834c504350e2714ad3fa714cd3",
+      "page_title": "슬픈 열대",
+      "video_title": "슬픈 열대",
+      "source_site": "bunny-video.com",
+      "player_id": "Vd0sxNv",
+      "player_confidence": "OBSERVED_IN_DETACHED_PLAYER_TAB",
+      "frame_url": "https://bunny-video.com/v/Vd0sxNv?t=1797662935&sig=ae2109834c504350e2714ad3fa714cd3",
+      "request_context": {
+        "cookie_present": false,
+        "cookie_count": 0,
+        "cookie_names": [],
+        "authorization_present": false,
+        "referer_present": true,
+        "referer": "https://bunny-video.com/",
+        "origin_present": true,
+        "origin": "https://bunny-video.com",
+        "user_agent_present": true,
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.0.0 Safari/537.36",
+        "accept_present": true,
+        "accept": "*/*",
+        "range": null
+      },
+      "downloadability": "OBSERVED_MEDIA_REQUEST",
+      "source_mode": "TVMON_DETACHED_TAB_ANALYZER"
+    }
+  ]
+}
