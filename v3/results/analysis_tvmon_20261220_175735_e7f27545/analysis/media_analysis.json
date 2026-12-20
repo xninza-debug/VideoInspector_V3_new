@@ -1,0 +1,85 @@
+{
+  "schema": "VideoInspector V3 media analysis compatible v43",
+  "analysis_mode": "TVMON_DETACHED_PLAYER_ANALYZER",
+  "source": {
+    "site": "tvmon1.com",
+    "page_url": "https://tvmon1.com/drama/12766/406799538",
+    "page_title": "동절기 8화 다시보기 - 티비몬"
+  },
+  "player": {
+    "url": "https://bunny-video.com/v/lLPOO2k?t=1797757021&sig=893af88b1e929dc897a86543a7cd9653",
+    "title": "동절기 5화"
+  },
+  "summary": {
+    "event_count": 96,
+    "request": 47,
+    "response": 46,
+    "failed": 2,
+    "media_response": 1,
+    "manifest": 0,
+    "key_request": 1,
+    "key_response": 1,
+    "segment_request": 0,
+    "candidate_count": 1,
+    "manifest_key_declaration_count": 1,
+    "key_http_statuses": [
+      200
+    ]
+  },
+  "key_observations": {
+    "https://every9.poorcdn.com/v/key7?c=76f9ee3edd627337e9f2215e5d91050d&token=7XTg0TH7CdUP87djHG_Jy1eHWZgTq__5&expires=1797759584&sid=mxvm547amocoz91r3x&mode=obfuscated": {
+      "http_status": 200,
+      "response_length": 1603,
+      "length_matches_raw_aes128": false,
+      "key_bytes_saved": false
+    }
+  },
+  "candidates": [
+    {
+      "id": "TVMON_5f8634e5639f",
+      "candidate": "TVMON_5f8634e5639f",
+      "url": "https://every9.poorcdn.com/v/e/76f9ee3edd627337e9f2215e5d91050d/c.html?token=c66610bbc86601db.O_d0CUasnSalm754CDEpvbuBXdI=&expires=1797757251&sid=mxvm547amocoz91r3x",
+      "category": "MEDIA_MANIFEST",
+      "status": 200,
+      "http": 200,
+      "mime": "application/vnd.apple.mpegurl",
+      "size": null,
+      "page_url": "https://tvmon1.com/drama/12766/406799538",
+      "page_title": "동절기 8화 다시보기 - 티비몬",
+      "video_title": "동절기 8화 다시보기 - 티비몬",
+      "source_site": "tvmon1.com",
+      "player_id": "lLPOO2k",
+      "player_confidence": "OBSERVED_IN_DETACHED_PLAYER_TAB",
+      "frame_url": "https://bunny-video.com/v/lLPOO2k?t=1797757021&sig=893af88b1e929dc897a86543a7cd9653",
+      "request_context": {
+        "cookie_present": false,
+        "cookie_count": 0,
+        "cookie_names": [],
+        "authorization_present": false,
+        "referer_present": true,
+        "referer": "https://bunny-video.com/",
+        "origin_present": true,
+        "origin": "https://bunny-video.com",
+        "user_agent_present": true,
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.0.0 Safari/537.36",
+        "accept_present": true,
+        "accept": "*/*",
+        "range": null
+      },
+      "downloadability": "OBSERVED_MEDIA_REQUEST",
+      "source_mode": "TVMON_DETACHED_TAB_ANALYZER",
+      "response_observed": true,
+      "hls_key_declarations": [
+        {
+          "tag": "#EXT-X-KEY",
+          "method": "AES-128",
+          "keyformat": "identity",
+          "key_uri": "https://every9.poorcdn.com/v/key7?c=76f9ee3edd627337e9f2215e5d91050d&token=7XTg0TH7CdUP87djHG_Jy1eHWZgTq__5&expires=1797759584&sid=mxvm547amocoz91r3x",
+          "iv_present": true,
+          "key_uri_present": true,
+          "browser_observation": null
+        }
+      ]
+    }
+  ]
+}

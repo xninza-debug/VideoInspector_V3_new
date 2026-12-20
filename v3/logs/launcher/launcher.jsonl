@@ -1,0 +1,21 @@
+{"time": "2026-12-20T17:49:52.957924+09:00", "event": "launcher_start", "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]", "root": "G:\\VideoInspector_V3_V54_COMMON_STATUS_TVMON_DIAGNOSTICS\\VideoInspector_V3_V54"}
+{"time": "2026-12-20T17:50:02.220776+09:00", "event": "chrome_started", "dedicated": true, "pid": 20692, "executable": "C:\\Program Files\\Google\\Chrome Beta\\Application\\chrome.exe"}
+{"time": "2026-12-20T17:52:14.547086+09:00", "event": "child_started", "title": "TVMON / AV19 Player Detach", "script": "01_ANALYZER/tvmon_detach.py", "pid": 16484}
+{"time": "2026-12-20T17:52:34.576186+09:00", "event": "child_started", "title": "TVMON Detached Player Analyzer", "script": "01_ANALYZER/tvmon_analyzer.py", "pid": 23068}
+{"time": "2026-12-20T17:52:35.924474+09:00", "event": "child_exit", "pid": 16484, "returncode": 0}
+{"time": "2026-12-20T17:53:56.528612+09:00", "event": "child_started", "title": "Download Manager", "script": "02_DOWNLOADER/download_test.py", "pid": 21728}
+{"time": "2026-12-20T17:53:57.770430+09:00", "event": "child_exit", "pid": 23068, "returncode": 0}
+{"time": "2026-12-20T17:57:23.612191+09:00", "event": "child_started", "title": "TVMON / AV19 Player Detach", "script": "01_ANALYZER/tvmon_detach.py", "pid": 272}
+{"time": "2026-12-20T17:57:24.885416+09:00", "event": "child_exit", "pid": 21728, "returncode": 0}
+{"time": "2026-12-20T17:57:34.879314+09:00", "event": "child_started", "title": "TVMON Detached Player Analyzer", "script": "01_ANALYZER/tvmon_analyzer.py", "pid": 22168}
+{"time": "2026-12-20T17:57:36.134104+09:00", "event": "child_exit", "pid": 272, "returncode": 0}
+{"time": "2026-12-20T17:59:19.091455+09:00", "event": "child_started", "title": "Download Manager", "script": "02_DOWNLOADER/download_test.py", "pid": 22152}
+{"time": "2026-12-20T17:59:20.333862+09:00", "event": "child_exit", "pid": 22168, "returncode": 0}
+{"time": "2026-12-20T18:05:42.723227+09:00", "event": "child_started", "title": "V3 FULL Analyzer", "script": "01_ANALYZER/main.py", "pid": 21416}
+{"time": "2026-12-20T18:05:43.995036+09:00", "event": "child_exit", "pid": 22152, "returncode": 0}
+{"time": "2026-12-20T18:08:37.287611+09:00", "event": "child_started", "title": "V3 FULL Analyzer", "script": "01_ANALYZER/main.py", "pid": 12680}
+{"time": "2026-12-20T18:08:38.561690+09:00", "event": "child_exit", "pid": 21416, "returncode": 3221225786}
+{"time": "2026-12-20T18:11:59.195482+09:00", "event": "launcher_exit"}
+{"time": "2026-12-20T18:13:48.989058+09:00", "event": "launcher_start", "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]", "root": "G:\\VideoInspector_V3_V54_COMMON_STATUS_TVMON_DIAGNOSTICS\\VideoInspector_V3_V54"}
+{"time": "2026-12-20T18:13:55.954286+09:00", "event": "child_started", "title": "Download Manager", "script": "02_DOWNLOADER/download_test.py", "pid": 10388}
+{"time": "2026-12-20T18:22:22.374399+09:00", "event": "launcher_exit"}
