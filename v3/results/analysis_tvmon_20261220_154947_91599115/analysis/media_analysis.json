@@ -1,0 +1,97 @@
+{
+  "schema": "VideoInspector V3 media analysis compatible v43",
+  "analysis_mode": "TVMON_DETACHED_PLAYER_ANALYZER",
+  "source": {
+    "site": "tvmon1.com",
+    "page_url": "https://tvmon1.com/kor_movie/4313",
+    "page_title": "등산의 목적 다시보기 - 티비몬"
+  },
+  "player": {
+    "url": "https://bunny-video.com/v/XuuVuZr?t=1797749352&sig=7b081ee116b17ab56db9645491b99996",
+    "title": "등산의 목적"
+  },
+  "summary": {
+    "event_count": 164,
+    "request": 82,
+    "response": 80,
+    "failed": 2,
+    "media_response": 2,
+    "manifest": 0,
+    "key_request": 2,
+    "key_response": 2,
+    "segment_request": 0,
+    "candidate_count": 2
+  },
+  "candidates": [
+    {
+      "id": "TVMON_32484d98f26d",
+      "candidate": "TVMON_32484d98f26d",
+      "url": "https://every2.poorcdn.com/v/e/78a4ba475d252d8cec9c65a9271d5e07/c.html?token=8b51e577898ea197.1Onq5NualS6A18oDCNIxDQyGjXE=&expires=1797749589&sid=mxvhkvxp5i3nlwgkzgw",
+      "category": "MEDIA_MANIFEST",
+      "status": 200,
+      "http": 200,
+      "mime": "application/vnd.apple.mpegurl",
+      "size": null,
+      "page_url": "https://tvmon1.com/kor_movie/4313",
+      "page_title": "등산의 목적 다시보기 - 티비몬",
+      "video_title": "등산의 목적 다시보기 - 티비몬",
+      "source_site": "tvmon1.com",
+      "player_id": "XuuVuZr",
+      "player_confidence": "OBSERVED_IN_DETACHED_PLAYER_TAB",
+      "frame_url": "https://bunny-video.com/v/XuuVuZr?t=1797749352&sig=7b081ee116b17ab56db9645491b99996",
+      "request_context": {
+        "cookie_present": false,
+        "cookie_count": 0,
+        "cookie_names": [],
+        "authorization_present": false,
+        "referer_present": true,
+        "referer": "https://bunny-video.com/",
+        "origin_present": true,
+        "origin": "https://bunny-video.com",
+        "user_agent_present": true,
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.0.0 Safari/537.36",
+        "accept_present": true,
+        "accept": "*/*",
+        "range": null
+      },
+      "downloadability": "OBSERVED_MEDIA_REQUEST",
+      "source_mode": "TVMON_DETACHED_TAB_ANALYZER",
+      "response_observed": true
+    },
+    {
+      "id": "TVMON_965f009a2807",
+      "candidate": "TVMON_965f009a2807",
+      "url": "https://every2.poorcdn.com/v/e/78a4ba475d252d8cec9c65a9271d5e07/c.html?token=dd4fb6a8d97c6c7d.cZz1IXBB_8wx81o3HvIRYsgNFUE=&expires=1797749627&sid=mxvhlpegki9hp3avk5",
+      "category": "MEDIA_MANIFEST",
+      "status": 200,
+      "http": 200,
+      "mime": "application/vnd.apple.mpegurl",
+      "size": null,
+      "page_url": "https://tvmon1.com/kor_movie/4313",
+      "page_title": "등산의 목적 다시보기 - 티비몬",
+      "video_title": "등산의 목적 다시보기 - 티비몬",
+      "source_site": "tvmon1.com",
+      "player_id": "XuuVuZr",
+      "player_confidence": "OBSERVED_IN_DETACHED_PLAYER_TAB",
+      "frame_url": "https://bunny-video.com/v/XuuVuZr?t=1797749352&sig=7b081ee116b17ab56db9645491b99996",
+      "request_context": {
+        "cookie_present": false,
+        "cookie_count": 0,
+        "cookie_names": [],
+        "authorization_present": false,
+        "referer_present": true,
+        "referer": "https://bunny-video.com/",
+        "origin_present": true,
+        "origin": "https://bunny-video.com",
+        "user_agent_present": true,
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.0.0 Safari/537.36",
+        "accept_present": true,
+        "accept": "*/*",
+        "range": null
+      },
+      "downloadability": "OBSERVED_MEDIA_REQUEST",
+      "source_mode": "TVMON_DETACHED_TAB_ANALYZER",
+      "response_observed": true
+    }
+  ]
+}
