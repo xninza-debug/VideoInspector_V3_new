@@ -1,0 +1,30 @@
+{
+  "schema": "VideoInspector V3 candidate pipeline audit v1",
+  "session": "analysis_tvmon_20261220_110251_24f18524",
+  "created_at_utc": "2026-12-20T03:17:42.109829+00:00",
+  "analysis_objects_with_url": 2,
+  "analysis_objects_passing_candidate_rule": 1,
+  "downloader_candidates_after_source_merge": 1,
+  "raw_event_count": 0,
+  "raw_event_types": {},
+  "media_signal_counts": {
+    "url_object_rejected_by_candidate_rule": 1,
+    "http_url_with_media_mime": 1
+  },
+  "not_available_reason": null,
+  "examples": [
+    {
+      "url": "https://bunny-video.com/v/v2wJFbN?[query-redacted]",
+      "mime": "",
+      "category": null,
+      "status": null
+    },
+    {
+      "url": "https://every9.poorcdn.com/v/e/79ee96b310638d8f92e65dc0e51032ef/c.html?[query-redacted]",
+      "mime": "application/vnd.apple.mpegurl",
+      "category": "MEDIA_MANIFEST",
+      "status": 200
+    }
+  ],
+  "interpretation": "이 감사는 분석 결과에서 후보 추출 규칙이 통과/탈락한 흔적을 보여줍니다. RAW 이벤트에 미디어 본문이 저장되었다는 뜻은 아닙니다."
+}

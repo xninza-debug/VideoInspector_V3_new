@@ -1,0 +1,16 @@
+{"time": "2026-12-20T12:19:21.924049+09:00", "event": "launcher_start", "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]", "root": "G:\\VideoInspector_V3_V53_PYTHON_LAUNCHER\\VideoInspector_V3_V53"}
+{"time": "2026-12-20T12:20:09.726593+09:00", "event": "launcher_start", "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]", "root": "G:\\VideoInspector_V3_V53_PYTHON_LAUNCHER\\VideoInspector_V3_V53"}
+{"time": "2026-12-20T12:20:21.190207+09:00", "event": "chrome_started", "dedicated": true, "pid": 7708, "executable": "C:\\Program Files\\Google\\Chrome Beta\\Application\\chrome.exe"}
+{"time": "2026-12-20T12:20:50.712046+09:00", "event": "child_started", "title": "TVMON / AV19 Player Detach", "script": "01_ANALYZER/tvmon_detach.py", "pid": 3052}
+{"time": "2026-12-20T12:20:57.553716+09:00", "event": "child_started", "title": "TVMON Detached Player Analyzer", "script": "01_ANALYZER/tvmon_analyzer.py", "pid": 18552}
+{"time": "2026-12-20T12:20:59.037648+09:00", "event": "child_exit", "pid": 3052, "returncode": 3221225786}
+{"time": "2026-12-20T12:22:03.404647+09:00", "event": "child_started", "title": "V3 FULL Analyzer", "script": "01_ANALYZER/main.py", "pid": 11128}
+{"time": "2026-12-20T12:22:04.621278+09:00", "event": "child_exit", "pid": 18552, "returncode": 0}
+{"time": "2026-12-20T12:24:57.645056+09:00", "event": "child_started", "title": "V3 FULL Analyzer", "script": "01_ANALYZER/main.py", "pid": 10828}
+{"time": "2026-12-20T12:24:58.874824+09:00", "event": "child_exit", "pid": 11128, "returncode": 0}
+{"time": "2026-12-20T12:29:03.441768+09:00", "event": "child_started", "title": "V3 FULL Analyzer", "script": "01_ANALYZER/main.py", "pid": 13532}
+{"time": "2026-12-20T12:29:04.670971+09:00", "event": "child_exit", "pid": 10828, "returncode": 2}
+{"time": "2026-12-20T12:31:26.507134+09:00", "event": "child_started", "title": "V3 FULL Analyzer", "script": "01_ANALYZER/main.py", "pid": 12380}
+{"time": "2026-12-20T12:31:27.767611+09:00", "event": "child_exit", "pid": 13532, "returncode": 0}
+{"time": "2026-12-20T12:33:35.036184+09:00", "event": "child_started", "title": "Download Manager", "script": "02_DOWNLOADER/download_test.py", "pid": 8396}
+{"time": "2026-12-20T12:33:36.257181+09:00", "event": "child_exit", "pid": 12380, "returncode": 0}
