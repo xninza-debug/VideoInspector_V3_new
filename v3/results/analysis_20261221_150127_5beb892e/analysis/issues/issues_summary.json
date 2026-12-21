@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "generated_utc": "2026-12-21T06:02:12.814541+00:00",
+  "raw_files_indexed": 4,
+  "issue_count": 109,
+  "category_counts": {
+    "HTTP_ACCESS_RESTRICTED": 1,
+    "IMAGE_MEDIA_CLASSIFICATION_REVIEW": 63,
+    "PLAYER_FRAME_DETACHED": 1,
+    "PLAYER_NOT_OBSERVED": 44
+  },
+  "deduplicated_category_counts": {
+    "HTTP_ACCESS_RESTRICTED": 1,
+    "IMAGE_MEDIA_CLASSIFICATION_REVIEW": 63,
+    "PLAYER_FRAME_DETACHED": 1,
+    "PLAYER_NOT_OBSERVED": 2
+  },
+  "unique_issue_group_count": 67,
+  "repeated_evidence_occurrences": 42,
+  "severity_counts": {
+    "MEDIUM": 108,
+    "HIGH": 1
+  },
+  "raw_files_modified_since_previous_run": [],
+  "note": "Issues are evidence pointers, not proof of root cause. Raw JSONL remains authoritative.",
+  "new_raw_files_since_previous_run": [
+    "events_0001.jsonl",
+    "sites\\tvroom53.org\\video_-2024__48275591cd\\events_0001.jsonl",
+    "sites\\tvroom53.org\\video_-2024__48275591cd\\events_0002.jsonl",
+    "sites\\tvroom53.org\\video_-2024__48275591cd\\events_0003.jsonl"
+  ],
+  "issue_files_rescanned": 4,
+  "issue_files_reused": 0
+}

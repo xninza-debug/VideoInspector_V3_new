@@ -1,0 +1,73 @@
+{
+  "session_id": "5632e858241c466a8aadead164157631",
+  "lossless_raw_events": true,
+  "aggregation_or_drop_in_raw_stream": false,
+  "chunking_enabled": true,
+  "max_bytes": 614400,
+  "max_events": 0,
+  "chunk_size_policy": "614400 byte limit; max_events disabled by default",
+  "total_chunks": 1,
+  "total_events": 769,
+  "root_event_count": 9,
+  "page_attributed_event_count": 760,
+  "root_stream_contains_page_event_copies": false,
+  "site_page_event_files": {
+    "cokcok34.com": {
+      "2_s1-e30__929590250b": [
+        "sites\\cokcok34.com\\2_s1-e30__929590250b\\events_0001.jsonl",
+        "sites\\cokcok34.com\\2_s1-e30__929590250b\\events_0002.jsonl",
+        "sites\\cokcok34.com\\2_s1-e30__929590250b\\events_0003.jsonl"
+      ]
+    }
+  },
+  "site_page_event_chunks": {
+    "cokcok34.com": {
+      "2_s1-e30__929590250b": {
+        "page_url": "https://cokcok34.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/",
+        "chunks": [
+          "sites\\cokcok34.com\\2_s1-e30__929590250b\\events_0001.jsonl",
+          "sites\\cokcok34.com\\2_s1-e30__929590250b\\events_0002.jsonl",
+          "sites\\cokcok34.com\\2_s1-e30__929590250b\\events_0003.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\cokcok34.com\\2_s1-e30__929590250b\\events_0001.jsonl",
+            "first_sequence": 2,
+            "last_sequence": 369,
+            "event_count": 366,
+            "bytes": 613141
+          },
+          {
+            "file": "sites\\cokcok34.com\\2_s1-e30__929590250b\\events_0002.jsonl",
+            "first_sequence": 370,
+            "last_sequence": 705,
+            "event_count": 336,
+            "bytes": 614244
+          },
+          {
+            "file": "sites\\cokcok34.com\\2_s1-e30__929590250b\\events_0003.jsonl",
+            "first_sequence": 706,
+            "last_sequence": 763,
+            "event_count": 58,
+            "bytes": 95731
+          }
+        ],
+        "total_events": 760,
+        "total_chunks": 3,
+        "max_bytes": 614400,
+        "max_events": 0
+      }
+    }
+  },
+  "chunks": [
+    {
+      "file": "events_0001.jsonl",
+      "first_sequence": 1,
+      "last_sequence": 769,
+      "event_count": 9,
+      "bytes": 2412
+    }
+  ],
+  "storage_close_errors": [],
+  "storage_close_verified": true
+}

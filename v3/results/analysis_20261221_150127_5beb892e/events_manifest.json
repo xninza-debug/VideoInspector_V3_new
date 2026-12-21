@@ -1,0 +1,73 @@
+{
+  "session_id": "5beb892e151240b185b71bfc7c615074",
+  "lossless_raw_events": true,
+  "aggregation_or_drop_in_raw_stream": false,
+  "chunking_enabled": true,
+  "max_bytes": 614400,
+  "max_events": 0,
+  "chunk_size_policy": "614400 byte limit; max_events disabled by default",
+  "total_chunks": 1,
+  "total_events": 550,
+  "root_event_count": 9,
+  "page_attributed_event_count": 541,
+  "root_stream_contains_page_event_copies": false,
+  "site_page_event_files": {
+    "tvroom53.org": {
+      "video_-2024__48275591cd": [
+        "sites\\tvroom53.org\\video_-2024__48275591cd\\events_0001.jsonl",
+        "sites\\tvroom53.org\\video_-2024__48275591cd\\events_0002.jsonl",
+        "sites\\tvroom53.org\\video_-2024__48275591cd\\events_0003.jsonl"
+      ]
+    }
+  },
+  "site_page_event_chunks": {
+    "tvroom53.org": {
+      "video_-2024__48275591cd": {
+        "page_url": "https://tvroom53.org/video/%EC%B2%9C%EB%85%80%ED%99%94%ED%94%BC-2024/%EB%B3%B8%ED%8E%B8",
+        "chunks": [
+          "sites\\tvroom53.org\\video_-2024__48275591cd\\events_0001.jsonl",
+          "sites\\tvroom53.org\\video_-2024__48275591cd\\events_0002.jsonl",
+          "sites\\tvroom53.org\\video_-2024__48275591cd\\events_0003.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\tvroom53.org\\video_-2024__48275591cd\\events_0001.jsonl",
+            "first_sequence": 2,
+            "last_sequence": 291,
+            "event_count": 288,
+            "bytes": 611804
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-2024__48275591cd\\events_0002.jsonl",
+            "first_sequence": 292,
+            "last_sequence": 462,
+            "event_count": 171,
+            "bytes": 614255
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-2024__48275591cd\\events_0003.jsonl",
+            "first_sequence": 463,
+            "last_sequence": 544,
+            "event_count": 82,
+            "bytes": 471255
+          }
+        ],
+        "total_events": 541,
+        "total_chunks": 3,
+        "max_bytes": 614400,
+        "max_events": 0
+      }
+    }
+  },
+  "chunks": [
+    {
+      "file": "events_0001.jsonl",
+      "first_sequence": 1,
+      "last_sequence": 550,
+      "event_count": 9,
+      "bytes": 2412
+    }
+  ],
+  "storage_close_errors": [],
+  "storage_close_verified": true
+}

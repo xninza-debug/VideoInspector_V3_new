@@ -1,0 +1,2789 @@
+{
+  "schema": "VideoInspector V3 menu55 integrated run v55",
+  "started_at_utc": "2026-12-21T05:46:24.276854+00:00",
+  "analysis_session": "analysis_20261221_144455_62f2fa10",
+  "analysis_file": "G:\\VideoInspector_V3_V55\\VideoInspector_V3_V55\\results\\analysis_20261221_144455_62f2fa10\\analysis\\media_analysis.json",
+  "candidate_count": 2,
+  "policy": {
+    "only_new_session": true,
+    "auto_download_candidate_limit": 1,
+    "credential_values_saved": false,
+    "credential_replay": false,
+    "drm_bypass": false,
+    "access_control_bypass": false,
+    "key_validation_before_segments": true
+  },
+  "items": [
+    {
+      "candidate_id": "",
+      "kind": "HLS_MANIFEST",
+      "title": "욕망의 덫 - 무료 영화 드라마 예능 애니 OTT 다시보기 사이트 | 미미티비 - 티비 다시보기, 영화 다시보기, 드라마 다시보기",
+      "media_url": "https://wiselife.blog/hls/6ac38b74cffc9dd54c622e5c.m3u8?[query-redacted]",
+      "protection": {
+        "schema": "VideoInspector V3 protection preflight v38",
+        "site": "mimitv21.com",
+        "page_title": "욕망의 덫 - 무료 영화 드라마 예능 애니 OTT 다시보기 사이트 | 미미티비 - 티비 다시보기, 영화 다시보기, 드라마 다시보기",
+        "media_host": "wiselife.blog",
+        "candidate_kind": "HLS_MANIFEST",
+        "protection_discovery_status": "UNKNOWN",
+        "encryption": "UNKNOWN",
+        "method": [],
+        "key_uri_declared": false,
+        "key_formats": [],
+        "drm_systems_declared": [],
+        "key_request_observed": false,
+        "key_response_observed": false,
+        "key_http_statuses": [],
+        "license_request_observed": false,
+        "license_response_observed": false,
+        "drm_signal_observed": false,
+        "drm_required": "UNKNOWN",
+        "license_signal_scope": "NOT_OBSERVED",
+        "license_candidate_correlation": "NOT_ESTABLISHED",
+        "drm_classification": "UNKNOWN_NOT_CONFIRMED",
+        "official_download_path": "NOT_CHECKED",
+        "manifest_access_status": "MANIFEST_UNREACHABLE",
+        "media_access_status": "MANIFEST_ONLY_MEDIA_SEGMENTS_UNVERIFIED",
+        "actual_media_data_observed": false,
+        "processing_verification_status": "NOT_TESTED",
+        "download_assessment": "UNKNOWN_NEEDS_MORE_EVIDENCE",
+        "evidence": [],
+        "limitations": [
+          "매니페스트 사전 확인 실패: HTTPError: HTTP Error 403: Forbidden",
+          "매니페스트 응답만으로 실제 영상 세그먼트 수신을 확정하지 않음. 세그먼트 URL과 원본 JSONL 이벤트가 정확히 일치하고 성공 상태·양수 응답 크기가 기록된 경우에만 수신 메타데이터를 확인함"
+        ],
+        "authorization_status": "NOT_ASSESSED_FROM_NETWORK_EVIDENCE",
+        "evidence_quality": {
+          "candidate_identity": "PAGE_AND_PLAYER_CONTEXT_AVAILABLE",
+          "manifest": "MANIFEST_UNREACHABLE",
+          "media_response": "MANIFEST_ONLY_MEDIA_SEGMENTS_UNVERIFIED",
+          "license_correlation": "NOT_ESTABLISHED",
+          "authorization_source": "NO_AUTHORIZATION_SOURCE"
+        },
+        "final_verdict": {
+          "protection": "UNKNOWN",
+          "drm": "UNKNOWN_NOT_CONFIRMED",
+          "media_access": "MANIFEST_ONLY_MEDIA_SEGMENTS_UNVERIFIED",
+          "downloadability": "NOT_ESTABLISHED_BY_PREFLIGHT",
+          "authorization": "NOT_ASSESSED_FROM_NETWORK_EVIDENCE",
+          "official_download_path": "NOT_CHECKED",
+          "reason_codes": [
+            "PROTECTION_STATUS_UNKNOWN",
+            "NO_LICENSE_LIKE_EVENT_OBSERVED_IN_AVAILABLE_LOGS",
+            "MEDIA_DATA_NOT_CONFIRMED",
+            "OFFICIAL_DOWNLOAD_PATH_NOT_VERIFIED",
+            "DOWNLOAD_AUTHORIZATION_NOT_ASSESSED"
+          ],
+          "reason": "네트워크 관찰은 기술적 보호·접근 증거만 제공하며, 서비스 정책/권리자의 다운로드 허용 여부를 단독으로 증명하지 않음"
+        }
+      },
+      "download": {
+        "schema": "VideoInspector V3 HLS download v43",
+        "manifest_url": "https://wiselife.blog/hls/6ac38b74cffc9dd54c622e5c.m3u8?t=6b28bcee&n=rg0ZvM6eCiEZCTH4L2xwZ0BLQgjYflCN&s=f950036ea4b8f759964807a1e2a9d361",
+        "source": {
+          "site": "mimitv21.com",
+          "page_title": "욕망의 덫 - 무료 영화 드라마 예능 애니 OTT 다시보기 사이트 | 미미티비 - 티비 다시보기, 영화 다시보기, 드라마 다시보기",
+          "page_url": "https://mimitv21.com/shplay.php?id=7970",
+          "episode_id": "",
+          "episode_title": "",
+          "episode_number": null,
+          "season": null,
+          "episode_mapping_status": "",
+          "player_id": "player-e7e34876ad34c85c",
+          "player_confidence": "CONFIRMED",
+          "request_context": {
+            "cookie_present": false,
+            "cookie_count": 0,
+            "cookie_names": [],
+            "cookie_fingerprint_session_scoped": null,
+            "authorization_present": false,
+            "proxy_authorization_present": false,
+            "referer_present": true,
+            "referer": "https://xiaoca.top/",
+            "origin_present": false,
+            "origin": null,
+            "user_agent_present": true,
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.0.0 Safari/537.36",
+            "accept_present": false,
+            "accept": null,
+            "range": null,
+            "sec_fetch_site": null,
+            "sec_fetch_mode": null,
+            "sec_fetch_dest": null
+          }
+        },
+        "policy": {
+          "browser_cookie_provider_available": true,
+          "browser_cookie_policy": "REQUEST_SCOPE_MATCHED_IN_MEMORY_ONLY",
+          "authorization_sent": false,
+          "credential_values_persisted": false,
+          "credential_extraction": false,
+          "drm_bypass": false,
+          "retries": 2,
+          "ordinary_identity_aes128": "manifest-declared key URI only; no browser credentials or license exchange"
+        },
+        "request_context_diagnostics": {
+          "browser_observed": {
+            "cookie_present": false,
+            "cookie_count": 0,
+            "cookie_names": [],
+            "cookie_fingerprint_session_scoped": null,
+            "authorization_present": false,
+            "proxy_authorization_present": false,
+            "referer_present": true,
+            "referer": "https://xiaoca.top/",
+            "origin_present": false,
+            "origin": null,
+            "user_agent_present": true,
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.0.0 Safari/537.36",
+            "accept_present": false,
+            "accept": null,
+            "range": null,
+            "sec_fetch_site": null,
+            "sec_fetch_mode": null,
+            "sec_fetch_dest": null
+          },
+          "downloader_request": {
+            "cookie_provider_available": true,
+            "cookie_presence_per_request": "NOT_AGGREGATED",
+            "cookie_value_persisted": false,
+            "authorization_present": false,
+            "referer_present": false,
+            "origin_present": false
+          },
+          "note": "브라우저 요청 맥락과 비교하기 위한 진단. 쿠키/인증 값은 저장하거나 재전달하지 않음."
+        },
+        "result": {
+          "status": "DOWNLOAD_SUCCESS",
+          "segments_total": 150,
+          "segments_downloaded": 150,
+          "bytes": 319915276,
+          "output_path": "G:\\VideoInspector_V3_V55\\VideoInspector_V3_V55\\downloads\\analysis_20261221_144455_62f2fa10\\mimitv21.com\\욕망의 덫 - 무료 영화 드라마 예능 애니 OTT _001_b8b4310e\\욕망의 덫 - 무료 영화 드라마 예능 애니 OTT 다시보기 사이트 _ 미미티비 - 티비 다시보기, 영화 다시보기,.ts",
+          "error": null,
+          "validation": "MPEG-TS sync-byte pattern verified",
+          "segment_log": [
+            {
+              "index": 1,
+              "duration_seconds": 14.0,
+              "bytes": 1643308,
+              "http_status": 200
+            },
+            {
+              "index": 2,
+              "duration_seconds": 14.0,
+              "bytes": 2203924,
+              "http_status": 200
+            },
+            {
+              "index": 3,
+              "duration_seconds": 12.0,
+              "bytes": 1805176,
+              "http_status": 200
+            },
+            {
+              "index": 4,
+              "duration_seconds": 14.0,
+              "bytes": 2229680,
+              "http_status": 200
+            },
+            {
+              "index": 5,
+              "duration_seconds": 14.0,
+              "bytes": 2192644,
+              "http_status": 200
+            },
+            {
+              "index": 6,
+              "duration_seconds": 12.0,
+              "bytes": 1906884,
+              "http_status": 200
+            },
+            {
+              "index": 7,
+              "duration_seconds": 14.0,
+              "bytes": 2204300,
+              "http_status": 200
+            },
+            {
+              "index": 8,
+              "duration_seconds": 14.0,
+              "bytes": 2202232,
+              "http_status": 200
+            },
+            {
+              "index": 9,
+              "duration_seconds": 12.0,
+              "bytes": 1864208,
+              "http_status": 200
+            },
+            {
+              "index": 10,
+              "duration_seconds": 14.0,
+              "bytes": 2032092,
+              "http_status": 200
+            },
+            {
+              "index": 11,
+              "duration_seconds": 14.0,
+              "bytes": 2336840,
+              "http_status": 200
+            },
+            {
+              "index": 12,
+              "duration_seconds": 12.0,
+              "bytes": 1819652,
+              "http_status": 200
+            },
+            {
+              "index": 13,
+              "duration_seconds": 14.0,
+              "bytes": 2337968,
+              "http_status": 200
+            },
+            {
+              "index": 14,
+              "duration_seconds": 14.0,
+              "bytes": 2208812,
+              "http_status": 200
+            },
+            {
+              "index": 15,
+              "duration_seconds": 12.0,
+              "bytes": 1957268,
+              "http_status": 200
+            },
+            {
+              "index": 16,
+              "duration_seconds": 14.0,
+              "bytes": 2243968,
+              "http_status": 200
+            },
+            {
+              "index": 17,
+              "duration_seconds": 14.0,
+              "bytes": 2250360,
+              "http_status": 200
+            },
+            {
+              "index": 18,
+              "duration_seconds": 12.0,
+              "bytes": 1997876,
+              "http_status": 200
+            },
+            {
+              "index": 19,
+              "duration_seconds": 14.0,
+              "bytes": 2290780,
+              "http_status": 200
+            },
+            {
+              "index": 20,
+              "duration_seconds": 14.0,
+              "bytes": 2254872,
+              "http_status": 200
+            },
+            {
+              "index": 21,
+              "duration_seconds": 12.0,
+              "bytes": 1947868,
+              "http_status": 200
+            },
+            {
+              "index": 22,
+              "duration_seconds": 14.0,
+              "bytes": 2279124,
+              "http_status": 200
+            },
+            {
+              "index": 23,
+              "duration_seconds": 12.0,
+              "bytes": 1865524,
+              "http_status": 200
+            },
+            {
+              "index": 24,
+              "duration_seconds": 14.0,
+              "bytes": 2241900,
+              "http_status": 200
+            },
+            {
+              "index": 25,
+              "duration_seconds": 14.0,
+              "bytes": 2295668,
+              "http_status": 200
+            },
+            {
+              "index": 26,
+              "duration_seconds": 12.0,
+              "bytes": 1973436,
+              "http_status": 200
+            },
+            {
+              "index": 27,
+              "duration_seconds": 14.0,
+              "bytes": 2320860,
+              "http_status": 200
+            },
+            {
+              "index": 28,
+              "duration_seconds": 14.0,
+              "bytes": 2262768,
+              "http_status": 200
+            },
+            {
+              "index": 29,
+              "duration_seconds": 12.0,
+              "bytes": 2014608,
+              "http_status": 200
+            },
+            {
+              "index": 30,
+              "duration_seconds": 14.0,
+              "bytes": 2212384,
+              "http_status": 200
+            },
+            {
+              "index": 31,
+              "duration_seconds": 14.0,
+              "bytes": 2019120,
+              "http_status": 200
+            },
+            {
+              "index": 32,
+              "duration_seconds": 12.0,
+              "bytes": 1885640,
+              "http_status": 200
+            },
+            {
+              "index": 33,
+              "duration_seconds": 14.0,
+              "bytes": 2262956,
+              "http_status": 200
+            },
+            {
+              "index": 34,
+              "duration_seconds": 14.0,
+              "bytes": 2258444,
+              "http_status": 200
+            },
+            {
+              "index": 35,
+              "duration_seconds": 12.0,
+              "bytes": 1954636,
+              "http_status": 200
+            },
+            {
+              "index": 36,
+              "duration_seconds": 14.0,
+              "bytes": 2204300,
+              "http_status": 200
+            },
+            {
+              "index": 37,
+              "duration_seconds": 14.0,
+              "bytes": 2268784,
+              "http_status": 200
+            },
+            {
+              "index": 38,
+              "duration_seconds": 12.0,
+              "bytes": 1898612,
+              "http_status": 200
+            },
+            {
+              "index": 39,
+              "duration_seconds": 14.0,
+              "bytes": 2320296,
+              "http_status": 200
+            },
+            {
+              "index": 40,
+              "duration_seconds": 14.0,
+              "bytes": 2271604,
+              "http_status": 200
+            },
+            {
+              "index": 41,
+              "duration_seconds": 12.0,
+              "bytes": 1871540,
+              "http_status": 200
+            },
+            {
+              "index": 42,
+              "duration_seconds": 14.0,
+              "bytes": 2135868,
+              "http_status": 200
+            },
+            {
+              "index": 43,
+              "duration_seconds": 12.0,
+              "bytes": 1957644,
+              "http_status": 200
+            },
+            {
+              "index": 44,
+              "duration_seconds": 14.0,
+              "bytes": 2255624,
+              "http_status": 200
+            },
+            {
+              "index": 45,
+              "duration_seconds": 14.0,
+              "bytes": 2179484,
+              "http_status": 200
+            },
+            {
+              "index": 46,
+              "duration_seconds": 12.0,
+              "bytes": 1936588,
+              "http_status": 200
+            },
+            {
+              "index": 47,
+              "duration_seconds": 14.0,
+              "bytes": 2239268,
+              "http_status": 200
+            },
+            {
+              "index": 48,
+              "duration_seconds": 14.0,
+              "bytes": 2197532,
+              "http_status": 200
+            },
+            {
+              "index": 49,
+              "duration_seconds": 12.0,
+              "bytes": 1874924,
+              "http_status": 200
+            },
+            {
+              "index": 50,
+              "duration_seconds": 14.0,
+              "bytes": 2222160,
+              "http_status": 200
+            },
+            {
+              "index": 51,
+              "duration_seconds": 14.0,
+              "bytes": 2285516,
+              "http_status": 200
+            },
+            {
+              "index": 52,
+              "duration_seconds": 12.0,
+              "bytes": 1912148,
+              "http_status": 200
+            },
+            {
+              "index": 53,
+              "duration_seconds": 14.0,
+              "bytes": 2273860,
+              "http_status": 200
+            },
+            {
+              "index": 54,
+              "duration_seconds": 14.0,
+              "bytes": 2212384,
+              "http_status": 200
+            },
+            {
+              "index": 55,
+              "duration_seconds": 12.0,
+              "bytes": 1890528,
+              "http_status": 200
+            },
+            {
+              "index": 56,
+              "duration_seconds": 14.0,
+              "bytes": 2287772,
+              "http_status": 200
+            },
+            {
+              "index": 57,
+              "duration_seconds": 14.0,
+              "bytes": 2285140,
+              "http_status": 200
+            },
+            {
+              "index": 58,
+              "duration_seconds": 12.0,
+              "bytes": 1926812,
+              "http_status": 200
+            },
+            {
+              "index": 59,
+              "duration_seconds": 14.0,
+              "bytes": 2107480,
+              "http_status": 200
+            },
+            {
+              "index": 60,
+              "duration_seconds": 14.0,
+              "bytes": 2258444,
+              "http_status": 200
+            },
+            {
+              "index": 61,
+              "duration_seconds": 12.0,
+              "bytes": 1791828,
+              "http_status": 200
+            },
+            {
+              "index": 62,
+              "duration_seconds": 14.0,
+              "bytes": 2317100,
+              "http_status": 200
+            },
+            {
+              "index": 63,
+              "duration_seconds": 12.0,
+              "bytes": 1908952,
+              "http_status": 200
+            },
+            {
+              "index": 64,
+              "duration_seconds": 14.0,
+              "bytes": 2372184,
+              "http_status": 200
+            },
+            {
+              "index": 65,
+              "duration_seconds": 14.0,
+              "bytes": 2184748,
+              "http_status": 200
+            },
+            {
+              "index": 66,
+              "duration_seconds": 12.0,
+              "bytes": 1966104,
+              "http_status": 200
+            },
+            {
+              "index": 67,
+              "duration_seconds": 14.0,
+              "bytes": 2263896,
+              "http_status": 200
+            },
+            {
+              "index": 68,
+              "duration_seconds": 14.0,
+              "bytes": 2248480,
+              "http_status": 200
+            },
+            {
+              "index": 69,
+              "duration_seconds": 12.0,
+              "bytes": 1890904,
+              "http_status": 200
+            },
+            {
+              "index": 70,
+              "duration_seconds": 14.0,
+              "bytes": 2293412,
+              "http_status": 200
+            },
+            {
+              "index": 71,
+              "duration_seconds": 14.0,
+              "bytes": 2342104,
+              "http_status": 200
+            },
+            {
+              "index": 72,
+              "duration_seconds": 12.0,
+              "bytes": 1934708,
+              "http_status": 200
+            },
+            {
+              "index": 73,
+              "duration_seconds": 14.0,
+              "bytes": 2183620,
+              "http_status": 200
+            },
+            {
+              "index": 74,
+              "duration_seconds": 14.0,
+              "bytes": 2283072,
+              "http_status": 200
+            },
+            {
+              "index": 75,
+              "duration_seconds": 12.0,
+              "bytes": 1972496,
+              "http_status": 200
+            },
+            {
+              "index": 76,
+              "duration_seconds": 14.0,
+              "bytes": 2353008,
+              "http_status": 200
+            },
+            {
+              "index": 77,
+              "duration_seconds": 14.0,
+              "bytes": 2262016,
+              "http_status": 200
+            },
+            {
+              "index": 78,
+              "duration_seconds": 12.0,
+              "bytes": 1958772,
+              "http_status": 200
+            },
+            {
+              "index": 79,
+              "duration_seconds": 14.0,
+              "bytes": 2285892,
+              "http_status": 200
+            },
+            {
+              "index": 80,
+              "duration_seconds": 14.0,
+              "bytes": 2302812,
+              "http_status": 200
+            },
+            {
+              "index": 81,
+              "duration_seconds": 12.0,
+              "bytes": 2025136,
+              "http_status": 200
+            },
+            {
+              "index": 82,
+              "duration_seconds": 14.0,
+              "bytes": 2206556,
+              "http_status": 200
+            },
+            {
+              "index": 83,
+              "duration_seconds": 12.0,
+              "bytes": 1962156,
+              "http_status": 200
+            },
+            {
+              "index": 84,
+              "duration_seconds": 14.0,
+              "bytes": 2307888,
+              "http_status": 200
+            },
+            {
+              "index": 85,
+              "duration_seconds": 14.0,
+              "bytes": 2279124,
+              "http_status": 200
+            },
+            {
+              "index": 86,
+              "duration_seconds": 12.0,
+              "bytes": 1980204,
+              "http_status": 200
+            },
+            {
+              "index": 87,
+              "duration_seconds": 14.0,
+              "bytes": 2270100,
+              "http_status": 200
+            },
+            {
+              "index": 88,
+              "duration_seconds": 14.0,
+              "bytes": 2253368,
+              "http_status": 200
+            },
+            {
+              "index": 89,
+              "duration_seconds": 12.0,
+              "bytes": 1925120,
+              "http_status": 200
+            },
+            {
+              "index": 90,
+              "duration_seconds": 14.0,
+              "bytes": 2317288,
+              "http_status": 200
+            },
+            {
+              "index": 91,
+              "duration_seconds": 14.0,
+              "bytes": 2259948,
+              "http_status": 200
+            },
+            {
+              "index": 92,
+              "duration_seconds": 12.0,
+              "bytes": 1964224,
+              "http_status": 200
+            },
+            {
+              "index": 93,
+              "duration_seconds": 14.0,
+              "bytes": 2299616,
+              "http_status": 200
+            },
+            {
+              "index": 94,
+              "duration_seconds": 14.0,
+              "bytes": 2258444,
+              "http_status": 200
+            },
+            {
+              "index": 95,
+              "duration_seconds": 12.0,
+              "bytes": 1982836,
+              "http_status": 200
+            },
+            {
+              "index": 96,
+              "duration_seconds": 14.0,
+              "bytes": 2312212,
+              "http_status": 200
+            },
+            {
+              "index": 97,
+              "duration_seconds": 14.0,
+              "bytes": 2303188,
+              "http_status": 200
+            },
+            {
+              "index": 98,
+              "duration_seconds": 12.0,
+              "bytes": 1900116,
+              "http_status": 200
+            },
+            {
+              "index": 99,
+              "duration_seconds": 14.0,
+              "bytes": 2342856,
+              "http_status": 200
+            },
+            {
+              "index": 100,
+              "duration_seconds": 14.0,
+              "bytes": 2276304,
+              "http_status": 200
+            },
+            {
+              "index": 101,
+              "duration_seconds": 12.0,
+              "bytes": 1973060,
+              "http_status": 200
+            },
+            {
+              "index": 102,
+              "duration_seconds": 14.0,
+              "bytes": 2309768,
+              "http_status": 200
+            },
+            {
+              "index": 103,
+              "duration_seconds": 12.0,
+              "bytes": 2025888,
+              "http_status": 200
+            },
+            {
+              "index": 104,
+              "duration_seconds": 14.0,
+              "bytes": 2245284,
+              "http_status": 200
+            },
+            {
+              "index": 105,
+              "duration_seconds": 14.0,
+              "bytes": 2241336,
+              "http_status": 200
+            },
+            {
+              "index": 106,
+              "duration_seconds": 12.0,
+              "bytes": 1905380,
+              "http_status": 200
+            },
+            {
+              "index": 107,
+              "duration_seconds": 14.0,
+              "bytes": 2313904,
+              "http_status": 200
+            },
+            {
+              "index": 108,
+              "duration_seconds": 14.0,
+              "bytes": 2312212,
+              "http_status": 200
+            },
+            {
+              "index": 109,
+              "duration_seconds": 12.0,
+              "bytes": 1836384,
+              "http_status": 200
+            },
+            {
+              "index": 110,
+              "duration_seconds": 14.0,
+              "bytes": 2250172,
+              "http_status": 200
+            },
+            {
+              "index": 111,
+              "duration_seconds": 14.0,
+              "bytes": 2208812,
+              "http_status": 200
+            },
+            {
+              "index": 112,
+              "duration_seconds": 12.0,
+              "bytes": 1972872,
+              "http_status": 200
+            },
+            {
+              "index": 113,
+              "duration_seconds": 14.0,
+              "bytes": 2281756,
+              "http_status": 200
+            },
+            {
+              "index": 114,
+              "duration_seconds": 14.0,
+              "bytes": 2224416,
+              "http_status": 200
+            },
+            {
+              "index": 115,
+              "duration_seconds": 12.0,
+              "bytes": 1832812,
+              "http_status": 200
+            },
+            {
+              "index": 116,
+              "duration_seconds": 14.0,
+              "bytes": 2273860,
+              "http_status": 200
+            },
+            {
+              "index": 117,
+              "duration_seconds": 14.0,
+              "bytes": 2325372,
+              "http_status": 200
+            },
+            {
+              "index": 118,
+              "duration_seconds": 12.0,
+              "bytes": 1961028,
+              "http_status": 200
+            },
+            {
+              "index": 119,
+              "duration_seconds": 14.0,
+              "bytes": 2273672,
+              "http_status": 200
+            },
+            {
+              "index": 120,
+              "duration_seconds": 14.0,
+              "bytes": 2220092,
+              "http_status": 200
+            },
+            {
+              "index": 121,
+              "duration_seconds": 12.0,
+              "bytes": 1986972,
+              "http_status": 200
+            },
+            {
+              "index": 122,
+              "duration_seconds": 14.0,
+              "bytes": 2387036,
+              "http_status": 200
+            },
+            {
+              "index": 123,
+              "duration_seconds": 12.0,
+              "bytes": 1836384,
+              "http_status": 200
+            },
+            {
+              "index": 124,
+              "duration_seconds": 14.0,
+              "bytes": 2333832,
+              "http_status": 200
+            },
+            {
+              "index": 125,
+              "duration_seconds": 14.0,
+              "bytes": 2174596,
+              "http_status": 200
+            },
+            {
+              "index": 126,
+              "duration_seconds": 12.0,
+              "bytes": 1784308,
+              "http_status": 200
+            },
+            {
+              "index": 127,
+              "duration_seconds": 14.0,
+              "bytes": 2300932,
+              "http_status": 200
+            },
+            {
+              "index": 128,
+              "duration_seconds": 14.0,
+              "bytes": 2236260,
+              "http_status": 200
+            },
+            {
+              "index": 129,
+              "duration_seconds": 12.0,
+              "bytes": 1948996,
+              "http_status": 200
+            },
+            {
+              "index": 130,
+              "duration_seconds": 14.0,
+              "bytes": 2281568,
+              "http_status": 200
+            },
+            {
+              "index": 131,
+              "duration_seconds": 14.0,
+              "bytes": 2233064,
+              "http_status": 200
+            },
+            {
+              "index": 132,
+              "duration_seconds": 12.0,
+              "bytes": 1945988,
+              "http_status": 200
+            },
+            {
+              "index": 133,
+              "duration_seconds": 14.0,
+              "bytes": 2260136,
+              "http_status": 200
+            },
+            {
+              "index": 134,
+              "duration_seconds": 14.0,
+              "bytes": 2148088,
+              "http_status": 200
+            },
+            {
+              "index": 135,
+              "duration_seconds": 12.0,
+              "bytes": 1937152,
+              "http_status": 200
+            },
+            {
+              "index": 136,
+              "duration_seconds": 14.0,
+              "bytes": 2296984,
+              "http_status": 200
+            },
+            {
+              "index": 137,
+              "duration_seconds": 14.0,
+              "bytes": 2249420,
+              "http_status": 200
+            },
+            {
+              "index": 138,
+              "duration_seconds": 12.0,
+              "bytes": 1935084,
+              "http_status": 200
+            },
+            {
+              "index": 139,
+              "duration_seconds": 14.0,
+              "bytes": 2337968,
+              "http_status": 200
+            },
+            {
+              "index": 140,
+              "duration_seconds": 14.0,
+              "bytes": 2270476,
+              "http_status": 200
+            },
+            {
+              "index": 141,
+              "duration_seconds": 12.0,
+              "bytes": 1878308,
+              "http_status": 200
+            },
+            {
+              "index": 142,
+              "duration_seconds": 14.0,
+              "bytes": 2264648,
+              "http_status": 200
+            },
+            {
+              "index": 143,
+              "duration_seconds": 12.0,
+              "bytes": 1861576,
+              "http_status": 200
+            },
+            {
+              "index": 144,
+              "duration_seconds": 14.0,
+              "bytes": 2184560,
+              "http_status": 200
+            },
+            {
+              "index": 145,
+              "duration_seconds": 14.0,
+              "bytes": 2238704,
+              "http_status": 200
+            },
+            {
+              "index": 146,
+              "duration_seconds": 12.0,
+              "bytes": 1869284,
+              "http_status": 200
+            },
+            {
+              "index": 147,
+              "duration_seconds": 14.0,
+              "bytes": 2191516,
+              "http_status": 200
+            },
+            {
+              "index": 148,
+              "duration_seconds": 14.0,
+              "bytes": 2233064,
+              "http_status": 200
+            },
+            {
+              "index": 149,
+              "duration_seconds": 12.0,
+              "bytes": 1911020,
+              "http_status": 200
+            },
+            {
+              "index": 150,
+              "duration_seconds": 12.0,
+              "bytes": 1814388,
+              "http_status": 200
+            }
+          ],
+          "path_preflight": {
+            "max_expected_path_chars": 217,
+            "limit_warning_at": 240,
+            "status": "PASS"
+          },
+          "master_playlist_depth": 0,
+          "separate_audio_playlist": null,
+          "init_segment_present": false,
+          "initialization_validation": {
+            "declared": false,
+            "status": "NOT_REQUIRED_FOR_TS"
+          },
+          "segment_file_validation": {
+            "declared_count": 150,
+            "received_count": 150,
+            "verified_nonempty_count": 150,
+            "missing_or_empty_indexes": [],
+            "status": "PASS",
+            "files": [
+              {
+                "index": 1,
+                "exists": true,
+                "bytes": 1643308,
+                "non_empty": true
+              },
+              {
+                "index": 2,
+                "exists": true,
+                "bytes": 2203924,
+                "non_empty": true
+              },
+              {
+                "index": 3,
+                "exists": true,
+                "bytes": 1805176,
+                "non_empty": true
+              },
+              {
+                "index": 4,
+                "exists": true,
+                "bytes": 2229680,
+                "non_empty": true
+              },
+              {
+                "index": 5,
+                "exists": true,
+                "bytes": 2192644,
+                "non_empty": true
+              },
+              {
+                "index": 6,
+                "exists": true,
+                "bytes": 1906884,
+                "non_empty": true
+              },
+              {
+                "index": 7,
+                "exists": true,
+                "bytes": 2204300,
+                "non_empty": true
+              },
+              {
+                "index": 8,
+                "exists": true,
+                "bytes": 2202232,
+                "non_empty": true
+              },
+              {
+                "index": 9,
+                "exists": true,
+                "bytes": 1864208,
+                "non_empty": true
+              },
+              {
+                "index": 10,
+                "exists": true,
+                "bytes": 2032092,
+                "non_empty": true
+              },
+              {
+                "index": 11,
+                "exists": true,
+                "bytes": 2336840,
+                "non_empty": true
+              },
+              {
+                "index": 12,
+                "exists": true,
+                "bytes": 1819652,
+                "non_empty": true
+              },
+              {
+                "index": 13,
+                "exists": true,
+                "bytes": 2337968,
+                "non_empty": true
+              },
+              {
+                "index": 14,
+                "exists": true,
+                "bytes": 2208812,
+                "non_empty": true
+              },
+              {
+                "index": 15,
+                "exists": true,
+                "bytes": 1957268,
+                "non_empty": true
+              },
+              {
+                "index": 16,
+                "exists": true,
+                "bytes": 2243968,
+                "non_empty": true
+              },
+              {
+                "index": 17,
+                "exists": true,
+                "bytes": 2250360,
+                "non_empty": true
+              },
+              {
+                "index": 18,
+                "exists": true,
+                "bytes": 1997876,
+                "non_empty": true
+              },
+              {
+                "index": 19,
+                "exists": true,
+                "bytes": 2290780,
+                "non_empty": true
+              },
+              {
+                "index": 20,
+                "exists": true,
+                "bytes": 2254872,
+                "non_empty": true
+              },
+              {
+                "index": 21,
+                "exists": true,
+                "bytes": 1947868,
+                "non_empty": true
+              },
+              {
+                "index": 22,
+                "exists": true,
+                "bytes": 2279124,
+                "non_empty": true
+              },
+              {
+                "index": 23,
+                "exists": true,
+                "bytes": 1865524,
+                "non_empty": true
+              },
+              {
+                "index": 24,
+                "exists": true,
+                "bytes": 2241900,
+                "non_empty": true
+              },
+              {
+                "index": 25,
+                "exists": true,
+                "bytes": 2295668,
+                "non_empty": true
+              },
+              {
+                "index": 26,
+                "exists": true,
+                "bytes": 1973436,
+                "non_empty": true
+              },
+              {
+                "index": 27,
+                "exists": true,
+                "bytes": 2320860,
+                "non_empty": true
+              },
+              {
+                "index": 28,
+                "exists": true,
+                "bytes": 2262768,
+                "non_empty": true
+              },
+              {
+                "index": 29,
+                "exists": true,
+                "bytes": 2014608,
+                "non_empty": true
+              },
+              {
+                "index": 30,
+                "exists": true,
+                "bytes": 2212384,
+                "non_empty": true
+              },
+              {
+                "index": 31,
+                "exists": true,
+                "bytes": 2019120,
+                "non_empty": true
+              },
+              {
+                "index": 32,
+                "exists": true,
+                "bytes": 1885640,
+                "non_empty": true
+              },
+              {
+                "index": 33,
+                "exists": true,
+                "bytes": 2262956,
+                "non_empty": true
+              },
+              {
+                "index": 34,
+                "exists": true,
+                "bytes": 2258444,
+                "non_empty": true
+              },
+              {
+                "index": 35,
+                "exists": true,
+                "bytes": 1954636,
+                "non_empty": true
+              },
+              {
+                "index": 36,
+                "exists": true,
+                "bytes": 2204300,
+                "non_empty": true
+              },
+              {
+                "index": 37,
+                "exists": true,
+                "bytes": 2268784,
+                "non_empty": true
+              },
+              {
+                "index": 38,
+                "exists": true,
+                "bytes": 1898612,
+                "non_empty": true
+              },
+              {
+                "index": 39,
+                "exists": true,
+                "bytes": 2320296,
+                "non_empty": true
+              },
+              {
+                "index": 40,
+                "exists": true,
+                "bytes": 2271604,
+                "non_empty": true
+              },
+              {
+                "index": 41,
+                "exists": true,
+                "bytes": 1871540,
+                "non_empty": true
+              },
+              {
+                "index": 42,
+                "exists": true,
+                "bytes": 2135868,
+                "non_empty": true
+              },
+              {
+                "index": 43,
+                "exists": true,
+                "bytes": 1957644,
+                "non_empty": true
+              },
+              {
+                "index": 44,
+                "exists": true,
+                "bytes": 2255624,
+                "non_empty": true
+              },
+              {
+                "index": 45,
+                "exists": true,
+                "bytes": 2179484,
+                "non_empty": true
+              },
+              {
+                "index": 46,
+                "exists": true,
+                "bytes": 1936588,
+                "non_empty": true
+              },
+              {
+                "index": 47,
+                "exists": true,
+                "bytes": 2239268,
+                "non_empty": true
+              },
+              {
+                "index": 48,
+                "exists": true,
+                "bytes": 2197532,
+                "non_empty": true
+              },
+              {
+                "index": 49,
+                "exists": true,
+                "bytes": 1874924,
+                "non_empty": true
+              },
+              {
+                "index": 50,
+                "exists": true,
+                "bytes": 2222160,
+                "non_empty": true
+              },
+              {
+                "index": 51,
+                "exists": true,
+                "bytes": 2285516,
+                "non_empty": true
+              },
+              {
+                "index": 52,
+                "exists": true,
+                "bytes": 1912148,
+                "non_empty": true
+              },
+              {
+                "index": 53,
+                "exists": true,
+                "bytes": 2273860,
+                "non_empty": true
+              },
+              {
+                "index": 54,
+                "exists": true,
+                "bytes": 2212384,
+                "non_empty": true
+              },
+              {
+                "index": 55,
+                "exists": true,
+                "bytes": 1890528,
+                "non_empty": true
+              },
+              {
+                "index": 56,
+                "exists": true,
+                "bytes": 2287772,
+                "non_empty": true
+              },
+              {
+                "index": 57,
+                "exists": true,
+                "bytes": 2285140,
+                "non_empty": true
+              },
+              {
+                "index": 58,
+                "exists": true,
+                "bytes": 1926812,
+                "non_empty": true
+              },
+              {
+                "index": 59,
+                "exists": true,
+                "bytes": 2107480,
+                "non_empty": true
+              },
+              {
+                "index": 60,
+                "exists": true,
+                "bytes": 2258444,
+                "non_empty": true
+              },
+              {
+                "index": 61,
+                "exists": true,
+                "bytes": 1791828,
+                "non_empty": true
+              },
+              {
+                "index": 62,
+                "exists": true,
+                "bytes": 2317100,
+                "non_empty": true
+              },
+              {
+                "index": 63,
+                "exists": true,
+                "bytes": 1908952,
+                "non_empty": true
+              },
+              {
+                "index": 64,
+                "exists": true,
+                "bytes": 2372184,
+                "non_empty": true
+              },
+              {
+                "index": 65,
+                "exists": true,
+                "bytes": 2184748,
+                "non_empty": true
+              },
+              {
+                "index": 66,
+                "exists": true,
+                "bytes": 1966104,
+                "non_empty": true
+              },
+              {
+                "index": 67,
+                "exists": true,
+                "bytes": 2263896,
+                "non_empty": true
+              },
+              {
+                "index": 68,
+                "exists": true,
+                "bytes": 2248480,
+                "non_empty": true
+              },
+              {
+                "index": 69,
+                "exists": true,
+                "bytes": 1890904,
+                "non_empty": true
+              },
+              {
+                "index": 70,
+                "exists": true,
+                "bytes": 2293412,
+                "non_empty": true
+              },
+              {
+                "index": 71,
+                "exists": true,
+                "bytes": 2342104,
+                "non_empty": true
+              },
+              {
+                "index": 72,
+                "exists": true,
+                "bytes": 1934708,
+                "non_empty": true
+              },
+              {
+                "index": 73,
+                "exists": true,
+                "bytes": 2183620,
+                "non_empty": true
+              },
+              {
+                "index": 74,
+                "exists": true,
+                "bytes": 2283072,
+                "non_empty": true
+              },
+              {
+                "index": 75,
+                "exists": true,
+                "bytes": 1972496,
+                "non_empty": true
+              },
+              {
+                "index": 76,
+                "exists": true,
+                "bytes": 2353008,
+                "non_empty": true
+              },
+              {
+                "index": 77,
+                "exists": true,
+                "bytes": 2262016,
+                "non_empty": true
+              },
+              {
+                "index": 78,
+                "exists": true,
+                "bytes": 1958772,
+                "non_empty": true
+              },
+              {
+                "index": 79,
+                "exists": true,
+                "bytes": 2285892,
+                "non_empty": true
+              },
+              {
+                "index": 80,
+                "exists": true,
+                "bytes": 2302812,
+                "non_empty": true
+              },
+              {
+                "index": 81,
+                "exists": true,
+                "bytes": 2025136,
+                "non_empty": true
+              },
+              {
+                "index": 82,
+                "exists": true,
+                "bytes": 2206556,
+                "non_empty": true
+              },
+              {
+                "index": 83,
+                "exists": true,
+                "bytes": 1962156,
+                "non_empty": true
+              },
+              {
+                "index": 84,
+                "exists": true,
+                "bytes": 2307888,
+                "non_empty": true
+              },
+              {
+                "index": 85,
+                "exists": true,
+                "bytes": 2279124,
+                "non_empty": true
+              },
+              {
+                "index": 86,
+                "exists": true,
+                "bytes": 1980204,
+                "non_empty": true
+              },
+              {
+                "index": 87,
+                "exists": true,
+                "bytes": 2270100,
+                "non_empty": true
+              },
+              {
+                "index": 88,
+                "exists": true,
+                "bytes": 2253368,
+                "non_empty": true
+              },
+              {
+                "index": 89,
+                "exists": true,
+                "bytes": 1925120,
+                "non_empty": true
+              },
+              {
+                "index": 90,
+                "exists": true,
+                "bytes": 2317288,
+                "non_empty": true
+              },
+              {
+                "index": 91,
+                "exists": true,
+                "bytes": 2259948,
+                "non_empty": true
+              },
+              {
+                "index": 92,
+                "exists": true,
+                "bytes": 1964224,
+                "non_empty": true
+              },
+              {
+                "index": 93,
+                "exists": true,
+                "bytes": 2299616,
+                "non_empty": true
+              },
+              {
+                "index": 94,
+                "exists": true,
+                "bytes": 2258444,
+                "non_empty": true
+              },
+              {
+                "index": 95,
+                "exists": true,
+                "bytes": 1982836,
+                "non_empty": true
+              },
+              {
+                "index": 96,
+                "exists": true,
+                "bytes": 2312212,
+                "non_empty": true
+              },
+              {
+                "index": 97,
+                "exists": true,
+                "bytes": 2303188,
+                "non_empty": true
+              },
+              {
+                "index": 98,
+                "exists": true,
+                "bytes": 1900116,
+                "non_empty": true
+              },
+              {
+                "index": 99,
+                "exists": true,
+                "bytes": 2342856,
+                "non_empty": true
+              },
+              {
+                "index": 100,
+                "exists": true,
+                "bytes": 2276304,
+                "non_empty": true
+              },
+              {
+                "index": 101,
+                "exists": true,
+                "bytes": 1973060,
+                "non_empty": true
+              },
+              {
+                "index": 102,
+                "exists": true,
+                "bytes": 2309768,
+                "non_empty": true
+              },
+              {
+                "index": 103,
+                "exists": true,
+                "bytes": 2025888,
+                "non_empty": true
+              },
+              {
+                "index": 104,
+                "exists": true,
+                "bytes": 2245284,
+                "non_empty": true
+              },
+              {
+                "index": 105,
+                "exists": true,
+                "bytes": 2241336,
+                "non_empty": true
+              },
+              {
+                "index": 106,
+                "exists": true,
+                "bytes": 1905380,
+                "non_empty": true
+              },
+              {
+                "index": 107,
+                "exists": true,
+                "bytes": 2313904,
+                "non_empty": true
+              },
+              {
+                "index": 108,
+                "exists": true,
+                "bytes": 2312212,
+                "non_empty": true
+              },
+              {
+                "index": 109,
+                "exists": true,
+                "bytes": 1836384,
+                "non_empty": true
+              },
+              {
+                "index": 110,
+                "exists": true,
+                "bytes": 2250172,
+                "non_empty": true
+              },
+              {
+                "index": 111,
+                "exists": true,
+                "bytes": 2208812,
+                "non_empty": true
+              },
+              {
+                "index": 112,
+                "exists": true,
+                "bytes": 1972872,
+                "non_empty": true
+              },
+              {
+                "index": 113,
+                "exists": true,
+                "bytes": 2281756,
+                "non_empty": true
+              },
+              {
+                "index": 114,
+                "exists": true,
+                "bytes": 2224416,
+                "non_empty": true
+              },
+              {
+                "index": 115,
+                "exists": true,
+                "bytes": 1832812,
+                "non_empty": true
+              },
+              {
+                "index": 116,
+                "exists": true,
+                "bytes": 2273860,
+                "non_empty": true
+              },
+              {
+                "index": 117,
+                "exists": true,
+                "bytes": 2325372,
+                "non_empty": true
+              },
+              {
+                "index": 118,
+                "exists": true,
+                "bytes": 1961028,
+                "non_empty": true
+              },
+              {
+                "index": 119,
+                "exists": true,
+                "bytes": 2273672,
+                "non_empty": true
+              },
+              {
+                "index": 120,
+                "exists": true,
+                "bytes": 2220092,
+                "non_empty": true
+              },
+              {
+                "index": 121,
+                "exists": true,
+                "bytes": 1986972,
+                "non_empty": true
+              },
+              {
+                "index": 122,
+                "exists": true,
+                "bytes": 2387036,
+                "non_empty": true
+              },
+              {
+                "index": 123,
+                "exists": true,
+                "bytes": 1836384,
+                "non_empty": true
+              },
+              {
+                "index": 124,
+                "exists": true,
+                "bytes": 2333832,
+                "non_empty": true
+              },
+              {
+                "index": 125,
+                "exists": true,
+                "bytes": 2174596,
+                "non_empty": true
+              },
+              {
+                "index": 126,
+                "exists": true,
+                "bytes": 1784308,
+                "non_empty": true
+              },
+              {
+                "index": 127,
+                "exists": true,
+                "bytes": 2300932,
+                "non_empty": true
+              },
+              {
+                "index": 128,
+                "exists": true,
+                "bytes": 2236260,
+                "non_empty": true
+              },
+              {
+                "index": 129,
+                "exists": true,
+                "bytes": 1948996,
+                "non_empty": true
+              },
+              {
+                "index": 130,
+                "exists": true,
+                "bytes": 2281568,
+                "non_empty": true
+              },
+              {
+                "index": 131,
+                "exists": true,
+                "bytes": 2233064,
+                "non_empty": true
+              },
+              {
+                "index": 132,
+                "exists": true,
+                "bytes": 1945988,
+                "non_empty": true
+              },
+              {
+                "index": 133,
+                "exists": true,
+                "bytes": 2260136,
+                "non_empty": true
+              },
+              {
+                "index": 134,
+                "exists": true,
+                "bytes": 2148088,
+                "non_empty": true
+              },
+              {
+                "index": 135,
+                "exists": true,
+                "bytes": 1937152,
+                "non_empty": true
+              },
+              {
+                "index": 136,
+                "exists": true,
+                "bytes": 2296984,
+                "non_empty": true
+              },
+              {
+                "index": 137,
+                "exists": true,
+                "bytes": 2249420,
+                "non_empty": true
+              },
+              {
+                "index": 138,
+                "exists": true,
+                "bytes": 1935084,
+                "non_empty": true
+              },
+              {
+                "index": 139,
+                "exists": true,
+                "bytes": 2337968,
+                "non_empty": true
+              },
+              {
+                "index": 140,
+                "exists": true,
+                "bytes": 2270476,
+                "non_empty": true
+              },
+              {
+                "index": 141,
+                "exists": true,
+                "bytes": 1878308,
+                "non_empty": true
+              },
+              {
+                "index": 142,
+                "exists": true,
+                "bytes": 2264648,
+                "non_empty": true
+              },
+              {
+                "index": 143,
+                "exists": true,
+                "bytes": 1861576,
+                "non_empty": true
+              },
+              {
+                "index": 144,
+                "exists": true,
+                "bytes": 2184560,
+                "non_empty": true
+              },
+              {
+                "index": 145,
+                "exists": true,
+                "bytes": 2238704,
+                "non_empty": true
+              },
+              {
+                "index": 146,
+                "exists": true,
+                "bytes": 1869284,
+                "non_empty": true
+              },
+              {
+                "index": 147,
+                "exists": true,
+                "bytes": 2191516,
+                "non_empty": true
+              },
+              {
+                "index": 148,
+                "exists": true,
+                "bytes": 2233064,
+                "non_empty": true
+              },
+              {
+                "index": 149,
+                "exists": true,
+                "bytes": 1911020,
+                "non_empty": true
+              },
+              {
+                "index": 150,
+                "exists": true,
+                "bytes": 1814388,
+                "non_empty": true
+              }
+            ]
+          },
+          "key_audit": [],
+          "decryption": {
+            "attempted": false,
+            "method": "HLS_AES_128_IDENTITY_CBC",
+            "key_material_persisted": false,
+            "credential_replay": false,
+            "drm_bypass": false
+          },
+          "aes128_decryption_used": false,
+          "parallel_segment_limit": 8,
+          "segment_transfer_mode": "parallel-up-to-8",
+          "assembly": {
+            "output_path": "G:\\VideoInspector_V3_V55\\VideoInspector_V3_V55\\downloads\\analysis_20261221_144455_62f2fa10\\mimitv21.com\\욕망의 덫 - 무료 영화 드라마 예능 애니 OTT _001_b8b4310e\\욕망의 덫 - 무료 영화 드라마 예능 애니 OTT 다시보기 사이트 _ 미미티비 - 티비 다시보기, 영화 다시보기,.ts",
+            "bytes": 319915276,
+            "input_count": 150,
+            "input_bytes": 319915276,
+            "ordered_inputs": [
+              {
+                "index": 1,
+                "name": "segment_00001.bin",
+                "bytes": 1643308
+              },
+              {
+                "index": 2,
+                "name": "segment_00002.bin",
+                "bytes": 2203924
+              },
+              {
+                "index": 3,
+                "name": "segment_00003.bin",
+                "bytes": 1805176
+              },
+              {
+                "index": 4,
+                "name": "segment_00004.bin",
+                "bytes": 2229680
+              },
+              {
+                "index": 5,
+                "name": "segment_00005.bin",
+                "bytes": 2192644
+              },
+              {
+                "index": 6,
+                "name": "segment_00006.bin",
+                "bytes": 1906884
+              },
+              {
+                "index": 7,
+                "name": "segment_00007.bin",
+                "bytes": 2204300
+              },
+              {
+                "index": 8,
+                "name": "segment_00008.bin",
+                "bytes": 2202232
+              },
+              {
+                "index": 9,
+                "name": "segment_00009.bin",
+                "bytes": 1864208
+              },
+              {
+                "index": 10,
+                "name": "segment_00010.bin",
+                "bytes": 2032092
+              },
+              {
+                "index": 11,
+                "name": "segment_00011.bin",
+                "bytes": 2336840
+              },
+              {
+                "index": 12,
+                "name": "segment_00012.bin",
+                "bytes": 1819652
+              },
+              {
+                "index": 13,
+                "name": "segment_00013.bin",
+                "bytes": 2337968
+              },
+              {
+                "index": 14,
+                "name": "segment_00014.bin",
+                "bytes": 2208812
+              },
+              {
+                "index": 15,
+                "name": "segment_00015.bin",
+                "bytes": 1957268
+              },
+              {
+                "index": 16,
+                "name": "segment_00016.bin",
+                "bytes": 2243968
+              },
+              {
+                "index": 17,
+                "name": "segment_00017.bin",
+                "bytes": 2250360
+              },
+              {
+                "index": 18,
+                "name": "segment_00018.bin",
+                "bytes": 1997876
+              },
+              {
+                "index": 19,
+                "name": "segment_00019.bin",
+                "bytes": 2290780
+              },
+              {
+                "index": 20,
+                "name": "segment_00020.bin",
+                "bytes": 2254872
+              },
+              {
+                "index": 21,
+                "name": "segment_00021.bin",
+                "bytes": 1947868
+              },
+              {
+                "index": 22,
+                "name": "segment_00022.bin",
+                "bytes": 2279124
+              },
+              {
+                "index": 23,
+                "name": "segment_00023.bin",
+                "bytes": 1865524
+              },
+              {
+                "index": 24,
+                "name": "segment_00024.bin",
+                "bytes": 2241900
+              },
+              {
+                "index": 25,
+                "name": "segment_00025.bin",
+                "bytes": 2295668
+              },
+              {
+                "index": 26,
+                "name": "segment_00026.bin",
+                "bytes": 1973436
+              },
+              {
+                "index": 27,
+                "name": "segment_00027.bin",
+                "bytes": 2320860
+              },
+              {
+                "index": 28,
+                "name": "segment_00028.bin",
+                "bytes": 2262768
+              },
+              {
+                "index": 29,
+                "name": "segment_00029.bin",
+                "bytes": 2014608
+              },
+              {
+                "index": 30,
+                "name": "segment_00030.bin",
+                "bytes": 2212384
+              },
+              {
+                "index": 31,
+                "name": "segment_00031.bin",
+                "bytes": 2019120
+              },
+              {
+                "index": 32,
+                "name": "segment_00032.bin",
+                "bytes": 1885640
+              },
+              {
+                "index": 33,
+                "name": "segment_00033.bin",
+                "bytes": 2262956
+              },
+              {
+                "index": 34,
+                "name": "segment_00034.bin",
+                "bytes": 2258444
+              },
+              {
+                "index": 35,
+                "name": "segment_00035.bin",
+                "bytes": 1954636
+              },
+              {
+                "index": 36,
+                "name": "segment_00036.bin",
+                "bytes": 2204300
+              },
+              {
+                "index": 37,
+                "name": "segment_00037.bin",
+                "bytes": 2268784
+              },
+              {
+                "index": 38,
+                "name": "segment_00038.bin",
+                "bytes": 1898612
+              },
+              {
+                "index": 39,
+                "name": "segment_00039.bin",
+                "bytes": 2320296
+              },
+              {
+                "index": 40,
+                "name": "segment_00040.bin",
+                "bytes": 2271604
+              },
+              {
+                "index": 41,
+                "name": "segment_00041.bin",
+                "bytes": 1871540
+              },
+              {
+                "index": 42,
+                "name": "segment_00042.bin",
+                "bytes": 2135868
+              },
+              {
+                "index": 43,
+                "name": "segment_00043.bin",
+                "bytes": 1957644
+              },
+              {
+                "index": 44,
+                "name": "segment_00044.bin",
+                "bytes": 2255624
+              },
+              {
+                "index": 45,
+                "name": "segment_00045.bin",
+                "bytes": 2179484
+              },
+              {
+                "index": 46,
+                "name": "segment_00046.bin",
+                "bytes": 1936588
+              },
+              {
+                "index": 47,
+                "name": "segment_00047.bin",
+                "bytes": 2239268
+              },
+              {
+                "index": 48,
+                "name": "segment_00048.bin",
+                "bytes": 2197532
+              },
+              {
+                "index": 49,
+                "name": "segment_00049.bin",
+                "bytes": 1874924
+              },
+              {
+                "index": 50,
+                "name": "segment_00050.bin",
+                "bytes": 2222160
+              },
+              {
+                "index": 51,
+                "name": "segment_00051.bin",
+                "bytes": 2285516
+              },
+              {
+                "index": 52,
+                "name": "segment_00052.bin",
+                "bytes": 1912148
+              },
+              {
+                "index": 53,
+                "name": "segment_00053.bin",
+                "bytes": 2273860
+              },
+              {
+                "index": 54,
+                "name": "segment_00054.bin",
+                "bytes": 2212384
+              },
+              {
+                "index": 55,
+                "name": "segment_00055.bin",
+                "bytes": 1890528
+              },
+              {
+                "index": 56,
+                "name": "segment_00056.bin",
+                "bytes": 2287772
+              },
+              {
+                "index": 57,
+                "name": "segment_00057.bin",
+                "bytes": 2285140
+              },
+              {
+                "index": 58,
+                "name": "segment_00058.bin",
+                "bytes": 1926812
+              },
+              {
+                "index": 59,
+                "name": "segment_00059.bin",
+                "bytes": 2107480
+              },
+              {
+                "index": 60,
+                "name": "segment_00060.bin",
+                "bytes": 2258444
+              },
+              {
+                "index": 61,
+                "name": "segment_00061.bin",
+                "bytes": 1791828
+              },
+              {
+                "index": 62,
+                "name": "segment_00062.bin",
+                "bytes": 2317100
+              },
+              {
+                "index": 63,
+                "name": "segment_00063.bin",
+                "bytes": 1908952
+              },
+              {
+                "index": 64,
+                "name": "segment_00064.bin",
+                "bytes": 2372184
+              },
+              {
+                "index": 65,
+                "name": "segment_00065.bin",
+                "bytes": 2184748
+              },
+              {
+                "index": 66,
+                "name": "segment_00066.bin",
+                "bytes": 1966104
+              },
+              {
+                "index": 67,
+                "name": "segment_00067.bin",
+                "bytes": 2263896
+              },
+              {
+                "index": 68,
+                "name": "segment_00068.bin",
+                "bytes": 2248480
+              },
+              {
+                "index": 69,
+                "name": "segment_00069.bin",
+                "bytes": 1890904
+              },
+              {
+                "index": 70,
+                "name": "segment_00070.bin",
+                "bytes": 2293412
+              },
+              {
+                "index": 71,
+                "name": "segment_00071.bin",
+                "bytes": 2342104
+              },
+              {
+                "index": 72,
+                "name": "segment_00072.bin",
+                "bytes": 1934708
+              },
+              {
+                "index": 73,
+                "name": "segment_00073.bin",
+                "bytes": 2183620
+              },
+              {
+                "index": 74,
+                "name": "segment_00074.bin",
+                "bytes": 2283072
+              },
+              {
+                "index": 75,
+                "name": "segment_00075.bin",
+                "bytes": 1972496
+              },
+              {
+                "index": 76,
+                "name": "segment_00076.bin",
+                "bytes": 2353008
+              },
+              {
+                "index": 77,
+                "name": "segment_00077.bin",
+                "bytes": 2262016
+              },
+              {
+                "index": 78,
+                "name": "segment_00078.bin",
+                "bytes": 1958772
+              },
+              {
+                "index": 79,
+                "name": "segment_00079.bin",
+                "bytes": 2285892
+              },
+              {
+                "index": 80,
+                "name": "segment_00080.bin",
+                "bytes": 2302812
+              },
+              {
+                "index": 81,
+                "name": "segment_00081.bin",
+                "bytes": 2025136
+              },
+              {
+                "index": 82,
+                "name": "segment_00082.bin",
+                "bytes": 2206556
+              },
+              {
+                "index": 83,
+                "name": "segment_00083.bin",
+                "bytes": 1962156
+              },
+              {
+                "index": 84,
+                "name": "segment_00084.bin",
+                "bytes": 2307888
+              },
+              {
+                "index": 85,
+                "name": "segment_00085.bin",
+                "bytes": 2279124
+              },
+              {
+                "index": 86,
+                "name": "segment_00086.bin",
+                "bytes": 1980204
+              },
+              {
+                "index": 87,
+                "name": "segment_00087.bin",
+                "bytes": 2270100
+              },
+              {
+                "index": 88,
+                "name": "segment_00088.bin",
+                "bytes": 2253368
+              },
+              {
+                "index": 89,
+                "name": "segment_00089.bin",
+                "bytes": 1925120
+              },
+              {
+                "index": 90,
+                "name": "segment_00090.bin",
+                "bytes": 2317288
+              },
+              {
+                "index": 91,
+                "name": "segment_00091.bin",
+                "bytes": 2259948
+              },
+              {
+                "index": 92,
+                "name": "segment_00092.bin",
+                "bytes": 1964224
+              },
+              {
+                "index": 93,
+                "name": "segment_00093.bin",
+                "bytes": 2299616
+              },
+              {
+                "index": 94,
+                "name": "segment_00094.bin",
+                "bytes": 2258444
+              },
+              {
+                "index": 95,
+                "name": "segment_00095.bin",
+                "bytes": 1982836
+              },
+              {
+                "index": 96,
+                "name": "segment_00096.bin",
+                "bytes": 2312212
+              },
+              {
+                "index": 97,
+                "name": "segment_00097.bin",
+                "bytes": 2303188
+              },
+              {
+                "index": 98,
+                "name": "segment_00098.bin",
+                "bytes": 1900116
+              },
+              {
+                "index": 99,
+                "name": "segment_00099.bin",
+                "bytes": 2342856
+              },
+              {
+                "index": 100,
+                "name": "segment_00100.bin",
+                "bytes": 2276304
+              },
+              {
+                "index": 101,
+                "name": "segment_00101.bin",
+                "bytes": 1973060
+              },
+              {
+                "index": 102,
+                "name": "segment_00102.bin",
+                "bytes": 2309768
+              },
+              {
+                "index": 103,
+                "name": "segment_00103.bin",
+                "bytes": 2025888
+              },
+              {
+                "index": 104,
+                "name": "segment_00104.bin",
+                "bytes": 2245284
+              },
+              {
+                "index": 105,
+                "name": "segment_00105.bin",
+                "bytes": 2241336
+              },
+              {
+                "index": 106,
+                "name": "segment_00106.bin",
+                "bytes": 1905380
+              },
+              {
+                "index": 107,
+                "name": "segment_00107.bin",
+                "bytes": 2313904
+              },
+              {
+                "index": 108,
+                "name": "segment_00108.bin",
+                "bytes": 2312212
+              },
+              {
+                "index": 109,
+                "name": "segment_00109.bin",
+                "bytes": 1836384
+              },
+              {
+                "index": 110,
+                "name": "segment_00110.bin",
+                "bytes": 2250172
+              },
+              {
+                "index": 111,
+                "name": "segment_00111.bin",
+                "bytes": 2208812
+              },
+              {
+                "index": 112,
+                "name": "segment_00112.bin",
+                "bytes": 1972872
+              },
+              {
+                "index": 113,
+                "name": "segment_00113.bin",
+                "bytes": 2281756
+              },
+              {
+                "index": 114,
+                "name": "segment_00114.bin",
+                "bytes": 2224416
+              },
+              {
+                "index": 115,
+                "name": "segment_00115.bin",
+                "bytes": 1832812
+              },
+              {
+                "index": 116,
+                "name": "segment_00116.bin",
+                "bytes": 2273860
+              },
+              {
+                "index": 117,
+                "name": "segment_00117.bin",
+                "bytes": 2325372
+              },
+              {
+                "index": 118,
+                "name": "segment_00118.bin",
+                "bytes": 1961028
+              },
+              {
+                "index": 119,
+                "name": "segment_00119.bin",
+                "bytes": 2273672
+              },
+              {
+                "index": 120,
+                "name": "segment_00120.bin",
+                "bytes": 2220092
+              },
+              {
+                "index": 121,
+                "name": "segment_00121.bin",
+                "bytes": 1986972
+              },
+              {
+                "index": 122,
+                "name": "segment_00122.bin",
+                "bytes": 2387036
+              },
+              {
+                "index": 123,
+                "name": "segment_00123.bin",
+                "bytes": 1836384
+              },
+              {
+                "index": 124,
+                "name": "segment_00124.bin",
+                "bytes": 2333832
+              },
+              {
+                "index": 125,
+                "name": "segment_00125.bin",
+                "bytes": 2174596
+              },
+              {
+                "index": 126,
+                "name": "segment_00126.bin",
+                "bytes": 1784308
+              },
+              {
+                "index": 127,
+                "name": "segment_00127.bin",
+                "bytes": 2300932
+              },
+              {
+                "index": 128,
+                "name": "segment_00128.bin",
+                "bytes": 2236260
+              },
+              {
+                "index": 129,
+                "name": "segment_00129.bin",
+                "bytes": 1948996
+              },
+              {
+                "index": 130,
+                "name": "segment_00130.bin",
+                "bytes": 2281568
+              },
+              {
+                "index": 131,
+                "name": "segment_00131.bin",
+                "bytes": 2233064
+              },
+              {
+                "index": 132,
+                "name": "segment_00132.bin",
+                "bytes": 1945988
+              },
+              {
+                "index": 133,
+                "name": "segment_00133.bin",
+                "bytes": 2260136
+              },
+              {
+                "index": 134,
+                "name": "segment_00134.bin",
+                "bytes": 2148088
+              },
+              {
+                "index": 135,
+                "name": "segment_00135.bin",
+                "bytes": 1937152
+              },
+              {
+                "index": 136,
+                "name": "segment_00136.bin",
+                "bytes": 2296984
+              },
+              {
+                "index": 137,
+                "name": "segment_00137.bin",
+                "bytes": 2249420
+              },
+              {
+                "index": 138,
+                "name": "segment_00138.bin",
+                "bytes": 1935084
+              },
+              {
+                "index": 139,
+                "name": "segment_00139.bin",
+                "bytes": 2337968
+              },
+              {
+                "index": 140,
+                "name": "segment_00140.bin",
+                "bytes": 2270476
+              },
+              {
+                "index": 141,
+                "name": "segment_00141.bin",
+                "bytes": 1878308
+              },
+              {
+                "index": 142,
+                "name": "segment_00142.bin",
+                "bytes": 2264648
+              },
+              {
+                "index": 143,
+                "name": "segment_00143.bin",
+                "bytes": 1861576
+              },
+              {
+                "index": 144,
+                "name": "segment_00144.bin",
+                "bytes": 2184560
+              },
+              {
+                "index": 145,
+                "name": "segment_00145.bin",
+                "bytes": 2238704
+              },
+              {
+                "index": 146,
+                "name": "segment_00146.bin",
+                "bytes": 1869284
+              },
+              {
+                "index": 147,
+                "name": "segment_00147.bin",
+                "bytes": 2191516
+              },
+              {
+                "index": 148,
+                "name": "segment_00148.bin",
+                "bytes": 2233064
+              },
+              {
+                "index": 149,
+                "name": "segment_00149.bin",
+                "bytes": 1911020
+              },
+              {
+                "index": 150,
+                "name": "segment_00150.bin",
+                "bytes": 1814388
+              }
+            ],
+            "atomic_replace": true
+          },
+          "merge": {
+            "attempted": true,
+            "status": "MERGED_VERIFIED",
+            "input_part_count": 150,
+            "output_bytes": 319915276,
+            "output_signature_valid": true,
+            "source_segments_preserved_on_failure": true
+          },
+          "media_probe": {
+            "tool": "ffprobe",
+            "status": "NOT_AVAILABLE"
+          },
+          "playability_validation": "UNCONFIRMED",
+          "whole_file_playback_tested": false,
+          "source_segments_preserved": false,
+          "temporary_files_cleanup": {
+            "status": "CLEANED_AFTER_BASIC_VALIDATION",
+            "directory": "G:\\VideoInspector_V3_V55\\VideoInspector_V3_V55\\downloads\\analysis_20261221_144455_62f2fa10\\mimitv21.com\\욕망의 덫 - 무료 영화 드라마 예능 애니 OTT _001_b8b4310e\\segments_tmp",
+            "validation_level": "ALL_SEGMENTS_NONEMPTY_AND_CONTAINER_SIGNATURE",
+            "ffprobe_available": false,
+            "human_playback_tested": false,
+            "note": "구조적 기본 검증은 통과했으나 ffprobe/실제 재생 검증은 수행되지 않았습니다."
+          },
+          "validation_warning": "세그먼트 및 컨테이너 기본 검증 통과. ffprobe와 실제 재생 검증은 미실시.",
+          "elapsed_seconds": 42.16
+        }
+      },
+      "verdict": "DOWNLOAD_SUCCESS"
+    }
+  ],
+  "status": "DOWNLOAD_SUCCESS",
+  "finished_at_utc": "2026-12-21T05:47:08.164486+00:00"
+}
