@@ -1,0 +1,188 @@
+{
+  "session_id": "9586ee1b03cc4f9aabcdcb4601bc5fbb",
+  "lossless_raw_events": true,
+  "aggregation_or_drop_in_raw_stream": false,
+  "chunking_enabled": true,
+  "max_bytes": 614400,
+  "max_events": 0,
+  "chunk_size_policy": "614400 byte limit; max_events disabled by default",
+  "total_chunks": 1,
+  "total_events": 2076,
+  "root_event_count": 9,
+  "page_attributed_event_count": 2067,
+  "root_stream_contains_page_event_copies": false,
+  "site_page_event_files": {
+    "tvroom53.org": {
+      "root__1069305108": [
+        "sites\\tvroom53.org\\root__1069305108\\events_0001.jsonl"
+      ],
+      "video__fc54da391d": [
+        "sites\\tvroom53.org\\video__fc54da391d\\events_0001.jsonl"
+      ],
+      "video__998945e017": [
+        "sites\\tvroom53.org\\video__998945e017\\events_0001.jsonl"
+      ],
+      "video_-2026_08__8c6fa38d99": [
+        "sites\\tvroom53.org\\video_-2026_08__8c6fa38d99\\events_0001.jsonl",
+        "sites\\tvroom53.org\\video_-2026_08__8c6fa38d99\\events_0002.jsonl"
+      ],
+      "video_-2026_06__acc6456b72": [
+        "sites\\tvroom53.org\\video_-2026_06__acc6456b72\\events_0001.jsonl",
+        "sites\\tvroom53.org\\video_-2026_06__acc6456b72\\events_0002.jsonl",
+        "sites\\tvroom53.org\\video_-2026_06__acc6456b72\\events_0003.jsonl",
+        "sites\\tvroom53.org\\video_-2026_06__acc6456b72\\events_0004.jsonl",
+        "sites\\tvroom53.org\\video_-2026_06__acc6456b72\\events_0005.jsonl"
+      ]
+    }
+  },
+  "site_page_event_chunks": {
+    "tvroom53.org": {
+      "root__1069305108": {
+        "page_url": "https://tvroom53.org/",
+        "chunks": [
+          "sites\\tvroom53.org\\root__1069305108\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\tvroom53.org\\root__1069305108\\events_0001.jsonl",
+            "first_sequence": 2,
+            "last_sequence": 73,
+            "event_count": 69,
+            "bytes": 220495
+          }
+        ],
+        "total_events": 69,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "video__fc54da391d": {
+        "page_url": "https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88",
+        "chunks": [
+          "sites\\tvroom53.org\\video__fc54da391d\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\tvroom53.org\\video__fc54da391d\\events_0001.jsonl",
+            "first_sequence": 72,
+            "last_sequence": 373,
+            "event_count": 301,
+            "bytes": 466588
+          }
+        ],
+        "total_events": 301,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "video__998945e017": {
+        "page_url": "https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%EC%8B%9C%EA%B0%84%EC%88%9C",
+        "chunks": [
+          "sites\\tvroom53.org\\video__998945e017\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\tvroom53.org\\video__998945e017\\events_0001.jsonl",
+            "first_sequence": 374,
+            "last_sequence": 696,
+            "event_count": 323,
+            "bytes": 556712
+          }
+        ],
+        "total_events": 323,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "video_-2026_08__8c6fa38d99": {
+        "page_url": "https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C08%ED%9A%8C",
+        "chunks": [
+          "sites\\tvroom53.org\\video_-2026_08__8c6fa38d99\\events_0001.jsonl",
+          "sites\\tvroom53.org\\video_-2026_08__8c6fa38d99\\events_0002.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\tvroom53.org\\video_-2026_08__8c6fa38d99\\events_0001.jsonl",
+            "first_sequence": 697,
+            "last_sequence": 1015,
+            "event_count": 319,
+            "bytes": 614140
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-2026_08__8c6fa38d99\\events_0002.jsonl",
+            "first_sequence": 1016,
+            "last_sequence": 1469,
+            "event_count": 37,
+            "bytes": 103089
+          }
+        ],
+        "total_events": 356,
+        "total_chunks": 2,
+        "max_bytes": 614400,
+        "max_events": 0
+      },
+      "video_-2026_06__acc6456b72": {
+        "page_url": "https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C06%ED%9A%8C",
+        "chunks": [
+          "sites\\tvroom53.org\\video_-2026_06__acc6456b72\\events_0001.jsonl",
+          "sites\\tvroom53.org\\video_-2026_06__acc6456b72\\events_0002.jsonl",
+          "sites\\tvroom53.org\\video_-2026_06__acc6456b72\\events_0003.jsonl",
+          "sites\\tvroom53.org\\video_-2026_06__acc6456b72\\events_0004.jsonl",
+          "sites\\tvroom53.org\\video_-2026_06__acc6456b72\\events_0005.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\tvroom53.org\\video_-2026_06__acc6456b72\\events_0001.jsonl",
+            "first_sequence": 1052,
+            "last_sequence": 1380,
+            "event_count": 329,
+            "bytes": 572258
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-2026_06__acc6456b72\\events_0002.jsonl",
+            "first_sequence": 1381,
+            "last_sequence": 1650,
+            "event_count": 269,
+            "bytes": 614017
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-2026_06__acc6456b72\\events_0003.jsonl",
+            "first_sequence": 1651,
+            "last_sequence": 1882,
+            "event_count": 232,
+            "bytes": 613369
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-2026_06__acc6456b72\\events_0004.jsonl",
+            "first_sequence": 1883,
+            "last_sequence": 2020,
+            "event_count": 138,
+            "bytes": 614391
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-2026_06__acc6456b72\\events_0005.jsonl",
+            "first_sequence": 2021,
+            "last_sequence": 2070,
+            "event_count": 50,
+            "bytes": 320102
+          }
+        ],
+        "total_events": 1018,
+        "total_chunks": 5,
+        "max_bytes": 614400,
+        "max_events": 0
+      }
+    }
+  },
+  "chunks": [
+    {
+      "file": "events_0001.jsonl",
+      "first_sequence": 1,
+      "last_sequence": 2076,
+      "event_count": 9,
+      "bytes": 2420
+    }
+  ],
+  "storage_close_errors": [],
+  "storage_close_verified": true
+}

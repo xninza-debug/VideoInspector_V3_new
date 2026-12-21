@@ -1,0 +1,2079 @@
+================================================================
+          VideoInspector V3
+ Baseline: V54 + leftover .bin auto-merge + HLS/DASH resume + DASH video/audio join
+ Browser Observation & Collection Audit
+================================================================
+
+CDP endpoint 확인: http://127.0.0.1:9222
+브라우저: Chrome/161.0.8219.4
+
+현재 Chrome Beta 대상:
+  [1] 최신 무료 영화·드라마·예능·애니 다시보기 - 티비룸 | 
+
+연결 및 관찰을 시작했습니다.
+분석할 사이트는 수집기 실행 전에 Chrome Beta에서 열어 두세요.
+영상 재생을 시작하면 실제 네트워크 이벤트를 기준으로 후보 상태가 갱신됩니다.
+20초 고정 재생이나 자동 종료 조건은 없습니다. 필요한 만큼 관찰한 뒤 Enter로 종료하세요.
+초기 페이지 접근 전 네트워크 요청은 기록되지 않으며, 현재 페이지/플레이어 상태부터 관찰합니다.
+광고 탭은 자동으로 닫지 않습니다. 필요한 관찰 후 Enter로 수집을 종료하세요.
+수집 중 CMD에 이벤트 수·증가 속도·저장 용량·이벤트 유형이 표시됩니다.
+탭 관찰: 사이트가 직접 연 탭만 관찰합니다. V3는 새 탭을 만들거나 이동시키지 않습니다.
+
+수집 중입니다. Enter를 누르면 현재 세션을 종료합니다: [2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[90;1m STATUS: NO CANDIDATE [0m
+ 판정 근거: No manifest or media request candidate observed yet
+ 네트워크 REQ=1 RESP=0 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:00
+전체 이벤트        : 6
+이벤트 증가 속도   : 0.0 events/sec
+누적 저장 용량     : 3.7 KB
+  페이지 이벤트    : 3 / 2.9 KB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+  BROWSER_CONNECTED                          1
+  NETWORK_REQUEST                            1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom53.org | 3 events | 2.9 KB
+    https://tvroom53.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[90;1m STATUS: NO CANDIDATE [0m
+ 판정 근거: No manifest or media request candidate observed yet
+ 네트워크 REQ=3 RESP=2 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:01
+전체 이벤트        : 23
+이벤트 증가 속도   : 11.2 events/sec
+누적 저장 용량     : 48.7 KB
+  페이지 이벤트    : 20 / 47.9 KB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                               4
+  NETWORK_REQUEST                            3
+  PAGE_FOCUS_CHANGED                         3
+  PLAYER_OBSERVATION                         2
+  NETWORK_RESPONSE                           2
+  NETWORK_REQUEST_FINISHED                   2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+  BROWSER_CONNECTED                          1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom53.org | 20 events | 47.9 KB
+    https://tvroom53.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[90;1m STATUS: NO CANDIDATE [0m
+ 판정 근거: No manifest or media request candidate observed yet
+ 네트워크 REQ=4 RESP=4 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:03
+전체 이벤트        : 32
+이벤트 증가 속도   : 5.8 events/sec
+누적 저장 용량     : 56.7 KB
+  페이지 이벤트    : 29 / 55.9 KB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                               6
+  PAGE_FOCUS_CHANGED                         5
+  NETWORK_REQUEST                            4
+  NETWORK_RESPONSE                           4
+  NETWORK_REQUEST_FINISHED                   4
+  PLAYER_OBSERVATION                         2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+  BROWSER_CONNECTED                          1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom53.org | 29 events | 55.9 KB
+    https://tvroom53.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[90;1m STATUS: NO CANDIDATE [0m
+ 판정 근거: No manifest or media request candidate observed yet
+ 네트워크 REQ=5 RESP=4 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:04
+전체 이벤트        : 42
+이벤트 증가 속도   : 6.7 events/sec
+누적 저장 용량     : 94.0 KB
+  페이지 이벤트    : 39 / 93.2 KB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                              10
+  PAGE_FOCUS_CHANGED                         9
+  NETWORK_REQUEST                            5
+  NETWORK_RESPONSE                           4
+  NETWORK_REQUEST_FINISHED                   4
+  PLAYER_OBSERVATION                         3
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+  BROWSER_CONNECTED                          1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom53.org | 39 events | 93.2 KB
+    https://tvroom53.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[90;1m STATUS: NO CANDIDATE [0m
+ 판정 근거: No manifest or media request candidate observed yet
+ 네트워크 REQ=6 RESP=6 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:06
+전체 이벤트        : 52
+이벤트 증가 속도   : 6.7 events/sec
+누적 저장 용량     : 134.7 KB
+  페이지 이벤트    : 49 / 133.9 KB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                              12
+  PAGE_FOCUS_CHANGED                        11
+  NETWORK_REQUEST                            6
+  NETWORK_RESPONSE                           6
+  NETWORK_REQUEST_FINISHED                   6
+  PLAYER_OBSERVATION                         4
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+  BROWSER_CONNECTED                          1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom53.org | 49 events | 133.9 KB
+    https://tvroom53.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[90;1m STATUS: NO CANDIDATE [0m
+ 판정 근거: No manifest or media request candidate observed yet
+ 네트워크 REQ=7 RESP=7 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:07
+전체 이벤트        : 65
+이벤트 증가 속도   : 8.2 events/sec
+누적 저장 용량     : 207.3 KB
+  페이지 이벤트    : 62 / 206.5 KB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                              16
+  PAGE_FOCUS_CHANGED                        15
+  NETWORK_REQUEST                            7
+  NETWORK_RESPONSE                           7
+  NETWORK_REQUEST_FINISHED                   7
+  PLAYER_OBSERVATION                         6
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+  BROWSER_CONNECTED                          1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom53.org | 62 events | 206.5 KB
+    https://tvroom53.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=9 RESP=85 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:10
+전체 이벤트        : 230
+이벤트 증가 속도   : 58.5 events/sec
+누적 저장 용량     : 441.4 KB
+  페이지 이벤트    : 227 / 440.6 KB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_RESPONSE                          85
+  NETWORK_REQUEST_FINISHED                  84
+  PLAYER_STATE                              17
+  PAGE_FOCUS_CHANGED                        16
+  NETWORK_REQUEST                            9
+  PLAYER_OBSERVATION                         7
+  PLAYER_FRAME_NAVIGATION_SKIPPED            2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom53.org | 158 events | 225.2 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom53.org | 69 events | 215.3 KB
+    https://tvroom53.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=105 RESP=105 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:12
+전체 이벤트        : 371
+이벤트 증가 속도   : 89.1 events/sec
+누적 저장 용량     : 667.1 KB
+  페이지 이벤트    : 368 / 666.3 KB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          105
+  NETWORK_RESPONSE                         105
+  NETWORK_REQUEST_FINISHED                 105
+  PLAYER_STATE                              19
+  PAGE_FOCUS_CHANGED                        16
+  PLAYER_OBSERVATION                         7
+  PLAYER_FRAME_NAVIGATION_SKIPPED            2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom53.org | 299 events | 450.9 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom53.org | 69 events | 215.3 KB
+    https://tvroom53.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=106 RESP=187 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:13
+전체 이벤트        : 539
+이벤트 증가 속도   : 91.1 events/sec
+누적 저장 용량     : 934.1 KB
+  페이지 이벤트    : 536 / 933.3 KB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_RESPONSE                         187
+  NETWORK_REQUEST_FINISHED                 186
+  NETWORK_REQUEST                          106
+  PLAYER_STATE                              20
+  PAGE_FOCUS_CHANGED                        16
+  PLAYER_OBSERVATION                         8
+  PLAYER_FRAME_NAVIGATION_SKIPPED            2
+  FRAME_NAVIGATED                            2
+  MEDIA_RESPONSE_HTTP_2XX                    2
+  SESSION_START                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom53.org | 301 events | 455.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom53.org | 166 events | 262.4 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  tvroom53.org | 69 events | 215.3 KB
+    https://tvroom53.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=211 RESP=211 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:15
+전체 이벤트        : 696
+이벤트 증가 속도   : 83.3 events/sec
+누적 저장 용량     : 1.2 MB
+  페이지 이벤트    : 693 / 1.2 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          211
+  NETWORK_RESPONSE                         211
+  NETWORK_REQUEST_FINISHED                 210
+  PLAYER_STATE                              21
+  PAGE_FOCUS_CHANGED                        16
+  PLAYER_OBSERVATION                         8
+  PLAYER_FRAME_NAVIGATION_SKIPPED            3
+  FRAME_NAVIGATED                            2
+  MEDIA_RESPONSE_HTTP_2XX                    2
+  PAGE_DOMCONTENTLOADED                      2
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom53.org | 323 events | 543.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  tvroom53.org | 301 events | 455.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom53.org | 69 events | 215.3 KB
+    https://tvroom53.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=211 RESP=303 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:17
+전체 이벤트        : 890
+이벤트 증가 속도   : 107.2 events/sec
+누적 저장 용량     : 1.5 MB
+  페이지 이벤트    : 887 / 1.5 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_RESPONSE                         303
+  NETWORK_REQUEST_FINISHED                 302
+  NETWORK_REQUEST                          211
+  PLAYER_STATE                              23
+  PAGE_FOCUS_CHANGED                        17
+  PLAYER_OBSERVATION                        10
+  FRAME_NAVIGATED                            4
+  PLAYER_FRAME_NAVIGATION_SKIPPED            3
+  MEDIA_RESPONSE_HTTP_2XX                    3
+  PAGE_DOMCONTENTLOADED                      3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom53.org | 323 events | 543.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  tvroom53.org | 301 events | 455.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom53.org | 194 events | 309.3 KB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C08%ED%...
+  tvroom53.org | 69 events | 215.3 KB
+    https://tvroom53.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=320 RESP=320 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=1
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:19
+전체 이벤트        : 1,048
+이벤트 증가 속도   : 104.9 events/sec
+누적 저장 용량     : 1.9 MB
+  페이지 이벤트    : 1,045 / 1.9 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          320
+  NETWORK_RESPONSE                         320
+  NETWORK_REQUEST_FINISHED                 319
+  PLAYER_STATE                              27
+  PAGE_FOCUS_CHANGED                        21
+  PLAYER_OBSERVATION                        13
+  FRAME_NAVIGATED                            4
+  PLAYER_FRAME_NAVIGATION_SKIPPED            3
+  MEDIA_RESPONSE_HTTP_2XX                    3
+  PAGE_DOMCONTENTLOADED                      3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom53.org | 352 events | 694.2 KB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C08%ED%...
+  tvroom53.org | 323 events | 543.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  tvroom53.org | 301 events | 455.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom53.org | 69 events | 215.3 KB
+    https://tvroom53.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=404 RESP=406 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=1
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:23
+전체 이벤트        : 1,312
+이벤트 증가 속도   : 59.6 events/sec
+누적 저장 용량     : 2.3 MB
+  페이지 이벤트    : 1,309 / 2.3 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_RESPONSE                         406
+  NETWORK_REQUEST                          404
+  NETWORK_REQUEST_FINISHED                 402
+  PLAYER_STATE                              28
+  PAGE_FOCUS_CHANGED                        23
+  PLAYER_OBSERVATION                        15
+  FRAME_NAVIGATED                            6
+  MEDIA_RESPONSE_HTTP_2XX                    4
+  PAGE_DOMCONTENTLOADED                      4
+  PLAYER_FRAME_NAVIGATION_SKIPPED            3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom53.org | 355 events | 699.9 KB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C08%ED%...
+  tvroom53.org | 323 events | 543.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  tvroom53.org | 301 events | 455.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom53.org | 261 events | 418.7 KB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C06%ED%...
+  tvroom53.org | 69 events | 215.3 KB
+    https://tvroom53.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=433 RESP=433 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=2
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:25
+전체 이벤트        : 1,410
+이벤트 증가 속도   : 63.2 events/sec
+누적 저장 용량     : 2.5 MB
+  페이지 이벤트    : 1,407 / 2.5 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          433
+  NETWORK_RESPONSE                         433
+  NETWORK_REQUEST_FINISHED                 430
+  PLAYER_STATE                              32
+  PAGE_FOCUS_CHANGED                        26
+  PLAYER_OBSERVATION                        18
+  FRAME_NAVIGATED                            6
+  MEDIA_RESPONSE_HTTP_2XX                    4
+  PAGE_DOMCONTENTLOADED                      4
+  PAGE_LOAD                                  4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom53.org | 355 events | 699.9 KB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C08%ED%...
+  tvroom53.org | 359 events | 680.5 KB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C06%ED%...
+  tvroom53.org | 323 events | 543.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  tvroom53.org | 301 events | 455.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom53.org | 69 events | 215.3 KB
+    https://tvroom53.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=437 RESP=437 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=2
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:26
+전체 이벤트        : 1,426
+이벤트 증가 속도   : 10.2 events/sec
+누적 저장 용량     : 2.6 MB
+  페이지 이벤트    : 1,423 / 2.6 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          437
+  NETWORK_RESPONSE                         437
+  NETWORK_REQUEST_FINISHED                 435
+  PLAYER_STATE                              33
+  PAGE_FOCUS_CHANGED                        26
+  PLAYER_OBSERVATION                        19
+  FRAME_NAVIGATED                            6
+  MEDIA_RESPONSE_HTTP_2XX                    4
+  PAGE_DOMCONTENTLOADED                      4
+  PAGE_LOAD                                  4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom53.org | 375 events | 720.7 KB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C06%ED%...
+  tvroom53.org | 355 events | 699.9 KB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C08%ED%...
+  tvroom53.org | 323 events | 543.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  tvroom53.org | 301 events | 455.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom53.org | 69 events | 215.3 KB
+    https://tvroom53.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=444 RESP=444 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=2
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:28
+전체 이벤트        : 1,452
+이벤트 증가 속도   : 16.3 events/sec
+누적 저장 용량     : 2.7 MB
+  페이지 이벤트    : 1,449 / 2.7 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          444
+  NETWORK_RESPONSE                         444
+  NETWORK_REQUEST_FINISHED                 441
+  PLAYER_STATE                              35
+  PAGE_FOCUS_CHANGED                        26
+  PLAYER_OBSERVATION                        21
+  FRAME_NAVIGATED                            6
+  MEDIA_RESPONSE_HTTP_2XX                    4
+  PAGE_DOMCONTENTLOADED                      4
+  PAGE_LOAD                                  4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom53.org | 401 events | 803.6 KB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C06%ED%...
+  tvroom53.org | 355 events | 699.9 KB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C08%ED%...
+  tvroom53.org | 323 events | 543.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  tvroom53.org | 301 events | 455.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom53.org | 69 events | 215.3 KB
+    https://tvroom53.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=446 RESP=446 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=2
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:29
+전체 이벤트        : 1,462
+이벤트 증가 속도   : 6.5 events/sec
+누적 저장 용량     : 2.7 MB
+  페이지 이벤트    : 1,459 / 2.7 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          446
+  NETWORK_RESPONSE                         446
+  NETWORK_REQUEST_FINISHED                 444
+  PLAYER_STATE                              36
+  PAGE_FOCUS_CHANGED                        26
+  PLAYER_OBSERVATION                        22
+  FRAME_NAVIGATED                            6
+  MEDIA_RESPONSE_HTTP_2XX                    4
+  PAGE_DOMCONTENTLOADED                      4
+  PAGE_LOAD                                  4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom53.org | 411 events | 837.6 KB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C06%ED%...
+  tvroom53.org | 355 events | 699.9 KB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C08%ED%...
+  tvroom53.org | 323 events | 543.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  tvroom53.org | 301 events | 455.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom53.org | 69 events | 215.3 KB
+    https://tvroom53.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=446 RESP=446 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=2
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:31
+전체 이벤트        : 1,468
+이벤트 증가 속도   : 3.8 events/sec
+누적 저장 용량     : 2.7 MB
+  페이지 이벤트    : 1,465 / 2.7 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          446
+  NETWORK_RESPONSE                         446
+  NETWORK_REQUEST_FINISHED                 444
+  PLAYER_STATE                              38
+  PAGE_FOCUS_CHANGED                        26
+  PLAYER_OBSERVATION                        24
+  FRAME_NAVIGATED                            6
+  PLAYER_PLAYING                             6
+  MEDIA_RESPONSE_HTTP_2XX                    4
+  PAGE_DOMCONTENTLOADED                      4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom53.org | 417 events | 876.1 KB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C06%ED%...
+  tvroom53.org | 355 events | 699.9 KB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C08%ED%...
+  tvroom53.org | 323 events | 543.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  tvroom53.org | 301 events | 455.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom53.org | 69 events | 215.3 KB
+    https://tvroom53.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=448 RESP=448 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=2
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:33
+전체 이벤트        : 1,477
+이벤트 증가 속도   : 5.0 events/sec
+누적 저장 용량     : 2.8 MB
+  페이지 이벤트    : 1,474 / 2.8 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          448
+  NETWORK_RESPONSE                         448
+  NETWORK_REQUEST_FINISHED                 445
+  PLAYER_STATE                              39
+  PAGE_FOCUS_CHANGED                        26
+  PLAYER_OBSERVATION                        25
+  PLAYER_PLAYING                             7
+  FRAME_NAVIGATED                            6
+  MEDIA_RESPONSE_HTTP_2XX                    4
+  PAGE_DOMCONTENTLOADED                      4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom53.org | 425 events | 907.0 KB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C06%ED%...
+  tvroom53.org | 356 events | 700.4 KB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C08%ED%...
+  tvroom53.org | 323 events | 543.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  tvroom53.org | 301 events | 455.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom53.org | 69 events | 215.3 KB
+    https://tvroom53.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=491 RESP=554 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=2
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:34
+전체 이벤트        : 1,745
+이벤트 증가 속도   : 172.2 events/sec
+누적 저장 용량     : 3.2 MB
+  페이지 이벤트    : 1,742 / 3.2 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_RESPONSE                         554
+  NETWORK_REQUEST_FINISHED                 552
+  NETWORK_REQUEST                          491
+  PLAYER_STATE                              41
+  PLAYER_OBSERVATION                        27
+  PAGE_FOCUS_CHANGED                        27
+  FRAME_NAVIGATED                            8
+  PLAYER_PLAYING                             7
+  MEDIA_RESPONSE_HTTP_2XX                    5
+  PAGE_DOMCONTENTLOADED                      5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom53.org | 693 events | 1.3 MB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C06%ED%...
+  tvroom53.org | 356 events | 700.4 KB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C08%ED%...
+  tvroom53.org | 323 events | 543.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  tvroom53.org | 301 events | 455.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom53.org | 69 events | 215.3 KB
+    https://tvroom53.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=559 RESP=559 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=3
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:36
+전체 이벤트        : 1,833
+이벤트 증가 속도   : 56.5 events/sec
+누적 저장 용량     : 3.4 MB
+  페이지 이벤트    : 1,830 / 3.4 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          559
+  NETWORK_RESPONSE                         559
+  NETWORK_REQUEST_FINISHED                 556
+  PLAYER_STATE                              43
+  PAGE_FOCUS_CHANGED                        30
+  PLAYER_OBSERVATION                        29
+  FRAME_NAVIGATED                            8
+  PLAYER_PLAYING                             8
+  MEDIA_RESPONSE_HTTP_2XX                    5
+  PAGE_DOMCONTENTLOADED                      5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom53.org | 781 events | 1.6 MB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C06%ED%...
+  tvroom53.org | 356 events | 700.4 KB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C08%ED%...
+  tvroom53.org | 323 events | 543.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  tvroom53.org | 301 events | 455.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom53.org | 69 events | 215.3 KB
+    https://tvroom53.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=562 RESP=562 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=3
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:37
+전체 이벤트        : 1,845
+이벤트 증가 속도   : 7.7 events/sec
+누적 저장 용량     : 3.5 MB
+  페이지 이벤트    : 1,842 / 3.5 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          562
+  NETWORK_RESPONSE                         562
+  NETWORK_REQUEST_FINISHED                 558
+  PLAYER_STATE                              44
+  PLAYER_OBSERVATION                        30
+  PAGE_FOCUS_CHANGED                        30
+  PLAYER_PLAYING                             9
+  FRAME_NAVIGATED                            8
+  MEDIA_RESPONSE_HTTP_2XX                    5
+  PAGE_DOMCONTENTLOADED                      5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom53.org | 793 events | 1.6 MB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C06%ED%...
+  tvroom53.org | 356 events | 700.4 KB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C08%ED%...
+  tvroom53.org | 323 events | 543.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  tvroom53.org | 301 events | 455.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom53.org | 69 events | 215.3 KB
+    https://tvroom53.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=568 RESP=568 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=3
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:39
+전체 이벤트        : 1,869
+이벤트 증가 속도   : 15.7 events/sec
+누적 저장 용량     : 3.5 MB
+  페이지 이벤트    : 1,866 / 3.5 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          568
+  NETWORK_RESPONSE                         568
+  NETWORK_REQUEST_FINISHED                 564
+  PLAYER_STATE                              46
+  PLAYER_OBSERVATION                        32
+  PAGE_FOCUS_CHANGED                        30
+  PLAYER_PLAYING                            11
+  FRAME_NAVIGATED                            8
+  MEDIA_RESPONSE_HTTP_2XX                    5
+  PAGE_DOMCONTENTLOADED                      5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom53.org | 817 events | 1.7 MB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C06%ED%...
+  tvroom53.org | 356 events | 700.4 KB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C08%ED%...
+  tvroom53.org | 323 events | 543.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  tvroom53.org | 301 events | 455.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom53.org | 69 events | 215.3 KB
+    https://tvroom53.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=569 RESP=569 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=3
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:40
+전체 이벤트        : 1,876
+이벤트 증가 속도   : 4.5 events/sec
+누적 저장 용량     : 3.6 MB
+  페이지 이벤트    : 1,873 / 3.6 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          569
+  NETWORK_RESPONSE                         569
+  NETWORK_REQUEST_FINISHED                 566
+  PLAYER_STATE                              47
+  PLAYER_OBSERVATION                        33
+  PAGE_FOCUS_CHANGED                        30
+  PLAYER_PLAYING                            12
+  FRAME_NAVIGATED                            8
+  MEDIA_RESPONSE_HTTP_2XX                    5
+  PAGE_DOMCONTENTLOADED                      5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom53.org | 824 events | 1.7 MB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C06%ED%...
+  tvroom53.org | 356 events | 700.4 KB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C08%ED%...
+  tvroom53.org | 323 events | 543.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  tvroom53.org | 301 events | 455.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom53.org | 69 events | 215.3 KB
+    https://tvroom53.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=575 RESP=575 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=3
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:42
+전체 이벤트        : 1,899
+이벤트 증가 속도   : 14.8 events/sec
+누적 저장 용량     : 3.6 MB
+  페이지 이벤트    : 1,896 / 3.6 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          575
+  NETWORK_RESPONSE                         575
+  NETWORK_REQUEST_FINISHED                 571
+  PLAYER_STATE                              49
+  PLAYER_OBSERVATION                        35
+  PAGE_FOCUS_CHANGED                        30
+  PLAYER_PLAYING                            13
+  FRAME_NAVIGATED                            8
+  MEDIA_RESPONSE_HTTP_2XX                    5
+  PAGE_DOMCONTENTLOADED                      5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom53.org | 847 events | 1.8 MB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C06%ED%...
+  tvroom53.org | 356 events | 700.4 KB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C08%ED%...
+  tvroom53.org | 323 events | 543.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  tvroom53.org | 301 events | 455.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom53.org | 69 events | 215.3 KB
+    https://tvroom53.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=580 RESP=579 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=3
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:44
+전체 이벤트        : 1,916
+이벤트 증가 속도   : 10.7 events/sec
+누적 저장 용량     : 3.7 MB
+  페이지 이벤트    : 1,913 / 3.7 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          580
+  NETWORK_RESPONSE                         579
+  NETWORK_REQUEST_FINISHED                 576
+  PLAYER_STATE                              50
+  PLAYER_OBSERVATION                        36
+  PAGE_FOCUS_CHANGED                        30
+  PLAYER_PLAYING                            13
+  FRAME_NAVIGATED                            8
+  MEDIA_RESPONSE_HTTP_2XX                    5
+  PAGE_DOMCONTENTLOADED                      5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom53.org | 864 events | 1.8 MB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C06%ED%...
+  tvroom53.org | 356 events | 700.4 KB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C08%ED%...
+  tvroom53.org | 323 events | 543.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  tvroom53.org | 301 events | 455.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom53.org | 69 events | 215.3 KB
+    https://tvroom53.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=583 RESP=583 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=3
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:45
+전체 이벤트        : 1,933
+이벤트 증가 속도   : 11.2 events/sec
+누적 저장 용량     : 3.7 MB
+  페이지 이벤트    : 1,930 / 3.7 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          583
+  NETWORK_RESPONSE                         583
+  NETWORK_REQUEST_FINISHED                 580
+  PLAYER_STATE                              52
+  PLAYER_OBSERVATION                        38
+  PAGE_FOCUS_CHANGED                        30
+  PLAYER_PLAYING                            15
+  FRAME_NAVIGATED                            8
+  MEDIA_RESPONSE_HTTP_2XX                    5
+  PAGE_DOMCONTENTLOADED                      5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom53.org | 881 events | 1.9 MB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C06%ED%...
+  tvroom53.org | 356 events | 700.4 KB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C08%ED%...
+  tvroom53.org | 323 events | 543.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  tvroom53.org | 301 events | 455.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom53.org | 69 events | 215.3 KB
+    https://tvroom53.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=589 RESP=588 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=3
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:47
+전체 이벤트        : 1,952
+이벤트 증가 속도   : 11.9 events/sec
+누적 저장 용량     : 3.8 MB
+  페이지 이벤트    : 1,949 / 3.8 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          589
+  NETWORK_RESPONSE                         588
+  NETWORK_REQUEST_FINISHED                 585
+  PLAYER_STATE                              53
+  PLAYER_OBSERVATION                        39
+  PAGE_FOCUS_CHANGED                        30
+  PLAYER_PLAYING                            15
+  FRAME_NAVIGATED                            8
+  MEDIA_RESPONSE_HTTP_2XX                    5
+  PAGE_DOMCONTENTLOADED                      5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom53.org | 900 events | 1.9 MB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C06%ED%...
+  tvroom53.org | 356 events | 700.4 KB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C08%ED%...
+  tvroom53.org | 323 events | 543.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  tvroom53.org | 301 events | 455.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom53.org | 69 events | 215.3 KB
+    https://tvroom53.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=591 RESP=591 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=3
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:48
+전체 이벤트        : 1,966
+이벤트 증가 속도   : 9.1 events/sec
+누적 저장 용량     : 3.9 MB
+  페이지 이벤트    : 1,963 / 3.9 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          591
+  NETWORK_RESPONSE                         591
+  NETWORK_REQUEST_FINISHED                 588
+  PLAYER_STATE                              55
+  PLAYER_OBSERVATION                        41
+  PAGE_FOCUS_CHANGED                        30
+  PLAYER_PLAYING                            17
+  FRAME_NAVIGATED                            8
+  MEDIA_RESPONSE_HTTP_2XX                    5
+  PAGE_DOMCONTENTLOADED                      5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom53.org | 914 events | 2.0 MB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C06%ED%...
+  tvroom53.org | 356 events | 700.4 KB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C08%ED%...
+  tvroom53.org | 323 events | 543.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  tvroom53.org | 301 events | 455.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom53.org | 69 events | 215.3 KB
+    https://tvroom53.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=591 RESP=591 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=3
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:50
+전체 이벤트        : 1,970
+이벤트 증가 속도   : 2.7 events/sec
+누적 저장 용량     : 3.9 MB
+  페이지 이벤트    : 1,967 / 3.9 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          591
+  NETWORK_RESPONSE                         591
+  NETWORK_REQUEST_FINISHED                 588
+  PLAYER_STATE                              56
+  PLAYER_OBSERVATION                        42
+  PAGE_FOCUS_CHANGED                        30
+  PLAYER_PLAYING                            18
+  FRAME_NAVIGATED                            8
+  MEDIA_RESPONSE_HTTP_2XX                    5
+  PAGE_DOMCONTENTLOADED                      5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom53.org | 918 events | 2.0 MB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C06%ED%...
+  tvroom53.org | 356 events | 700.4 KB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C08%ED%...
+  tvroom53.org | 323 events | 543.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  tvroom53.org | 301 events | 455.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom53.org | 69 events | 215.3 KB
+    https://tvroom53.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=591 RESP=591 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=3
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:51
+전체 이벤트        : 1,976
+이벤트 증가 속도   : 3.8 events/sec
+누적 저장 용량     : 3.9 MB
+  페이지 이벤트    : 1,973 / 3.9 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          591
+  NETWORK_RESPONSE                         591
+  NETWORK_REQUEST_FINISHED                 588
+  PLAYER_STATE                              58
+  PLAYER_OBSERVATION                        44
+  PAGE_FOCUS_CHANGED                        30
+  PLAYER_PLAYING                            20
+  FRAME_NAVIGATED                            8
+  MEDIA_RESPONSE_HTTP_2XX                    5
+  PAGE_DOMCONTENTLOADED                      5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom53.org | 924 events | 2.0 MB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C06%ED%...
+  tvroom53.org | 356 events | 700.4 KB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C08%ED%...
+  tvroom53.org | 323 events | 543.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  tvroom53.org | 301 events | 455.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom53.org | 69 events | 215.3 KB
+    https://tvroom53.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=591 RESP=591 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=3
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:53
+전체 이벤트        : 1,979
+이벤트 증가 속도   : 1.9 events/sec
+누적 저장 용량     : 3.9 MB
+  페이지 이벤트    : 1,976 / 3.9 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          591
+  NETWORK_RESPONSE                         591
+  NETWORK_REQUEST_FINISHED                 588
+  PLAYER_STATE                              59
+  PLAYER_OBSERVATION                        45
+  PAGE_FOCUS_CHANGED                        30
+  PLAYER_PLAYING                            21
+  FRAME_NAVIGATED                            8
+  MEDIA_RESPONSE_HTTP_2XX                    5
+  PAGE_DOMCONTENTLOADED                      5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom53.org | 927 events | 2.1 MB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C06%ED%...
+  tvroom53.org | 356 events | 700.4 KB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C08%ED%...
+  tvroom53.org | 323 events | 543.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  tvroom53.org | 301 events | 455.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom53.org | 69 events | 215.3 KB
+    https://tvroom53.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=591 RESP=591 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=3
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:54
+전체 이벤트        : 1,985
+이벤트 증가 속도   : 3.8 events/sec
+누적 저장 용량     : 4.0 MB
+  페이지 이벤트    : 1,982 / 4.0 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          591
+  NETWORK_RESPONSE                         591
+  NETWORK_REQUEST_FINISHED                 588
+  PLAYER_STATE                              61
+  PLAYER_OBSERVATION                        47
+  PAGE_FOCUS_CHANGED                        30
+  PLAYER_PLAYING                            23
+  FRAME_NAVIGATED                            8
+  MEDIA_RESPONSE_HTTP_2XX                    5
+  PAGE_DOMCONTENTLOADED                      5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom53.org | 933 events | 2.1 MB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C06%ED%...
+  tvroom53.org | 356 events | 700.4 KB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C08%ED%...
+  tvroom53.org | 323 events | 543.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  tvroom53.org | 301 events | 455.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom53.org | 69 events | 215.3 KB
+    https://tvroom53.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=592 RESP=592 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=3
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:56
+전체 이벤트        : 1,990
+이벤트 증가 속도   : 3.3 events/sec
+누적 저장 용량     : 4.0 MB
+  페이지 이벤트    : 1,987 / 4.0 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          592
+  NETWORK_RESPONSE                         592
+  NETWORK_REQUEST_FINISHED                 588
+  PLAYER_STATE                              62
+  PLAYER_OBSERVATION                        48
+  PAGE_FOCUS_CHANGED                        30
+  PLAYER_PLAYING                            24
+  FRAME_NAVIGATED                            8
+  MEDIA_RESPONSE_HTTP_2XX                    5
+  PAGE_DOMCONTENTLOADED                      5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom53.org | 938 events | 2.1 MB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C06%ED%...
+  tvroom53.org | 356 events | 700.4 KB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C08%ED%...
+  tvroom53.org | 323 events | 543.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  tvroom53.org | 301 events | 455.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom53.org | 69 events | 215.3 KB
+    https://tvroom53.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=592 RESP=592 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=3
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:57
+전체 이벤트        : 1,997
+이벤트 증가 속도   : 4.7 events/sec
+누적 저장 용량     : 4.0 MB
+  페이지 이벤트    : 1,994 / 4.0 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          592
+  NETWORK_RESPONSE                         592
+  NETWORK_REQUEST_FINISHED                 589
+  PLAYER_STATE                              64
+  PLAYER_OBSERVATION                        50
+  PAGE_FOCUS_CHANGED                        30
+  PLAYER_PLAYING                            26
+  FRAME_NAVIGATED                            8
+  MEDIA_RESPONSE_HTTP_2XX                    5
+  PAGE_DOMCONTENTLOADED                      5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom53.org | 945 events | 2.2 MB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C06%ED%...
+  tvroom53.org | 356 events | 700.4 KB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C08%ED%...
+  tvroom53.org | 323 events | 543.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  tvroom53.org | 301 events | 455.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom53.org | 69 events | 215.3 KB
+    https://tvroom53.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=592 RESP=592 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=3
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:59
+전체 이벤트        : 2,000
+이벤트 증가 속도   : 1.9 events/sec
+누적 저장 용량     : 4.1 MB
+  페이지 이벤트    : 1,997 / 4.1 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          592
+  NETWORK_RESPONSE                         592
+  NETWORK_REQUEST_FINISHED                 589
+  PLAYER_STATE                              65
+  PLAYER_OBSERVATION                        51
+  PAGE_FOCUS_CHANGED                        30
+  PLAYER_PLAYING                            27
+  FRAME_NAVIGATED                            8
+  MEDIA_RESPONSE_HTTP_2XX                    5
+  PAGE_DOMCONTENTLOADED                      5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom53.org | 948 events | 2.2 MB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C06%ED%...
+  tvroom53.org | 356 events | 700.4 KB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C08%ED%...
+  tvroom53.org | 323 events | 543.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  tvroom53.org | 301 events | 455.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom53.org | 69 events | 215.3 KB
+    https://tvroom53.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=592 RESP=592 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=3
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 01:01
+전체 이벤트        : 2,006
+이벤트 증가 속도   : 3.8 events/sec
+누적 저장 용량     : 4.1 MB
+  페이지 이벤트    : 2,003 / 4.1 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          592
+  NETWORK_RESPONSE                         592
+  NETWORK_REQUEST_FINISHED                 589
+  PLAYER_STATE                              67
+  PLAYER_OBSERVATION                        53
+  PAGE_FOCUS_CHANGED                        30
+  PLAYER_PLAYING                            29
+  FRAME_NAVIGATED                            8
+  MEDIA_RESPONSE_HTTP_2XX                    5
+  PAGE_DOMCONTENTLOADED                      5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom53.org | 954 events | 2.2 MB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C06%ED%...
+  tvroom53.org | 356 events | 700.4 KB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C08%ED%...
+  tvroom53.org | 323 events | 543.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  tvroom53.org | 301 events | 455.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom53.org | 69 events | 215.3 KB
+    https://tvroom53.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=593 RESP=593 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=3
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 01:02
+전체 이벤트        : 2,012
+이벤트 증가 속도   : 4.0 events/sec
+누적 저장 용량     : 4.1 MB
+  페이지 이벤트    : 2,009 / 4.1 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          593
+  NETWORK_RESPONSE                         593
+  NETWORK_REQUEST_FINISHED                 590
+  PLAYER_STATE                              68
+  PLAYER_OBSERVATION                        54
+  PAGE_FOCUS_CHANGED                        30
+  PLAYER_PLAYING                            30
+  FRAME_NAVIGATED                            8
+  MEDIA_RESPONSE_HTTP_2XX                    5
+  PAGE_DOMCONTENTLOADED                      5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom53.org | 960 events | 2.2 MB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C06%ED%...
+  tvroom53.org | 356 events | 700.4 KB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C08%ED%...
+  tvroom53.org | 323 events | 543.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  tvroom53.org | 301 events | 455.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom53.org | 69 events | 215.3 KB
+    https://tvroom53.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=593 RESP=593 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=3
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 01:04
+전체 이벤트        : 2,018
+이벤트 증가 속도   : 3.8 events/sec
+누적 저장 용량     : 4.2 MB
+  페이지 이벤트    : 2,015 / 4.2 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          593
+  NETWORK_RESPONSE                         593
+  NETWORK_REQUEST_FINISHED                 590
+  PLAYER_STATE                              70
+  PLAYER_OBSERVATION                        56
+  PLAYER_PLAYING                            32
+  PAGE_FOCUS_CHANGED                        30
+  FRAME_NAVIGATED                            8
+  MEDIA_RESPONSE_HTTP_2XX                    5
+  PAGE_DOMCONTENTLOADED                      5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom53.org | 966 events | 2.3 MB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C06%ED%...
+  tvroom53.org | 356 events | 700.4 KB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C08%ED%...
+  tvroom53.org | 323 events | 543.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  tvroom53.org | 301 events | 455.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom53.org | 69 events | 215.3 KB
+    https://tvroom53.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=593 RESP=593 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=3
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 01:05
+전체 이벤트        : 2,021
+이벤트 증가 속도   : 1.9 events/sec
+누적 저장 용량     : 4.2 MB
+  페이지 이벤트    : 2,018 / 4.2 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          593
+  NETWORK_RESPONSE                         593
+  NETWORK_REQUEST_FINISHED                 590
+  PLAYER_STATE                              71
+  PLAYER_OBSERVATION                        57
+  PLAYER_PLAYING                            33
+  PAGE_FOCUS_CHANGED                        30
+  FRAME_NAVIGATED                            8
+  MEDIA_RESPONSE_HTTP_2XX                    5
+  PAGE_DOMCONTENTLOADED                      5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom53.org | 969 events | 2.3 MB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C06%ED%...
+  tvroom53.org | 356 events | 700.4 KB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C08%ED%...
+  tvroom53.org | 323 events | 543.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  tvroom53.org | 301 events | 455.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom53.org | 69 events | 215.3 KB
+    https://tvroom53.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=593 RESP=593 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=3
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 01:07
+전체 이벤트        : 2,027
+이벤트 증가 속도   : 3.8 events/sec
+누적 저장 용량     : 4.2 MB
+  페이지 이벤트    : 2,024 / 4.2 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          593
+  NETWORK_RESPONSE                         593
+  NETWORK_REQUEST_FINISHED                 590
+  PLAYER_STATE                              73
+  PLAYER_OBSERVATION                        59
+  PLAYER_PLAYING                            35
+  PAGE_FOCUS_CHANGED                        30
+  FRAME_NAVIGATED                            8
+  MEDIA_RESPONSE_HTTP_2XX                    5
+  PAGE_DOMCONTENTLOADED                      5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom53.org | 975 events | 2.3 MB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C06%ED%...
+  tvroom53.org | 356 events | 700.4 KB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C08%ED%...
+  tvroom53.org | 323 events | 543.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  tvroom53.org | 301 events | 455.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom53.org | 69 events | 215.3 KB
+    https://tvroom53.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=593 RESP=593 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=3
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 01:08
+전체 이벤트        : 2,030
+이벤트 증가 속도   : 1.9 events/sec
+누적 저장 용량     : 4.2 MB
+  페이지 이벤트    : 2,027 / 4.2 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          593
+  NETWORK_RESPONSE                         593
+  NETWORK_REQUEST_FINISHED                 590
+  PLAYER_STATE                              74
+  PLAYER_OBSERVATION                        60
+  PLAYER_PLAYING                            36
+  PAGE_FOCUS_CHANGED                        30
+  FRAME_NAVIGATED                            8
+  MEDIA_RESPONSE_HTTP_2XX                    5
+  PAGE_DOMCONTENTLOADED                      5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom53.org | 978 events | 2.4 MB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C06%ED%...
+  tvroom53.org | 356 events | 700.4 KB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C08%ED%...
+  tvroom53.org | 323 events | 543.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  tvroom53.org | 301 events | 455.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom53.org | 69 events | 215.3 KB
+    https://tvroom53.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=593 RESP=593 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=3
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 01:10
+전체 이벤트        : 2,036
+이벤트 증가 속도   : 4.0 events/sec
+누적 저장 용량     : 4.3 MB
+  페이지 이벤트    : 2,033 / 4.3 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          593
+  NETWORK_RESPONSE                         593
+  NETWORK_REQUEST_FINISHED                 590
+  PLAYER_STATE                              76
+  PLAYER_OBSERVATION                        62
+  PLAYER_PLAYING                            38
+  PAGE_FOCUS_CHANGED                        30
+  FRAME_NAVIGATED                            8
+  MEDIA_RESPONSE_HTTP_2XX                    5
+  PAGE_DOMCONTENTLOADED                      5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom53.org | 984 events | 2.4 MB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C06%ED%...
+  tvroom53.org | 356 events | 700.4 KB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C08%ED%...
+  tvroom53.org | 323 events | 543.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  tvroom53.org | 301 events | 455.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom53.org | 69 events | 215.3 KB
+    https://tvroom53.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=593 RESP=593 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=3
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 01:11
+전체 이벤트        : 2,039
+이벤트 증가 속도   : 1.9 events/sec
+누적 저장 용량     : 4.3 MB
+  페이지 이벤트    : 2,036 / 4.3 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          593
+  NETWORK_RESPONSE                         593
+  NETWORK_REQUEST_FINISHED                 590
+  PLAYER_STATE                              77
+  PLAYER_OBSERVATION                        63
+  PLAYER_PLAYING                            39
+  PAGE_FOCUS_CHANGED                        30
+  FRAME_NAVIGATED                            8
+  MEDIA_RESPONSE_HTTP_2XX                    5
+  PAGE_DOMCONTENTLOADED                      5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom53.org | 987 events | 2.4 MB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C06%ED%...
+  tvroom53.org | 356 events | 700.4 KB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C08%ED%...
+  tvroom53.org | 323 events | 543.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  tvroom53.org | 301 events | 455.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom53.org | 69 events | 215.3 KB
+    https://tvroom53.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=593 RESP=593 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=3
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 01:13
+전체 이벤트        : 2,045
+이벤트 증가 속도   : 4.0 events/sec
+누적 저장 용량     : 4.3 MB
+  페이지 이벤트    : 2,042 / 4.3 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          593
+  NETWORK_RESPONSE                         593
+  NETWORK_REQUEST_FINISHED                 590
+  PLAYER_STATE                              79
+  PLAYER_OBSERVATION                        65
+  PLAYER_PLAYING                            41
+  PAGE_FOCUS_CHANGED                        30
+  FRAME_NAVIGATED                            8
+  MEDIA_RESPONSE_HTTP_2XX                    5
+  PAGE_DOMCONTENTLOADED                      5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom53.org | 993 events | 2.5 MB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C06%ED%...
+  tvroom53.org | 356 events | 700.4 KB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C08%ED%...
+  tvroom53.org | 323 events | 543.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  tvroom53.org | 301 events | 455.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom53.org | 69 events | 215.3 KB
+    https://tvroom53.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=593 RESP=593 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=3
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 01:15
+전체 이벤트        : 2,048
+이벤트 증가 속도   : 1.9 events/sec
+누적 저장 용량     : 4.3 MB
+  페이지 이벤트    : 2,045 / 4.3 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          593
+  NETWORK_RESPONSE                         593
+  NETWORK_REQUEST_FINISHED                 590
+  PLAYER_STATE                              80
+  PLAYER_OBSERVATION                        66
+  PLAYER_PLAYING                            42
+  PAGE_FOCUS_CHANGED                        30
+  FRAME_NAVIGATED                            8
+  MEDIA_RESPONSE_HTTP_2XX                    5
+  PAGE_DOMCONTENTLOADED                      5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom53.org | 996 events | 2.5 MB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C06%ED%...
+  tvroom53.org | 356 events | 700.4 KB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C08%ED%...
+  tvroom53.org | 323 events | 543.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  tvroom53.org | 301 events | 455.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom53.org | 69 events | 215.3 KB
+    https://tvroom53.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=593 RESP=593 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=3
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 01:16
+전체 이벤트        : 2,054
+이벤트 증가 속도   : 3.9 events/sec
+누적 저장 용량     : 4.4 MB
+  페이지 이벤트    : 2,051 / 4.4 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          593
+  NETWORK_RESPONSE                         593
+  NETWORK_REQUEST_FINISHED                 590
+  PLAYER_STATE                              82
+  PLAYER_OBSERVATION                        68
+  PLAYER_PLAYING                            44
+  PAGE_FOCUS_CHANGED                        30
+  FRAME_NAVIGATED                            8
+  MEDIA_RESPONSE_HTTP_2XX                    5
+  PAGE_DOMCONTENTLOADED                      5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom53.org | 1,002 events | 2.5 MB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C06%ED%...
+  tvroom53.org | 356 events | 700.4 KB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C08%ED%...
+  tvroom53.org | 323 events | 543.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  tvroom53.org | 301 events | 455.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom53.org | 69 events | 215.3 KB
+    https://tvroom53.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=593 RESP=593 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=3
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 01:18
+전체 이벤트        : 2,057
+이벤트 증가 속도   : 1.9 events/sec
+누적 저장 용량     : 4.4 MB
+  페이지 이벤트    : 2,054 / 4.4 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          593
+  NETWORK_RESPONSE                         593
+  NETWORK_REQUEST_FINISHED                 590
+  PLAYER_STATE                              83
+  PLAYER_OBSERVATION                        69
+  PLAYER_PLAYING                            45
+  PAGE_FOCUS_CHANGED                        30
+  FRAME_NAVIGATED                            8
+  MEDIA_RESPONSE_HTTP_2XX                    5
+  PAGE_DOMCONTENTLOADED                      5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom53.org | 1,005 events | 2.5 MB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C06%ED%...
+  tvroom53.org | 356 events | 700.4 KB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C08%ED%...
+  tvroom53.org | 323 events | 543.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  tvroom53.org | 301 events | 455.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom53.org | 69 events | 215.3 KB
+    https://tvroom53.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=593 RESP=593 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=3
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 01:19
+전체 이벤트        : 2,063
+이벤트 증가 속도   : 4.0 events/sec
+누적 저장 용량     : 4.4 MB
+  페이지 이벤트    : 2,060 / 4.4 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          593
+  NETWORK_RESPONSE                         593
+  NETWORK_REQUEST_FINISHED                 590
+  PLAYER_STATE                              85
+  PLAYER_OBSERVATION                        71
+  PLAYER_PLAYING                            47
+  PAGE_FOCUS_CHANGED                        30
+  FRAME_NAVIGATED                            8
+  MEDIA_RESPONSE_HTTP_2XX                    5
+  PAGE_DOMCONTENTLOADED                      5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom53.org | 1,011 events | 2.6 MB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C06%ED%...
+  tvroom53.org | 356 events | 700.4 KB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C08%ED%...
+  tvroom53.org | 323 events | 543.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  tvroom53.org | 301 events | 455.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom53.org | 69 events | 215.3 KB
+    https://tvroom53.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=593 RESP=593 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=3
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 01:21
+전체 이벤트        : 2,066
+이벤트 증가 속도   : 1.9 events/sec
+누적 저장 용량     : 4.5 MB
+  페이지 이벤트    : 2,063 / 4.5 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          593
+  NETWORK_RESPONSE                         593
+  NETWORK_REQUEST_FINISHED                 590
+  PLAYER_STATE                              87
+  PLAYER_OBSERVATION                        72
+  PLAYER_PLAYING                            47
+  PAGE_FOCUS_CHANGED                        30
+  FRAME_NAVIGATED                            8
+  MEDIA_RESPONSE_HTTP_2XX                    5
+  PAGE_DOMCONTENTLOADED                      5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom53.org | 1,014 events | 2.6 MB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C06%ED%...
+  tvroom53.org | 356 events | 700.4 KB
+    https://tvroom53.org/video/%EB%8F%99%EC%A0%88%EA%B8%B0-2026/%EC%A0%9C08%ED%...
+  tvroom53.org | 323 events | 543.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88/%ED%95%9C%EA%B5%AD/%...
+  tvroom53.org | 301 events | 455.7 KB
+    https://tvroom53.org/video/%EB%93%9C%EB%9D%BC%EB%A7%88
+  tvroom53.org | 69 events | 215.3 KB
+    https://tvroom53.org/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+
+Enter 입력을 확인했습니다.
+[1/6] Enter 정상 종료 요청을 기록했습니다.
+
+================================================
+[Enter 정상 종료 요청 접수]
+종료 절차를 시작합니다. 잠시 기다려 주세요.
+예상 남은 시간: 작업량 확인 전에는 계산할 수 없습니다.
+CMD 창을 닫지 마세요.
+[종료 진행] 관찰기 종료 | 경과 00:00 | PlayerObserver 및 브라우저 리스너 정리
+
+---------------- 종료 처리 시작 ----------------
+[2/6] PlayerObserver 종료 완료.
+[종료 진행] 브라우저 리스너 분리 | 경과 00:00 | Chrome Beta는 유지하고 V3 연결만 정리
+[3/6] Chrome Beta 브라우저는 종료하지 않고 V3 리스너만 분리합니다.
+[3/6] V3 리스너 분리 완료. (진행 중 callback=0)
+[3/6] 진행 중 네트워크 callback 정리 완료.
+[종료 진행] RAW 이벤트 저장 | 경과 00:00 | 수집기 종료 및 이벤트 flush
+[4/6] Collector 종료 처리 완료.
+Playwright 연결 종료 완료. callback 정리 완료.
+[5/6] 이벤트 flush, manifest.json 및 summary.json 저장 완료.
+[종료 진행] ANALYSIS / 보고서 생성 | 경과 00:00 | 오프라인 분석 실행 중
+[6/6] 수집 결과 오프라인 분석 및 보고서 생성 중...
+V50 사이트별 영화/드라마 증거표 저장: G:\Perplexity ai VideoInspector V3 V58 (DASH 이어받기 + 영상,오디오 합치기)\VideoInspector_V3_V58\results\analysis_20261221_121614_9586ee1b\analysis\site_media_matrix.json
+V37 품질 검증: 16개 항목 / 검토 3개
+검증 페이지: G:\Perplexity ai VideoInspector V3 V58 (DASH 이어받기 + 영상,오디오 합치기)\VideoInspector_V3_V58\results\analysis_20261221_121614_9586ee1b\analysis\quality_dashboard.html
+[6/6] 분석 완료: G:\Perplexity ai VideoInspector V3 V58 (DASH 이어받기 + 영상,오디오 합치기)\VideoInspector_V3_V58\results\analysis_20261221_121614_9586ee1b\analysis
+       HTML 보고서: G:\Perplexity ai VideoInspector V3 V58 (DASH 이어받기 + 영상,오디오 합치기)\VideoInspector_V3_V58\results\analysis_20261221_121614_9586ee1b\analysis\report.html
+       Markdown 보고서: G:\Perplexity ai VideoInspector V3 V58 (DASH 이어받기 + 영상,오디오 합치기)\VideoInspector_V3_V58\results\analysis_20261221_121614_9586ee1b\analysis\report.md
+       이벤트=2076 / 사이트=1 / Player=3 / 미디어 후보=3
+[종료 진행] 최종 결과 저장 | 경과 00:00 | SUMMARY 및 실행 manifest 기록
+-----------------------------------------------
+분석 종료: 정상
+결과 폴더: G:\Perplexity ai VideoInspector V3 V58 (DASH 이어받기 + 영상,오디오 합치기)\VideoInspector_V3_V58\results\analysis_20261221_121614_9586ee1b

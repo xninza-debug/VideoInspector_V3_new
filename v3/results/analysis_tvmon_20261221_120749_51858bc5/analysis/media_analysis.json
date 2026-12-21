@@ -1,0 +1,138 @@
+{
+  "schema": "VideoInspector V3 media analysis compatible v43",
+  "analysis_mode": "TVMON_DETACHED_PLAYER_ANALYZER",
+  "source": {
+    "site": "bunny-video.com",
+    "page_url": "https://bunny-video.com/v/YVya8v7?t=1797822444&sig=b38820cc7742bc75c4ca9cb92acadd41",
+    "page_title": "이물"
+  },
+  "player": {
+    "url": "https://bunny-video.com/v/YVya8v7?t=1797822444&sig=b38820cc7742bc75c4ca9cb92acadd41",
+    "title": "이물"
+  },
+  "summary": {
+    "event_count": 130,
+    "request": 64,
+    "response": 62,
+    "failed": 2,
+    "media_response": 2,
+    "manifest": 0,
+    "key_request": 2,
+    "key_response": 2,
+    "segment_request": 0,
+    "candidate_count": 2,
+    "manifest_key_declaration_count": 2,
+    "key_http_statuses": [
+      200,
+      200
+    ]
+  },
+  "key_observations": {
+    "https://every9.poorcdn.com/v/key7?c=7e9da45e95cf8b25af482aa3f7b6cd94&token=Wb1W-jbhp3BWKi1GG07jRBe5SApLjb0Y&expires=1797824397&sid=mxwp34lm5tmu8jqp1ur&mode=obfuscated": {
+      "http_status": 200,
+      "response_length": 1599,
+      "length_matches_raw_aes128": false,
+      "key_bytes_saved": false
+    },
+    "https://every9.poorcdn.com/v/key7?c=7e9da45e95cf8b25af482aa3f7b6cd94&token=beEWONXbGncee0aCFqxuix82DFoVYRgb&expires=1797824444&sid=mxwp459oygdf9spzizl&mode=obfuscated": {
+      "http_status": 200,
+      "response_length": 1599,
+      "length_matches_raw_aes128": false,
+      "key_bytes_saved": false
+    }
+  },
+  "candidates": [
+    {
+      "id": "TVMON_6a9b1e9b3070",
+      "candidate": "TVMON_6a9b1e9b3070",
+      "url": "https://every9.poorcdn.com/v/e/7e9da45e95cf8b25af482aa3f7b6cd94/c.html?token=ff8d57a879df369f.DduYkkDmApsGOQMYt388P4MM5ok=&expires=1797822667&sid=mxwp34lm5tmu8jqp1ur",
+      "category": "MEDIA_MANIFEST",
+      "status": 200,
+      "http": 200,
+      "mime": "application/vnd.apple.mpegurl",
+      "size": null,
+      "page_url": "https://bunny-video.com/v/YVya8v7?t=1797822444&sig=b38820cc7742bc75c4ca9cb92acadd41",
+      "page_title": "이물",
+      "video_title": "이물",
+      "source_site": "bunny-video.com",
+      "player_id": "YVya8v7",
+      "player_confidence": "OBSERVED_IN_DETACHED_PLAYER_TAB",
+      "frame_url": "https://bunny-video.com/v/YVya8v7?t=1797822444&sig=b38820cc7742bc75c4ca9cb92acadd41",
+      "request_context": {
+        "cookie_present": false,
+        "cookie_count": 0,
+        "cookie_names": [],
+        "authorization_present": false,
+        "referer_present": true,
+        "referer": "https://bunny-video.com/",
+        "origin_present": true,
+        "origin": "https://bunny-video.com",
+        "user_agent_present": true,
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.0.0 Safari/537.36",
+        "accept_present": true,
+        "accept": "*/*",
+        "range": null
+      },
+      "downloadability": "OBSERVED_MEDIA_REQUEST",
+      "source_mode": "TVMON_DETACHED_TAB_ANALYZER",
+      "response_observed": true,
+      "hls_key_declarations": [
+        {
+          "tag": "#EXT-X-KEY",
+          "method": "AES-128",
+          "keyformat": "identity",
+          "key_uri": "https://every9.poorcdn.com/v/key7?c=7e9da45e95cf8b25af482aa3f7b6cd94&token=Wb1W-jbhp3BWKi1GG07jRBe5SApLjb0Y&expires=1797824397&sid=mxwp34lm5tmu8jqp1ur",
+          "iv_present": true,
+          "key_uri_present": true,
+          "browser_observation": null
+        }
+      ]
+    },
+    {
+      "id": "TVMON_105fdc988481",
+      "candidate": "TVMON_105fdc988481",
+      "url": "https://every9.poorcdn.com/v/e/7e9da45e95cf8b25af482aa3f7b6cd94/c.html?token=42aecc89b6361e7f.pNjx44dk2Eq9FIkJouueMGfl5kw=&expires=1797822715&sid=mxwp459oygdf9spzizl",
+      "category": "MEDIA_MANIFEST",
+      "status": 200,
+      "http": 200,
+      "mime": "application/vnd.apple.mpegurl",
+      "size": null,
+      "page_url": "https://bunny-video.com/v/YVya8v7?t=1797822444&sig=b38820cc7742bc75c4ca9cb92acadd41",
+      "page_title": "이물",
+      "video_title": "이물",
+      "source_site": "bunny-video.com",
+      "player_id": "YVya8v7",
+      "player_confidence": "OBSERVED_IN_DETACHED_PLAYER_TAB",
+      "frame_url": "https://bunny-video.com/v/YVya8v7?t=1797822444&sig=b38820cc7742bc75c4ca9cb92acadd41",
+      "request_context": {
+        "cookie_present": false,
+        "cookie_count": 0,
+        "cookie_names": [],
+        "authorization_present": false,
+        "referer_present": true,
+        "referer": "https://bunny-video.com/",
+        "origin_present": true,
+        "origin": "https://bunny-video.com",
+        "user_agent_present": true,
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.0.0 Safari/537.36",
+        "accept_present": true,
+        "accept": "*/*",
+        "range": null
+      },
+      "downloadability": "OBSERVED_MEDIA_REQUEST",
+      "source_mode": "TVMON_DETACHED_TAB_ANALYZER",
+      "response_observed": true,
+      "hls_key_declarations": [
+        {
+          "tag": "#EXT-X-KEY",
+          "method": "AES-128",
+          "keyformat": "identity",
+          "key_uri": "https://every9.poorcdn.com/v/key7?c=7e9da45e95cf8b25af482aa3f7b6cd94&token=beEWONXbGncee0aCFqxuix82DFoVYRgb&expires=1797824444&sid=mxwp459oygdf9spzizl",
+          "iv_present": true,
+          "key_uri_present": true,
+          "browser_observation": null
+        }
+      ]
+    }
+  ]
+}

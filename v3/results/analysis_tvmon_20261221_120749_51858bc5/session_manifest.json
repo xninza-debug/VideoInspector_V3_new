@@ -1,0 +1,31 @@
+{
+  "schema": "VideoInspector TVMON detached-tab analysis v1",
+  "mode": "TVMON_DETACHED_PLAYER_ANALYZER",
+  "status": "COMPLETED",
+  "started_at_utc": "2026-12-21T03:07:49.932555+00:00",
+  "cdp_endpoint": "http://127.0.0.1:9222",
+  "credential_values_saved": false,
+  "credential_replay": false,
+  "drm_bypass": false,
+  "ended_at_utc": "2026-12-21T03:09:17.201756+00:00",
+  "source_url": "https://bunny-video.com/v/YVya8v7?t=1797822444&sig=b38820cc7742bc75c4ca9cb92acadd41",
+  "player_url": "https://bunny-video.com/v/YVya8v7?t=1797822444&sig=b38820cc7742bc75c4ca9cb92acadd41",
+  "player_title": "이물",
+  "event_count": 130,
+  "request": 64,
+  "response": 62,
+  "failed": 2,
+  "media_response": 2,
+  "manifest": 0,
+  "key_request": 2,
+  "key_response": 2,
+  "segment_request": 0,
+  "candidate_count": 2,
+  "manifest_key_declaration_count": 2,
+  "key_http_statuses": [
+    200,
+    200
+  ],
+  "analysis_file": "analysis/media_analysis.json",
+  "raw_events_file": "RAW/player_network_events.jsonl"
+}
