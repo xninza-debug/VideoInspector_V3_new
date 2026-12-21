@@ -1,0 +1,2955 @@
+{
+  "schema_version": "1.2",
+  "producer": "VideoInspector V3",
+  "build": "v21",
+  "purpose": "Offline analysis output for a future separate downloader; this file does not perform downloads.",
+  "manifest_count": 1,
+  "manifests": [
+    {
+      "manifest_id": "manifest-373",
+      "event_sequence": 373,
+      "request_id": "req-00000107",
+      "site": "tvroom53.org",
+      "page": {
+        "url": "https://tvroom53.org/video/%EB%B0%A4%EB%86%80%EC%9D%B4-%EC%83%9D%ED%99%9C-2024/%EC%A0%9C2%ED%9A%8C",
+        "title": "밤놀이 생활 (2024) - 제2회 - 티비룸",
+        "frame_url": "https://player-v2.pongping.top/player/v3/eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIn0..4aYiDy6dgLIi02ra.I867rhfRICtcuEAL-u-f5TfPpaQK2d2MBbU3LETSYh4r2XteAZwPDdnJSOIzUZ6kol1ugtXHQf8cz5bkudsWQjSAVTHSWGrtyMj6_1irBZVvLNuL4KbAT0aSEQVxRucN5T1mzGOkPZAZzRrpRBdE0R8dI_wMjydm9hkhvrHPczUhr9iFtf-ccD8M7EHiv5jRBkd2Wn_EKr5SKiYXNCmMfsrVNA.HlSjrWH1LlqG5FUcFBi3XA",
+        "page_id": "page-00001",
+        "frame_id": "frame-000003"
+      },
+      "source": {
+        "url": "https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+        "content_type": "application/vnd.apple.mpegurl",
+        "captured_bytes": 9176,
+        "http_status": 200
+      },
+      "player": {
+        "player_id": "player-897d5dd4fc25b037",
+        "confidence": "CONFIRMED",
+        "score": 1.0,
+        "basis": [
+          "page_id_match",
+          "frame_id_match",
+          "temporal_proximity"
+        ]
+      },
+      "stream": {
+        "status": "PARSED",
+        "format": "HLS",
+        "manifest_url": "https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+        "playlist_type": "MEDIA",
+        "variants": [],
+        "renditions": [],
+        "segments": [
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-0.png",
+            "duration_seconds": 4.3043,
+            "title": null,
+            "byte_range": null,
+            "sequence": 0,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-1.png",
+            "duration_seconds": 4.637967,
+            "title": null,
+            "byte_range": null,
+            "sequence": 1,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-2.png",
+            "duration_seconds": 8.341667,
+            "title": null,
+            "byte_range": null,
+            "sequence": 2,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-3.png",
+            "duration_seconds": 2.535867,
+            "title": null,
+            "byte_range": null,
+            "sequence": 3,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-4.png",
+            "duration_seconds": 3.2032,
+            "title": null,
+            "byte_range": null,
+            "sequence": 4,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-5.png",
+            "duration_seconds": 1.968633,
+            "title": null,
+            "byte_range": null,
+            "sequence": 5,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-6.png",
+            "duration_seconds": 2.869533,
+            "title": null,
+            "byte_range": null,
+            "sequence": 6,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-7.png",
+            "duration_seconds": 7.073733,
+            "title": null,
+            "byte_range": null,
+            "sequence": 7,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-8.png",
+            "duration_seconds": 2.002,
+            "title": null,
+            "byte_range": null,
+            "sequence": 8,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-9.png",
+            "duration_seconds": 1.935267,
+            "title": null,
+            "byte_range": null,
+            "sequence": 9,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-10.png",
+            "duration_seconds": 4.237567,
+            "title": null,
+            "byte_range": null,
+            "sequence": 10,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-11.png",
+            "duration_seconds": 6.1061,
+            "title": null,
+            "byte_range": null,
+            "sequence": 11,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-12.png",
+            "duration_seconds": 3.636967,
+            "title": null,
+            "byte_range": null,
+            "sequence": 12,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-13.png",
+            "duration_seconds": 3.3033,
+            "title": null,
+            "byte_range": null,
+            "sequence": 13,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-14.png",
+            "duration_seconds": 4.7047,
+            "title": null,
+            "byte_range": null,
+            "sequence": 14,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-15.png",
+            "duration_seconds": 5.071733,
+            "title": null,
+            "byte_range": null,
+            "sequence": 15,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-16.png",
+            "duration_seconds": 3.570233,
+            "title": null,
+            "byte_range": null,
+            "sequence": 16,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-17.png",
+            "duration_seconds": 3.236567,
+            "title": null,
+            "byte_range": null,
+            "sequence": 17,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-18.png",
+            "duration_seconds": 6.5065,
+            "title": null,
+            "byte_range": null,
+            "sequence": 18,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-19.png",
+            "duration_seconds": 2.002,
+            "title": null,
+            "byte_range": null,
+            "sequence": 19,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-20.png",
+            "duration_seconds": 1.001,
+            "title": null,
+            "byte_range": null,
+            "sequence": 20,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-21.png",
+            "duration_seconds": 3.269933,
+            "title": null,
+            "byte_range": null,
+            "sequence": 21,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-22.png",
+            "duration_seconds": 3.470133,
+            "title": null,
+            "byte_range": null,
+            "sequence": 22,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-23.png",
+            "duration_seconds": 2.569233,
+            "title": null,
+            "byte_range": null,
+            "sequence": 23,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-24.png",
+            "duration_seconds": 1.634967,
+            "title": null,
+            "byte_range": null,
+            "sequence": 24,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-25.png",
+            "duration_seconds": 1.5015,
+            "title": null,
+            "byte_range": null,
+            "sequence": 25,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-26.png",
+            "duration_seconds": 1.868533,
+            "title": null,
+            "byte_range": null,
+            "sequence": 26,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-27.png",
+            "duration_seconds": 3.003,
+            "title": null,
+            "byte_range": null,
+            "sequence": 27,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-28.png",
+            "duration_seconds": 3.536867,
+            "title": null,
+            "byte_range": null,
+            "sequence": 28,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-29.png",
+            "duration_seconds": 3.9039,
+            "title": null,
+            "byte_range": null,
+            "sequence": 29,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-30.png",
+            "duration_seconds": 6.339667,
+            "title": null,
+            "byte_range": null,
+            "sequence": 30,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-31.png",
+            "duration_seconds": 5.6056,
+            "title": null,
+            "byte_range": null,
+            "sequence": 31,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-32.png",
+            "duration_seconds": 2.4024,
+            "title": null,
+            "byte_range": null,
+            "sequence": 32,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-33.png",
+            "duration_seconds": 2.002,
+            "title": null,
+            "byte_range": null,
+            "sequence": 33,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-34.png",
+            "duration_seconds": 2.6026,
+            "title": null,
+            "byte_range": null,
+            "sequence": 34,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-35.png",
+            "duration_seconds": 3.636967,
+            "title": null,
+            "byte_range": null,
+            "sequence": 35,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-36.png",
+            "duration_seconds": 1.7017,
+            "title": null,
+            "byte_range": null,
+            "sequence": 36,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-37.png",
+            "duration_seconds": 2.635967,
+            "title": null,
+            "byte_range": null,
+            "sequence": 37,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-38.png",
+            "duration_seconds": 2.769433,
+            "title": null,
+            "byte_range": null,
+            "sequence": 38,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-39.png",
+            "duration_seconds": 2.002,
+            "title": null,
+            "byte_range": null,
+            "sequence": 39,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-40.png",
+            "duration_seconds": 5.939267,
+            "title": null,
+            "byte_range": null,
+            "sequence": 40,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-41.png",
+            "duration_seconds": 0.967633,
+            "title": null,
+            "byte_range": null,
+            "sequence": 41,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-42.png",
+            "duration_seconds": 1.8018,
+            "title": null,
+            "byte_range": null,
+            "sequence": 42,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-43.png",
+            "duration_seconds": 1.868533,
+            "title": null,
+            "byte_range": null,
+            "sequence": 43,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-44.png",
+            "duration_seconds": 1.868533,
+            "title": null,
+            "byte_range": null,
+            "sequence": 44,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-45.png",
+            "duration_seconds": 4.004,
+            "title": null,
+            "byte_range": null,
+            "sequence": 45,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-46.png",
+            "duration_seconds": 0.967633,
+            "title": null,
+            "byte_range": null,
+            "sequence": 46,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-47.png",
+            "duration_seconds": 1.8018,
+            "title": null,
+            "byte_range": null,
+            "sequence": 47,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-48.png",
+            "duration_seconds": 7.007,
+            "title": null,
+            "byte_range": null,
+            "sequence": 48,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-49.png",
+            "duration_seconds": 5.005,
+            "title": null,
+            "byte_range": null,
+            "sequence": 49,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-50.png",
+            "duration_seconds": 4.7047,
+            "title": null,
+            "byte_range": null,
+            "sequence": 50,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-51.png",
+            "duration_seconds": 5.8058,
+            "title": null,
+            "byte_range": null,
+            "sequence": 51,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-52.png",
+            "duration_seconds": 7.741067,
+            "title": null,
+            "byte_range": null,
+            "sequence": 52,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-53.png",
+            "duration_seconds": 1.001,
+            "title": null,
+            "byte_range": null,
+            "sequence": 53,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-54.png",
+            "duration_seconds": 3.269933,
+            "title": null,
+            "byte_range": null,
+            "sequence": 54,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-55.png",
+            "duration_seconds": 5.472133,
+            "title": null,
+            "byte_range": null,
+            "sequence": 55,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-56.png",
+            "duration_seconds": 1.001,
+            "title": null,
+            "byte_range": null,
+            "sequence": 56,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-57.png",
+            "duration_seconds": 4.1041,
+            "title": null,
+            "byte_range": null,
+            "sequence": 57,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-58.png",
+            "duration_seconds": 2.5025,
+            "title": null,
+            "byte_range": null,
+            "sequence": 58,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-59.png",
+            "duration_seconds": 4.1041,
+            "title": null,
+            "byte_range": null,
+            "sequence": 59,
+            "discontinuity_before": false,
+            "program_date_time": null,
+            "key": {
+              "method": "AES-128",
+              "key_format": "identity",
+              "key_format_versions": null,
+              "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "uri_fingerprint": "28e30e1c69933541",
+              "uri_query_present": false,
+              "uri_present": true,
+              "iv": "0x00000000000000000000000000000000",
+              "iv_present": true,
+              "drm_or_encryption_indicated": true,
+              "tag": "#EXT-X-KEY",
+              "scope": "MEDIA"
+            }
+          }
+        ],
+        "media_sequence": 0,
+        "target_duration_seconds": 8.0,
+        "init_segment": null,
+        "keys": [
+          {
+            "method": "AES-128",
+            "key_format": "identity",
+            "key_format_versions": null,
+            "uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+            "uri_fingerprint": "28e30e1c69933541",
+            "uri_query_present": false,
+            "uri_present": true,
+            "iv": "0x00000000000000000000000000000000",
+            "iv_present": true,
+            "drm_or_encryption_indicated": true,
+            "tag": "#EXT-X-KEY",
+            "scope": "MEDIA"
+          }
+        ],
+        "endlist": true,
+        "independent_segments": false,
+        "playlist_version": 3,
+        "playlist_type_tag": null,
+        "total_duration_seconds": 209.643,
+        "discontinuity_count": 0,
+        "track_summary": {
+          "video_variants": 0,
+          "audio_renditions": 0,
+          "subtitle_renditions": 0,
+          "closed_caption_renditions": 0
+        },
+        "downloadability_evidence": "MANIFEST_PARSED_NOT_DOWNLOAD_VERIFIED"
+      },
+      "key_diagnostics": [
+        {
+          "method": "AES-128",
+          "key_format": "identity",
+          "key_uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+          "key_uri_fingerprint": "28e30e1c69933541",
+          "key_uri_query_present": false,
+          "iv": "0x00000000000000000000000000000000",
+          "iv_present": true,
+          "declaration_scope": "MEDIA",
+          "request_observation": "RESPONSE_OBSERVED",
+          "access_status": "HTTP_200",
+          "request_ids": [
+            "req-00000111"
+          ],
+          "response_observed_count": 1,
+          "key_bytes_captured": false
+        }
+      ],
+      "validation": {
+        "download_status": "AES128_IDENTITY_KEY_DECLARED_ACCESS_NOT_VERIFIED",
+        "declared_resource_count": 60,
+        "media_mime_supported_count": 0,
+        "non_media_mime_count": 26,
+        "binary_unverified_count": 0,
+        "not_observed_count": 34,
+        "unexpanded_dash_template_count": 0,
+        "unexpanded_dash_templates": [],
+        "resources": [
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-0.png",
+            "observation_status": "REQUEST_AND_RESPONSE_OBSERVED",
+            "validation_status": "OBSERVED_NON_MEDIA_MIME",
+            "request_id": "req-00000112",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": null,
+            "content_range": null,
+            "resource_type": "xhr",
+            "page_id": "page-00001",
+            "frame_id": "frame-000003",
+            "evidence": [
+              "http_status",
+              "content_type"
+            ],
+            "all_matching_request_ids": [
+              "req-00000112"
+            ]
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-1.png",
+            "observation_status": "REQUEST_AND_RESPONSE_OBSERVED",
+            "validation_status": "OBSERVED_NON_MEDIA_MIME",
+            "request_id": "req-00000113",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": null,
+            "content_range": null,
+            "resource_type": "xhr",
+            "page_id": "page-00001",
+            "frame_id": "frame-000003",
+            "evidence": [
+              "http_status",
+              "content_type"
+            ],
+            "all_matching_request_ids": [
+              "req-00000113"
+            ]
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-2.png",
+            "observation_status": "REQUEST_AND_RESPONSE_OBSERVED",
+            "validation_status": "OBSERVED_NON_MEDIA_MIME",
+            "request_id": "req-00000114",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": null,
+            "content_range": null,
+            "resource_type": "xhr",
+            "page_id": "page-00001",
+            "frame_id": "frame-000003",
+            "evidence": [
+              "http_status",
+              "content_type"
+            ],
+            "all_matching_request_ids": [
+              "req-00000114"
+            ]
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-3.png",
+            "observation_status": "REQUEST_AND_RESPONSE_OBSERVED",
+            "validation_status": "OBSERVED_NON_MEDIA_MIME",
+            "request_id": "req-00000115",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": null,
+            "content_range": null,
+            "resource_type": "xhr",
+            "page_id": "page-00001",
+            "frame_id": "frame-000003",
+            "evidence": [
+              "http_status",
+              "content_type"
+            ],
+            "all_matching_request_ids": [
+              "req-00000115"
+            ]
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-4.png",
+            "observation_status": "REQUEST_AND_RESPONSE_OBSERVED",
+            "validation_status": "OBSERVED_NON_MEDIA_MIME",
+            "request_id": "req-00000116",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": null,
+            "content_range": null,
+            "resource_type": "xhr",
+            "page_id": "page-00001",
+            "frame_id": "frame-000003",
+            "evidence": [
+              "http_status",
+              "content_type"
+            ],
+            "all_matching_request_ids": [
+              "req-00000116"
+            ]
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-5.png",
+            "observation_status": "REQUEST_AND_RESPONSE_OBSERVED",
+            "validation_status": "OBSERVED_NON_MEDIA_MIME",
+            "request_id": "req-00000117",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": null,
+            "content_range": null,
+            "resource_type": "xhr",
+            "page_id": "page-00001",
+            "frame_id": "frame-000003",
+            "evidence": [
+              "http_status",
+              "content_type"
+            ],
+            "all_matching_request_ids": [
+              "req-00000117"
+            ]
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-6.png",
+            "observation_status": "REQUEST_AND_RESPONSE_OBSERVED",
+            "validation_status": "OBSERVED_NON_MEDIA_MIME",
+            "request_id": "req-00000118",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": null,
+            "content_range": null,
+            "resource_type": "xhr",
+            "page_id": "page-00001",
+            "frame_id": "frame-000003",
+            "evidence": [
+              "http_status",
+              "content_type"
+            ],
+            "all_matching_request_ids": [
+              "req-00000118"
+            ]
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-7.png",
+            "observation_status": "REQUEST_AND_RESPONSE_OBSERVED",
+            "validation_status": "OBSERVED_NON_MEDIA_MIME",
+            "request_id": "req-00000119",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": null,
+            "content_range": null,
+            "resource_type": "xhr",
+            "page_id": "page-00001",
+            "frame_id": "frame-000003",
+            "evidence": [
+              "http_status",
+              "content_type"
+            ],
+            "all_matching_request_ids": [
+              "req-00000119"
+            ]
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-8.png",
+            "observation_status": "REQUEST_AND_RESPONSE_OBSERVED",
+            "validation_status": "OBSERVED_NON_MEDIA_MIME",
+            "request_id": "req-00000125",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": null,
+            "content_range": null,
+            "resource_type": "xhr",
+            "page_id": "page-00001",
+            "frame_id": "frame-000003",
+            "evidence": [
+              "http_status",
+              "content_type"
+            ],
+            "all_matching_request_ids": [
+              "req-00000125"
+            ]
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-9.png",
+            "observation_status": "NOT_OBSERVED",
+            "validation_status": "UNVERIFIED",
+            "evidence": []
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-10.png",
+            "observation_status": "NOT_OBSERVED",
+            "validation_status": "UNVERIFIED",
+            "evidence": []
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-11.png",
+            "observation_status": "NOT_OBSERVED",
+            "validation_status": "UNVERIFIED",
+            "evidence": []
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-12.png",
+            "observation_status": "REQUEST_AND_RESPONSE_OBSERVED",
+            "validation_status": "OBSERVED_NON_MEDIA_MIME",
+            "request_id": "req-00000002",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": null,
+            "content_range": null,
+            "resource_type": "xhr",
+            "page_id": "page-00001",
+            "frame_id": "frame-000002",
+            "evidence": [
+              "http_status",
+              "content_type"
+            ],
+            "all_matching_request_ids": [
+              "req-00000002"
+            ]
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-13.png",
+            "observation_status": "NOT_OBSERVED",
+            "validation_status": "UNVERIFIED",
+            "evidence": []
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-14.png",
+            "observation_status": "NOT_OBSERVED",
+            "validation_status": "UNVERIFIED",
+            "evidence": []
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-15.png",
+            "observation_status": "NOT_OBSERVED",
+            "validation_status": "UNVERIFIED",
+            "evidence": []
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-16.png",
+            "observation_status": "NOT_OBSERVED",
+            "validation_status": "UNVERIFIED",
+            "evidence": []
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-17.png",
+            "observation_status": "REQUEST_AND_RESPONSE_OBSERVED",
+            "validation_status": "OBSERVED_NON_MEDIA_MIME",
+            "request_id": "req-00000127",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": null,
+            "content_range": null,
+            "resource_type": "xhr",
+            "page_id": "page-00001",
+            "frame_id": "frame-000003",
+            "evidence": [
+              "http_status",
+              "content_type"
+            ],
+            "all_matching_request_ids": [
+              "req-00000127"
+            ]
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-18.png",
+            "observation_status": "REQUEST_AND_RESPONSE_OBSERVED",
+            "validation_status": "OBSERVED_NON_MEDIA_MIME",
+            "request_id": "req-00000128",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": null,
+            "content_range": null,
+            "resource_type": "xhr",
+            "page_id": "page-00001",
+            "frame_id": "frame-000003",
+            "evidence": [
+              "http_status",
+              "content_type"
+            ],
+            "all_matching_request_ids": [
+              "req-00000128"
+            ]
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-19.png",
+            "observation_status": "REQUEST_AND_RESPONSE_OBSERVED",
+            "validation_status": "OBSERVED_NON_MEDIA_MIME",
+            "request_id": "req-00000129",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": null,
+            "content_range": null,
+            "resource_type": "xhr",
+            "page_id": "page-00001",
+            "frame_id": "frame-000003",
+            "evidence": [
+              "http_status",
+              "content_type"
+            ],
+            "all_matching_request_ids": [
+              "req-00000129"
+            ]
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-20.png",
+            "observation_status": "REQUEST_AND_RESPONSE_OBSERVED",
+            "validation_status": "OBSERVED_NON_MEDIA_MIME",
+            "request_id": "req-00000130",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": null,
+            "content_range": null,
+            "resource_type": "xhr",
+            "page_id": "page-00001",
+            "frame_id": "frame-000003",
+            "evidence": [
+              "http_status",
+              "content_type"
+            ],
+            "all_matching_request_ids": [
+              "req-00000130"
+            ]
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-21.png",
+            "observation_status": "REQUEST_AND_RESPONSE_OBSERVED",
+            "validation_status": "OBSERVED_NON_MEDIA_MIME",
+            "request_id": "req-00000131",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": null,
+            "content_range": null,
+            "resource_type": "xhr",
+            "page_id": "page-00001",
+            "frame_id": "frame-000003",
+            "evidence": [
+              "http_status",
+              "content_type"
+            ],
+            "all_matching_request_ids": [
+              "req-00000131"
+            ]
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-22.png",
+            "observation_status": "REQUEST_AND_RESPONSE_OBSERVED",
+            "validation_status": "OBSERVED_NON_MEDIA_MIME",
+            "request_id": "req-00000132",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": null,
+            "content_range": null,
+            "resource_type": "xhr",
+            "page_id": "page-00001",
+            "frame_id": "frame-000003",
+            "evidence": [
+              "http_status",
+              "content_type"
+            ],
+            "all_matching_request_ids": [
+              "req-00000132"
+            ]
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-23.png",
+            "observation_status": "REQUEST_AND_RESPONSE_OBSERVED",
+            "validation_status": "OBSERVED_NON_MEDIA_MIME",
+            "request_id": "req-00000133",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": null,
+            "content_range": null,
+            "resource_type": "xhr",
+            "page_id": "page-00001",
+            "frame_id": "frame-000003",
+            "evidence": [
+              "http_status",
+              "content_type"
+            ],
+            "all_matching_request_ids": [
+              "req-00000133"
+            ]
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-24.png",
+            "observation_status": "REQUEST_AND_RESPONSE_OBSERVED",
+            "validation_status": "OBSERVED_NON_MEDIA_MIME",
+            "request_id": "req-00000134",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": null,
+            "content_range": null,
+            "resource_type": "xhr",
+            "page_id": "page-00001",
+            "frame_id": "frame-000003",
+            "evidence": [
+              "http_status",
+              "content_type"
+            ],
+            "all_matching_request_ids": [
+              "req-00000134"
+            ]
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-25.png",
+            "observation_status": "REQUEST_AND_RESPONSE_OBSERVED",
+            "validation_status": "OBSERVED_NON_MEDIA_MIME",
+            "request_id": "req-00000135",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": null,
+            "content_range": null,
+            "resource_type": "xhr",
+            "page_id": "page-00001",
+            "frame_id": "frame-000003",
+            "evidence": [
+              "http_status",
+              "content_type"
+            ],
+            "all_matching_request_ids": [
+              "req-00000135"
+            ]
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-26.png",
+            "observation_status": "REQUEST_AND_RESPONSE_OBSERVED",
+            "validation_status": "OBSERVED_NON_MEDIA_MIME",
+            "request_id": "req-00000136",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": null,
+            "content_range": null,
+            "resource_type": "xhr",
+            "page_id": "page-00001",
+            "frame_id": "frame-000003",
+            "evidence": [
+              "http_status",
+              "content_type"
+            ],
+            "all_matching_request_ids": [
+              "req-00000136"
+            ]
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-27.png",
+            "observation_status": "REQUEST_AND_RESPONSE_OBSERVED",
+            "validation_status": "OBSERVED_NON_MEDIA_MIME",
+            "request_id": "req-00000137",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": null,
+            "content_range": null,
+            "resource_type": "xhr",
+            "page_id": "page-00001",
+            "frame_id": "frame-000003",
+            "evidence": [
+              "http_status",
+              "content_type"
+            ],
+            "all_matching_request_ids": [
+              "req-00000137"
+            ]
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-28.png",
+            "observation_status": "REQUEST_AND_RESPONSE_OBSERVED",
+            "validation_status": "OBSERVED_NON_MEDIA_MIME",
+            "request_id": "req-00000138",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": null,
+            "content_range": null,
+            "resource_type": "xhr",
+            "page_id": "page-00001",
+            "frame_id": "frame-000003",
+            "evidence": [
+              "http_status",
+              "content_type"
+            ],
+            "all_matching_request_ids": [
+              "req-00000138"
+            ]
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-29.png",
+            "observation_status": "REQUEST_AND_RESPONSE_OBSERVED",
+            "validation_status": "OBSERVED_NON_MEDIA_MIME",
+            "request_id": "req-00000140",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": null,
+            "content_range": null,
+            "resource_type": "xhr",
+            "page_id": "page-00001",
+            "frame_id": "frame-000003",
+            "evidence": [
+              "http_status",
+              "content_type"
+            ],
+            "all_matching_request_ids": [
+              "req-00000140"
+            ]
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-30.png",
+            "observation_status": "REQUEST_AND_RESPONSE_OBSERVED",
+            "validation_status": "OBSERVED_NON_MEDIA_MIME",
+            "request_id": "req-00000141",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": null,
+            "content_range": null,
+            "resource_type": "xhr",
+            "page_id": "page-00001",
+            "frame_id": "frame-000003",
+            "evidence": [
+              "http_status",
+              "content_type"
+            ],
+            "all_matching_request_ids": [
+              "req-00000141"
+            ]
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-31.png",
+            "observation_status": "REQUEST_AND_RESPONSE_OBSERVED",
+            "validation_status": "OBSERVED_NON_MEDIA_MIME",
+            "request_id": "req-00000142",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": null,
+            "content_range": null,
+            "resource_type": "xhr",
+            "page_id": "page-00001",
+            "frame_id": "frame-000003",
+            "evidence": [
+              "http_status",
+              "content_type"
+            ],
+            "all_matching_request_ids": [
+              "req-00000142"
+            ]
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-32.png",
+            "observation_status": "REQUEST_AND_RESPONSE_OBSERVED",
+            "validation_status": "OBSERVED_NON_MEDIA_MIME",
+            "request_id": "req-00000143",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": null,
+            "content_range": null,
+            "resource_type": "xhr",
+            "page_id": "page-00001",
+            "frame_id": "frame-000003",
+            "evidence": [
+              "http_status",
+              "content_type"
+            ],
+            "all_matching_request_ids": [
+              "req-00000143"
+            ]
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-33.png",
+            "observation_status": "NOT_OBSERVED",
+            "validation_status": "UNVERIFIED",
+            "evidence": []
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-34.png",
+            "observation_status": "NOT_OBSERVED",
+            "validation_status": "UNVERIFIED",
+            "evidence": []
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-35.png",
+            "observation_status": "NOT_OBSERVED",
+            "validation_status": "UNVERIFIED",
+            "evidence": []
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-36.png",
+            "observation_status": "NOT_OBSERVED",
+            "validation_status": "UNVERIFIED",
+            "evidence": []
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-37.png",
+            "observation_status": "NOT_OBSERVED",
+            "validation_status": "UNVERIFIED",
+            "evidence": []
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-38.png",
+            "observation_status": "NOT_OBSERVED",
+            "validation_status": "UNVERIFIED",
+            "evidence": []
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-39.png",
+            "observation_status": "NOT_OBSERVED",
+            "validation_status": "UNVERIFIED",
+            "evidence": []
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-40.png",
+            "observation_status": "NOT_OBSERVED",
+            "validation_status": "UNVERIFIED",
+            "evidence": []
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-41.png",
+            "observation_status": "NOT_OBSERVED",
+            "validation_status": "UNVERIFIED",
+            "evidence": []
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-42.png",
+            "observation_status": "NOT_OBSERVED",
+            "validation_status": "UNVERIFIED",
+            "evidence": []
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-43.png",
+            "observation_status": "NOT_OBSERVED",
+            "validation_status": "UNVERIFIED",
+            "evidence": []
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-44.png",
+            "observation_status": "NOT_OBSERVED",
+            "validation_status": "UNVERIFIED",
+            "evidence": []
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-45.png",
+            "observation_status": "NOT_OBSERVED",
+            "validation_status": "UNVERIFIED",
+            "evidence": []
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-46.png",
+            "observation_status": "NOT_OBSERVED",
+            "validation_status": "UNVERIFIED",
+            "evidence": []
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-47.png",
+            "observation_status": "NOT_OBSERVED",
+            "validation_status": "UNVERIFIED",
+            "evidence": []
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-48.png",
+            "observation_status": "NOT_OBSERVED",
+            "validation_status": "UNVERIFIED",
+            "evidence": []
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-49.png",
+            "observation_status": "NOT_OBSERVED",
+            "validation_status": "UNVERIFIED",
+            "evidence": []
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-50.png",
+            "observation_status": "NOT_OBSERVED",
+            "validation_status": "UNVERIFIED",
+            "evidence": []
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-51.png",
+            "observation_status": "NOT_OBSERVED",
+            "validation_status": "UNVERIFIED",
+            "evidence": []
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-52.png",
+            "observation_status": "NOT_OBSERVED",
+            "validation_status": "UNVERIFIED",
+            "evidence": []
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-53.png",
+            "observation_status": "NOT_OBSERVED",
+            "validation_status": "UNVERIFIED",
+            "evidence": []
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-54.png",
+            "observation_status": "NOT_OBSERVED",
+            "validation_status": "UNVERIFIED",
+            "evidence": []
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-55.png",
+            "observation_status": "NOT_OBSERVED",
+            "validation_status": "UNVERIFIED",
+            "evidence": []
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-56.png",
+            "observation_status": "NOT_OBSERVED",
+            "validation_status": "UNVERIFIED",
+            "evidence": []
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-57.png",
+            "observation_status": "NOT_OBSERVED",
+            "validation_status": "UNVERIFIED",
+            "evidence": []
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-58.png",
+            "observation_status": "NOT_OBSERVED",
+            "validation_status": "UNVERIFIED",
+            "evidence": []
+          },
+          {
+            "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-59.png",
+            "observation_status": "NOT_OBSERVED",
+            "validation_status": "UNVERIFIED",
+            "evidence": []
+          }
+        ],
+        "segment_size_analysis": {
+          "manifest_declared_segment_count": 60,
+          "segments_with_observed_content_length": 0,
+          "content_length_coverage_ratio": 0.0,
+          "sum_of_observed_segment_content_lengths_bytes": null,
+          "sum_status": "NO_SEGMENT_SIZE_EVIDENCE",
+          "segments": [
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-0.png",
+              "observation_status": "REQUEST_AND_RESPONSE_OBSERVED",
+              "validation_status": "OBSERVED_NON_MEDIA_MIME",
+              "request_id": "req-00000112",
+              "status": 200,
+              "content_type": "image/png",
+              "content_length": null,
+              "content_range": null,
+              "resource_type": "xhr",
+              "page_id": "page-00001",
+              "frame_id": "frame-000003",
+              "evidence": [
+                "http_status",
+                "content_type"
+              ],
+              "all_matching_request_ids": [
+                "req-00000112"
+              ]
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-1.png",
+              "observation_status": "REQUEST_AND_RESPONSE_OBSERVED",
+              "validation_status": "OBSERVED_NON_MEDIA_MIME",
+              "request_id": "req-00000113",
+              "status": 200,
+              "content_type": "image/png",
+              "content_length": null,
+              "content_range": null,
+              "resource_type": "xhr",
+              "page_id": "page-00001",
+              "frame_id": "frame-000003",
+              "evidence": [
+                "http_status",
+                "content_type"
+              ],
+              "all_matching_request_ids": [
+                "req-00000113"
+              ]
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-2.png",
+              "observation_status": "REQUEST_AND_RESPONSE_OBSERVED",
+              "validation_status": "OBSERVED_NON_MEDIA_MIME",
+              "request_id": "req-00000114",
+              "status": 200,
+              "content_type": "image/png",
+              "content_length": null,
+              "content_range": null,
+              "resource_type": "xhr",
+              "page_id": "page-00001",
+              "frame_id": "frame-000003",
+              "evidence": [
+                "http_status",
+                "content_type"
+              ],
+              "all_matching_request_ids": [
+                "req-00000114"
+              ]
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-3.png",
+              "observation_status": "REQUEST_AND_RESPONSE_OBSERVED",
+              "validation_status": "OBSERVED_NON_MEDIA_MIME",
+              "request_id": "req-00000115",
+              "status": 200,
+              "content_type": "image/png",
+              "content_length": null,
+              "content_range": null,
+              "resource_type": "xhr",
+              "page_id": "page-00001",
+              "frame_id": "frame-000003",
+              "evidence": [
+                "http_status",
+                "content_type"
+              ],
+              "all_matching_request_ids": [
+                "req-00000115"
+              ]
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-4.png",
+              "observation_status": "REQUEST_AND_RESPONSE_OBSERVED",
+              "validation_status": "OBSERVED_NON_MEDIA_MIME",
+              "request_id": "req-00000116",
+              "status": 200,
+              "content_type": "image/png",
+              "content_length": null,
+              "content_range": null,
+              "resource_type": "xhr",
+              "page_id": "page-00001",
+              "frame_id": "frame-000003",
+              "evidence": [
+                "http_status",
+                "content_type"
+              ],
+              "all_matching_request_ids": [
+                "req-00000116"
+              ]
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-5.png",
+              "observation_status": "REQUEST_AND_RESPONSE_OBSERVED",
+              "validation_status": "OBSERVED_NON_MEDIA_MIME",
+              "request_id": "req-00000117",
+              "status": 200,
+              "content_type": "image/png",
+              "content_length": null,
+              "content_range": null,
+              "resource_type": "xhr",
+              "page_id": "page-00001",
+              "frame_id": "frame-000003",
+              "evidence": [
+                "http_status",
+                "content_type"
+              ],
+              "all_matching_request_ids": [
+                "req-00000117"
+              ]
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-6.png",
+              "observation_status": "REQUEST_AND_RESPONSE_OBSERVED",
+              "validation_status": "OBSERVED_NON_MEDIA_MIME",
+              "request_id": "req-00000118",
+              "status": 200,
+              "content_type": "image/png",
+              "content_length": null,
+              "content_range": null,
+              "resource_type": "xhr",
+              "page_id": "page-00001",
+              "frame_id": "frame-000003",
+              "evidence": [
+                "http_status",
+                "content_type"
+              ],
+              "all_matching_request_ids": [
+                "req-00000118"
+              ]
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-7.png",
+              "observation_status": "REQUEST_AND_RESPONSE_OBSERVED",
+              "validation_status": "OBSERVED_NON_MEDIA_MIME",
+              "request_id": "req-00000119",
+              "status": 200,
+              "content_type": "image/png",
+              "content_length": null,
+              "content_range": null,
+              "resource_type": "xhr",
+              "page_id": "page-00001",
+              "frame_id": "frame-000003",
+              "evidence": [
+                "http_status",
+                "content_type"
+              ],
+              "all_matching_request_ids": [
+                "req-00000119"
+              ]
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-8.png",
+              "observation_status": "REQUEST_AND_RESPONSE_OBSERVED",
+              "validation_status": "OBSERVED_NON_MEDIA_MIME",
+              "request_id": "req-00000125",
+              "status": 200,
+              "content_type": "image/png",
+              "content_length": null,
+              "content_range": null,
+              "resource_type": "xhr",
+              "page_id": "page-00001",
+              "frame_id": "frame-000003",
+              "evidence": [
+                "http_status",
+                "content_type"
+              ],
+              "all_matching_request_ids": [
+                "req-00000125"
+              ]
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-9.png",
+              "observation_status": "NOT_OBSERVED",
+              "validation_status": "UNVERIFIED",
+              "evidence": []
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-10.png",
+              "observation_status": "NOT_OBSERVED",
+              "validation_status": "UNVERIFIED",
+              "evidence": []
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-11.png",
+              "observation_status": "NOT_OBSERVED",
+              "validation_status": "UNVERIFIED",
+              "evidence": []
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-12.png",
+              "observation_status": "REQUEST_AND_RESPONSE_OBSERVED",
+              "validation_status": "OBSERVED_NON_MEDIA_MIME",
+              "request_id": "req-00000002",
+              "status": 200,
+              "content_type": "image/png",
+              "content_length": null,
+              "content_range": null,
+              "resource_type": "xhr",
+              "page_id": "page-00001",
+              "frame_id": "frame-000002",
+              "evidence": [
+                "http_status",
+                "content_type"
+              ],
+              "all_matching_request_ids": [
+                "req-00000002"
+              ]
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-13.png",
+              "observation_status": "NOT_OBSERVED",
+              "validation_status": "UNVERIFIED",
+              "evidence": []
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-14.png",
+              "observation_status": "NOT_OBSERVED",
+              "validation_status": "UNVERIFIED",
+              "evidence": []
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-15.png",
+              "observation_status": "NOT_OBSERVED",
+              "validation_status": "UNVERIFIED",
+              "evidence": []
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-16.png",
+              "observation_status": "NOT_OBSERVED",
+              "validation_status": "UNVERIFIED",
+              "evidence": []
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-17.png",
+              "observation_status": "REQUEST_AND_RESPONSE_OBSERVED",
+              "validation_status": "OBSERVED_NON_MEDIA_MIME",
+              "request_id": "req-00000127",
+              "status": 200,
+              "content_type": "image/png",
+              "content_length": null,
+              "content_range": null,
+              "resource_type": "xhr",
+              "page_id": "page-00001",
+              "frame_id": "frame-000003",
+              "evidence": [
+                "http_status",
+                "content_type"
+              ],
+              "all_matching_request_ids": [
+                "req-00000127"
+              ]
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-18.png",
+              "observation_status": "REQUEST_AND_RESPONSE_OBSERVED",
+              "validation_status": "OBSERVED_NON_MEDIA_MIME",
+              "request_id": "req-00000128",
+              "status": 200,
+              "content_type": "image/png",
+              "content_length": null,
+              "content_range": null,
+              "resource_type": "xhr",
+              "page_id": "page-00001",
+              "frame_id": "frame-000003",
+              "evidence": [
+                "http_status",
+                "content_type"
+              ],
+              "all_matching_request_ids": [
+                "req-00000128"
+              ]
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-19.png",
+              "observation_status": "REQUEST_AND_RESPONSE_OBSERVED",
+              "validation_status": "OBSERVED_NON_MEDIA_MIME",
+              "request_id": "req-00000129",
+              "status": 200,
+              "content_type": "image/png",
+              "content_length": null,
+              "content_range": null,
+              "resource_type": "xhr",
+              "page_id": "page-00001",
+              "frame_id": "frame-000003",
+              "evidence": [
+                "http_status",
+                "content_type"
+              ],
+              "all_matching_request_ids": [
+                "req-00000129"
+              ]
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-20.png",
+              "observation_status": "REQUEST_AND_RESPONSE_OBSERVED",
+              "validation_status": "OBSERVED_NON_MEDIA_MIME",
+              "request_id": "req-00000130",
+              "status": 200,
+              "content_type": "image/png",
+              "content_length": null,
+              "content_range": null,
+              "resource_type": "xhr",
+              "page_id": "page-00001",
+              "frame_id": "frame-000003",
+              "evidence": [
+                "http_status",
+                "content_type"
+              ],
+              "all_matching_request_ids": [
+                "req-00000130"
+              ]
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-21.png",
+              "observation_status": "REQUEST_AND_RESPONSE_OBSERVED",
+              "validation_status": "OBSERVED_NON_MEDIA_MIME",
+              "request_id": "req-00000131",
+              "status": 200,
+              "content_type": "image/png",
+              "content_length": null,
+              "content_range": null,
+              "resource_type": "xhr",
+              "page_id": "page-00001",
+              "frame_id": "frame-000003",
+              "evidence": [
+                "http_status",
+                "content_type"
+              ],
+              "all_matching_request_ids": [
+                "req-00000131"
+              ]
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-22.png",
+              "observation_status": "REQUEST_AND_RESPONSE_OBSERVED",
+              "validation_status": "OBSERVED_NON_MEDIA_MIME",
+              "request_id": "req-00000132",
+              "status": 200,
+              "content_type": "image/png",
+              "content_length": null,
+              "content_range": null,
+              "resource_type": "xhr",
+              "page_id": "page-00001",
+              "frame_id": "frame-000003",
+              "evidence": [
+                "http_status",
+                "content_type"
+              ],
+              "all_matching_request_ids": [
+                "req-00000132"
+              ]
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-23.png",
+              "observation_status": "REQUEST_AND_RESPONSE_OBSERVED",
+              "validation_status": "OBSERVED_NON_MEDIA_MIME",
+              "request_id": "req-00000133",
+              "status": 200,
+              "content_type": "image/png",
+              "content_length": null,
+              "content_range": null,
+              "resource_type": "xhr",
+              "page_id": "page-00001",
+              "frame_id": "frame-000003",
+              "evidence": [
+                "http_status",
+                "content_type"
+              ],
+              "all_matching_request_ids": [
+                "req-00000133"
+              ]
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-24.png",
+              "observation_status": "REQUEST_AND_RESPONSE_OBSERVED",
+              "validation_status": "OBSERVED_NON_MEDIA_MIME",
+              "request_id": "req-00000134",
+              "status": 200,
+              "content_type": "image/png",
+              "content_length": null,
+              "content_range": null,
+              "resource_type": "xhr",
+              "page_id": "page-00001",
+              "frame_id": "frame-000003",
+              "evidence": [
+                "http_status",
+                "content_type"
+              ],
+              "all_matching_request_ids": [
+                "req-00000134"
+              ]
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-25.png",
+              "observation_status": "REQUEST_AND_RESPONSE_OBSERVED",
+              "validation_status": "OBSERVED_NON_MEDIA_MIME",
+              "request_id": "req-00000135",
+              "status": 200,
+              "content_type": "image/png",
+              "content_length": null,
+              "content_range": null,
+              "resource_type": "xhr",
+              "page_id": "page-00001",
+              "frame_id": "frame-000003",
+              "evidence": [
+                "http_status",
+                "content_type"
+              ],
+              "all_matching_request_ids": [
+                "req-00000135"
+              ]
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-26.png",
+              "observation_status": "REQUEST_AND_RESPONSE_OBSERVED",
+              "validation_status": "OBSERVED_NON_MEDIA_MIME",
+              "request_id": "req-00000136",
+              "status": 200,
+              "content_type": "image/png",
+              "content_length": null,
+              "content_range": null,
+              "resource_type": "xhr",
+              "page_id": "page-00001",
+              "frame_id": "frame-000003",
+              "evidence": [
+                "http_status",
+                "content_type"
+              ],
+              "all_matching_request_ids": [
+                "req-00000136"
+              ]
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-27.png",
+              "observation_status": "REQUEST_AND_RESPONSE_OBSERVED",
+              "validation_status": "OBSERVED_NON_MEDIA_MIME",
+              "request_id": "req-00000137",
+              "status": 200,
+              "content_type": "image/png",
+              "content_length": null,
+              "content_range": null,
+              "resource_type": "xhr",
+              "page_id": "page-00001",
+              "frame_id": "frame-000003",
+              "evidence": [
+                "http_status",
+                "content_type"
+              ],
+              "all_matching_request_ids": [
+                "req-00000137"
+              ]
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-28.png",
+              "observation_status": "REQUEST_AND_RESPONSE_OBSERVED",
+              "validation_status": "OBSERVED_NON_MEDIA_MIME",
+              "request_id": "req-00000138",
+              "status": 200,
+              "content_type": "image/png",
+              "content_length": null,
+              "content_range": null,
+              "resource_type": "xhr",
+              "page_id": "page-00001",
+              "frame_id": "frame-000003",
+              "evidence": [
+                "http_status",
+                "content_type"
+              ],
+              "all_matching_request_ids": [
+                "req-00000138"
+              ]
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-29.png",
+              "observation_status": "REQUEST_AND_RESPONSE_OBSERVED",
+              "validation_status": "OBSERVED_NON_MEDIA_MIME",
+              "request_id": "req-00000140",
+              "status": 200,
+              "content_type": "image/png",
+              "content_length": null,
+              "content_range": null,
+              "resource_type": "xhr",
+              "page_id": "page-00001",
+              "frame_id": "frame-000003",
+              "evidence": [
+                "http_status",
+                "content_type"
+              ],
+              "all_matching_request_ids": [
+                "req-00000140"
+              ]
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-30.png",
+              "observation_status": "REQUEST_AND_RESPONSE_OBSERVED",
+              "validation_status": "OBSERVED_NON_MEDIA_MIME",
+              "request_id": "req-00000141",
+              "status": 200,
+              "content_type": "image/png",
+              "content_length": null,
+              "content_range": null,
+              "resource_type": "xhr",
+              "page_id": "page-00001",
+              "frame_id": "frame-000003",
+              "evidence": [
+                "http_status",
+                "content_type"
+              ],
+              "all_matching_request_ids": [
+                "req-00000141"
+              ]
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-31.png",
+              "observation_status": "REQUEST_AND_RESPONSE_OBSERVED",
+              "validation_status": "OBSERVED_NON_MEDIA_MIME",
+              "request_id": "req-00000142",
+              "status": 200,
+              "content_type": "image/png",
+              "content_length": null,
+              "content_range": null,
+              "resource_type": "xhr",
+              "page_id": "page-00001",
+              "frame_id": "frame-000003",
+              "evidence": [
+                "http_status",
+                "content_type"
+              ],
+              "all_matching_request_ids": [
+                "req-00000142"
+              ]
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-32.png",
+              "observation_status": "REQUEST_AND_RESPONSE_OBSERVED",
+              "validation_status": "OBSERVED_NON_MEDIA_MIME",
+              "request_id": "req-00000143",
+              "status": 200,
+              "content_type": "image/png",
+              "content_length": null,
+              "content_range": null,
+              "resource_type": "xhr",
+              "page_id": "page-00001",
+              "frame_id": "frame-000003",
+              "evidence": [
+                "http_status",
+                "content_type"
+              ],
+              "all_matching_request_ids": [
+                "req-00000143"
+              ]
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-33.png",
+              "observation_status": "NOT_OBSERVED",
+              "validation_status": "UNVERIFIED",
+              "evidence": []
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-34.png",
+              "observation_status": "NOT_OBSERVED",
+              "validation_status": "UNVERIFIED",
+              "evidence": []
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-35.png",
+              "observation_status": "NOT_OBSERVED",
+              "validation_status": "UNVERIFIED",
+              "evidence": []
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-36.png",
+              "observation_status": "NOT_OBSERVED",
+              "validation_status": "UNVERIFIED",
+              "evidence": []
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-37.png",
+              "observation_status": "NOT_OBSERVED",
+              "validation_status": "UNVERIFIED",
+              "evidence": []
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-38.png",
+              "observation_status": "NOT_OBSERVED",
+              "validation_status": "UNVERIFIED",
+              "evidence": []
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-39.png",
+              "observation_status": "NOT_OBSERVED",
+              "validation_status": "UNVERIFIED",
+              "evidence": []
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-40.png",
+              "observation_status": "NOT_OBSERVED",
+              "validation_status": "UNVERIFIED",
+              "evidence": []
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-41.png",
+              "observation_status": "NOT_OBSERVED",
+              "validation_status": "UNVERIFIED",
+              "evidence": []
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-42.png",
+              "observation_status": "NOT_OBSERVED",
+              "validation_status": "UNVERIFIED",
+              "evidence": []
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-43.png",
+              "observation_status": "NOT_OBSERVED",
+              "validation_status": "UNVERIFIED",
+              "evidence": []
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-44.png",
+              "observation_status": "NOT_OBSERVED",
+              "validation_status": "UNVERIFIED",
+              "evidence": []
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-45.png",
+              "observation_status": "NOT_OBSERVED",
+              "validation_status": "UNVERIFIED",
+              "evidence": []
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-46.png",
+              "observation_status": "NOT_OBSERVED",
+              "validation_status": "UNVERIFIED",
+              "evidence": []
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-47.png",
+              "observation_status": "NOT_OBSERVED",
+              "validation_status": "UNVERIFIED",
+              "evidence": []
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-48.png",
+              "observation_status": "NOT_OBSERVED",
+              "validation_status": "UNVERIFIED",
+              "evidence": []
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-49.png",
+              "observation_status": "NOT_OBSERVED",
+              "validation_status": "UNVERIFIED",
+              "evidence": []
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-50.png",
+              "observation_status": "NOT_OBSERVED",
+              "validation_status": "UNVERIFIED",
+              "evidence": []
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-51.png",
+              "observation_status": "NOT_OBSERVED",
+              "validation_status": "UNVERIFIED",
+              "evidence": []
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-52.png",
+              "observation_status": "NOT_OBSERVED",
+              "validation_status": "UNVERIFIED",
+              "evidence": []
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-53.png",
+              "observation_status": "NOT_OBSERVED",
+              "validation_status": "UNVERIFIED",
+              "evidence": []
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-54.png",
+              "observation_status": "NOT_OBSERVED",
+              "validation_status": "UNVERIFIED",
+              "evidence": []
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-55.png",
+              "observation_status": "NOT_OBSERVED",
+              "validation_status": "UNVERIFIED",
+              "evidence": []
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-56.png",
+              "observation_status": "NOT_OBSERVED",
+              "validation_status": "UNVERIFIED",
+              "evidence": []
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-57.png",
+              "observation_status": "NOT_OBSERVED",
+              "validation_status": "UNVERIFIED",
+              "evidence": []
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-58.png",
+              "observation_status": "NOT_OBSERVED",
+              "validation_status": "UNVERIFIED",
+              "evidence": []
+            },
+            {
+              "url": "https://cdn-bm.pongping.top/videos/202409/22/d8628f2a-37bf-4029-b451-da0586c15057/d8628f2a-37bf-4029-b451-da0586c15057-59.png",
+              "observation_status": "NOT_OBSERVED",
+              "validation_status": "UNVERIFIED",
+              "evidence": []
+            }
+          ],
+          "limitations": [
+            "합계는 관측된 세그먼트 응답 Content-Length의 합이며 전체 영상 파일 크기와 동일하다고 보장하지 않음.",
+            "206/Content-Range 응답은 전체 세그먼트가 아닌 일부 바이트일 수 있음.",
+            "미관측 세그먼트, 중복 요청, 라이브 재생 구간, 초기화 데이터 및 컨테이너 오버헤드는 별도임."
+          ]
+        },
+        "scope_note": "Browser-observed response metadata only. Media segment bodies are not captured; MIME evidence is not byte-signature verification."
+      },
+      "authorization_note": "Only use streams you are authorized to download. DRM/access-control bypass is not performed."
+    }
+  ]
+}

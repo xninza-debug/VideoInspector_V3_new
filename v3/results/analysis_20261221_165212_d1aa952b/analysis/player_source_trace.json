@@ -1,0 +1,121 @@
+{
+  "known_player_placeholder_count": 0,
+  "placeholder_items": [],
+  "primary_video_candidate_count": 3,
+  "primary_video_candidates": [
+    {
+      "request_id": "req-00000079",
+      "url": "https://wiselife.blog/hls/6a30db558f1521acc9f36609.m3u8?t=6b28dacb&n=wpgatQNJRmw40bstDsKTRauHW86gXykO&s=4c3aaa7da0f4026de8473ab7742e317b",
+      "category": "MEDIA_MANIFEST",
+      "content_type": "application/x-mpegurl",
+      "http_status": 200,
+      "player_relation": {
+        "player_id": "player-e7e34876ad34c85c",
+        "confidence": "CONFIRMED",
+        "score": 1.0,
+        "basis": [
+          "page_id_match",
+          "frame_id_match",
+          "temporal_proximity"
+        ]
+      },
+      "playback": {
+        "player_id": "player-e7e34876ad34c85c",
+        "player_context_duration_seconds": 449.6549999999998,
+        "player_context_duration_display": "7:29",
+        "duration_meaning": "duration of the linked player element; NOT the duration of this individual network file/segment",
+        "duration_source": "native_media_element",
+        "duration_note": "player duration may be unavailable for segmented, live, DRM, or non-native players"
+      },
+      "downloadability": {
+        "candidate": true,
+        "method": "hls_or_dash_manifest",
+        "score": 0.7,
+        "confidence": "PROBABLE",
+        "status": "MANIFEST_CANDIDATE",
+        "reasons": [
+          "MEDIA_MANIFEST",
+          "successful_http_status",
+          "content_length"
+        ]
+      },
+      "timestamp": "2026-12-21T07:52:38.657278+00:00"
+    },
+    {
+      "request_id": "req-00000109",
+      "url": "https://wiselife.blog/hls/6a30dbdc8f1521acc9f3660f.m3u8?t=6b28dad9&n=MtZDcfA531wLRRExR8IjqiZ5SewC1j5W&s=7e60c1c9290d26ac45f5bb8474e694c2",
+      "category": "MEDIA_MANIFEST",
+      "content_type": "application/x-mpegurl",
+      "http_status": 200,
+      "player_relation": {
+        "player_id": "player-e7e34876ad34c85c",
+        "confidence": "PROBABLE",
+        "score": 0.7,
+        "basis": [
+          "page_id_match",
+          "frame_id_match"
+        ]
+      },
+      "playback": {
+        "player_id": "player-e7e34876ad34c85c",
+        "player_context_duration_seconds": 449.6549999999998,
+        "player_context_duration_display": "7:29",
+        "duration_meaning": "duration of the linked player element; NOT the duration of this individual network file/segment",
+        "duration_source": "native_media_element",
+        "duration_note": "player duration may be unavailable for segmented, live, DRM, or non-native players"
+      },
+      "downloadability": {
+        "candidate": true,
+        "method": "hls_or_dash_manifest",
+        "score": 0.7,
+        "confidence": "PROBABLE",
+        "status": "MANIFEST_CANDIDATE",
+        "reasons": [
+          "MEDIA_MANIFEST",
+          "successful_http_status",
+          "content_length"
+        ]
+      },
+      "timestamp": "2026-12-21T07:52:51.163455+00:00"
+    },
+    {
+      "request_id": "req-00000190",
+      "url": "https://wiselife.blog/hls/6a30dbdc8f1521acc9f3660f.m3u8?t=6b28dae4&n=dSq5gAzcWx5U3Ka85b1EDA9buGUyBXPi&s=a3177cd0cd83aa4d7838a1bfbaf1d4fb",
+      "category": "MEDIA_MANIFEST",
+      "content_type": "application/x-mpegurl",
+      "http_status": 200,
+      "player_relation": {
+        "player_id": "player-0c445ab124cb9dd2",
+        "confidence": "CONFIRMED",
+        "score": 1.0,
+        "basis": [
+          "page_id_match",
+          "frame_id_match",
+          "temporal_proximity"
+        ]
+      },
+      "playback": {
+        "player_id": "player-0c445ab124cb9dd2",
+        "player_context_duration_seconds": 389.59499999999986,
+        "player_context_duration_display": "6:29",
+        "duration_meaning": "duration of the linked player element; NOT the duration of this individual network file/segment",
+        "duration_source": "native_media_element",
+        "duration_note": "player duration may be unavailable for segmented, live, DRM, or non-native players"
+      },
+      "downloadability": {
+        "candidate": true,
+        "method": "hls_or_dash_manifest",
+        "score": 0.7,
+        "confidence": "PROBABLE",
+        "status": "MANIFEST_CANDIDATE",
+        "reasons": [
+          "MEDIA_MANIFEST",
+          "successful_http_status",
+          "content_length"
+        ]
+      },
+      "timestamp": "2026-12-21T07:53:03.382884+00:00"
+    }
+  ],
+  "decision_rule": "known player placeholder is excluded from primary video ranking; successful player-linked manifests/media/segments are prioritized."
+}

@@ -1,0 +1,64 @@
+{
+  "session_id": "7bb5c59d997d40d1a89604c08642c4ff",
+  "lossless_raw_events": true,
+  "aggregation_or_drop_in_raw_stream": false,
+  "chunking_enabled": true,
+  "max_bytes": 614400,
+  "max_events": 0,
+  "chunk_size_policy": "614400 byte limit; max_events disabled by default",
+  "total_chunks": 1,
+  "total_events": 566,
+  "root_event_count": 18,
+  "page_attributed_event_count": 548,
+  "root_stream_contains_page_event_copies": false,
+  "site_page_event_files": {
+    "cokcok34.com": {
+      "s1-e1__40a659690a": [
+        "sites\\cokcok34.com\\s1-e1__40a659690a\\events_0001.jsonl",
+        "sites\\cokcok34.com\\s1-e1__40a659690a\\events_0002.jsonl"
+      ]
+    }
+  },
+  "site_page_event_chunks": {
+    "cokcok34.com": {
+      "s1-e1__40a659690a": {
+        "page_url": "https://cokcok34.com/%eb%82%af%ea%b0%80%eb%a6%bc-%ec%8b%ac%ed%95%9c-%eb%af%b8%eb%a7%9d%ec%9d%b8-%ec%84%a4%eb%85%80%ec%99%80-%ec%a0%80%ec%a3%bc%ec%9d%98-%eb%b0%98%ec%a7%80/s1-e1/",
+        "chunks": [
+          "sites\\cokcok34.com\\s1-e1__40a659690a\\events_0001.jsonl",
+          "sites\\cokcok34.com\\s1-e1__40a659690a\\events_0002.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\cokcok34.com\\s1-e1__40a659690a\\events_0001.jsonl",
+            "first_sequence": 2,
+            "last_sequence": 296,
+            "event_count": 293,
+            "bytes": 611285
+          },
+          {
+            "file": "sites\\cokcok34.com\\s1-e1__40a659690a\\events_0002.jsonl",
+            "first_sequence": 297,
+            "last_sequence": 560,
+            "event_count": 255,
+            "bytes": 524482
+          }
+        ],
+        "total_events": 548,
+        "total_chunks": 2,
+        "max_bytes": 614400,
+        "max_events": 0
+      }
+    }
+  },
+  "chunks": [
+    {
+      "file": "events_0001.jsonl",
+      "first_sequence": 1,
+      "last_sequence": 566,
+      "event_count": 18,
+      "bytes": 4833
+    }
+  ],
+  "storage_close_errors": [],
+  "storage_close_verified": true
+}

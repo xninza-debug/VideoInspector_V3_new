@@ -1,0 +1,1280 @@
+{
+  "schema": "VideoInspector V3 menu55 integrated run v55",
+  "started_at_utc": "2026-12-21T07:23:10.070350+00:00",
+  "analysis_session": "analysis_20261221_162225_0270974d",
+  "analysis_file": "G:\\VideoInspector_V3_V56\\VideoInspector_V3_V56\\results\\analysis_20261221_162225_0270974d\\analysis\\media_analysis.json",
+  "candidate_count": 1,
+  "policy": {
+    "only_new_session": true,
+    "auto_download_candidate_limit": 1,
+    "credential_values_saved": false,
+    "credential_replay": false,
+    "drm_bypass": false,
+    "access_control_bypass": false,
+    "key_validation_before_segments": true
+  },
+  "items": [
+    {
+      "candidate_id": "",
+      "kind": "HLS_MANIFEST",
+      "title": "밤놀이 생활 (2024) - 제2회 - 티비룸",
+      "media_url": "https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+      "protection": {
+        "schema": "VideoInspector V3 protection preflight v38",
+        "site": "tvroom53.org",
+        "page_title": "밤놀이 생활 (2024) - 제2회 - 티비룸",
+        "media_host": "player.pongping.top",
+        "candidate_kind": "HLS_MANIFEST",
+        "protection_discovery_status": "AES128_CONFIRMED",
+        "encryption": "AES128_CONFIRMED",
+        "method": [
+          "AES-128"
+        ],
+        "key_uri_declared": true,
+        "key_formats": [
+          "identity"
+        ],
+        "drm_systems_declared": [],
+        "key_request_observed": true,
+        "key_response_observed": true,
+        "key_http_statuses": [
+          200
+        ],
+        "license_request_observed": false,
+        "license_response_observed": false,
+        "drm_signal_observed": false,
+        "drm_required": "NOT_INDICATED_BY_HLS_KEYFORMAT",
+        "license_signal_scope": "NOT_OBSERVED",
+        "license_candidate_correlation": "NOT_ESTABLISHED",
+        "drm_classification": "NOT_INDICATED_BY_HLS_AES128_DECLARATION",
+        "official_download_path": "NOT_CHECKED",
+        "manifest_access_status": "MANIFEST_RESPONSE_RECEIVED",
+        "media_access_status": "MANIFEST_ONLY_MEDIA_SEGMENTS_UNVERIFIED",
+        "actual_media_data_observed": false,
+        "processing_verification_status": "NOT_TESTED",
+        "download_assessment": "PROTECTION_FOUND_MEDIA_UNCONFIRMED",
+        "evidence": [
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0001.jsonl",
+            "line": 269,
+            "event_url_host": "player.pongping.top",
+            "http_status": 200,
+            "method": "GET",
+            "event_class": "KEY_SIGNAL",
+            "correlation_matches": [],
+            "correlation_status": "SESSION_ONLY",
+            "signal": "request metadata only; payload omitted"
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0001.jsonl",
+            "line": 270,
+            "event_url_host": "player.pongping.top",
+            "http_status": 200,
+            "method": null,
+            "event_class": "KEY_SIGNAL",
+            "correlation_matches": [],
+            "correlation_status": "SESSION_ONLY",
+            "signal": "request metadata only; payload omitted"
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0001.jsonl",
+            "line": 271,
+            "event_url_host": "player.pongping.top",
+            "http_status": null,
+            "method": "GET",
+            "event_class": "KEY_SIGNAL",
+            "correlation_matches": [],
+            "correlation_status": "SESSION_ONLY",
+            "signal": "request metadata only; payload omitted"
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0002.jsonl",
+            "line": 100,
+            "event_url_host": "player.pongping.top",
+            "http_status": null,
+            "method": "GET",
+            "event_class": "KEY_SIGNAL",
+            "correlation_matches": [],
+            "correlation_status": "SESSION_ONLY",
+            "signal": "request metadata only; payload omitted"
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0002.jsonl",
+            "line": 101,
+            "event_url_host": "player.pongping.top",
+            "http_status": null,
+            "method": null,
+            "event_class": "KEY_SIGNAL",
+            "correlation_matches": [],
+            "correlation_status": "SESSION_ONLY",
+            "signal": "request metadata only; payload omitted"
+          }
+        ],
+        "limitations": [
+          "매니페스트 응답만으로 실제 영상 세그먼트 수신을 확정하지 않음. 세그먼트 URL과 원본 JSONL 이벤트가 정확히 일치하고 성공 상태·양수 응답 크기가 기록된 경우에만 수신 메타데이터를 확인함"
+        ],
+        "media_response_evidence": [
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0001.jsonl",
+            "line": 37,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0001.jsonl",
+            "line": 38,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0001.jsonl",
+            "line": 42,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0001.jsonl",
+            "line": 272,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0001.jsonl",
+            "line": 273,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0001.jsonl",
+            "line": 274,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0001.jsonl",
+            "line": 275,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0001.jsonl",
+            "line": 276,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0001.jsonl",
+            "line": 277,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0001.jsonl",
+            "line": 278,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0001.jsonl",
+            "line": 279,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0001.jsonl",
+            "line": 280,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0001.jsonl",
+            "line": 281,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0001.jsonl",
+            "line": 282,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0001.jsonl",
+            "line": 283,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0001.jsonl",
+            "line": 291,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0001.jsonl",
+            "line": 299,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0002.jsonl",
+            "line": 10,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0002.jsonl",
+            "line": 22,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0002.jsonl",
+            "line": 105,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0002.jsonl",
+            "line": 106,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0002.jsonl",
+            "line": 107,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0002.jsonl",
+            "line": 108,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0002.jsonl",
+            "line": 109,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0002.jsonl",
+            "line": 110,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0002.jsonl",
+            "line": 111,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0002.jsonl",
+            "line": 112,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0002.jsonl",
+            "line": 147,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0002.jsonl",
+            "line": 148,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0002.jsonl",
+            "line": 149,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0002.jsonl",
+            "line": 154,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0002.jsonl",
+            "line": 155,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0002.jsonl",
+            "line": 158,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0002.jsonl",
+            "line": 159,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0002.jsonl",
+            "line": 160,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0002.jsonl",
+            "line": 161,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0002.jsonl",
+            "line": 162,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0002.jsonl",
+            "line": 163,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0002.jsonl",
+            "line": 164,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0002.jsonl",
+            "line": 165,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0002.jsonl",
+            "line": 166,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0002.jsonl",
+            "line": 167,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0002.jsonl",
+            "line": 168,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0002.jsonl",
+            "line": 169,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0002.jsonl",
+            "line": 170,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0002.jsonl",
+            "line": 171,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0002.jsonl",
+            "line": 172,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0002.jsonl",
+            "line": 174,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0002.jsonl",
+            "line": 177,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0002.jsonl",
+            "line": 178,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0002.jsonl",
+            "line": 179,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0002.jsonl",
+            "line": 180,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0002.jsonl",
+            "line": 181,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0002.jsonl",
+            "line": 182,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0002.jsonl",
+            "line": 183,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0002.jsonl",
+            "line": 184,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0002.jsonl",
+            "line": 185,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0002.jsonl",
+            "line": 186,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0002.jsonl",
+            "line": 187,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0002.jsonl",
+            "line": 188,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0002.jsonl",
+            "line": 189,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0002.jsonl",
+            "line": 190,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0002.jsonl",
+            "line": 191,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0002.jsonl",
+            "line": 192,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0002.jsonl",
+            "line": 193,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0002.jsonl",
+            "line": 195,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0002.jsonl",
+            "line": 204,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0002.jsonl",
+            "line": 205,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0002.jsonl",
+            "line": 206,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0003.jsonl",
+            "line": 10,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0003.jsonl",
+            "line": 11,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0003.jsonl",
+            "line": 12,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0003.jsonl",
+            "line": 31,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0003.jsonl",
+            "line": 32,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0003.jsonl",
+            "line": 33,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0003.jsonl",
+            "line": 49,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0003.jsonl",
+            "line": 50,
+            "http_status": 200,
+            "response_size_bytes": null,
+            "response_success": true,
+            "positive_size_observed": false
+          },
+          {
+            "file": "sites\\tvroom53.org\\video_-_-2024_2__5a40f2fbe3\\events_0003.jsonl",
+            "line": 51,
+            "http_status": null,
+            "response_size_bytes": null,
+            "response_success": false,
+            "positive_size_observed": false
+          }
+        ],
+        "authorization_status": "NOT_ASSESSED_FROM_NETWORK_EVIDENCE",
+        "evidence_quality": {
+          "candidate_identity": "PAGE_AND_PLAYER_CONTEXT_AVAILABLE",
+          "manifest": "MANIFEST_RESPONSE_RECEIVED",
+          "media_response": "MANIFEST_ONLY_MEDIA_SEGMENTS_UNVERIFIED",
+          "license_correlation": "NOT_ESTABLISHED",
+          "authorization_source": "NO_AUTHORIZATION_SOURCE"
+        },
+        "final_verdict": {
+          "protection": "AES128_CONFIRMED",
+          "drm": "NOT_INDICATED_BY_HLS_AES128_DECLARATION",
+          "media_access": "MANIFEST_ONLY_MEDIA_SEGMENTS_UNVERIFIED",
+          "downloadability": "NOT_ESTABLISHED_BY_PREFLIGHT",
+          "authorization": "NOT_ASSESSED_FROM_NETWORK_EVIDENCE",
+          "official_download_path": "NOT_CHECKED",
+          "reason_codes": [
+            "HLS_AES128_DECLARATION_FOUND",
+            "NO_LICENSE_LIKE_EVENT_OBSERVED_IN_AVAILABLE_LOGS",
+            "MEDIA_DATA_NOT_CONFIRMED",
+            "OFFICIAL_DOWNLOAD_PATH_NOT_VERIFIED",
+            "DOWNLOAD_AUTHORIZATION_NOT_ASSESSED"
+          ],
+          "reason": "네트워크 관찰은 기술적 보호·접근 증거만 제공하며, 서비스 정책/권리자의 다운로드 허용 여부를 단독으로 증명하지 않음"
+        }
+      },
+      "download": {
+        "schema": "VideoInspector V3 HLS download v43",
+        "manifest_url": "https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+        "source": {
+          "site": "tvroom53.org",
+          "page_title": "밤놀이 생활 (2024) - 제2회 - 티비룸",
+          "page_url": "https://tvroom53.org/video/%EB%B0%A4%EB%86%80%EC%9D%B4-%EC%83%9D%ED%99%9C-2024/%EC%A0%9C2%ED%9A%8C",
+          "episode_id": "",
+          "episode_title": "",
+          "episode_number": null,
+          "season": null,
+          "episode_mapping_status": "",
+          "player_id": "player-897d5dd4fc25b037",
+          "player_confidence": "CONFIRMED",
+          "request_context": {
+            "cookie_present": false,
+            "cookie_count": 0,
+            "cookie_names": [],
+            "cookie_fingerprint_session_scoped": null,
+            "authorization_present": false,
+            "proxy_authorization_present": false,
+            "referer_present": true,
+            "referer": "https://player-v2.pongping.top/",
+            "origin_present": false,
+            "origin": null,
+            "user_agent_present": true,
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.0.0 Safari/537.36",
+            "accept_present": false,
+            "accept": null,
+            "range": null,
+            "sec_fetch_site": null,
+            "sec_fetch_mode": null,
+            "sec_fetch_dest": null
+          }
+        },
+        "policy": {
+          "browser_cookie_provider_available": true,
+          "browser_cookie_policy": "REQUEST_SCOPE_MATCHED_IN_MEMORY_ONLY",
+          "authorization_sent": false,
+          "credential_values_persisted": false,
+          "credential_extraction": false,
+          "drm_bypass": false,
+          "retries": 2,
+          "ordinary_identity_aes128": "manifest-declared key URI only; no browser credentials or license exchange"
+        },
+        "request_context_diagnostics": {
+          "browser_observed": {
+            "cookie_present": false,
+            "cookie_count": 0,
+            "cookie_names": [],
+            "cookie_fingerprint_session_scoped": null,
+            "authorization_present": false,
+            "proxy_authorization_present": false,
+            "referer_present": true,
+            "referer": "https://player-v2.pongping.top/",
+            "origin_present": false,
+            "origin": null,
+            "user_agent_present": true,
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.0.0 Safari/537.36",
+            "accept_present": false,
+            "accept": null,
+            "range": null,
+            "sec_fetch_site": null,
+            "sec_fetch_mode": null,
+            "sec_fetch_dest": null
+          },
+          "downloader_request": {
+            "cookie_provider_available": true,
+            "cookie_presence_per_request": "NOT_AGGREGATED",
+            "cookie_value_persisted": false,
+            "authorization_present": false,
+            "referer_present": false,
+            "origin_present": false
+          },
+          "note": "브라우저 요청 맥락과 비교하기 위한 진단. 쿠키/인증 값은 저장하거나 재전달하지 않음."
+        },
+        "result": {
+          "status": "AES128_KEY_RESPONSE_INVALID",
+          "segments_total": 60,
+          "segments_downloaded": 60,
+          "bytes": 0,
+          "output_path": null,
+          "error": "KeyResponseError: AES-128 key response is not a valid 16-byte key (received 65 bytes; TEXT_OR_ERROR_DOCUMENT)",
+          "validation": null,
+          "segment_log": [],
+          "path_preflight": {
+            "max_expected_path_chars": 176,
+            "limit_warning_at": 240,
+            "status": "PASS"
+          },
+          "master_playlist_depth": 0,
+          "separate_audio_playlist": null,
+          "init_segment_present": false,
+          "initialization_validation": {
+            "declared": false,
+            "status": "NOT_REQUIRED_FOR_TS"
+          },
+          "segment_file_validation": {
+            "declared_count": 60,
+            "received_count": 60,
+            "verified_nonempty_count": 60,
+            "missing_or_empty_indexes": [],
+            "status": "PASS",
+            "files": [
+              {
+                "index": 1,
+                "exists": true,
+                "bytes": 1069536,
+                "non_empty": true
+              },
+              {
+                "index": 2,
+                "exists": true,
+                "bytes": 1737312,
+                "non_empty": true
+              },
+              {
+                "index": 3,
+                "exists": true,
+                "bytes": 837360,
+                "non_empty": true
+              },
+              {
+                "index": 4,
+                "exists": true,
+                "bytes": 200048,
+                "non_empty": true
+              },
+              {
+                "index": 5,
+                "exists": true,
+                "bytes": 479968,
+                "non_empty": true
+              },
+              {
+                "index": 6,
+                "exists": true,
+                "bytes": 510624,
+                "non_empty": true
+              },
+              {
+                "index": 7,
+                "exists": true,
+                "bytes": 902032,
+                "non_empty": true
+              },
+              {
+                "index": 8,
+                "exists": true,
+                "bytes": 2650240,
+                "non_empty": true
+              },
+              {
+                "index": 9,
+                "exists": true,
+                "bytes": 394992,
+                "non_empty": true
+              },
+              {
+                "index": 10,
+                "exists": true,
+                "bytes": 472832,
+                "non_empty": true
+              },
+              {
+                "index": 11,
+                "exists": true,
+                "bytes": 774384,
+                "non_empty": true
+              },
+              {
+                "index": 12,
+                "exists": true,
+                "bytes": 1577520,
+                "non_empty": true
+              },
+              {
+                "index": 13,
+                "exists": true,
+                "bytes": 1224448,
+                "non_empty": true
+              },
+              {
+                "index": 14,
+                "exists": true,
+                "bytes": 1505136,
+                "non_empty": true
+              },
+              {
+                "index": 15,
+                "exists": true,
+                "bytes": 507984,
+                "non_empty": true
+              },
+              {
+                "index": 16,
+                "exists": true,
+                "bytes": 850144,
+                "non_empty": true
+              },
+              {
+                "index": 17,
+                "exists": true,
+                "bytes": 805584,
+                "non_empty": true
+              },
+              {
+                "index": 18,
+                "exists": true,
+                "bytes": 417184,
+                "non_empty": true
+              },
+              {
+                "index": 19,
+                "exists": true,
+                "bytes": 865184,
+                "non_empty": true
+              },
+              {
+                "index": 20,
+                "exists": true,
+                "bytes": 272608,
+                "non_empty": true
+              },
+              {
+                "index": 21,
+                "exists": true,
+                "bytes": 316032,
+                "non_empty": true
+              },
+              {
+                "index": 22,
+                "exists": true,
+                "bytes": 412112,
+                "non_empty": true
+              },
+              {
+                "index": 23,
+                "exists": true,
+                "bytes": 685648,
+                "non_empty": true
+              },
+              {
+                "index": 24,
+                "exists": true,
+                "bytes": 451216,
+                "non_empty": true
+              },
+              {
+                "index": 25,
+                "exists": true,
+                "bytes": 218464,
+                "non_empty": true
+              },
+              {
+                "index": 26,
+                "exists": true,
+                "bytes": 313216,
+                "non_empty": true
+              },
+              {
+                "index": 27,
+                "exists": true,
+                "bytes": 111312,
+                "non_empty": true
+              },
+              {
+                "index": 28,
+                "exists": true,
+                "bytes": 662896,
+                "non_empty": true
+              },
+              {
+                "index": 29,
+                "exists": true,
+                "bytes": 538816,
+                "non_empty": true
+              },
+              {
+                "index": 30,
+                "exists": true,
+                "bytes": 370368,
+                "non_empty": true
+              },
+              {
+                "index": 31,
+                "exists": true,
+                "bytes": 649168,
+                "non_empty": true
+              },
+              {
+                "index": 32,
+                "exists": true,
+                "bytes": 408912,
+                "non_empty": true
+              },
+              {
+                "index": 33,
+                "exists": true,
+                "bytes": 253808,
+                "non_empty": true
+              },
+              {
+                "index": 34,
+                "exists": true,
+                "bytes": 244224,
+                "non_empty": true
+              },
+              {
+                "index": 35,
+                "exists": true,
+                "bytes": 395936,
+                "non_empty": true
+              },
+              {
+                "index": 36,
+                "exists": true,
+                "bytes": 451584,
+                "non_empty": true
+              },
+              {
+                "index": 37,
+                "exists": true,
+                "bytes": 347056,
+                "non_empty": true
+              },
+              {
+                "index": 38,
+                "exists": true,
+                "bytes": 448576,
+                "non_empty": true
+              },
+              {
+                "index": 39,
+                "exists": true,
+                "bytes": 466816,
+                "non_empty": true
+              },
+              {
+                "index": 40,
+                "exists": true,
+                "bytes": 213008,
+                "non_empty": true
+              },
+              {
+                "index": 41,
+                "exists": true,
+                "bytes": 575104,
+                "non_empty": true
+              },
+              {
+                "index": 42,
+                "exists": true,
+                "bytes": 661952,
+                "non_empty": true
+              },
+              {
+                "index": 43,
+                "exists": true,
+                "bytes": 609504,
+                "non_empty": true
+              },
+              {
+                "index": 44,
+                "exists": true,
+                "bytes": 132736,
+                "non_empty": true
+              },
+              {
+                "index": 45,
+                "exists": true,
+                "bytes": 225040,
+                "non_empty": true
+              },
+              {
+                "index": 46,
+                "exists": true,
+                "bytes": 1241376,
+                "non_empty": true
+              },
+              {
+                "index": 47,
+                "exists": true,
+                "bytes": 385792,
+                "non_empty": true
+              },
+              {
+                "index": 48,
+                "exists": true,
+                "bytes": 247424,
+                "non_empty": true
+              },
+              {
+                "index": 49,
+                "exists": true,
+                "bytes": 1667568,
+                "non_empty": true
+              },
+              {
+                "index": 50,
+                "exists": true,
+                "bytes": 426208,
+                "non_empty": true
+              },
+              {
+                "index": 51,
+                "exists": true,
+                "bytes": 567584,
+                "non_empty": true
+              },
+              {
+                "index": 52,
+                "exists": true,
+                "bytes": 614400,
+                "non_empty": true
+              },
+              {
+                "index": 53,
+                "exists": true,
+                "bytes": 1137040,
+                "non_empty": true
+              },
+              {
+                "index": 54,
+                "exists": true,
+                "bytes": 789984,
+                "non_empty": true
+              },
+              {
+                "index": 55,
+                "exists": true,
+                "bytes": 902032,
+                "non_empty": true
+              },
+              {
+                "index": 56,
+                "exists": true,
+                "bytes": 864064,
+                "non_empty": true
+              },
+              {
+                "index": 57,
+                "exists": true,
+                "bytes": 272800,
+                "non_empty": true
+              },
+              {
+                "index": 58,
+                "exists": true,
+                "bytes": 573216,
+                "non_empty": true
+              },
+              {
+                "index": 59,
+                "exists": true,
+                "bytes": 507792,
+                "non_empty": true
+              },
+              {
+                "index": 60,
+                "exists": true,
+                "bytes": 838864,
+                "non_empty": true
+              }
+            ]
+          },
+          "key_audit": [
+            {
+              "key_uri": "https://player.pongping.top/stream/key/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5NzgzNzc2MiwiZXhwIjoxNzk3ODM4MDYyLCJpZCI6MTY5MzMyLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvZDg2MjhmMmEtMzdiZi00MDI5LWI0NTEtZGEwNTg2YzE1MDU3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ApCmis64NP5cf519rRRvj37ssO8LdFd5GvRlYXB5Zsk",
+              "key_uri_fingerprint": "28e30e1c69933541",
+              "request_status": "HTTP_200_INVALID_KEY_BODY",
+              "key_bytes_persisted": false,
+              "response_diagnostics": {
+                "http_status": 200,
+                "content_type": "text/html",
+                "received_bytes": 65,
+                "expected_bytes": 16,
+                "body_kind": "TEXT_OR_ERROR_DOCUMENT",
+                "body_saved": false,
+                "key_material_saved": false
+              }
+            }
+          ],
+          "key_access_status": "HTTP_200_INVALID_KEY_BODY",
+          "key_response_diagnostics": {
+            "http_status": 200,
+            "content_type": "text/html",
+            "received_bytes": 65,
+            "expected_bytes": 16,
+            "body_kind": "TEXT_OR_ERROR_DOCUMENT",
+            "body_saved": false,
+            "key_material_saved": false
+          },
+          "merge": {
+            "attempted": false,
+            "status": "NOT_REACHED_OR_FAILED_BEFORE_MERGE",
+            "source_segments_preserved": true,
+            "source_segment_count": 60
+          },
+          "whole_file_playback_tested": false,
+          "playability_validation": "NOT_RUN",
+          "media_probe": {
+            "tool": "ffprobe",
+            "status": "NOT_RUN"
+          },
+          "elapsed_seconds": 7.351
+        }
+      },
+      "verdict": "AES128_KEY_RESPONSE_INVALID"
+    }
+  ],
+  "status": "AES128_KEY_RESPONSE_INVALID",
+  "finished_at_utc": "2026-12-21T07:23:18.630719+00:00"
+}
