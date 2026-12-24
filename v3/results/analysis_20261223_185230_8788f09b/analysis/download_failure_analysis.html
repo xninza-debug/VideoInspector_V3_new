@@ -1,0 +1,131 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><style>body{font-family:Arial,sans-serif;max-width:1400px;margin:28px auto;padding:0 18px;line-height:1.5}nav a{margin-right:18px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #bbb;padding:8px;text-align:left;vertical-align:top}.review{color:#9a5700}.pass{color:#16723b}.card{display:inline-block;padding:12px;margin:5px;border:1px solid #bbb;min-width:140px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f5f5f5;padding:12px}</style><body><nav><a href="quality_dashboard.html">전체 현황</a><a href="quality_verification.html">기능 검증</a><a href="quality_improvements.html">보완 과제</a><a href="separate_tab_analysis.html">독립 탭/회차 분석</a><a href="request_context_audit.html">요청 맥락 진단</a><a href="download_failure_analysis.html">다운로드 실패 분석</a><a href="report.html">기존 분석</a></nav><h1>다운로드 실패 원인 분석</h1><pre>[
+  {
+    &quot;path&quot;: &quot;G:\\claude VideoInspector files\\VideoInspector_V3_V57\\VideoInspector_V3_V56\\downloads\\analysis_20261223_185230_8788f09b\\mvking19.org\\밤놀이 생활 (2024) - 제3회 - 무비킹_001_072e8d52\\download_result.json&quot;,
+    &quot;status&quot;: &quot;AES128_KEY_RESPONSE_INVALID&quot;,
+    &quot;http&quot;: null,
+    &quot;bytes&quot;: 0,
+    &quot;error&quot;: &quot;KeyResponseError: AES-128 key response is not a valid 16-byte key (received 220 bytes; TEXT_OR_ERROR_DOCUMENT; KEY_RESPONSE_ENCODED_TEXT_NOT_STANDARD_KEY)&quot;,
+    &quot;diagnosis&quot;: &quot;KEY 응답이 hex/base64 형태의 텍스트입니다. 사이트 자체 스크립트가 변환하는 비표준 전달 방식으로 보이며 정책상 해석·변환하지 않습니다. (토큰 남은 시간 약 246초 — 만료는 원인이 아닙니다.)&quot;,
+    &quot;possible_context_causes&quot;: null,
+    &quot;segments_total&quot;: 50,
+    &quot;segments_downloaded&quot;: 0,
+    &quot;request_context_comparison&quot;: null,
+    &quot;request_context_diagnostics&quot;: {
+      &quot;browser_observed&quot;: {
+        &quot;cookie_present&quot;: false,
+        &quot;cookie_count&quot;: 0,
+        &quot;cookie_names&quot;: [],
+        &quot;cookie_fingerprint_session_scoped&quot;: null,
+        &quot;authorization_present&quot;: false,
+        &quot;proxy_authorization_present&quot;: false,
+        &quot;referer_present&quot;: true,
+        &quot;referer&quot;: &quot;https://player-v2.pongping.top/&quot;,
+        &quot;origin_present&quot;: false,
+        &quot;origin&quot;: null,
+        &quot;user_agent_present&quot;: true,
+        &quot;user_agent&quot;: &quot;Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.0.0 Safari/537.36&quot;,
+        &quot;accept_present&quot;: false,
+        &quot;accept&quot;: null,
+        &quot;range&quot;: null,
+        &quot;sec_fetch_site&quot;: null,
+        &quot;sec_fetch_mode&quot;: null,
+        &quot;sec_fetch_dest&quot;: null
+      },
+      &quot;downloader_request&quot;: {
+        &quot;cookie_provider_available&quot;: true,
+        &quot;cookie_presence_per_request&quot;: &quot;NOT_AGGREGATED&quot;,
+        &quot;cookie_value_persisted&quot;: false,
+        &quot;authorization_present&quot;: false,
+        &quot;referer_present&quot;: false,
+        &quot;origin_present&quot;: false
+      },
+      &quot;note&quot;: &quot;브라우저 요청 맥락과 비교하기 위한 진단. 쿠키/인증 값은 저장하거나 재전달하지 않음.&quot;
+    }
+  },
+  {
+    &quot;path&quot;: &quot;G:\\claude VideoInspector files\\VideoInspector_V3_V57\\VideoInspector_V3_V56\\downloads\\analysis_20261223_185230_8788f09b\\mvking19.org\\밤놀이 생활 (2024) - 제3회 - 무비킹_002_072e8d52\\download_result.json&quot;,
+    &quot;status&quot;: &quot;AES128_KEY_RESPONSE_INVALID&quot;,
+    &quot;http&quot;: null,
+    &quot;bytes&quot;: 0,
+    &quot;error&quot;: &quot;KeyResponseError: AES-128 key response is not a valid 16-byte key (received 220 bytes; TEXT_OR_ERROR_DOCUMENT; KEY_RESPONSE_ENCODED_TEXT_NOT_STANDARD_KEY)&quot;,
+    &quot;diagnosis&quot;: &quot;KEY 응답이 hex/base64 형태의 텍스트입니다. 사이트 자체 스크립트가 변환하는 비표준 전달 방식으로 보이며 정책상 해석·변환하지 않습니다. (토큰 남은 시간 약 193초 — 만료는 원인이 아닙니다.)&quot;,
+    &quot;possible_context_causes&quot;: null,
+    &quot;segments_total&quot;: 50,
+    &quot;segments_downloaded&quot;: 0,
+    &quot;request_context_comparison&quot;: null,
+    &quot;request_context_diagnostics&quot;: {
+      &quot;browser_observed&quot;: {
+        &quot;cookie_present&quot;: false,
+        &quot;cookie_count&quot;: 0,
+        &quot;cookie_names&quot;: [],
+        &quot;cookie_fingerprint_session_scoped&quot;: null,
+        &quot;authorization_present&quot;: false,
+        &quot;proxy_authorization_present&quot;: false,
+        &quot;referer_present&quot;: true,
+        &quot;referer&quot;: &quot;https://player-v2.pongping.top/&quot;,
+        &quot;origin_present&quot;: false,
+        &quot;origin&quot;: null,
+        &quot;user_agent_present&quot;: true,
+        &quot;user_agent&quot;: &quot;Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.0.0 Safari/537.36&quot;,
+        &quot;accept_present&quot;: false,
+        &quot;accept&quot;: null,
+        &quot;range&quot;: null,
+        &quot;sec_fetch_site&quot;: null,
+        &quot;sec_fetch_mode&quot;: null,
+        &quot;sec_fetch_dest&quot;: null
+      },
+      &quot;downloader_request&quot;: {
+        &quot;cookie_provider_available&quot;: true,
+        &quot;cookie_presence_per_request&quot;: &quot;NOT_AGGREGATED&quot;,
+        &quot;cookie_value_persisted&quot;: false,
+        &quot;authorization_present&quot;: false,
+        &quot;referer_present&quot;: false,
+        &quot;origin_present&quot;: false
+      },
+      &quot;note&quot;: &quot;브라우저 요청 맥락과 비교하기 위한 진단. 쿠키/인증 값은 저장하거나 재전달하지 않음.&quot;
+    }
+  },
+  {
+    &quot;path&quot;: &quot;G:\\claude VideoInspector files\\VideoInspector_V3_V57\\VideoInspector_V3_V56\\downloads\\analysis_20261223_185230_8788f09b\\mvking19.org\\밤놀이 생활 (2024) - 제3회 - 무비킹_003_fee72183\\download_result.json&quot;,
+    &quot;status&quot;: &quot;AES128_KEY_RESPONSE_INVALID&quot;,
+    &quot;http&quot;: null,
+    &quot;bytes&quot;: 0,
+    &quot;error&quot;: &quot;KeyResponseError: AES-128 key response is not a valid 16-byte key (received 220 bytes; TEXT_OR_ERROR_DOCUMENT; KEY_RESPONSE_ENCODED_TEXT_NOT_STANDARD_KEY)&quot;,
+    &quot;diagnosis&quot;: &quot;KEY 응답이 hex/base64 형태의 텍스트입니다. 사이트 자체 스크립트가 변환하는 비표준 전달 방식으로 보이며 정책상 해석·변환하지 않습니다. (토큰 남은 시간 약 202초 — 만료는 원인이 아닙니다.)&quot;,
+    &quot;possible_context_causes&quot;: null,
+    &quot;segments_total&quot;: 50,
+    &quot;segments_downloaded&quot;: 0,
+    &quot;request_context_comparison&quot;: null,
+    &quot;request_context_diagnostics&quot;: {
+      &quot;browser_observed&quot;: {
+        &quot;cookie_present&quot;: false,
+        &quot;cookie_count&quot;: 0,
+        &quot;cookie_names&quot;: [],
+        &quot;cookie_fingerprint_session_scoped&quot;: null,
+        &quot;authorization_present&quot;: false,
+        &quot;proxy_authorization_present&quot;: false,
+        &quot;referer_present&quot;: true,
+        &quot;referer&quot;: &quot;https://player-v2.pongping.top/&quot;,
+        &quot;origin_present&quot;: false,
+        &quot;origin&quot;: null,
+        &quot;user_agent_present&quot;: true,
+        &quot;user_agent&quot;: &quot;Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.0.0 Safari/537.36&quot;,
+        &quot;accept_present&quot;: false,
+        &quot;accept&quot;: null,
+        &quot;range&quot;: null,
+        &quot;sec_fetch_site&quot;: null,
+        &quot;sec_fetch_mode&quot;: null,
+        &quot;sec_fetch_dest&quot;: null
+      },
+      &quot;downloader_request&quot;: {
+        &quot;cookie_provider_available&quot;: true,
+        &quot;cookie_presence_per_request&quot;: &quot;NOT_AGGREGATED&quot;,
+        &quot;cookie_value_persisted&quot;: false,
+        &quot;authorization_present&quot;: false,
+        &quot;referer_present&quot;: false,
+        &quot;origin_present&quot;: false
+      },
+      &quot;note&quot;: &quot;브라우저 요청 맥락과 비교하기 위한 진단. 쿠키/인증 값은 저장하거나 재전달하지 않음.&quot;
+    }
+  }
+]</pre></body></html>

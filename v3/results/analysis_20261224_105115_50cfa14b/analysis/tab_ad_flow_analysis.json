@@ -1,0 +1,59 @@
+{
+  "tabs": [
+    {
+      "page_id": "page-00001",
+      "page_url": "https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com",
+      "opener_page_id": null,
+      "created": false,
+      "closed": false,
+      "focus_states": [
+        true
+      ],
+      "visibility_states": [
+        "visible"
+      ]
+    },
+    {
+      "page_id": "page-00002",
+      "page_url": "https://bunny-video.com/v/Xoa2V30?t=1798076906&sig=de805f43ac6d8b0d72edd44e8aedea50",
+      "opener_page_id": null,
+      "created": false,
+      "closed": false,
+      "focus_states": [
+        true
+      ],
+      "visibility_states": [
+        "visible"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "sequence": 93,
+      "timestamp": "2026-12-24T01:51:27.352754+00:00",
+      "event_type": "PAGE_DOMCONTENTLOADED",
+      "data": {
+        "page_id": "page-00002",
+        "page_url": "https://bunny-video.com/v/Xoa2V30?t=1798076906&sig=de805f43ac6d8b0d72edd44e8aedea50",
+        "title": "길티 홀 1화",
+        "page_title": "길티 홀 1화",
+        "opener_page_id": null,
+        "opener_url": null
+      }
+    },
+    {
+      "sequence": 97,
+      "timestamp": "2026-12-24T01:51:27.353608+00:00",
+      "event_type": "PAGE_LOAD",
+      "data": {
+        "page_id": "page-00002",
+        "page_url": "https://bunny-video.com/v/Xoa2V30?t=1798076906&sig=de805f43ac6d8b0d72edd44e8aedea50",
+        "title": "길티 홀 1화",
+        "page_title": "길티 홀 1화",
+        "opener_page_id": null,
+        "opener_url": null
+      }
+    }
+  ],
+  "note": "Opener, 생성/종료, 포커스 및 visibility 이벤트를 보존한다. 브라우저 자동화가 포커스 상태를 놓칠 수 있으므로 TAB_FOREGROUND/BACKGROUND는 관측된 상태에 한해 판정한다."
+}

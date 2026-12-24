@@ -1,0 +1,215 @@
+{
+  "schema": "VideoInspector V3 site media matrix v1",
+  "created_at_utc": "2026-12-24T01:52:02.414453+00:00",
+  "session": "analysis_20261224_105115_50cfa14b",
+  "sites": [
+    {
+      "site": "MIMITV",
+      "page_events": 0,
+      "player_events": 0,
+      "network_requests": 0,
+      "network_responses": 0,
+      "media_candidates": 0,
+      "manifest_candidates": 0,
+      "episode_link_candidates": 0,
+      "pia_events": 0,
+      "movie": {
+        "status": "NO_EVIDENCE_IN_SESSION"
+      },
+      "drama": {
+        "status": "NO_EVIDENCE_IN_SESSION"
+      },
+      "download_status": "NOT_TESTED_BY_ANALYZER",
+      "interpretation": "NO_EVIDENCE_IN_SESSION means no matching evidence was found in this run; it does not prove the site cannot be analyzed."
+    },
+    {
+      "site": "COKCOKTV",
+      "page_events": 0,
+      "player_events": 0,
+      "network_requests": 0,
+      "network_responses": 0,
+      "media_candidates": 0,
+      "manifest_candidates": 0,
+      "episode_link_candidates": 0,
+      "pia_events": 0,
+      "movie": {
+        "status": "NO_EVIDENCE_IN_SESSION"
+      },
+      "drama": {
+        "status": "NO_EVIDENCE_IN_SESSION"
+      },
+      "download_status": "NOT_TESTED_BY_ANALYZER",
+      "interpretation": "NO_EVIDENCE_IN_SESSION means no matching evidence was found in this run; it does not prove the site cannot be analyzed."
+    },
+    {
+      "site": "MVKING",
+      "page_events": 0,
+      "player_events": 0,
+      "network_requests": 0,
+      "network_responses": 0,
+      "media_candidates": 0,
+      "manifest_candidates": 0,
+      "episode_link_candidates": 0,
+      "pia_events": 0,
+      "movie": {
+        "status": "NO_EVIDENCE_IN_SESSION"
+      },
+      "drama": {
+        "status": "NO_EVIDENCE_IN_SESSION"
+      },
+      "download_status": "NOT_TESTED_BY_ANALYZER",
+      "interpretation": "NO_EVIDENCE_IN_SESSION means no matching evidence was found in this run; it does not prove the site cannot be analyzed."
+    },
+    {
+      "site": "TVMON",
+      "page_events": 0,
+      "player_events": 0,
+      "network_requests": 0,
+      "network_responses": 0,
+      "media_candidates": 0,
+      "manifest_candidates": 0,
+      "episode_link_candidates": 0,
+      "pia_events": 0,
+      "movie": {
+        "status": "NO_EVIDENCE_IN_SESSION"
+      },
+      "drama": {
+        "status": "NO_EVIDENCE_IN_SESSION"
+      },
+      "download_status": "NOT_TESTED_BY_ANALYZER",
+      "interpretation": "NO_EVIDENCE_IN_SESSION means no matching evidence was found in this run; it does not prove the site cannot be analyzed."
+    },
+    {
+      "site": "AV19",
+      "page_events": 0,
+      "player_events": 0,
+      "network_requests": 0,
+      "network_responses": 0,
+      "media_candidates": 0,
+      "manifest_candidates": 0,
+      "episode_link_candidates": 0,
+      "pia_events": 0,
+      "movie": {
+        "status": "NO_EVIDENCE_IN_SESSION"
+      },
+      "drama": {
+        "status": "NO_EVIDENCE_IN_SESSION"
+      },
+      "download_status": "NOT_TESTED_BY_ANALYZER",
+      "interpretation": "NO_EVIDENCE_IN_SESSION means no matching evidence was found in this run; it does not prove the site cannot be analyzed."
+    }
+  ],
+  "required_test_matrix": [
+    {
+      "site": "MIMITV",
+      "content_type": "MOVIE",
+      "required_checks": [
+        "page/player observation",
+        "network/media candidate capture",
+        "title/episode metadata mapping",
+        "downloadability diagnosis",
+        "actual download and file validation"
+      ]
+    },
+    {
+      "site": "MIMITV",
+      "content_type": "DRAMA",
+      "required_checks": [
+        "page/player observation",
+        "network/media candidate capture",
+        "title/episode metadata mapping",
+        "downloadability diagnosis",
+        "actual download and file validation"
+      ]
+    },
+    {
+      "site": "COKCOKTV",
+      "content_type": "MOVIE",
+      "required_checks": [
+        "page/player observation",
+        "network/media candidate capture",
+        "title/episode metadata mapping",
+        "downloadability diagnosis",
+        "actual download and file validation"
+      ]
+    },
+    {
+      "site": "COKCOKTV",
+      "content_type": "DRAMA",
+      "required_checks": [
+        "page/player observation",
+        "network/media candidate capture",
+        "title/episode metadata mapping",
+        "downloadability diagnosis",
+        "actual download and file validation"
+      ]
+    },
+    {
+      "site": "MVKING",
+      "content_type": "MOVIE",
+      "required_checks": [
+        "page/player observation",
+        "network/media candidate capture",
+        "title/episode metadata mapping",
+        "downloadability diagnosis",
+        "actual download and file validation"
+      ]
+    },
+    {
+      "site": "MVKING",
+      "content_type": "DRAMA",
+      "required_checks": [
+        "page/player observation",
+        "network/media candidate capture",
+        "title/episode metadata mapping",
+        "downloadability diagnosis",
+        "actual download and file validation"
+      ]
+    },
+    {
+      "site": "TVMON",
+      "content_type": "MOVIE",
+      "required_checks": [
+        "page/player observation",
+        "network/media candidate capture",
+        "title/episode metadata mapping",
+        "downloadability diagnosis",
+        "actual download and file validation"
+      ]
+    },
+    {
+      "site": "TVMON",
+      "content_type": "DRAMA",
+      "required_checks": [
+        "page/player observation",
+        "network/media candidate capture",
+        "title/episode metadata mapping",
+        "downloadability diagnosis",
+        "actual download and file validation"
+      ]
+    },
+    {
+      "site": "AV19",
+      "content_type": "MOVIE",
+      "required_checks": [
+        "page/player observation",
+        "network/media candidate capture",
+        "title/episode metadata mapping",
+        "downloadability diagnosis",
+        "actual download and file validation"
+      ]
+    },
+    {
+      "site": "AV19",
+      "content_type": "DRAMA",
+      "required_checks": [
+        "page/player observation",
+        "network/media candidate capture",
+        "title/episode metadata mapping",
+        "downloadability diagnosis",
+        "actual download and file validation"
+      ]
+    }
+  ],
+  "important": "분석 기록, 영상정보 확보, 다운로드 가능성, 실제 다운로드 성공을 서로 다른 단계로 판정합니다. 이 보고서는 실제 다운로드 성공을 선언하지 않습니다."
+}

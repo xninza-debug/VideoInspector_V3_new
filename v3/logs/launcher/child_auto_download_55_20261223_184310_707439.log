@@ -1,0 +1,2283 @@
+========================================================================
+VIDEOINSPECTOR V3 - MENU 55 INTEGRATED ANALYSIS / AUTO DOWNLOAD
+========================================================================
+[1/4] Current Chrome Beta CDP tab will be analyzed.
+[INFO] Analyzer records until Enter. For a fresh capture, press Ctrl+R in Chrome now.
+================================================================
+          VideoInspector V3
+ Baseline: V55 (existing analyzer/downloader/PIA architecture retained)
+ Browser Observation & Collection Audit
+================================================================
+
+CDP endpoint 확인: http://127.0.0.1:9222
+브라우저: Chrome/161.0.8219.4
+
+현재 Chrome Beta 대상:
+  [1] 욕망의 덫 30화 다시보기 - 콕콕티비 | 
+
+연결 및 관찰을 시작했습니다.
+분석할 사이트는 수집기 실행 전에 Chrome Beta에서 열어 두세요.
+영상 재생을 시작하면 실제 네트워크 이벤트를 기준으로 후보 상태가 갱신됩니다.
+20초 고정 재생이나 자동 종료 조건은 없습니다. 필요한 만큼 관찰한 뒤 Enter로 종료하세요.
+초기 페이지 접근 전 네트워크 요청은 기록되지 않으며, 현재 페이지/플레이어 상태부터 관찰합니다.
+광고 탭은 자동으로 닫지 않습니다. 필요한 관찰 후 Enter로 수집을 종료하세요.
+수집 중 CMD에 이벤트 수·증가 속도·저장 용량·이벤트 유형이 표시됩니다.
+탭 관찰: 사이트가 직접 연 탭만 관찰합니다. V3는 새 탭을 만들거나 이동시키지 않습니다.
+
+수집 중입니다. Enter를 누르면 현재 세션을 종료합니다: [2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[90;1m STATUS: NO CANDIDATE [0m
+ 판정 근거: No manifest or media request candidate observed yet
+ 네트워크 REQ=0 RESP=0 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:00
+전체 이벤트        : 5
+이벤트 증가 속도   : 0.0 events/sec
+누적 저장 용량     : 1.8 KB
+  페이지 이벤트    : 2 / 964.0 B
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+  BROWSER_CONNECTED                          1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 2 events | 964.0 B
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[93;1m STATUS: DETECTING [0m
+ 판정 근거: Media request candidate observed; waiting for successful response
+ 네트워크 REQ=2 RESP=0 FAIL=0 | MANIFEST=2 MEDIA=0 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:01
+전체 이벤트        : 20
+이벤트 증가 속도   : 9.9 events/sec
+누적 저장 용량     : 37.7 KB
+  페이지 이벤트    : 17 / 36.9 KB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PAGE_FOCUS_CHANGED                         3
+  NETWORK_REQUEST                            2
+  MANIFEST_REQUEST_CANDIDATE                 2
+  PLAYER_OBSERVATION                         2
+  PLAYER_PLAYING                             2
+  PLAYER_STATE                               2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+  BROWSER_CONNECTED                          1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 17 events | 36.9 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[93;1m STATUS: DETECTING [0m
+ 판정 근거: Media request candidate observed; waiting for successful response
+ 네트워크 REQ=2 RESP=0 FAIL=2 | MANIFEST=2 MEDIA=0 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:03
+전체 이벤트        : 24
+이벤트 증가 속도   : 2.6 events/sec
+누적 저장 용량     : 39.8 KB
+  페이지 이벤트    : 21 / 38.9 KB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PAGE_FOCUS_CHANGED                         5
+  NETWORK_REQUEST                            2
+  MANIFEST_REQUEST_CANDIDATE                 2
+  PLAYER_OBSERVATION                         2
+  PLAYER_PLAYING                             2
+  PLAYER_STATE                               2
+  NETWORK_REQUEST_FAILED                     2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 21 events | 38.9 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[93;1m STATUS: DETECTING [0m
+ 판정 근거: Media request candidate observed; waiting for successful response
+ 네트워크 REQ=4 RESP=0 FAIL=2 | MANIFEST=4 MEDIA=0 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:04
+전체 이벤트        : 32
+이벤트 증가 속도   : 5.1 events/sec
+누적 저장 용량     : 45.5 KB
+  페이지 이벤트    : 29 / 44.7 KB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PAGE_FOCUS_CHANGED                         9
+  NETWORK_REQUEST                            4
+  MANIFEST_REQUEST_CANDIDATE                 4
+  PLAYER_OBSERVATION                         2
+  PLAYER_PLAYING                             2
+  PLAYER_STATE                               2
+  NETWORK_REQUEST_FAILED                     2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 29 events | 44.7 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[93;1m STATUS: DETECTING [0m
+ 판정 근거: Media request candidate observed; waiting for successful response
+ 네트워크 REQ=4 RESP=0 FAIL=2 | MANIFEST=4 MEDIA=0 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:06
+전체 이벤트        : 34
+이벤트 증가 속도   : 1.3 events/sec
+누적 저장 용량     : 46.1 KB
+  페이지 이벤트    : 31 / 45.3 KB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PAGE_FOCUS_CHANGED                        11
+  NETWORK_REQUEST                            4
+  MANIFEST_REQUEST_CANDIDATE                 4
+  PLAYER_OBSERVATION                         2
+  PLAYER_PLAYING                             2
+  PLAYER_STATE                               2
+  NETWORK_REQUEST_FAILED                     2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 31 events | 45.3 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[93;1m STATUS: DETECTING [0m
+ 판정 근거: Media request candidate observed; waiting for successful response
+ 네트워크 REQ=4 RESP=0 FAIL=4 | MANIFEST=4 MEDIA=0 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:07
+전체 이벤트        : 40
+이벤트 증가 속도   : 3.8 events/sec
+누적 저장 용량     : 48.7 KB
+  페이지 이벤트    : 37 / 47.9 KB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PAGE_FOCUS_CHANGED                        15
+  NETWORK_REQUEST                            4
+  MANIFEST_REQUEST_CANDIDATE                 4
+  NETWORK_REQUEST_FAILED                     4
+  PLAYER_OBSERVATION                         2
+  PLAYER_PLAYING                             2
+  PLAYER_STATE                               2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 37 events | 47.9 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=4 RESP=5 FAIL=4 | MANIFEST=4 MEDIA=5 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:31
+전체 이벤트        : 61
+이벤트 증가 속도   : 0.9 events/sec
+누적 저장 용량     : 95.1 KB
+  페이지 이벤트    : 58 / 94.2 KB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PAGE_FOCUS_CHANGED                        16
+  NETWORK_RESPONSE                           5
+  MEDIA_RESPONSE_HTTP_2XX                    5
+  NETWORK_REQUEST_FINISHED                   5
+  NETWORK_REQUEST                            4
+  MANIFEST_REQUEST_CANDIDATE                 4
+  PLAYER_OBSERVATION                         4
+  PLAYER_STATE                               4
+  NETWORK_REQUEST_FAILED                     4
+  PLAYER_PLAYING                             3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 58 events | 94.2 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=21 RESP=15 FAIL=4 | MANIFEST=6 MEDIA=7 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:33
+전체 이벤트        : 113
+이벤트 증가 속도   : 32.8 events/sec
+누적 저장 용량     : 195.3 KB
+  페이지 이벤트    : 110 / 194.5 KB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           21
+  PAGE_FOCUS_CHANGED                        17
+  NETWORK_RESPONSE                          15
+  NETWORK_REQUEST_FINISHED                  15
+  MEDIA_RESPONSE_HTTP_2XX                    7
+  MANIFEST_REQUEST_CANDIDATE                 6
+  PLAYER_OBSERVATION                         6
+  PLAYER_PLAYING                             6
+  PLAYER_STATE                               5
+  NETWORK_REQUEST_FAILED                     4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 63 events | 100.5 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+  cokcok35.com | 47 events | 94.0 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e40/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=21 RESP=15 FAIL=6 | MANIFEST=6 MEDIA=7 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:34
+전체 이벤트        : 120
+이벤트 증가 속도   : 4.6 events/sec
+누적 저장 용량     : 223.6 KB
+  페이지 이벤트    : 117 / 222.8 KB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           21
+  PAGE_FOCUS_CHANGED                        19
+  NETWORK_RESPONSE                          15
+  NETWORK_REQUEST_FINISHED                  15
+  PLAYER_OBSERVATION                         8
+  PLAYER_PLAYING                             7
+  MEDIA_RESPONSE_HTTP_2XX                    7
+  MANIFEST_REQUEST_CANDIDATE                 6
+  NETWORK_REQUEST_FAILED                     6
+  PLAYER_STATE                               5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 54 events | 122.3 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e40/
+  cokcok35.com | 63 events | 100.5 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=23 RESP=15 FAIL=6 | MANIFEST=8 MEDIA=7 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:36
+전체 이벤트        : 133
+이벤트 증가 속도   : 8.3 events/sec
+누적 저장 용량     : 259.1 KB
+  페이지 이벤트    : 130 / 258.2 KB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           23
+  PAGE_FOCUS_CHANGED                        23
+  NETWORK_RESPONSE                          15
+  NETWORK_REQUEST_FINISHED                  15
+  PLAYER_OBSERVATION                        11
+  PLAYER_PLAYING                             9
+  MANIFEST_REQUEST_CANDIDATE                 8
+  MEDIA_RESPONSE_HTTP_2XX                    7
+  NETWORK_REQUEST_FAILED                     6
+  PLAYER_STATE                               5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 67 events | 157.7 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e40/
+  cokcok35.com | 63 events | 100.5 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=23 RESP=15 FAIL=6 | MANIFEST=8 MEDIA=7 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:37
+전체 이벤트        : 137
+이벤트 증가 속도   : 2.6 events/sec
+누적 저장 용량     : 263.0 KB
+  페이지 이벤트    : 134 / 262.2 KB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PAGE_FOCUS_CHANGED                        25
+  NETWORK_REQUEST                           23
+  NETWORK_RESPONSE                          15
+  NETWORK_REQUEST_FINISHED                  15
+  PLAYER_OBSERVATION                        12
+  PLAYER_PLAYING                            10
+  MANIFEST_REQUEST_CANDIDATE                 8
+  MEDIA_RESPONSE_HTTP_2XX                    7
+  NETWORK_REQUEST_FAILED                     6
+  PLAYER_STATE                               5
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 71 events | 161.7 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e40/
+  cokcok35.com | 63 events | 100.5 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=31 RESP=22 FAIL=9 | MANIFEST=9 MEDIA=11 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:39
+전체 이벤트        : 181
+이벤트 증가 속도   : 28.8 events/sec
+누적 저장 용량     : 337.2 KB
+  페이지 이벤트    : 174 / 335.5 KB
+  세션 이벤트      : 7 / 1.7 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           31
+  PAGE_FOCUS_CHANGED                        29
+  NETWORK_RESPONSE                          22
+  NETWORK_REQUEST_FINISHED                  22
+  PLAYER_OBSERVATION                        14
+  PLAYER_PLAYING                            11
+  MEDIA_RESPONSE_HTTP_2XX                   11
+  MANIFEST_REQUEST_CANDIDATE                 9
+  NETWORK_REQUEST_FAILED                     9
+  PLAYER_STATE                               6
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 111 events | 235.0 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e40/
+  cokcok35.com | 63 events | 100.5 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=36 RESP=24 FAIL=9 | MANIFEST=11 MEDIA=11 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:40
+전체 이벤트        : 202
+이벤트 증가 속도   : 13.6 events/sec
+누적 저장 용량     : 360.4 KB
+  페이지 이벤트    : 190 / 357.2 KB
+  세션 이벤트      : 12 / 3.2 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           36
+  PAGE_FOCUS_CHANGED                        31
+  NETWORK_RESPONSE                          24
+  NETWORK_REQUEST_FINISHED                  24
+  PLAYER_OBSERVATION                        15
+  PLAYER_PLAYING                            12
+  MANIFEST_REQUEST_CANDIDATE                11
+  MEDIA_RESPONSE_HTTP_2XX                   11
+  NETWORK_REQUEST_FAILED                     9
+  PLAYER_STATE                               6
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 115 events | 239.0 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e40/
+  cokcok35.com | 75 events | 118.2 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=43 RESP=31 FAIL=9 | MANIFEST=11 MEDIA=12 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:42
+전체 이벤트        : 235
+이벤트 증가 속도   : 21.2 events/sec
+누적 저장 용량     : 429.4 KB
+  페이지 이벤트    : 223 / 426.2 KB
+  세션 이벤트      : 12 / 3.2 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           43
+  PAGE_FOCUS_CHANGED                        33
+  NETWORK_RESPONSE                          31
+  NETWORK_REQUEST_FINISHED                  31
+  PLAYER_OBSERVATION                        17
+  PLAYER_PLAYING                            15
+  MEDIA_RESPONSE_HTTP_2XX                   12
+  MANIFEST_REQUEST_CANDIDATE                11
+  NETWORK_REQUEST_FAILED                     9
+  PLAYER_STATE                               7
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 115 events | 239.0 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e40/
+  cokcok35.com | 108 events | 187.2 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=43 RESP=31 FAIL=11 | MANIFEST=11 MEDIA=12 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:43
+전체 이벤트        : 241
+이벤트 증가 속도   : 3.9 events/sec
+누적 저장 용량     : 434.8 KB
+  페이지 이벤트    : 229 / 431.6 KB
+  세션 이벤트      : 12 / 3.2 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           43
+  PAGE_FOCUS_CHANGED                        35
+  NETWORK_RESPONSE                          31
+  NETWORK_REQUEST_FINISHED                  31
+  PLAYER_OBSERVATION                        18
+  PLAYER_PLAYING                            16
+  MEDIA_RESPONSE_HTTP_2XX                   12
+  MANIFEST_REQUEST_CANDIDATE                11
+  NETWORK_REQUEST_FAILED                    11
+  PLAYER_STATE                               7
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 115 events | 239.0 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e40/
+  cokcok35.com | 114 events | 192.6 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=45 RESP=31 FAIL=11 | MANIFEST=13 MEDIA=12 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:45
+전체 이벤트        : 253
+이벤트 증가 속도   : 8.0 events/sec
+누적 저장 용량     : 447.2 KB
+  페이지 이벤트    : 241 / 444.0 KB
+  세션 이벤트      : 12 / 3.2 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           45
+  PAGE_FOCUS_CHANGED                        39
+  NETWORK_RESPONSE                          31
+  NETWORK_REQUEST_FINISHED                  31
+  PLAYER_OBSERVATION                        20
+  PLAYER_PLAYING                            18
+  MANIFEST_REQUEST_CANDIDATE                13
+  MEDIA_RESPONSE_HTTP_2XX                   12
+  NETWORK_REQUEST_FAILED                    11
+  PLAYER_STATE                               7
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 115 events | 239.0 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e40/
+  cokcok35.com | 126 events | 205.0 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=53 RESP=38 FAIL=12 | MANIFEST=14 MEDIA=16 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:46
+전체 이벤트        : 289
+이벤트 증가 속도   : 24.0 events/sec
+누적 저장 용량     : 514.8 KB
+  페이지 이벤트    : 275 / 511.3 KB
+  세션 이벤트      : 14 / 3.6 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           53
+  PAGE_FOCUS_CHANGED                        41
+  NETWORK_RESPONSE                          38
+  NETWORK_REQUEST_FINISHED                  38
+  PLAYER_OBSERVATION                        21
+  PLAYER_PLAYING                            19
+  MEDIA_RESPONSE_HTTP_2XX                   16
+  MANIFEST_REQUEST_CANDIDATE                14
+  NETWORK_REQUEST_FAILED                    12
+  PLAYER_STATE                               7
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 160 events | 272.2 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+  cokcok35.com | 115 events | 239.0 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e40/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=54 RESP=38 FAIL=15 | MANIFEST=14 MEDIA=16 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:48
+전체 이벤트        : 308
+이벤트 증가 속도   : 12.7 events/sec
+누적 저장 용량     : 529.4 KB
+  페이지 이벤트    : 287 / 523.8 KB
+  세션 이벤트      : 21 / 5.5 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           54
+  PAGE_FOCUS_CHANGED                        45
+  NETWORK_RESPONSE                          38
+  NETWORK_REQUEST_FINISHED                  38
+  PLAYER_OBSERVATION                        23
+  PLAYER_PLAYING                            21
+  MEDIA_RESPONSE_HTTP_2XX                   16
+  NETWORK_REQUEST_FAILED                    15
+  MANIFEST_REQUEST_CANDIDATE                14
+  PLAYER_STATE                               7
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 172 events | 284.8 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+  cokcok35.com | 115 events | 239.0 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e40/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=55 RESP=39 FAIL=15 | MANIFEST=14 MEDIA=17 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:49
+전체 이벤트        : 318
+이벤트 증가 속도   : 6.4 events/sec
+누적 저장 용량     : 564.3 KB
+  페이지 이벤트    : 297 / 558.8 KB
+  세션 이벤트      : 21 / 5.5 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           55
+  PAGE_FOCUS_CHANGED                        46
+  NETWORK_RESPONSE                          39
+  NETWORK_REQUEST_FINISHED                  39
+  PLAYER_OBSERVATION                        25
+  PLAYER_PLAYING                            22
+  MEDIA_RESPONSE_HTTP_2XX                   17
+  NETWORK_REQUEST_FAILED                    15
+  MANIFEST_REQUEST_CANDIDATE                14
+  PLAYER_STATE                               9
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 182 events | 319.8 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+  cokcok35.com | 115 events | 239.0 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e40/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=60 RESP=43 FAIL=15 | MANIFEST=14 MEDIA=21 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:51
+전체 이벤트        : 339
+이벤트 증가 속도   : 13.1 events/sec
+누적 저장 용량     : 597.1 KB
+  페이지 이벤트    : 318 / 591.5 KB
+  세션 이벤트      : 21 / 5.5 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           60
+  PAGE_FOCUS_CHANGED                        46
+  NETWORK_RESPONSE                          43
+  NETWORK_REQUEST_FINISHED                  43
+  PLAYER_OBSERVATION                        27
+  PLAYER_PLAYING                            24
+  MEDIA_RESPONSE_HTTP_2XX                   21
+  NETWORK_REQUEST_FAILED                    15
+  MANIFEST_REQUEST_CANDIDATE                14
+  PLAYER_STATE                               9
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 203 events | 352.5 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+  cokcok35.com | 115 events | 239.0 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e40/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=60 RESP=44 FAIL=15 | MANIFEST=14 MEDIA=22 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:53
+전체 이벤트        : 344
+이벤트 증가 속도   : 3.2 events/sec
+누적 저장 용량     : 604.3 KB
+  페이지 이벤트    : 323 / 598.7 KB
+  세션 이벤트      : 21 / 5.5 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           60
+  PAGE_FOCUS_CHANGED                        46
+  NETWORK_RESPONSE                          44
+  NETWORK_REQUEST_FINISHED                  44
+  PLAYER_OBSERVATION                        28
+  PLAYER_PLAYING                            25
+  MEDIA_RESPONSE_HTTP_2XX                   22
+  NETWORK_REQUEST_FAILED                    15
+  MANIFEST_REQUEST_CANDIDATE                14
+  PLAYER_STATE                               9
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 208 events | 359.7 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+  cokcok35.com | 115 events | 239.0 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e40/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=60 RESP=44 FAIL=15 | MANIFEST=14 MEDIA=22 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:54
+전체 이벤트        : 348
+이벤트 증가 속도   : 2.7 events/sec
+누적 저장 용량     : 611.4 KB
+  페이지 이벤트    : 327 / 605.9 KB
+  세션 이벤트      : 21 / 5.5 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           60
+  PAGE_FOCUS_CHANGED                        46
+  NETWORK_RESPONSE                          44
+  NETWORK_REQUEST_FINISHED                  44
+  PLAYER_OBSERVATION                        30
+  PLAYER_PLAYING                            27
+  MEDIA_RESPONSE_HTTP_2XX                   22
+  NETWORK_REQUEST_FAILED                    15
+  MANIFEST_REQUEST_CANDIDATE                14
+  PLAYER_STATE                               9
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 212 events | 366.8 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+  cokcok35.com | 115 events | 239.0 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e40/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=62 RESP=46 FAIL=15 | MANIFEST=14 MEDIA=23 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:56
+전체 이벤트        : 356
+이벤트 증가 속도   : 5.1 events/sec
+누적 저장 용량     : 626.2 KB
+  페이지 이벤트    : 335 / 620.6 KB
+  세션 이벤트      : 21 / 5.5 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           62
+  PAGE_FOCUS_CHANGED                        46
+  NETWORK_RESPONSE                          46
+  NETWORK_REQUEST_FINISHED                  45
+  PLAYER_OBSERVATION                        31
+  PLAYER_PLAYING                            28
+  MEDIA_RESPONSE_HTTP_2XX                   23
+  NETWORK_REQUEST_FAILED                    15
+  MANIFEST_REQUEST_CANDIDATE                14
+  PLAYER_STATE                               9
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 220 events | 381.6 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+  cokcok35.com | 115 events | 239.0 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e40/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=147 RESP=131 FAIL=15 | MANIFEST=14 MEDIA=23 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:57
+전체 이벤트        : 629
+이벤트 증가 속도   : 170.3 events/sec
+누적 저장 용량     : 1.1 MB
+  페이지 이벤트    : 608 / 1.1 MB
+  세션 이벤트      : 21 / 5.5 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          147
+  NETWORK_RESPONSE                         131
+  NETWORK_REQUEST_FINISHED                 131
+  PAGE_FOCUS_CHANGED                        49
+  PLAYER_OBSERVATION                        34
+  PLAYER_PLAYING                            28
+  MEDIA_RESPONSE_HTTP_2XX                   23
+  NETWORK_REQUEST_FAILED                    15
+  MANIFEST_REQUEST_CANDIDATE                14
+  PLAYER_STATE                              12
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 493 events | 849.2 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+  cokcok35.com | 115 events | 239.0 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e40/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=156 RESP=137 FAIL=15 | MANIFEST=16 MEDIA=23 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:59
+전체 이벤트        : 661
+이벤트 증가 속도   : 20.5 events/sec
+누적 저장 용량     : 1.1 MB
+  페이지 이벤트    : 640 / 1.1 MB
+  세션 이벤트      : 21 / 5.5 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          156
+  NETWORK_RESPONSE                         137
+  NETWORK_REQUEST_FINISHED                 137
+  PAGE_FOCUS_CHANGED                        51
+  PLAYER_OBSERVATION                        35
+  PLAYER_PLAYING                            28
+  MEDIA_RESPONSE_HTTP_2XX                   23
+  MANIFEST_REQUEST_CANDIDATE                16
+  PLAYER_STATE                              15
+  NETWORK_REQUEST_FAILED                    15
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 525 events | 909.7 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+  cokcok35.com | 115 events | 239.0 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e40/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=162 RESP=144 FAIL=17 | MANIFEST=16 MEDIA=24 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 01:00
+전체 이벤트        : 695
+이벤트 증가 속도   : 22.2 events/sec
+누적 저장 용량     : 1.2 MB
+  페이지 이벤트    : 674 / 1.2 MB
+  세션 이벤트      : 21 / 5.5 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          162
+  NETWORK_RESPONSE                         144
+  NETWORK_REQUEST_FINISHED                 144
+  PAGE_FOCUS_CHANGED                        55
+  PLAYER_OBSERVATION                        38
+  PLAYER_PLAYING                            29
+  MEDIA_RESPONSE_HTTP_2XX                   24
+  NETWORK_REQUEST_FAILED                    17
+  MANIFEST_REQUEST_CANDIDATE                16
+  PLAYER_STATE                              16
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 559 events | 997.0 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+  cokcok35.com | 115 events | 239.0 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e40/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=162 RESP=144 FAIL=17 | MANIFEST=16 MEDIA=24 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 01:02
+전체 이벤트        : 699
+이벤트 증가 속도   : 2.5 events/sec
+누적 저장 용량     : 1.2 MB
+  페이지 이벤트    : 678 / 1.2 MB
+  세션 이벤트      : 21 / 5.5 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          162
+  NETWORK_RESPONSE                         144
+  NETWORK_REQUEST_FINISHED                 144
+  PAGE_FOCUS_CHANGED                        57
+  PLAYER_OBSERVATION                        39
+  PLAYER_PLAYING                            30
+  MEDIA_RESPONSE_HTTP_2XX                   24
+  NETWORK_REQUEST_FAILED                    17
+  MANIFEST_REQUEST_CANDIDATE                16
+  PLAYER_STATE                              16
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 563 events | 1,000.9 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+  cokcok35.com | 115 events | 239.0 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e40/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=164 RESP=144 FAIL=17 | MANIFEST=18 MEDIA=24 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 01:03
+전체 이벤트        : 711
+이벤트 증가 속도   : 7.9 events/sec
+누적 저장 용량     : 1.2 MB
+  페이지 이벤트    : 690 / 1.2 MB
+  세션 이벤트      : 21 / 5.5 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          164
+  NETWORK_RESPONSE                         144
+  NETWORK_REQUEST_FINISHED                 144
+  PAGE_FOCUS_CHANGED                        61
+  PLAYER_OBSERVATION                        41
+  PLAYER_PLAYING                            32
+  MEDIA_RESPONSE_HTTP_2XX                   24
+  MANIFEST_REQUEST_CANDIDATE                18
+  NETWORK_REQUEST_FAILED                    17
+  PLAYER_STATE                              16
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 575 events | 1,013.4 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+  cokcok35.com | 115 events | 239.0 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e40/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=173 RESP=152 FAIL=20 | MANIFEST=19 MEDIA=28 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 01:05
+전체 이벤트        : 751
+이벤트 증가 속도   : 25.4 events/sec
+누적 저장 용량     : 1.3 MB
+  페이지 이벤트    : 729 / 1.3 MB
+  세션 이벤트      : 22 / 5.7 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          173
+  NETWORK_RESPONSE                         152
+  NETWORK_REQUEST_FINISHED                 152
+  PAGE_FOCUS_CHANGED                        63
+  PLAYER_OBSERVATION                        42
+  PLAYER_PLAYING                            33
+  MEDIA_RESPONSE_HTTP_2XX                   28
+  NETWORK_REQUEST_FAILED                    20
+  MANIFEST_REQUEST_CANDIDATE                19
+  PLAYER_STATE                              16
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 614 events | 1.1 MB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+  cokcok35.com | 115 events | 239.0 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e40/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=174 RESP=152 FAIL=21 | MANIFEST=19 MEDIA=28 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 01:07
+전체 이벤트        : 769
+이벤트 증가 속도   : 11.4 events/sec
+누적 저장 용량     : 1.3 MB
+  페이지 이벤트    : 739 / 1.3 MB
+  세션 이벤트      : 30 / 7.9 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          174
+  NETWORK_RESPONSE                         152
+  NETWORK_REQUEST_FINISHED                 152
+  PAGE_FOCUS_CHANGED                        67
+  PLAYER_OBSERVATION                        44
+  PLAYER_PLAYING                            35
+  MEDIA_RESPONSE_HTTP_2XX                   28
+  NETWORK_REQUEST_FAILED                    21
+  MANIFEST_REQUEST_CANDIDATE                19
+  PLAYER_STATE                              16
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 624 events | 1.1 MB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+  cokcok35.com | 115 events | 239.0 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e40/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=182 RESP=159 FAIL=22 | MANIFEST=19 MEDIA=33 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 01:08
+전체 이벤트        : 799
+이벤트 증가 속도   : 19.6 events/sec
+누적 저장 용량     : 1.4 MB
+  페이지 이벤트    : 769 / 1.4 MB
+  세션 이벤트      : 30 / 7.9 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          182
+  NETWORK_RESPONSE                         159
+  NETWORK_REQUEST_FINISHED                 158
+  PAGE_FOCUS_CHANGED                        68
+  PLAYER_OBSERVATION                        45
+  PLAYER_PLAYING                            36
+  MEDIA_RESPONSE_HTTP_2XX                   33
+  NETWORK_REQUEST_FAILED                    22
+  MANIFEST_REQUEST_CANDIDATE                19
+  PLAYER_STATE                              16
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 654 events | 1.1 MB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+  cokcok35.com | 115 events | 239.0 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e40/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=183 RESP=161 FAIL=22 | MANIFEST=19 MEDIA=35 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 01:10
+전체 이벤트        : 810
+이벤트 증가 속도   : 6.9 events/sec
+누적 저장 용량     : 1.4 MB
+  페이지 이벤트    : 780 / 1.4 MB
+  세션 이벤트      : 30 / 7.9 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          183
+  NETWORK_RESPONSE                         161
+  NETWORK_REQUEST_FINISHED                 160
+  PAGE_FOCUS_CHANGED                        68
+  PLAYER_OBSERVATION                        47
+  PLAYER_PLAYING                            38
+  MEDIA_RESPONSE_HTTP_2XX                   35
+  NETWORK_REQUEST_FAILED                    22
+  MANIFEST_REQUEST_CANDIDATE                19
+  PLAYER_STATE                              16
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 665 events | 1.1 MB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+  cokcok35.com | 115 events | 239.0 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e40/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=183 RESP=161 FAIL=22 | MANIFEST=19 MEDIA=35 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 01:11
+전체 이벤트        : 812
+이벤트 증가 속도   : 1.3 events/sec
+누적 저장 용량     : 1.4 MB
+  페이지 이벤트    : 782 / 1.4 MB
+  세션 이벤트      : 30 / 7.9 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          183
+  NETWORK_RESPONSE                         161
+  NETWORK_REQUEST_FINISHED                 160
+  PAGE_FOCUS_CHANGED                        68
+  PLAYER_OBSERVATION                        48
+  PLAYER_PLAYING                            39
+  MEDIA_RESPONSE_HTTP_2XX                   35
+  NETWORK_REQUEST_FAILED                    22
+  MANIFEST_REQUEST_CANDIDATE                19
+  PLAYER_STATE                              16
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 667 events | 1.1 MB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+  cokcok35.com | 115 events | 239.0 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e40/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=183 RESP=161 FAIL=22 | MANIFEST=19 MEDIA=35 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 01:13
+전체 이벤트        : 819
+이벤트 증가 속도   : 4.7 events/sec
+누적 저장 용량     : 1.4 MB
+  페이지 이벤트    : 789 / 1.4 MB
+  세션 이벤트      : 30 / 7.9 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          183
+  NETWORK_RESPONSE                         161
+  NETWORK_REQUEST_FINISHED                 160
+  PAGE_FOCUS_CHANGED                        71
+  PLAYER_OBSERVATION                        50
+  PLAYER_PLAYING                            41
+  MEDIA_RESPONSE_HTTP_2XX                   35
+  NETWORK_REQUEST_FAILED                    22
+  MANIFEST_REQUEST_CANDIDATE                19
+  PLAYER_STATE                              16
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 674 events | 1.1 MB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+  cokcok35.com | 115 events | 239.0 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e40/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=184 RESP=162 FAIL=22 | MANIFEST=19 MEDIA=36 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 01:14
+전체 이벤트        : 827
+이벤트 증가 속도   : 5.2 events/sec
+누적 저장 용량     : 1.4 MB
+  페이지 이벤트    : 797 / 1.4 MB
+  세션 이벤트      : 30 / 7.9 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          184
+  NETWORK_RESPONSE                         162
+  NETWORK_REQUEST_FINISHED                 161
+  PAGE_FOCUS_CHANGED                        73
+  PLAYER_OBSERVATION                        51
+  PLAYER_PLAYING                            42
+  MEDIA_RESPONSE_HTTP_2XX                   36
+  NETWORK_REQUEST_FAILED                    22
+  MANIFEST_REQUEST_CANDIDATE                19
+  PLAYER_STATE                              16
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 682 events | 1.2 MB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+  cokcok35.com | 115 events | 239.0 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e40/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=184 RESP=162 FAIL=22 | MANIFEST=19 MEDIA=36 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 01:16
+전체 이벤트        : 835
+이벤트 증가 속도   : 5.2 events/sec
+누적 저장 용량     : 1.4 MB
+  페이지 이벤트    : 805 / 1.4 MB
+  세션 이벤트      : 30 / 7.9 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          184
+  NETWORK_RESPONSE                         162
+  NETWORK_REQUEST_FINISHED                 161
+  PAGE_FOCUS_CHANGED                        77
+  PLAYER_OBSERVATION                        53
+  PLAYER_PLAYING                            44
+  MEDIA_RESPONSE_HTTP_2XX                   36
+  NETWORK_REQUEST_FAILED                    22
+  MANIFEST_REQUEST_CANDIDATE                19
+  PLAYER_STATE                              16
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 690 events | 1.2 MB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+  cokcok35.com | 115 events | 239.0 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e40/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=185 RESP=162 FAIL=22 | MANIFEST=19 MEDIA=36 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 01:17
+전체 이벤트        : 840
+이벤트 증가 속도   : 3.3 events/sec
+누적 저장 용량     : 1.4 MB
+  페이지 이벤트    : 810 / 1.4 MB
+  세션 이벤트      : 30 / 7.9 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          185
+  NETWORK_RESPONSE                         162
+  NETWORK_REQUEST_FINISHED                 161
+  PAGE_FOCUS_CHANGED                        79
+  PLAYER_OBSERVATION                        54
+  PLAYER_PLAYING                            45
+  MEDIA_RESPONSE_HTTP_2XX                   36
+  NETWORK_REQUEST_FAILED                    22
+  MANIFEST_REQUEST_CANDIDATE                19
+  PLAYER_STATE                              16
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 695 events | 1.2 MB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+  cokcok35.com | 115 events | 239.0 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e40/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=185 RESP=163 FAIL=22 | MANIFEST=19 MEDIA=37 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 01:19
+전체 이벤트        : 851
+이벤트 증가 속도   : 7.3 events/sec
+누적 저장 용량     : 1.4 MB
+  페이지 이벤트    : 821 / 1.4 MB
+  세션 이벤트      : 30 / 7.9 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          185
+  NETWORK_RESPONSE                         163
+  NETWORK_REQUEST_FINISHED                 162
+  PAGE_FOCUS_CHANGED                        83
+  PLAYER_OBSERVATION                        56
+  PLAYER_PLAYING                            47
+  MEDIA_RESPONSE_HTTP_2XX                   37
+  NETWORK_REQUEST_FAILED                    22
+  MANIFEST_REQUEST_CANDIDATE                19
+  PLAYER_STATE                              16
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 706 events | 1.2 MB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+  cokcok35.com | 115 events | 239.0 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e40/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=185 RESP=163 FAIL=22 | MANIFEST=19 MEDIA=37 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 01:20
+전체 이벤트        : 855
+이벤트 증가 속도   : 2.6 events/sec
+누적 저장 용량     : 1.4 MB
+  페이지 이벤트    : 825 / 1.4 MB
+  세션 이벤트      : 30 / 7.9 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          185
+  NETWORK_RESPONSE                         163
+  NETWORK_REQUEST_FINISHED                 162
+  PAGE_FOCUS_CHANGED                        85
+  PLAYER_OBSERVATION                        57
+  PLAYER_PLAYING                            48
+  MEDIA_RESPONSE_HTTP_2XX                   37
+  NETWORK_REQUEST_FAILED                    22
+  MANIFEST_REQUEST_CANDIDATE                19
+  PLAYER_STATE                              16
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 710 events | 1.2 MB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+  cokcok35.com | 115 events | 239.0 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e40/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=185 RESP=163 FAIL=22 | MANIFEST=19 MEDIA=37 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 01:22
+전체 이벤트        : 863
+이벤트 증가 속도   : 5.0 events/sec
+누적 저장 용량     : 1.4 MB
+  페이지 이벤트    : 833 / 1.4 MB
+  세션 이벤트      : 30 / 7.9 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          185
+  NETWORK_RESPONSE                         163
+  NETWORK_REQUEST_FINISHED                 162
+  PAGE_FOCUS_CHANGED                        89
+  PLAYER_OBSERVATION                        59
+  PLAYER_PLAYING                            50
+  MEDIA_RESPONSE_HTTP_2XX                   37
+  NETWORK_REQUEST_FAILED                    22
+  MANIFEST_REQUEST_CANDIDATE                19
+  PLAYER_STATE                              16
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 718 events | 1.2 MB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+  cokcok35.com | 115 events | 239.0 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e40/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=186 RESP=164 FAIL=22 | MANIFEST=19 MEDIA=38 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 01:24
+전체 이벤트        : 871
+이벤트 증가 속도   : 5.1 events/sec
+누적 저장 용량     : 1.4 MB
+  페이지 이벤트    : 841 / 1.4 MB
+  세션 이벤트      : 30 / 7.9 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          186
+  NETWORK_RESPONSE                         164
+  NETWORK_REQUEST_FINISHED                 163
+  PAGE_FOCUS_CHANGED                        91
+  PLAYER_OBSERVATION                        60
+  PLAYER_PLAYING                            51
+  MEDIA_RESPONSE_HTTP_2XX                   38
+  NETWORK_REQUEST_FAILED                    22
+  MANIFEST_REQUEST_CANDIDATE                19
+  PLAYER_STATE                              16
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 726 events | 1.2 MB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+  cokcok35.com | 115 events | 239.0 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e40/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=186 RESP=164 FAIL=22 | MANIFEST=19 MEDIA=38 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 01:25
+전체 이벤트        : 879
+이벤트 증가 속도   : 5.1 events/sec
+누적 저장 용량     : 1.5 MB
+  페이지 이벤트    : 849 / 1.4 MB
+  세션 이벤트      : 30 / 7.9 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          186
+  NETWORK_RESPONSE                         164
+  NETWORK_REQUEST_FINISHED                 163
+  PAGE_FOCUS_CHANGED                        95
+  PLAYER_OBSERVATION                        62
+  PLAYER_PLAYING                            53
+  MEDIA_RESPONSE_HTTP_2XX                   38
+  NETWORK_REQUEST_FAILED                    22
+  MANIFEST_REQUEST_CANDIDATE                19
+  PLAYER_STATE                              16
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 734 events | 1.2 MB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+  cokcok35.com | 115 events | 239.0 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e40/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=187 RESP=164 FAIL=22 | MANIFEST=19 MEDIA=38 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 01:27
+전체 이벤트        : 884
+이벤트 증가 속도   : 3.1 events/sec
+누적 저장 용량     : 1.5 MB
+  페이지 이벤트    : 854 / 1.5 MB
+  세션 이벤트      : 30 / 7.9 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          187
+  NETWORK_RESPONSE                         164
+  NETWORK_REQUEST_FINISHED                 163
+  PAGE_FOCUS_CHANGED                        97
+  PLAYER_OBSERVATION                        63
+  PLAYER_PLAYING                            54
+  MEDIA_RESPONSE_HTTP_2XX                   38
+  NETWORK_REQUEST_FAILED                    22
+  MANIFEST_REQUEST_CANDIDATE                19
+  PLAYER_STATE                              16
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 739 events | 1.2 MB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+  cokcok35.com | 115 events | 239.0 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e40/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=187 RESP=165 FAIL=22 | MANIFEST=19 MEDIA=39 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 01:28
+전체 이벤트        : 894
+이벤트 증가 속도   : 6.5 events/sec
+누적 저장 용량     : 1.5 MB
+  페이지 이벤트    : 864 / 1.5 MB
+  세션 이벤트      : 30 / 7.9 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          187
+  NETWORK_RESPONSE                         165
+  NETWORK_REQUEST_FINISHED                 163
+  PAGE_FOCUS_CHANGED                       101
+  PLAYER_OBSERVATION                        65
+  PLAYER_PLAYING                            56
+  MEDIA_RESPONSE_HTTP_2XX                   39
+  NETWORK_REQUEST_FAILED                    22
+  MANIFEST_REQUEST_CANDIDATE                19
+  PLAYER_STATE                              16
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 749 events | 1.2 MB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+  cokcok35.com | 115 events | 239.0 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e40/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=187 RESP=165 FAIL=22 | MANIFEST=19 MEDIA=39 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 01:30
+전체 이벤트        : 898
+이벤트 증가 속도   : 2.6 events/sec
+누적 저장 용량     : 1.5 MB
+  페이지 이벤트    : 868 / 1.5 MB
+  세션 이벤트      : 30 / 7.9 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          187
+  NETWORK_RESPONSE                         165
+  NETWORK_REQUEST_FINISHED                 164
+  PAGE_FOCUS_CHANGED                       102
+  PLAYER_OBSERVATION                        66
+  PLAYER_PLAYING                            57
+  MEDIA_RESPONSE_HTTP_2XX                   39
+  NETWORK_REQUEST_FAILED                    22
+  MANIFEST_REQUEST_CANDIDATE                19
+  PLAYER_STATE                              16
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 753 events | 1.2 MB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+  cokcok35.com | 115 events | 239.0 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e40/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=188 RESP=166 FAIL=22 | MANIFEST=19 MEDIA=40 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 01:31
+전체 이벤트        : 906
+이벤트 증가 속도   : 5.3 events/sec
+누적 저장 용량     : 1.5 MB
+  페이지 이벤트    : 876 / 1.5 MB
+  세션 이벤트      : 30 / 7.9 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          188
+  NETWORK_RESPONSE                         166
+  NETWORK_REQUEST_FINISHED                 165
+  PAGE_FOCUS_CHANGED                       102
+  PLAYER_OBSERVATION                        68
+  PLAYER_PLAYING                            59
+  MEDIA_RESPONSE_HTTP_2XX                   40
+  NETWORK_REQUEST_FAILED                    22
+  MANIFEST_REQUEST_CANDIDATE                19
+  PLAYER_STATE                              16
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 761 events | 1.2 MB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+  cokcok35.com | 115 events | 239.0 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e40/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=188 RESP=166 FAIL=22 | MANIFEST=19 MEDIA=40 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 01:33
+전체 이벤트        : 908
+이벤트 증가 속도   : 1.3 events/sec
+누적 저장 용량     : 1.5 MB
+  페이지 이벤트    : 878 / 1.5 MB
+  세션 이벤트      : 30 / 7.9 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          188
+  NETWORK_RESPONSE                         166
+  NETWORK_REQUEST_FINISHED                 165
+  PAGE_FOCUS_CHANGED                       102
+  PLAYER_OBSERVATION                        69
+  PLAYER_PLAYING                            60
+  MEDIA_RESPONSE_HTTP_2XX                   40
+  NETWORK_REQUEST_FAILED                    22
+  MANIFEST_REQUEST_CANDIDATE                19
+  PLAYER_STATE                              16
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 763 events | 1.2 MB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+  cokcok35.com | 115 events | 239.0 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e40/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=189 RESP=166 FAIL=22 | MANIFEST=19 MEDIA=40 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 01:34
+전체 이벤트        : 913
+이벤트 증가 속도   : 3.1 events/sec
+누적 저장 용량     : 1.5 MB
+  페이지 이벤트    : 883 / 1.5 MB
+  세션 이벤트      : 30 / 7.9 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          189
+  NETWORK_RESPONSE                         166
+  NETWORK_REQUEST_FINISHED                 165
+  PAGE_FOCUS_CHANGED                       102
+  PLAYER_OBSERVATION                        71
+  PLAYER_PLAYING                            62
+  MEDIA_RESPONSE_HTTP_2XX                   40
+  NETWORK_REQUEST_FAILED                    22
+  MANIFEST_REQUEST_CANDIDATE                19
+  PLAYER_STATE                              16
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 768 events | 1.3 MB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+  cokcok35.com | 115 events | 239.0 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e40/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=189 RESP=167 FAIL=22 | MANIFEST=19 MEDIA=41 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 01:36
+전체 이벤트        : 918
+이벤트 증가 속도   : 3.2 events/sec
+누적 저장 용량     : 1.5 MB
+  페이지 이벤트    : 888 / 1.5 MB
+  세션 이벤트      : 30 / 7.9 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          189
+  NETWORK_RESPONSE                         167
+  NETWORK_REQUEST_FINISHED                 166
+  PAGE_FOCUS_CHANGED                       102
+  PLAYER_OBSERVATION                        72
+  PLAYER_PLAYING                            63
+  MEDIA_RESPONSE_HTTP_2XX                   41
+  NETWORK_REQUEST_FAILED                    22
+  MANIFEST_REQUEST_CANDIDATE                19
+  PLAYER_STATE                              16
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 773 events | 1.3 MB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+  cokcok35.com | 115 events | 239.0 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e40/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=189 RESP=167 FAIL=22 | MANIFEST=19 MEDIA=41 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 01:38
+전체 이벤트        : 925
+이벤트 증가 속도   : 4.5 events/sec
+누적 저장 용량     : 1.5 MB
+  페이지 이벤트    : 895 / 1.5 MB
+  세션 이벤트      : 30 / 7.9 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          189
+  NETWORK_RESPONSE                         167
+  NETWORK_REQUEST_FINISHED                 166
+  PAGE_FOCUS_CHANGED                       105
+  PLAYER_OBSERVATION                        74
+  PLAYER_PLAYING                            65
+  MEDIA_RESPONSE_HTTP_2XX                   41
+  NETWORK_REQUEST_FAILED                    22
+  MANIFEST_REQUEST_CANDIDATE                19
+  PLAYER_STATE                              16
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 780 events | 1.3 MB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+  cokcok35.com | 115 events | 239.0 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e40/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=190 RESP=168 FAIL=22 | MANIFEST=19 MEDIA=42 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 01:39
+전체 이벤트        : 933
+이벤트 증가 속도   : 5.2 events/sec
+누적 저장 용량     : 1.5 MB
+  페이지 이벤트    : 903 / 1.5 MB
+  세션 이벤트      : 30 / 7.9 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          190
+  NETWORK_RESPONSE                         168
+  NETWORK_REQUEST_FINISHED                 167
+  PAGE_FOCUS_CHANGED                       107
+  PLAYER_OBSERVATION                        75
+  PLAYER_PLAYING                            66
+  MEDIA_RESPONSE_HTTP_2XX                   42
+  NETWORK_REQUEST_FAILED                    22
+  MANIFEST_REQUEST_CANDIDATE                19
+  PLAYER_STATE                              16
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 788 events | 1.3 MB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+  cokcok35.com | 115 events | 239.0 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e40/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=190 RESP=168 FAIL=22 | MANIFEST=19 MEDIA=42 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 01:41
+전체 이벤트        : 941
+이벤트 증가 속도   : 5.2 events/sec
+누적 저장 용량     : 1.5 MB
+  페이지 이벤트    : 911 / 1.5 MB
+  세션 이벤트      : 30 / 7.9 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          190
+  NETWORK_RESPONSE                         168
+  NETWORK_REQUEST_FINISHED                 167
+  PAGE_FOCUS_CHANGED                       111
+  PLAYER_OBSERVATION                        77
+  PLAYER_PLAYING                            68
+  MEDIA_RESPONSE_HTTP_2XX                   42
+  NETWORK_REQUEST_FAILED                    22
+  MANIFEST_REQUEST_CANDIDATE                19
+  PLAYER_STATE                              16
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 796 events | 1.3 MB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+  cokcok35.com | 115 events | 239.0 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e40/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=190 RESP=168 FAIL=22 | MANIFEST=19 MEDIA=42 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 01:42
+전체 이벤트        : 945
+이벤트 증가 속도   : 2.6 events/sec
+누적 저장 용량     : 1.5 MB
+  페이지 이벤트    : 915 / 1.5 MB
+  세션 이벤트      : 30 / 7.9 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          190
+  NETWORK_RESPONSE                         168
+  NETWORK_REQUEST_FINISHED                 167
+  PAGE_FOCUS_CHANGED                       113
+  PLAYER_OBSERVATION                        78
+  PLAYER_PLAYING                            69
+  MEDIA_RESPONSE_HTTP_2XX                   42
+  NETWORK_REQUEST_FAILED                    22
+  MANIFEST_REQUEST_CANDIDATE                19
+  PLAYER_STATE                              16
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 800 events | 1.3 MB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+  cokcok35.com | 115 events | 239.0 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e40/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=191 RESP=169 FAIL=22 | MANIFEST=19 MEDIA=43 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 01:44
+전체 이벤트        : 957
+이벤트 증가 속도   : 7.6 events/sec
+누적 저장 용량     : 1.6 MB
+  페이지 이벤트    : 927 / 1.5 MB
+  세션 이벤트      : 30 / 7.9 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          191
+  NETWORK_RESPONSE                         169
+  NETWORK_REQUEST_FINISHED                 168
+  PAGE_FOCUS_CHANGED                       117
+  PLAYER_OBSERVATION                        80
+  PLAYER_PLAYING                            71
+  MEDIA_RESPONSE_HTTP_2XX                   43
+  NETWORK_REQUEST_FAILED                    22
+  MANIFEST_REQUEST_CANDIDATE                19
+  PLAYER_STATE                              16
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 812 events | 1.3 MB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+  cokcok35.com | 115 events | 239.0 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e40/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=191 RESP=169 FAIL=22 | MANIFEST=19 MEDIA=43 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 01:45
+전체 이벤트        : 961
+이벤트 증가 속도   : 2.6 events/sec
+누적 저장 용량     : 1.6 MB
+  페이지 이벤트    : 931 / 1.5 MB
+  세션 이벤트      : 30 / 7.9 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          191
+  NETWORK_RESPONSE                         169
+  NETWORK_REQUEST_FINISHED                 168
+  PAGE_FOCUS_CHANGED                       119
+  PLAYER_OBSERVATION                        81
+  PLAYER_PLAYING                            72
+  MEDIA_RESPONSE_HTTP_2XX                   43
+  NETWORK_REQUEST_FAILED                    22
+  MANIFEST_REQUEST_CANDIDATE                19
+  PLAYER_STATE                              16
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 816 events | 1.3 MB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+  cokcok35.com | 115 events | 239.0 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e40/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=192 RESP=170 FAIL=22 | MANIFEST=19 MEDIA=44 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 01:47
+전체 이벤트        : 973
+이벤트 증가 속도   : 7.6 events/sec
+누적 저장 용량     : 1.6 MB
+  페이지 이벤트    : 943 / 1.6 MB
+  세션 이벤트      : 30 / 7.9 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          192
+  NETWORK_RESPONSE                         170
+  NETWORK_REQUEST_FINISHED                 169
+  PAGE_FOCUS_CHANGED                       123
+  PLAYER_OBSERVATION                        83
+  PLAYER_PLAYING                            74
+  MEDIA_RESPONSE_HTTP_2XX                   44
+  NETWORK_REQUEST_FAILED                    22
+  MANIFEST_REQUEST_CANDIDATE                19
+  PLAYER_STATE                              16
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 828 events | 1.3 MB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+  cokcok35.com | 115 events | 239.0 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e40/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=192 RESP=170 FAIL=22 | MANIFEST=19 MEDIA=44 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 01:48
+전체 이벤트        : 977
+이벤트 증가 속도   : 2.6 events/sec
+누적 저장 용량     : 1.6 MB
+  페이지 이벤트    : 947 / 1.6 MB
+  세션 이벤트      : 30 / 7.9 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          192
+  NETWORK_RESPONSE                         170
+  NETWORK_REQUEST_FINISHED                 169
+  PAGE_FOCUS_CHANGED                       125
+  PLAYER_OBSERVATION                        84
+  PLAYER_PLAYING                            75
+  MEDIA_RESPONSE_HTTP_2XX                   44
+  NETWORK_REQUEST_FAILED                    22
+  MANIFEST_REQUEST_CANDIDATE                19
+  PLAYER_STATE                              16
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 832 events | 1.3 MB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+  cokcok35.com | 115 events | 239.0 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e40/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=192 RESP=170 FAIL=22 | MANIFEST=19 MEDIA=44 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 01:50
+전체 이벤트        : 985
+이벤트 증가 속도   : 5.1 events/sec
+누적 저장 용량     : 1.6 MB
+  페이지 이벤트    : 955 / 1.6 MB
+  세션 이벤트      : 30 / 7.9 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          192
+  NETWORK_RESPONSE                         170
+  NETWORK_REQUEST_FINISHED                 169
+  PAGE_FOCUS_CHANGED                       129
+  PLAYER_OBSERVATION                        86
+  PLAYER_PLAYING                            77
+  MEDIA_RESPONSE_HTTP_2XX                   44
+  NETWORK_REQUEST_FAILED                    22
+  MANIFEST_REQUEST_CANDIDATE                19
+  PLAYER_STATE                              16
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 840 events | 1.3 MB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+  cokcok35.com | 115 events | 239.0 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e40/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=193 RESP=171 FAIL=22 | MANIFEST=19 MEDIA=45 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 01:52
+전체 이벤트        : 993
+이벤트 증가 속도   : 5.1 events/sec
+누적 저장 용량     : 1.6 MB
+  페이지 이벤트    : 963 / 1.6 MB
+  세션 이벤트      : 30 / 7.9 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          193
+  NETWORK_RESPONSE                         171
+  NETWORK_REQUEST_FINISHED                 170
+  PAGE_FOCUS_CHANGED                       131
+  PLAYER_OBSERVATION                        87
+  PLAYER_PLAYING                            78
+  MEDIA_RESPONSE_HTTP_2XX                   45
+  NETWORK_REQUEST_FAILED                    22
+  MANIFEST_REQUEST_CANDIDATE                19
+  PLAYER_STATE                              16
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 848 events | 1.3 MB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+  cokcok35.com | 115 events | 239.0 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e40/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=193 RESP=171 FAIL=22 | MANIFEST=19 MEDIA=45 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 01:53
+전체 이벤트        : 1,000
+이벤트 증가 속도   : 4.4 events/sec
+누적 저장 용량     : 1.6 MB
+  페이지 이벤트    : 970 / 1.6 MB
+  세션 이벤트      : 30 / 7.9 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          193
+  NETWORK_RESPONSE                         171
+  NETWORK_REQUEST_FINISHED                 170
+  PAGE_FOCUS_CHANGED                       134
+  PLAYER_OBSERVATION                        89
+  PLAYER_PLAYING                            79
+  MEDIA_RESPONSE_HTTP_2XX                   45
+  NETWORK_REQUEST_FAILED                    22
+  MANIFEST_REQUEST_CANDIDATE                19
+  PLAYER_STATE                              17
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 855 events | 1.4 MB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+  cokcok35.com | 115 events | 239.0 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e40/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=193 RESP=171 FAIL=22 | MANIFEST=19 MEDIA=45 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 01:55
+전체 이벤트        : 1,003
+이벤트 증가 속도   : 1.9 events/sec
+누적 저장 용량     : 1.6 MB
+  페이지 이벤트    : 973 / 1.6 MB
+  세션 이벤트      : 30 / 7.9 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          193
+  NETWORK_RESPONSE                         171
+  NETWORK_REQUEST_FINISHED                 170
+  PAGE_FOCUS_CHANGED                       135
+  PLAYER_OBSERVATION                        90
+  PLAYER_PLAYING                            79
+  MEDIA_RESPONSE_HTTP_2XX                   45
+  NETWORK_REQUEST_FAILED                    22
+  MANIFEST_REQUEST_CANDIDATE                19
+  PLAYER_STATE                              18
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  cokcok35.com | 858 events | 1.4 MB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e30/
+  cokcok35.com | 115 events | 239.0 KB
+    https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e40/
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+
+Enter 입력을 확인했습니다.
+[1/6] Enter 정상 종료 요청을 기록했습니다.
+
+================================================
+[Enter 정상 종료 요청 접수]
+종료 절차를 시작합니다. 잠시 기다려 주세요.
+예상 남은 시간: 작업량 확인 전에는 계산할 수 없습니다.
+CMD 창을 닫지 마세요.
+[종료 진행] 관찰기 종료 | 경과 00:00 | PlayerObserver 및 브라우저 리스너 정리
+
+---------------- 종료 처리 시작 ----------------
+[2/6] PlayerObserver 종료 완료.
+[종료 진행] 브라우저 리스너 분리 | 경과 00:00 | Chrome Beta는 유지하고 V3 연결만 정리
+[3/6] Chrome Beta 브라우저는 종료하지 않고 V3 리스너만 분리합니다.
+[3/6] V3 리스너 분리 완료. (진행 중 callback=0)
+[3/6] 진행 중 네트워크 callback 정리 완료.
+[종료 진행] RAW 이벤트 저장 | 경과 00:00 | 수집기 종료 및 이벤트 flush
+[4/6] Collector 종료 처리 완료.
+Playwright 연결 종료 완료. callback 정리 완료.
+[5/6] 이벤트 flush, manifest.json 및 summary.json 저장 완료.
+[종료 진행] ANALYSIS / 보고서 생성 | 경과 00:00 | 오프라인 분석 실행 중
+[6/6] 수집 결과 오프라인 분석 및 보고서 생성 중...
+V50 사이트별 영화/드라마 증거표 저장: G:\claude VideoInspector files\VideoInspector_V3_V57\VideoInspector_V3_V56\results\analysis_20261223_184311_6f1c985e\analysis\site_media_matrix.json
+V37 품질 검증: 16개 항목 / 검토 3개
+검증 페이지: G:\claude VideoInspector files\VideoInspector_V3_V57\VideoInspector_V3_V56\results\analysis_20261223_184311_6f1c985e\analysis\quality_dashboard.html
+HAR 1.2 내보내기: G:\claude VideoInspector files\VideoInspector_V3_V57\VideoInspector_V3_V56\results\analysis_20261223_184311_6f1c985e\analysis\session.har (612 entries, credentials/query redacted)
+[6/6] 분석 완료: G:\claude VideoInspector files\VideoInspector_V3_V57\VideoInspector_V3_V56\results\analysis_20261223_184311_6f1c985e\analysis
+       HTML 보고서: G:\claude VideoInspector files\VideoInspector_V3_V57\VideoInspector_V3_V56\results\analysis_20261223_184311_6f1c985e\analysis\report.html
+       Markdown 보고서: G:\claude VideoInspector files\VideoInspector_V3_V57\VideoInspector_V3_V56\results\analysis_20261223_184311_6f1c985e\analysis\report.md
+       이벤트=1009 / 사이트=1 / Player=6 / 미디어 후보=73
+[종료 진행] 최종 결과 저장 | 경과 00:02 | SUMMARY 및 실행 manifest 기록
+-----------------------------------------------
+분석 종료: 정상
+결과 폴더: G:\claude VideoInspector files\VideoInspector_V3_V57\VideoInspector_V3_V56\results\analysis_20261223_184311_6f1c985e
+CMD 기록 저장: G:\claude VideoInspector files\VideoInspector_V3_V57\VideoInspector_V3_V56\results\cmd 분석 결과값 261223_1843_cokcok35.com.txt
+표준 결과 구조: RAW / analysis / SUMMARY (G:\claude VideoInspector files\VideoInspector_V3_V57\VideoInspector_V3_V56\results\analysis_20261223_184311_6f1c985e)
+[종료 처리 완료] 총 소요 2.8초
+후보 추출 감사 기록: G:\claude VideoInspector files\VideoInspector_V3_V57\VideoInspector_V3_V56\results\analysis_20261223_184311_6f1c985e\analysis\candidate_pipeline_audit.json | 분석 객체=79 | 규칙 통과=67 | 최종 후보=44
+[2/4] New session: analysis_20261223_184311_6f1c985e
+[3/4] Eligible video candidates: 8
+[SELECTED] DIRECT_MP4 | 욕망의 덫 40화 다시보기 - 콕콕티비
+[URL] https://cdn1.cokcok.vip/assets/videos/btyomp8219.mp4
+[4/4] Preflight passed. Existing downloader will validate any required key before segment transfer.
+
+---------------- 다운로드 테스트 시작 ----------------
+사이트    : cokcok35.com
+영상 제목 : 욕망의 덫 40화 다시보기 - 콕콕티비
+원본 페이지: https://cokcok35.com/%ec%9a%95%eb%a7%9d%ec%9d%98-%eb%8d%ab-2/s1-e40/
+Candidate : UNKNOWN_CANDIDATE
+Type      : ★★★ 실제 MP4 후보
+URL       : https://cdn1.cokcok.vip/assets/videos/btyomp8219.mp4
+병렬 구간 : 최대 8개 (서버 Range 지원 확인 시)
+재시도    : 일시적 연결 오류 및 HTTP 5xx 최대 2회
+Cookie    : 직접/DASH 미전달; HLS는 URL 범위 일치 시 메모리에서만 사용
+Authorization: 실제 값 저장/재전달 안 함
+403/429   : 자동 재시도하지 않고 요청 맥락 차이 기록
+500/502/503/504: 최대 2회 재시도
+저장 위치: G:\claude VideoInspector files\VideoInspector_V3_V57\VideoInspector_V3_V56\downloads\analysis_20261223_184311_6f1c985e\cokcok35.com\욕망의 덫 40화 다시보기 - 콕콕티비_001_3a1b3079\욕망의 덫 40화 다시보기 - 콕콕티비.mp4
+[WAITING] 욕망의 덫 40화 다시보기 - 콕콕티비.mp4 | ★★★ 실제 MP4 후보
+\r[RANGE] 6.8% | 1,048,576/15,397,553 bytes | 2,711,961 B/s\r[RANGE] 77.2% | 11,893,077/15,397,553 bytes | 8,548,028 B/s
+[MERGING] 욕망의 덫 40화 다시보기 - 콕콕티비.mp4 | 8 range parts
+\r[TRANSFER] 100.0% | 15,397,553 bytes                        
+[VERIFY] G:\claude VideoInspector files\VideoInspector_V3_V57\VideoInspector_V3_V56\downloads\analysis_20261223_184311_6f1c985e\cokcok35.com\욕망의 덫 40화 다시보기 - 콕콕티비_001_3a1b3079\욕망의 덫 40화 다시보기 - 콕콕티비.mp4
+
+---------------- 테스트 완료 ----------------
+최종 결과 : DOWNLOAD_SUCCESS
+HTTP       : 206
+받은 크기  : 15,397,553 bytes
+평균 속도  : 3,092,093 B/s
+파일 검사  : OK
+파일 검증  : MP4 ftyp 및 moov/moof 구조 시그니처 확인
+결과 JSON  : G:\claude VideoInspector files\VideoInspector_V3_V57\VideoInspector_V3_V56\downloads\analysis_20261223_184311_6f1c985e\cokcok35.com\욕망의 덫 40화 다시보기 - 콕콕티비_001_3a1b3079\download_result.json
+
+
+========================================================================
+[MENU 55 RESULT] DOWNLOAD_SUCCESS
+[REPORT] G:\claude VideoInspector files\VideoInspector_V3_V57\VideoInspector_V3_V56\results\analysis_20261223_184311_6f1c985e\analysis\menu55_auto_download.json
+[SESSION] G:\claude VideoInspector files\VideoInspector_V3_V57\VideoInspector_V3_V56\results\analysis_20261223_184311_6f1c985e
+[INFO] Only the highest-ranked candidate from this new session was processed.

@@ -1,0 +1,82 @@
+{
+  "session_id": "f01e346bb58f4c06b4eb56091bd9824d",
+  "lossless_raw_events": true,
+  "aggregation_or_drop_in_raw_stream": false,
+  "chunking_enabled": true,
+  "max_bytes": 614400,
+  "max_events": 0,
+  "chunk_size_policy": "614400 byte limit; max_events disabled by default",
+  "total_chunks": 1,
+  "total_events": 688,
+  "root_event_count": 9,
+  "page_attributed_event_count": 679,
+  "root_stream_contains_page_event_copies": false,
+  "site_page_event_files": {
+    "mvking19.org": {
+      "video_-_-2024_1__742ccd77e1": [
+        "sites\\mvking19.org\\video_-_-2024_1__742ccd77e1\\events_0001.jsonl",
+        "sites\\mvking19.org\\video_-_-2024_1__742ccd77e1\\events_0002.jsonl",
+        "sites\\mvking19.org\\video_-_-2024_1__742ccd77e1\\events_0003.jsonl",
+        "sites\\mvking19.org\\video_-_-2024_1__742ccd77e1\\events_0004.jsonl"
+      ]
+    }
+  },
+  "site_page_event_chunks": {
+    "mvking19.org": {
+      "video_-_-2024_1__742ccd77e1": {
+        "page_url": "https://mvking19.org/video/%EB%B0%A4%EB%86%80%EC%9D%B4-%EC%83%9D%ED%99%9C-2024/%EC%A0%9C1%ED%9A%8C",
+        "chunks": [
+          "sites\\mvking19.org\\video_-_-2024_1__742ccd77e1\\events_0001.jsonl",
+          "sites\\mvking19.org\\video_-_-2024_1__742ccd77e1\\events_0002.jsonl",
+          "sites\\mvking19.org\\video_-_-2024_1__742ccd77e1\\events_0003.jsonl",
+          "sites\\mvking19.org\\video_-_-2024_1__742ccd77e1\\events_0004.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\mvking19.org\\video_-_-2024_1__742ccd77e1\\events_0001.jsonl",
+            "first_sequence": 2,
+            "last_sequence": 329,
+            "event_count": 326,
+            "bytes": 613326
+          },
+          {
+            "file": "sites\\mvking19.org\\video_-_-2024_1__742ccd77e1\\events_0002.jsonl",
+            "first_sequence": 330,
+            "last_sequence": 542,
+            "event_count": 213,
+            "bytes": 597702
+          },
+          {
+            "file": "sites\\mvking19.org\\video_-_-2024_1__742ccd77e1\\events_0003.jsonl",
+            "first_sequence": 543,
+            "last_sequence": 667,
+            "event_count": 125,
+            "bytes": 608778
+          },
+          {
+            "file": "sites\\mvking19.org\\video_-_-2024_1__742ccd77e1\\events_0004.jsonl",
+            "first_sequence": 668,
+            "last_sequence": 682,
+            "event_count": 15,
+            "bytes": 86706
+          }
+        ],
+        "total_events": 679,
+        "total_chunks": 4,
+        "max_bytes": 614400,
+        "max_events": 0
+      }
+    }
+  },
+  "chunks": [
+    {
+      "file": "events_0001.jsonl",
+      "first_sequence": 1,
+      "last_sequence": 688,
+      "event_count": 9,
+      "bytes": 2412
+    }
+  ],
+  "storage_close_errors": [],
+  "storage_close_verified": true
+}

@@ -1,0 +1,69 @@
+{
+  "schema": "VideoInspector V3 candidate pipeline audit v1",
+  "session": "analysis_20261223_185025_f01e346b",
+  "created_at_utc": "2026-12-24T01:52:10.367026+00:00",
+  "analysis_objects_with_url": 1,
+  "analysis_objects_passing_candidate_rule": 1,
+  "downloader_candidates_after_source_merge": 1,
+  "analysis_available": true,
+  "raw_recovered_candidates": 1,
+  "raw_event_count": 688,
+  "raw_event_types": {
+    "SESSION_START": 1,
+    "BROWSER_CONNECTED": 1,
+    "SEPARATE_TAB_ANALYSIS_CONFIG": 1,
+    "SESSION_STOP_REQUESTED": 1,
+    "BROWSER_DETACH": 1,
+    "COLLECTOR_SHUTDOWN_STARTED": 1,
+    "COLLECTOR_SHUTDOWN_COMPLETE": 1,
+    "SESSION_END": 1,
+    "DATA_FLUSH_STARTED": 1,
+    "PAGE_ATTACHED": 1,
+    "FRAME_SEEN": 1,
+    "PAGE_VISIBILITY_OBSERVED": 1,
+    "PAGE_FOCUS_OBSERVED": 1,
+    "PLAYER_OBSERVATION": 51,
+    "PLAYER_STATE": 56,
+    "PAGE_FOCUS_CHANGED": 43,
+    "PLAYER_PLAYING": 41,
+    "NETWORK_REQUEST": 157,
+    "NETWORK_RESPONSE": 157,
+    "NETWORK_REQUEST_FINISHED": 157,
+    "PLAYER_FRAME_NAVIGATION_SKIPPED": 2,
+    "FRAME_DETACHED": 1,
+    "FRAME_NAVIGATED": 2,
+    "KEY_RESPONSE_HTTP_200": 2,
+    "FRAME_ATTACHED": 1,
+    "PAGE_DOMCONTENTLOADED": 1,
+    "PAGE_LOAD": 1,
+    "KEY_REQUEST_CANDIDATE": 2,
+    "MANIFEST_RESPONSE_HTTP_2XX": 1
+  },
+  "media_signal_counts": {
+    "http_url_with_media_mime": 1
+  },
+  "pipeline_stage_counts": {
+    "network_request_events": 317,
+    "network_response_events": 160,
+    "media_mime_events": 1
+  },
+  "page_site_event_counts": {
+    "mvking19.org": 679
+  },
+  "candidate_stage_status": {
+    "network_observation": "OBSERVED",
+    "media_classification": "OBSERVED",
+    "candidate_extraction": "CANDIDATES_FOUND",
+    "downloader_queue": "CANDIDATES_READY"
+  },
+  "not_available_reason": null,
+  "examples": [
+    {
+      "url": "https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5ODAxOTQzOSwiZXhwIjoxNzk4MDE5NzM5LCJpZCI6MTY5MzMzLCJwYXRoIjoiL3ZpZGVvcy8yMDI0MDkvMjIvOTQ1NDk5YzctNGU4ZS00MjE1LTlkYTYtZDA5Yzc4MmQ4MThhL2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.ndLGogYrrCEtjNdgtDQvi85in4Q5EMyQTjp8S_nUWK8",
+      "mime": "application/vnd.apple.mpegurl",
+      "category": "MEDIA_MANIFEST",
+      "status": 200
+    }
+  ],
+  "interpretation": "이 감사는 분석 결과에서 후보 추출 규칙이 통과/탈락한 흔적을 보여줍니다. RAW 이벤트에 미디어 본문이 저장되었다는 뜻은 아닙니다."
+}

@@ -1,0 +1,1814 @@
+{
+  "schema_version": "1.1",
+  "producer": "VideoInspector V3",
+  "build": "v21",
+  "overall_status": "REVIEW_REQUIRED",
+  "source_of_truth": "원본 events_*.jsonl 전체 파일. 이 보고서는 해당 파일을 분석기가 실제로 읽은 범위와 분석 결과를 기록함.",
+  "raw_file_coverage": {
+    "files_found": 5,
+    "files_read": 5,
+    "parsed_events": 1009,
+    "raw_bytes": 1682566,
+    "line_count_including_blank": 1009,
+    "file_details": [
+      {
+        "file": "events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 9719,
+        "line_count_including_blank": 36
+      },
+      {
+        "file": "sites\\cokcok35.com\\2_s1-e30__1963a64962\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 599966,
+        "line_count_including_blank": 359
+      },
+      {
+        "file": "sites\\cokcok35.com\\2_s1-e30__1963a64962\\events_0002.jsonl",
+        "read_status": "READ",
+        "size_bytes": 612806,
+        "line_count_including_blank": 325
+      },
+      {
+        "file": "sites\\cokcok35.com\\2_s1-e30__1963a64962\\events_0003.jsonl",
+        "read_status": "READ",
+        "size_bytes": 215200,
+        "line_count_including_blank": 174
+      },
+      {
+        "file": "sites\\cokcok35.com\\2_s1-e40__343acc5f6f\\events_0001.jsonl",
+        "read_status": "READ",
+        "size_bytes": 244875,
+        "line_count_including_blank": 115
+      }
+    ],
+    "parse_errors": []
+  },
+  "analysis_items": [
+    {
+      "item": "원본 JSONL 파일 읽기",
+      "status": "COMPLETE",
+      "files_found": 5,
+      "files_read": 5,
+      "events_parsed": 1009,
+      "bytes_read_from_files": 1682566,
+      "line_count_including_blank": 1009
+    },
+    {
+      "item": "JSON 파싱",
+      "status": "COMPLETE",
+      "errors": 0
+    },
+    {
+      "item": "이벤트 순서/중복 검증",
+      "status": "COMPLETE",
+      "sequence_gaps": 0,
+      "duplicate_sequence_values": 0,
+      "events_without_sequence": 0
+    },
+    {
+      "item": "네트워크 요청·응답 상관관계",
+      "status": "PARTIAL",
+      "requests": 193,
+      "responses": 171
+    },
+    {
+      "item": "플레이어 및 Manifest 분석",
+      "status": "COMPLETE",
+      "players": 6,
+      "manifest_count": 6,
+      "parsed_manifests": 6
+    },
+    {
+      "item": "실제 파일 바이트/무결성 검증",
+      "status": "NOT_PERFORMED",
+      "reason": "V19/V20 관찰 데이터에는 미디어 세그먼트 본문 및 완성 파일 바이트 검증이 포함되지 않음"
+    },
+    {
+      "item": "실제 다운로드 실행",
+      "status": "NOT_PERFORMED",
+      "reason": "분석 단계에서는 다운로드 실행 여부를 검증하지 않음"
+    }
+  ],
+  "event_integrity": {
+    "sequence_gaps": [],
+    "duplicate_sequences": [],
+    "events_without_sequence": 0
+  },
+  "media_summary": {
+    "category_counts": {
+      "MEDIA_MANIFEST": 22,
+      "MEDIA_DATA": 45,
+      "SCRIPT": 6
+    },
+    "direct_file_candidates": 0,
+    "manifest_candidates": 6,
+    "segment_candidates": 0,
+    "media_data_candidates": 45,
+    "actual_download_tests": 0,
+    "video_file_details": [
+      {
+        "title_or_page_title": "욕망의 덫 30화 다시보기 - 콕콕티비",
+        "file_name": "189879454_240p.m3u8",
+        "url": "https://edge-hls.growcdnssedge.com/hls/189879454/master/189879454_240p.m3u8",
+        "url_path": "/hls/189879454/master/189879454_240p.m3u8",
+        "category": "MEDIA_MANIFEST",
+        "extension": ".m3u8",
+        "content_type": "",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": null,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-071c4c71c7d0d7e6",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "MANIFEST_OBSERVED",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 30화 다시보기 - 콕콕티비",
+        "file_name": "164674527_240p.m3u8",
+        "url": "https://edge-hls.growcdnssedge.com/hls/164674527/master/164674527_240p.m3u8",
+        "url_path": "/hls/164674527/master/164674527_240p.m3u8",
+        "category": "MEDIA_MANIFEST",
+        "extension": ".m3u8",
+        "content_type": "",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": null,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-071c4c71c7d0d7e6",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "MANIFEST_OBSERVED",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 30화 다시보기 - 콕콕티비",
+        "file_name": "164674527_240p.m3u8",
+        "url": "https://edge-hls.growcdnssedge.com/hls/164674527/master/164674527_240p.m3u8",
+        "url_path": "/hls/164674527/master/164674527_240p.m3u8",
+        "category": "MEDIA_MANIFEST",
+        "extension": ".m3u8",
+        "content_type": "",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": null,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-071c4c71c7d0d7e6",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "MANIFEST_OBSERVED",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 30화 다시보기 - 콕콕티비",
+        "file_name": "189879454_240p.m3u8",
+        "url": "https://edge-hls.growcdnssedge.com/hls/189879454/master/189879454_240p.m3u8",
+        "url_path": "/hls/189879454/master/189879454_240p.m3u8",
+        "category": "MEDIA_MANIFEST",
+        "extension": ".m3u8",
+        "content_type": "",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": null,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-071c4c71c7d0d7e6",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "MANIFEST_OBSERVED",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 40화 다시보기 - 콕콕티비",
+        "file_name": "video4.bin",
+        "url": "https://pangcdn6.xyz/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video4.bin",
+        "url_path": "/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video4.bin",
+        "category": "MEDIA_DATA",
+        "extension": ".bin",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": "573588",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-51e0d3892a031c60",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 40화 다시보기 - 콕콕티비",
+        "file_name": "video5.bin",
+        "url": "https://pangcdn6.xyz/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video5.bin",
+        "url_path": "/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video5.bin",
+        "category": "MEDIA_DATA",
+        "extension": ".bin",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": "576784",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-51e0d3892a031c60",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 40화 다시보기 - 콕콕티비",
+        "file_name": "video6.bin",
+        "url": "https://pangcdn6.xyz/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video6.bin",
+        "url_path": "/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video6.bin",
+        "category": "MEDIA_DATA",
+        "extension": ".bin",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": "538620",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-51e0d3892a031c60",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 40화 다시보기 - 콕콕티비",
+        "file_name": "video7.bin",
+        "url": "https://pangcdn6.xyz/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video7.bin",
+        "url_path": "/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video7.bin",
+        "category": "MEDIA_DATA",
+        "extension": ".bin",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": "516248",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-51e0d3892a031c60",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 40화 다시보기 - 콕콕티비",
+        "file_name": "video8.bin",
+        "url": "https://pangcdn6.xyz/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video8.bin",
+        "url_path": "/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video8.bin",
+        "category": "MEDIA_DATA",
+        "extension": ".bin",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": "436160",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-51e0d3892a031c60",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 40화 다시보기 - 콕콕티비",
+        "file_name": "video9.bin",
+        "url": "https://pangcdn6.xyz/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video9.bin",
+        "url_path": "/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video9.bin",
+        "category": "MEDIA_DATA",
+        "extension": ".bin",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": "408712",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-51e0d3892a031c60",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 40화 다시보기 - 콕콕티비",
+        "file_name": "189879454_240p.m3u8",
+        "url": "https://edge-hls.growcdnssedge.com/hls/189879454/master/189879454_240p.m3u8",
+        "url_path": "/hls/189879454/master/189879454_240p.m3u8",
+        "category": "MEDIA_MANIFEST",
+        "extension": ".m3u8",
+        "content_type": "",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": null,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-071c4c71c7d0d7e6",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "MANIFEST_OBSERVED",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 40화 다시보기 - 콕콕티비",
+        "file_name": "164674527_240p.m3u8",
+        "url": "https://edge-hls.growcdnssedge.com/hls/164674527/master/164674527_240p.m3u8",
+        "url_path": "/hls/164674527/master/164674527_240p.m3u8",
+        "category": "MEDIA_MANIFEST",
+        "extension": ".m3u8",
+        "content_type": "",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": null,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-071c4c71c7d0d7e6",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "MANIFEST_OBSERVED",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 40화 다시보기 - 콕콕티비",
+        "file_name": "btyomp8219.mp4",
+        "url": "https://cdn1.cokcok.vip/assets/videos/btyomp8219.mp4",
+        "url_path": "/assets/videos/btyomp8219.mp4",
+        "category": "MEDIA_DATA",
+        "extension": ".mp4",
+        "content_type": "video/mp4",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 206,
+        "size_bytes": "15397553",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-51e0d3892a031c60",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 40화 다시보기 - 콕콕티비",
+        "file_name": "189879454_240p.m3u8",
+        "url": "https://edge-hls.growcdnssedge.com/hls/189879454/master/189879454_240p.m3u8",
+        "url_path": "/hls/189879454/master/189879454_240p.m3u8",
+        "category": "MEDIA_MANIFEST",
+        "extension": ".m3u8",
+        "content_type": "",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": null,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-071c4c71c7d0d7e6",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "MANIFEST_OBSERVED",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 40화 다시보기 - 콕콕티비",
+        "file_name": "164674527_240p.m3u8",
+        "url": "https://edge-hls.growcdnssedge.com/hls/164674527/master/164674527_240p.m3u8",
+        "url_path": "/hls/164674527/master/164674527_240p.m3u8",
+        "category": "MEDIA_MANIFEST",
+        "extension": ".m3u8",
+        "content_type": "",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": null,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-071c4c71c7d0d7e6",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "MANIFEST_OBSERVED",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 40화 다시보기 - 콕콕티비",
+        "file_name": "playlist.txt",
+        "url": "https://pangcdn6.xyz/7dc4b5a0-222e-4fcc-8bff-c0cb455a69e3/playlist.txt",
+        "url_path": "/7dc4b5a0-222e-4fcc-8bff-c0cb455a69e3/playlist.txt",
+        "category": "MEDIA_MANIFEST",
+        "extension": ".txt",
+        "content_type": "application/vnd.apple.mpegurl",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-51e0d3892a031c60",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "MANIFEST_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 40화 다시보기 - 콕콕티비",
+        "file_name": "video.txt",
+        "url": "https://pangcdn6.xyz/7dc4b5a0-222e-4fcc-8bff-c0cb455a69e3/480p/video.txt",
+        "url_path": "/7dc4b5a0-222e-4fcc-8bff-c0cb455a69e3/480p/video.txt",
+        "category": "MEDIA_MANIFEST",
+        "extension": ".txt",
+        "content_type": "application/vnd.apple.mpegurl",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-51e0d3892a031c60",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "MANIFEST_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 40화 다시보기 - 콕콕티비",
+        "file_name": "video0.bin",
+        "url": "https://pangcdn6.xyz/7dc4b5a0-222e-4fcc-8bff-c0cb455a69e3/480p/video0.bin",
+        "url_path": "/7dc4b5a0-222e-4fcc-8bff-c0cb455a69e3/480p/video0.bin",
+        "category": "MEDIA_DATA",
+        "extension": ".bin",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": "339152",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-51e0d3892a031c60",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 40화 다시보기 - 콕콕티비",
+        "file_name": "video1.bin",
+        "url": "https://pangcdn6.xyz/7dc4b5a0-222e-4fcc-8bff-c0cb455a69e3/480p/video1.bin",
+        "url_path": "/7dc4b5a0-222e-4fcc-8bff-c0cb455a69e3/480p/video1.bin",
+        "category": "MEDIA_DATA",
+        "extension": ".bin",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": "122200",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-51e0d3892a031c60",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 40화 다시보기 - 콕콕티비",
+        "file_name": "video2.bin",
+        "url": "https://pangcdn6.xyz/7dc4b5a0-222e-4fcc-8bff-c0cb455a69e3/480p/video2.bin",
+        "url_path": "/7dc4b5a0-222e-4fcc-8bff-c0cb455a69e3/480p/video2.bin",
+        "category": "MEDIA_DATA",
+        "extension": ".bin",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": "297604",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-51e0d3892a031c60",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 40화 다시보기 - 콕콕티비",
+        "file_name": "video3.bin",
+        "url": "https://pangcdn6.xyz/7dc4b5a0-222e-4fcc-8bff-c0cb455a69e3/480p/video3.bin",
+        "url_path": "/7dc4b5a0-222e-4fcc-8bff-c0cb455a69e3/480p/video3.bin",
+        "category": "MEDIA_DATA",
+        "extension": ".bin",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": "354944",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-51e0d3892a031c60",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 30화 다시보기 - 콕콕티비",
+        "file_name": "164674527_240p.m3u8",
+        "url": "https://edge-hls.growcdnssedge.com/hls/164674527/master/164674527_240p.m3u8",
+        "url_path": "/hls/164674527/master/164674527_240p.m3u8",
+        "category": "MEDIA_MANIFEST",
+        "extension": ".m3u8",
+        "content_type": "",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": null,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-071c4c71c7d0d7e6",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "MANIFEST_OBSERVED",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 30화 다시보기 - 콕콕티비",
+        "file_name": "189879454_240p.m3u8",
+        "url": "https://edge-hls.growcdnssedge.com/hls/189879454/master/189879454_240p.m3u8",
+        "url_path": "/hls/189879454/master/189879454_240p.m3u8",
+        "category": "MEDIA_MANIFEST",
+        "extension": ".m3u8",
+        "content_type": "",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": null,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-071c4c71c7d0d7e6",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "MANIFEST_OBSERVED",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 30화 다시보기 - 콕콕티비",
+        "file_name": "888bet.mp4",
+        "url": "https://cdn1.cokcok.vip/assets/videos/888bet.mp4",
+        "url_path": "/assets/videos/888bet.mp4",
+        "category": "MEDIA_DATA",
+        "extension": ".mp4",
+        "content_type": "video/mp4",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 206,
+        "size_bytes": "9369651",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-51e0d3892a031c60",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 30화 다시보기 - 콕콕티비",
+        "file_name": "189879454_240p.m3u8",
+        "url": "https://edge-hls.growcdnssedge.com/hls/189879454/master/189879454_240p.m3u8",
+        "url_path": "/hls/189879454/master/189879454_240p.m3u8",
+        "category": "MEDIA_MANIFEST",
+        "extension": ".m3u8",
+        "content_type": "",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": null,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-071c4c71c7d0d7e6",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "MANIFEST_OBSERVED",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 30화 다시보기 - 콕콕티비",
+        "file_name": "164674527_240p.m3u8",
+        "url": "https://edge-hls.growcdnssedge.com/hls/164674527/master/164674527_240p.m3u8",
+        "url_path": "/hls/164674527/master/164674527_240p.m3u8",
+        "category": "MEDIA_MANIFEST",
+        "extension": ".m3u8",
+        "content_type": "",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": null,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-071c4c71c7d0d7e6",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "MANIFEST_OBSERVED",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 30화 다시보기 - 콕콕티비",
+        "file_name": "playlist.txt",
+        "url": "https://pangcdn6.xyz/4a046c44-eeac-4b9d-8d80-90d818d9e29a/playlist.txt",
+        "url_path": "/4a046c44-eeac-4b9d-8d80-90d818d9e29a/playlist.txt",
+        "category": "MEDIA_MANIFEST",
+        "extension": ".txt",
+        "content_type": "application/vnd.apple.mpegurl",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-51e0d3892a031c60",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "MANIFEST_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 30화 다시보기 - 콕콕티비",
+        "file_name": "video.txt",
+        "url": "https://pangcdn6.xyz/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video.txt",
+        "url_path": "/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video.txt",
+        "category": "MEDIA_MANIFEST",
+        "extension": ".txt",
+        "content_type": "application/vnd.apple.mpegurl",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-51e0d3892a031c60",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "MANIFEST_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 30화 다시보기 - 콕콕티비",
+        "file_name": "video0.bin",
+        "url": "https://pangcdn6.xyz/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video0.bin",
+        "url_path": "/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video0.bin",
+        "category": "MEDIA_DATA",
+        "extension": ".bin",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": "349492",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-51e0d3892a031c60",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 30화 다시보기 - 콕콕티비",
+        "file_name": "video1.bin",
+        "url": "https://pangcdn6.xyz/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video1.bin",
+        "url_path": "/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video1.bin",
+        "category": "MEDIA_DATA",
+        "extension": ".bin",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": "146452",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-51e0d3892a031c60",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 30화 다시보기 - 콕콕티비",
+        "file_name": "video2.bin",
+        "url": "https://pangcdn6.xyz/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video2.bin",
+        "url_path": "/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video2.bin",
+        "category": "MEDIA_DATA",
+        "extension": ".bin",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": "309824",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-51e0d3892a031c60",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 30화 다시보기 - 콕콕티비",
+        "file_name": "video3.bin",
+        "url": "https://pangcdn6.xyz/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video3.bin",
+        "url_path": "/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video3.bin",
+        "category": "MEDIA_DATA",
+        "extension": ".bin",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": "476768",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-51e0d3892a031c60",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 30화 다시보기 - 콕콕티비",
+        "file_name": "video4.bin",
+        "url": "https://pangcdn6.xyz/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video4.bin",
+        "url_path": "/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video4.bin",
+        "category": "MEDIA_DATA",
+        "extension": ".bin",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": "573588",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-51e0d3892a031c60",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 30화 다시보기 - 콕콕티비",
+        "file_name": "video121.bin",
+        "url": "https://pangcdn6.xyz/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video121.bin",
+        "url_path": "/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video121.bin",
+        "category": "MEDIA_DATA",
+        "extension": ".bin",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": "506096",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-51e0d3892a031c60",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 30화 다시보기 - 콕콕티비",
+        "file_name": "video122.bin",
+        "url": "https://pangcdn6.xyz/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video122.bin",
+        "url_path": "/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video122.bin",
+        "category": "MEDIA_DATA",
+        "extension": ".bin",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": "581108",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-51e0d3892a031c60",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 30화 다시보기 - 콕콕티비",
+        "file_name": "video123.bin",
+        "url": "https://pangcdn6.xyz/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video123.bin",
+        "url_path": "/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video123.bin",
+        "category": "MEDIA_DATA",
+        "extension": ".bin",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": "452516",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-51e0d3892a031c60",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 30화 다시보기 - 콕콕티비",
+        "file_name": "video124.bin",
+        "url": "https://pangcdn6.xyz/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video124.bin",
+        "url_path": "/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video124.bin",
+        "category": "MEDIA_DATA",
+        "extension": ".bin",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": "490116",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-51e0d3892a031c60",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 30화 다시보기 - 콕콕티비",
+        "file_name": "video125.bin",
+        "url": "https://pangcdn6.xyz/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video125.bin",
+        "url_path": "/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video125.bin",
+        "category": "MEDIA_DATA",
+        "extension": ".bin",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": "424880",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-51e0d3892a031c60",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 30화 다시보기 - 콕콕티비",
+        "file_name": "video126.bin",
+        "url": "https://pangcdn6.xyz/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video126.bin",
+        "url_path": "/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video126.bin",
+        "category": "MEDIA_DATA",
+        "extension": ".bin",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": "397620",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-51e0d3892a031c60",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 30화 다시보기 (26.10.05) - 콕콕티비",
+        "file_name": "164674527_240p.m3u8",
+        "url": "https://edge-hls.growcdnssedge.com/hls/164674527/master/164674527_240p.m3u8",
+        "url_path": "/hls/164674527/master/164674527_240p.m3u8",
+        "category": "MEDIA_MANIFEST",
+        "extension": ".m3u8",
+        "content_type": "",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": null,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-0a14dd68f827078f",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "MANIFEST_OBSERVED",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 30화 다시보기 (26.10.05) - 콕콕티비",
+        "file_name": "189879454_240p.m3u8",
+        "url": "https://edge-hls.growcdnssedge.com/hls/189879454/master/189879454_240p.m3u8",
+        "url_path": "/hls/189879454/master/189879454_240p.m3u8",
+        "category": "MEDIA_MANIFEST",
+        "extension": ".m3u8",
+        "content_type": "",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": null,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-0a14dd68f827078f",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "MANIFEST_OBSERVED",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 30화 다시보기 (26.10.05) - 콕콕티비",
+        "file_name": "888bet.mp4",
+        "url": "https://cdn1.cokcok.vip/assets/videos/888bet.mp4",
+        "url_path": "/assets/videos/888bet.mp4",
+        "category": "MEDIA_DATA",
+        "extension": ".mp4",
+        "content_type": "video/mp4",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 206,
+        "size_bytes": "9369651",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-08e1ada1bf718f86",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 30화 다시보기 (26.10.05) - 콕콕티비",
+        "file_name": "164674527_240p.m3u8",
+        "url": "https://edge-hls.growcdnssedge.com/hls/164674527/master/164674527_240p.m3u8",
+        "url_path": "/hls/164674527/master/164674527_240p.m3u8",
+        "category": "MEDIA_MANIFEST",
+        "extension": ".m3u8",
+        "content_type": "",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": null,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-0a14dd68f827078f",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "MANIFEST_OBSERVED",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 30화 다시보기 (26.10.05) - 콕콕티비",
+        "file_name": "189879454_240p.m3u8",
+        "url": "https://edge-hls.growcdnssedge.com/hls/189879454/master/189879454_240p.m3u8",
+        "url_path": "/hls/189879454/master/189879454_240p.m3u8",
+        "category": "MEDIA_MANIFEST",
+        "extension": ".m3u8",
+        "content_type": "",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": null,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-0a14dd68f827078f",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "MANIFEST_OBSERVED",
+        "download_confidence": "INFERRED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 30화 다시보기 (26.10.05) - 콕콕티비",
+        "file_name": "playlist.txt",
+        "url": "https://pangcdn6.xyz/4a046c44-eeac-4b9d-8d80-90d818d9e29a/playlist.txt",
+        "url_path": "/4a046c44-eeac-4b9d-8d80-90d818d9e29a/playlist.txt",
+        "category": "MEDIA_MANIFEST",
+        "extension": ".txt",
+        "content_type": "application/vnd.apple.mpegurl",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-08e1ada1bf718f86",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "MANIFEST_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 30화 다시보기 (26.10.05) - 콕콕티비",
+        "file_name": "video.txt",
+        "url": "https://pangcdn6.xyz/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video.txt",
+        "url_path": "/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video.txt",
+        "category": "MEDIA_MANIFEST",
+        "extension": ".txt",
+        "content_type": "application/vnd.apple.mpegurl",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": null,
+        "size_evidence": "NOT_OBSERVED",
+        "player_id": "player-08e1ada1bf718f86",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "MANIFEST_CANDIDATE",
+        "download_confidence": "PROBABLE",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 30화 다시보기 (26.10.05) - 콕콕티비",
+        "file_name": "video0.bin",
+        "url": "https://pangcdn6.xyz/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video0.bin",
+        "url_path": "/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video0.bin",
+        "category": "MEDIA_DATA",
+        "extension": ".bin",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": "349492",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-08e1ada1bf718f86",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 30화 다시보기 (26.10.05) - 콕콕티비",
+        "file_name": "video1.bin",
+        "url": "https://pangcdn6.xyz/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video1.bin",
+        "url_path": "/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video1.bin",
+        "category": "MEDIA_DATA",
+        "extension": ".bin",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": "146452",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-08e1ada1bf718f86",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 30화 다시보기 (26.10.05) - 콕콕티비",
+        "file_name": "video2.bin",
+        "url": "https://pangcdn6.xyz/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video2.bin",
+        "url_path": "/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video2.bin",
+        "category": "MEDIA_DATA",
+        "extension": ".bin",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": "309824",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-08e1ada1bf718f86",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 30화 다시보기 (26.10.05) - 콕콕티비",
+        "file_name": "video3.bin",
+        "url": "https://pangcdn6.xyz/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video3.bin",
+        "url_path": "/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video3.bin",
+        "category": "MEDIA_DATA",
+        "extension": ".bin",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": "476768",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-08e1ada1bf718f86",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 30화 다시보기 (26.10.05) - 콕콕티비",
+        "file_name": "video4.bin",
+        "url": "https://pangcdn6.xyz/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video4.bin",
+        "url_path": "/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video4.bin",
+        "category": "MEDIA_DATA",
+        "extension": ".bin",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": "573588",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-08e1ada1bf718f86",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 30화 다시보기 (26.10.05) - 콕콕티비",
+        "file_name": "video146.bin",
+        "url": "https://pangcdn6.xyz/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video146.bin",
+        "url_path": "/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video146.bin",
+        "category": "MEDIA_DATA",
+        "extension": ".bin",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": "465488",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-08e1ada1bf718f86",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 30화 다시보기 (26.10.05) - 콕콕티비",
+        "file_name": "video147.bin",
+        "url": "https://pangcdn6.xyz/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video147.bin",
+        "url_path": "/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video147.bin",
+        "category": "MEDIA_DATA",
+        "extension": ".bin",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": "412660",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-08e1ada1bf718f86",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 30화 다시보기 (26.10.05) - 콕콕티비",
+        "file_name": "video148.bin",
+        "url": "https://pangcdn6.xyz/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video148.bin",
+        "url_path": "/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video148.bin",
+        "category": "MEDIA_DATA",
+        "extension": ".bin",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": "420180",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-08e1ada1bf718f86",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 30화 다시보기 (26.10.05) - 콕콕티비",
+        "file_name": "video149.bin",
+        "url": "https://pangcdn6.xyz/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video149.bin",
+        "url_path": "/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video149.bin",
+        "category": "MEDIA_DATA",
+        "extension": ".bin",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": "464548",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-08e1ada1bf718f86",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 30화 다시보기 (26.10.05) - 콕콕티비",
+        "file_name": "video150.bin",
+        "url": "https://pangcdn6.xyz/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video150.bin",
+        "url_path": "/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video150.bin",
+        "category": "MEDIA_DATA",
+        "extension": ".bin",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": "423564",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-08e1ada1bf718f86",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 30화 다시보기 (26.10.05) - 콕콕티비",
+        "file_name": "video151.bin",
+        "url": "https://pangcdn6.xyz/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video151.bin",
+        "url_path": "/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video151.bin",
+        "category": "MEDIA_DATA",
+        "extension": ".bin",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": "507788",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-08e1ada1bf718f86",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 30화 다시보기 (26.10.05) - 콕콕티비",
+        "file_name": "video152.bin",
+        "url": "https://pangcdn6.xyz/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video152.bin",
+        "url_path": "/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video152.bin",
+        "category": "MEDIA_DATA",
+        "extension": ".bin",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": "620400",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-08e1ada1bf718f86",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 30화 다시보기 (26.10.05) - 콕콕티비",
+        "file_name": "video153.bin",
+        "url": "https://pangcdn6.xyz/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video153.bin",
+        "url_path": "/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video153.bin",
+        "category": "MEDIA_DATA",
+        "extension": ".bin",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": "574152",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-08e1ada1bf718f86",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 30화 다시보기 (26.10.05) - 콕콕티비",
+        "file_name": "video154.bin",
+        "url": "https://pangcdn6.xyz/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video154.bin",
+        "url_path": "/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video154.bin",
+        "category": "MEDIA_DATA",
+        "extension": ".bin",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": "463608",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-08e1ada1bf718f86",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 30화 다시보기 (26.10.05) - 콕콕티비",
+        "file_name": "video155.bin",
+        "url": "https://pangcdn6.xyz/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video155.bin",
+        "url_path": "/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video155.bin",
+        "category": "MEDIA_DATA",
+        "extension": ".bin",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": "624160",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-08e1ada1bf718f86",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 30화 다시보기 (26.10.05) - 콕콕티비",
+        "file_name": "video156.bin",
+        "url": "https://pangcdn6.xyz/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video156.bin",
+        "url_path": "/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video156.bin",
+        "category": "MEDIA_DATA",
+        "extension": ".bin",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": "536364",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-08e1ada1bf718f86",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 30화 다시보기 (26.10.05) - 콕콕티비",
+        "file_name": "video157.bin",
+        "url": "https://pangcdn6.xyz/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video157.bin",
+        "url_path": "/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video157.bin",
+        "category": "MEDIA_DATA",
+        "extension": ".bin",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": "436724",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-08e1ada1bf718f86",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 30화 다시보기 (26.10.05) - 콕콕티비",
+        "file_name": "video158.bin",
+        "url": "https://pangcdn6.xyz/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video158.bin",
+        "url_path": "/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video158.bin",
+        "category": "MEDIA_DATA",
+        "extension": ".bin",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": "524520",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-08e1ada1bf718f86",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 30화 다시보기 (26.10.05) - 콕콕티비",
+        "file_name": "video159.bin",
+        "url": "https://pangcdn6.xyz/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video159.bin",
+        "url_path": "/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video159.bin",
+        "category": "MEDIA_DATA",
+        "extension": ".bin",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": "447628",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-08e1ada1bf718f86",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 30화 다시보기 (26.10.05) - 콕콕티비",
+        "file_name": "video160.bin",
+        "url": "https://pangcdn6.xyz/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video160.bin",
+        "url_path": "/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video160.bin",
+        "category": "MEDIA_DATA",
+        "extension": ".bin",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": "468308",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-08e1ada1bf718f86",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      },
+      {
+        "title_or_page_title": "욕망의 덫 30화 다시보기 (26.10.05) - 콕콕티비",
+        "file_name": "video161.bin",
+        "url": "https://pangcdn6.xyz/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video161.bin",
+        "url_path": "/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video161.bin",
+        "category": "MEDIA_DATA",
+        "extension": ".bin",
+        "content_type": "video/mp2t",
+        "codec": "UNKNOWN",
+        "resolution": "UNKNOWN",
+        "http_status": 200,
+        "size_bytes": "441800",
+        "size_evidence": "HTTP_CONTENT_LENGTH",
+        "player_id": "player-08e1ada1bf718f86",
+        "player_link_confidence": "CONFIRMED",
+        "download_candidate_status": "STRONG_DIRECT_CANDIDATE",
+        "download_confidence": "CONFIRMED",
+        "actual_file_download_test": "NOT_PERFORMED",
+        "notes": [
+          "Observed URL/metadata do not prove that a complete playable file was downloaded."
+        ]
+      }
+    ]
+  },
+  "issues_and_errors": [
+    {
+      "severity": "MEDIUM",
+      "issue": "REQUEST_WITHOUT_RESPONSE",
+      "count": 22,
+      "meaning": "요청은 기록됐지만 응답이 연결되지 않음",
+      "next_required": "실패 이벤트, 타임아웃, 탭 종료 및 수집 경계 이벤트 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 23,
+      "url": "https://edge-hls.growcdnssedge.com/hls/164674527/master/164674527_240p.m3u8",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 24,
+      "url": "https://edge-hls.growcdnssedge.com/hls/189879454/master/189879454_240p.m3u8",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 37,
+      "url": "https://edge-hls.growcdnssedge.com/hls/189879454/master/189879454_240p.m3u8",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 38,
+      "url": "https://edge-hls.growcdnssedge.com/hls/164674527/master/164674527_240p.m3u8",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 119,
+      "url": "https://edge-hls.growcdnssedge.com/hls/164674527/master/164674527_240p.m3u8",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 120,
+      "url": "https://edge-hls.growcdnssedge.com/hls/189879454/master/189879454_240p.m3u8",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 141,
+      "url": "https://pangcdn6.xyz/7dc4b5a0-222e-4fcc-8bff-c0cb455a69e3/thumbnail.jpg",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 156,
+      "url": "https://edge-hls.growcdnssedge.com/hls/164674527/master/164674527_240p.m3u8",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 157,
+      "url": "https://edge-hls.growcdnssedge.com/hls/189879454/master/189879454_240p.m3u8",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 240,
+      "url": "https://edge-hls.growcdnssedge.com/hls/189879454/master/189879454_240p.m3u8",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 241,
+      "url": "https://edge-hls.growcdnssedge.com/hls/164674527/master/164674527_240p.m3u8",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 281,
+      "url": "https://pangcdn6.xyz/4a046c44-eeac-4b9d-8d80-90d818d9e29a/thumbnail.jpg",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 298,
+      "url": "https://pangcdn6.xyz/4a046c44-eeac-4b9d-8d80-90d818d9e29a/seek/_0.jpg",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 301,
+      "url": "https://edge-hls.growcdnssedge.com/hls/189879454/master/189879454_240p.m3u8",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 302,
+      "url": "https://edge-hls.growcdnssedge.com/hls/164674527/master/164674527_240p.m3u8",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 694,
+      "url": "https://edge-hls.growcdnssedge.com/hls/164674527/master/164674527_240p.m3u8",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 695,
+      "url": "https://edge-hls.growcdnssedge.com/hls/189879454/master/189879454_240p.m3u8",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 725,
+      "url": "https://pangcdn6.xyz/4a046c44-eeac-4b9d-8d80-90d818d9e29a/thumbnail.jpg",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 727,
+      "url": "https://edge-hls.growcdnssedge.com/hls/164674527/master/164674527_240p.m3u8",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 728,
+      "url": "https://edge-hls.growcdnssedge.com/hls/189879454/master/189879454_240p.m3u8",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 754,
+      "url": "https://pangcdn6.xyz/4a046c44-eeac-4b9d-8d80-90d818d9e29a/seek/_0.jpg",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    },
+    {
+      "severity": "MEDIUM",
+      "issue": "NETWORK_REQUEST_FAILED",
+      "sequence": 774,
+      "url": "https://pangcdn6.xyz/4a046c44-eeac-4b9d-8d80-90d818d9e29a/480p/video4.bin",
+      "error": "원인 세부값 미수집",
+      "next_required": "동일 요청의 직전 request 이벤트와 실패 사유 필드 대조"
+    }
+  ],
+  "site_protection_indicators": {
+    "detected": false,
+    "markers": [],
+    "events": []
+  },
+  "analysis_needed": [
+    {
+      "priority": "HIGH",
+      "current_evidence": "Manifest가 수집/파싱됨",
+      "missing_or_uncertain": "Manifest 선언 리소스 1511개 중 미관측 1439개; 응답 MIME은 바이트 서명 검증이 아님",
+      "next_data_needed": [
+        "선언된 하위 리소스 URL과 실제 네트워크 요청 대조",
+        "각 리소스의 상태·MIME·Content-Length·Content-Range",
+        "리다이렉트 및 요청 ID 연결 정보"
+      ],
+      "follow_on_checks": [
+        "미관측 리소스가 수집 시간 범위 밖인지 확인",
+        "세그먼트 순서와 플레이어/프레임 관계 확인",
+        "초기화 세그먼트 및 변형 스트림 관계 확인"
+      ]
+    },
+    {
+      "priority": "HIGH",
+      "current_evidence": "직접 파일형 MEDIA_FILE 후보가 관측되지 않음",
+      "missing_or_uncertain": "Manifest/세그먼트/확장자 없는 미디어 요청 형태일 수 있어 직접 파일명과 전체 크기 확정 불가",
+      "next_data_needed": [
+        "Manifest 하위 리소스 관측",
+        "응답 MIME 및 길이/범위 정보",
+        "플레이어 currentSrc와 네트워크 요청의 시간·프레임 연결"
+      ],
+      "follow_on_checks": [
+        "개별 리소스가 영상 본체인지 보조 데이터인지 분류",
+        "세그먼트 전체 집합과 총량 추정 가능 여부 검증"
+      ]
+    }
+  ],
+  "scope_notes": [
+    "다운로드 후보 점수/HTTP 응답 성공은 완전한 파일 다운로드 성공을 의미하지 않음.",
+    "Content-Length는 해당 응답의 크기이며 전체 영상 크기와 동일하다고 단정하지 않음.",
+    "HLS/DASH 세그먼트 크기의 합은 미관측 세그먼트·중복·암호화·컨테이너 오버헤드 때문에 전체 영상 크기와 다를 수 있음.",
+    "코덱·해상도·프레임레이트는 실제 미디어 바이트나 신뢰할 수 있는 메타데이터가 없으면 UNKNOWN으로 둠.",
+    "GOOD 수집 품질은 기본 이벤트 무결성만 뜻하며 모든 미디어 경로의 관측 완전성을 보장하지 않음."
+  ]
+}

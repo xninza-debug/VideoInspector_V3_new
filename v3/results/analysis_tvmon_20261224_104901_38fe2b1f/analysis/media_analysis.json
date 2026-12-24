@@ -1,0 +1,85 @@
+{
+  "schema": "VideoInspector V3 media analysis compatible v43",
+  "analysis_mode": "TVMON_DETACHED_PLAYER_ANALYZER",
+  "source": {
+    "site": "tvmon1.com",
+    "page_url": "https://tvmon1.com/animation?&sst=subidx&page=3",
+    "page_title": "일반 애니메이션 다시보기 3 페이지 - 티비몬"
+  },
+  "player": {
+    "url": "https://bunny-video.com/v/Xoa2V30?t=1798076906&sig=de805f43ac6d8b0d72edd44e8aedea50",
+    "title": "길티 홀 1화"
+  },
+  "summary": {
+    "event_count": 108,
+    "request": 54,
+    "response": 53,
+    "failed": 0,
+    "media_response": 1,
+    "manifest": 0,
+    "key_request": 1,
+    "key_response": 1,
+    "segment_request": 0,
+    "candidate_count": 1,
+    "manifest_key_declaration_count": 1,
+    "key_http_statuses": [
+      200
+    ]
+  },
+  "key_observations": {
+    "https://every10.poorcdn.com/v/key7?c=3e526e129c83ac5b9d36d5b21de1a649&token=f4pJiwgDL59wwFXQKOzYk4qXVllWsRmh&expires=1798078270&sid=my0wlgbvw3zjq5mmf4p&mode=obfuscated": {
+      "http_status": 200,
+      "response_length": 1522,
+      "length_matches_raw_aes128": false,
+      "key_bytes_saved": false
+    }
+  },
+  "candidates": [
+    {
+      "id": "TVMON_409f810447fc",
+      "candidate": "TVMON_409f810447fc",
+      "url": "https://every10.poorcdn.com/v/e/3e526e129c83ac5b9d36d5b21de1a649/c.html?token=348951ae7a0a7fa5.3w475JzDCNxQ2fjGZMxUYkBmkqA=&expires=1798077144&sid=my0wlgbvw3zjq5mmf4p",
+      "category": "MEDIA_MANIFEST",
+      "status": 200,
+      "http": 200,
+      "mime": "application/vnd.apple.mpegurl",
+      "size": null,
+      "page_url": "https://tvmon1.com/animation?&sst=subidx&page=3",
+      "page_title": "일반 애니메이션 다시보기 3 페이지 - 티비몬",
+      "video_title": "일반 애니메이션 다시보기 3 페이지 - 티비몬",
+      "source_site": "tvmon1.com",
+      "player_id": "Xoa2V30",
+      "player_confidence": "OBSERVED_IN_DETACHED_PLAYER_TAB",
+      "frame_url": "https://bunny-video.com/v/Xoa2V30?t=1798076906&sig=de805f43ac6d8b0d72edd44e8aedea50",
+      "request_context": {
+        "cookie_present": false,
+        "cookie_count": 0,
+        "cookie_names": [],
+        "authorization_present": false,
+        "referer_present": true,
+        "referer": "https://bunny-video.com/",
+        "origin_present": true,
+        "origin": "https://bunny-video.com",
+        "user_agent_present": true,
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.0.0 Safari/537.36",
+        "accept_present": true,
+        "accept": "*/*",
+        "range": null
+      },
+      "downloadability": "OBSERVED_MEDIA_REQUEST",
+      "source_mode": "TVMON_DETACHED_TAB_ANALYZER",
+      "response_observed": true,
+      "hls_key_declarations": [
+        {
+          "tag": "#EXT-X-KEY",
+          "method": "AES-128",
+          "keyformat": "identity",
+          "key_uri": "https://every10.poorcdn.com/v/key7?c=3e526e129c83ac5b9d36d5b21de1a649&token=f4pJiwgDL59wwFXQKOzYk4qXVllWsRmh&expires=1798078270&sid=my0wlgbvw3zjq5mmf4p",
+          "iv_present": true,
+          "key_uri_present": true,
+          "browser_observation": null
+        }
+      ]
+    }
+  ]
+}
