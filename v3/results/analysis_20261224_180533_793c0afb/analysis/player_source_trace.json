@@ -1,0 +1,84 @@
+{
+  "known_player_placeholder_count": 0,
+  "placeholder_items": [],
+  "primary_video_candidate_count": 2,
+  "primary_video_candidates": [
+    {
+      "request_id": "req-00000077",
+      "url": "https://wiselife.blog/hls/6a30db878f1521acc9f3660b.m3u8?t=6b2ce073&n=k4Wm8z1CeOYE0V8JAoH9fJ6PBwnsu7O0&s=68c704371579a36235c7df8b37db1c6c",
+      "category": "MEDIA_MANIFEST",
+      "content_type": "application/x-mpegurl",
+      "http_status": 200,
+      "player_relation": {
+        "player_id": "player-e7e34876ad34c85c",
+        "confidence": "CONFIRMED",
+        "score": 1.0,
+        "basis": [
+          "page_id_match",
+          "frame_id_match",
+          "temporal_proximity"
+        ]
+      },
+      "playback": {
+        "player_id": "player-e7e34876ad34c85c",
+        "player_context_duration_seconds": 433.6399999999999,
+        "player_context_duration_display": "7:13",
+        "duration_meaning": "duration of the linked player element; NOT the duration of this individual network file/segment",
+        "duration_source": "native_media_element",
+        "duration_note": "player duration may be unavailable for segmented, live, DRM, or non-native players"
+      },
+      "downloadability": {
+        "candidate": true,
+        "method": "hls_or_dash_manifest",
+        "score": 0.7,
+        "confidence": "PROBABLE",
+        "status": "MANIFEST_CANDIDATE",
+        "reasons": [
+          "MEDIA_MANIFEST",
+          "successful_http_status",
+          "content_length"
+        ]
+      },
+      "timestamp": "2026-12-24T09:05:49.396789+00:00"
+    },
+    {
+      "request_id": "req-00000177",
+      "url": "https://wiselife.blog/hls/6a30db878f1521acc9f3660b.m3u8?t=6b2ce083&n=mkdiXuUcTH1EQslNT8EqupHFlJg8OUQf&s=5045e6a306de364fc33c75aa8371c4a9",
+      "category": "MEDIA_MANIFEST",
+      "content_type": "application/x-mpegurl",
+      "http_status": 200,
+      "player_relation": {
+        "player_id": "player-0c445ab124cb9dd2",
+        "confidence": "CONFIRMED",
+        "score": 1.0,
+        "basis": [
+          "page_id_match",
+          "frame_id_match",
+          "temporal_proximity"
+        ]
+      },
+      "playback": {
+        "player_id": "player-0c445ab124cb9dd2",
+        "player_context_duration_seconds": 433.6399999999999,
+        "player_context_duration_display": "7:13",
+        "duration_meaning": "duration of the linked player element; NOT the duration of this individual network file/segment",
+        "duration_source": "native_media_element",
+        "duration_note": "player duration may be unavailable for segmented, live, DRM, or non-native players"
+      },
+      "downloadability": {
+        "candidate": true,
+        "method": "hls_or_dash_manifest",
+        "score": 0.7,
+        "confidence": "PROBABLE",
+        "status": "MANIFEST_CANDIDATE",
+        "reasons": [
+          "MEDIA_MANIFEST",
+          "successful_http_status",
+          "content_length"
+        ]
+      },
+      "timestamp": "2026-12-24T09:06:05.260808+00:00"
+    }
+  ],
+  "decision_rule": "known player placeholder is excluded from primary video ranking; successful player-linked manifests/media/segments are prioritized."
+}

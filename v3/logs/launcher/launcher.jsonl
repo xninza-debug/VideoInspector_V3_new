@@ -1,0 +1,29 @@
+{"time": "2026-12-24T17:51:08.260011+09:00", "event": "launcher_start", "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]", "root": "G:\\VideoInspector_V3_V58\\VideoInspector_V3_V58"}
+{"time": "2026-12-24T17:51:20.064261+09:00", "event": "chrome_started", "dedicated": true, "pid": 10620, "executable": "C:\\Program Files\\Google\\Chrome Beta\\Application\\chrome.exe"}
+{"time": "2026-12-24T17:57:10.293275+09:00", "event": "child_started", "title": "TVMON / AV19 Player Detach", "script": "01_ANALYZER/tvmon_detach.py", "pid": 22532}
+{"time": "2026-12-24T17:57:25.124933+09:00", "event": "child_started", "title": "TVMON Detached Player Analyzer", "script": "01_ANALYZER/tvmon_analyzer.py", "pid": 14760}
+{"time": "2026-12-24T17:57:26.401651+09:00", "event": "child_exit", "pid": 22532, "returncode": 0}
+{"time": "2026-12-24T17:58:55.370161+09:00", "event": "child_started", "title": "Download Manager", "script": "02_DOWNLOADER/download_test.py", "pid": 22096}
+{"time": "2026-12-24T17:58:56.615270+09:00", "event": "child_exit", "pid": 14760, "returncode": 0}
+{"time": "2026-12-24T18:05:32.681622+09:00", "event": "child_started", "title": "Integrated Analysis + Auto Download", "script": "01_ANALYZER/auto_download_55.py", "pid": 20444}
+{"time": "2026-12-24T18:05:33.980732+09:00", "event": "child_exit", "pid": 22096, "returncode": 3221225786}
+{"time": "2026-12-24T18:08:47.500474+09:00", "event": "child_started", "title": "Integrated Analysis + Auto Download", "script": "01_ANALYZER/auto_download_55.py", "pid": 22756}
+{"time": "2026-12-24T18:08:48.776623+09:00", "event": "child_exit", "pid": 20444, "returncode": 0}
+{"time": "2026-12-24T18:09:38.586168+09:00", "event": "child_started", "title": "Download Manager", "script": "02_DOWNLOADER/download_test.py", "pid": 2336}
+{"time": "2026-12-24T18:09:39.824878+09:00", "event": "child_exit", "pid": 22756, "returncode": 2}
+{"time": "2026-12-24T18:10:57.246126+09:00", "event": "child_started", "title": "Integrated Analysis + Auto Download", "script": "01_ANALYZER/auto_download_55.py", "pid": 20328}
+{"time": "2026-12-24T18:10:58.494881+09:00", "event": "child_exit", "pid": 2336, "returncode": 3221225786}
+{"time": "2026-12-24T18:11:59.108407+09:00", "event": "child_started", "title": "Download Manager", "script": "02_DOWNLOADER/download_test.py", "pid": 19800}
+{"time": "2026-12-24T18:12:00.355502+09:00", "event": "child_exit", "pid": 20328, "returncode": 0}
+{"time": "2026-12-24T18:15:58.439709+09:00", "event": "child_started", "title": "Integrated Analysis + Auto Download", "script": "01_ANALYZER/auto_download_55.py", "pid": 14776}
+{"time": "2026-12-24T18:15:59.772488+09:00", "event": "child_exit", "pid": 19800, "returncode": 3221225786}
+{"time": "2026-12-24T18:17:31.394656+09:00", "event": "child_started", "title": "Download Manager", "script": "02_DOWNLOADER/download_test.py", "pid": 19352}
+{"time": "2026-12-24T18:17:32.743274+09:00", "event": "child_exit", "pid": 14776, "returncode": 2}
+{"time": "2026-12-24T18:18:57.245833+09:00", "event": "child_started", "title": "Integrated Analysis + Auto Download", "script": "01_ANALYZER/auto_download_55.py", "pid": 22220}
+{"time": "2026-12-24T18:18:58.480884+09:00", "event": "child_exit", "pid": 19352, "returncode": 3221225786}
+{"time": "2026-12-24T18:20:48.328139+09:00", "event": "child_started", "title": "Download Manager", "script": "02_DOWNLOADER/download_test.py", "pid": 20540}
+{"time": "2026-12-24T18:20:49.593238+09:00", "event": "child_exit", "pid": 22220, "returncode": 2}
+{"time": "2026-12-24T18:22:15.988624+09:00", "event": "child_started", "title": "Integrated Analysis + Auto Download", "script": "01_ANALYZER/auto_download_55.py", "pid": 21220}
+{"time": "2026-12-24T18:22:17.280219+09:00", "event": "child_exit", "pid": 20540, "returncode": 3221225786}
+{"time": "2026-12-24T18:23:45.344491+09:00", "event": "child_started", "title": "Download Manager", "script": "02_DOWNLOADER/download_test.py", "pid": 21200}
+{"time": "2026-12-24T18:23:46.599973+09:00", "event": "child_exit", "pid": 21220, "returncode": 2}
