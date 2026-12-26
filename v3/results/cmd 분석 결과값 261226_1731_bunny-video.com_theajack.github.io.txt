@@ -1,0 +1,1557 @@
+================================================================
+          VideoInspector V3
+ VERSION=V61
+ Browser Observation & Collection Audit
+================================================================
+
+CDP endpoint 확인: http://127.0.0.1:9222
+브라우저: Chrome/161.0.8219.4
+
+현재 Chrome Beta 대상:
+  [1] 같은 세미나의 소메야 씨가 AV 여배우였던 이야기. 5화 | 
+  [2] Not allowed | 
+
+연결 및 관찰을 시작했습니다.
+분석할 사이트는 수집기 실행 전에 Chrome Beta에서 열어 두세요.
+영상 재생을 시작하면 실제 네트워크 이벤트를 기준으로 후보 상태가 갱신됩니다.
+20초 고정 재생이나 자동 종료 조건은 없습니다. 필요한 만큼 관찰한 뒤 Enter로 종료하세요.
+초기 페이지 접근 전 네트워크 요청은 기록되지 않으며, 현재 페이지/플레이어 상태부터 관찰합니다.
+광고 탭은 자동으로 닫지 않습니다. 필요한 관찰 후 Enter로 수집을 종료하세요.
+수집 중 CMD에 이벤트 수·증가 속도·저장 용량·이벤트 유형이 표시됩니다.
+탭 관찰: 사이트가 직접 연 탭만 관찰합니다. V3는 새 탭을 만들거나 이동시키지 않습니다.
+
+수집 중입니다. Enter를 누르면 현재 세션을 종료합니다: [2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[90;1m STATUS: NO CANDIDATE [0m
+ 판정 근거: No manifest or media request candidate observed yet
+ 네트워크 REQ=0 RESP=0 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 00:00
+전체 이벤트        : 5
+이벤트 증가 속도   : 0.0 events/sec
+누적 저장 용량     : 1.7 KB
+  페이지 이벤트    : 2 / 881.0 B
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PAGE_ATTACHED                              2
+  SESSION_START                              1
+  BROWSER_CONNECTED                          1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  bunny-video.com | 1 events | 510.0 B
+    https://bunny-video.com/v/on2cqAJ?t=1798273841&sig=62f931b45b5cdecc39a5ef78...
+  theajack.github.io | 1 events | 371.0 B
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[90;1m STATUS: NO CANDIDATE [0m
+ 판정 근거: No manifest or media request candidate observed yet
+ 네트워크 REQ=1 RESP=1 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 00:01
+전체 이벤트        : 19
+이벤트 증가 속도   : 9.1 events/sec
+누적 저장 용량     : 17.5 KB
+  페이지 이벤트    : 16 / 16.7 KB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_OBSERVATION                         3
+  PAGE_ATTACHED                              2
+  PAGE_VISIBILITY_OBSERVED                   2
+  PAGE_FOCUS_OBSERVED                        2
+  PLAYER_PLAYING                             2
+  PLAYER_STATE                               2
+  SESSION_START                              1
+  BROWSER_CONNECTED                          1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+  NETWORK_REQUEST                            1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  bunny-video.com | 10 events | 13.9 KB
+    https://bunny-video.com/v/on2cqAJ?t=1798273841&sig=62f931b45b5cdecc39a5ef78...
+  theajack.github.io | 6 events | 2.8 KB
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[90;1m STATUS: NO CANDIDATE [0m
+ 판정 근거: No manifest or media request candidate observed yet
+ 네트워크 REQ=1 RESP=1 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 00:03
+전체 이벤트        : 22
+이벤트 증가 속도   : 2.0 events/sec
+누적 저장 용량     : 21.6 KB
+  페이지 이벤트    : 19 / 20.8 KB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_OBSERVATION                         4
+  PLAYER_PLAYING                             3
+  PLAYER_STATE                               3
+  PAGE_ATTACHED                              2
+  PAGE_VISIBILITY_OBSERVED                   2
+  PAGE_FOCUS_OBSERVED                        2
+  SESSION_START                              1
+  BROWSER_CONNECTED                          1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+  NETWORK_REQUEST                            1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  bunny-video.com | 12 events | 17.5 KB
+    https://bunny-video.com/v/on2cqAJ?t=1798273841&sig=62f931b45b5cdecc39a5ef78...
+  theajack.github.io | 7 events | 3.3 KB
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[90;1m STATUS: NO CANDIDATE [0m
+ 판정 근거: No manifest or media request candidate observed yet
+ 네트워크 REQ=2 RESP=2 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 00:04
+전체 이벤트        : 31
+이벤트 증가 속도   : 6.0 events/sec
+누적 저장 용량     : 35.4 KB
+  페이지 이벤트    : 28 / 34.6 KB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_OBSERVATION                         6
+  PLAYER_PLAYING                             5
+  PLAYER_STATE                               5
+  PAGE_ATTACHED                              2
+  PAGE_VISIBILITY_OBSERVED                   2
+  PAGE_FOCUS_OBSERVED                        2
+  NETWORK_REQUEST                            2
+  NETWORK_RESPONSE                           2
+  NETWORK_REQUEST_FINISHED                   2
+  SESSION_START                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  bunny-video.com | 19 events | 30.3 KB
+    https://bunny-video.com/v/on2cqAJ?t=1798273841&sig=62f931b45b5cdecc39a5ef78...
+  theajack.github.io | 9 events | 4.3 KB
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[90;1m STATUS: NO CANDIDATE [0m
+ 판정 근거: No manifest or media request candidate observed yet
+ 네트워크 REQ=3 RESP=3 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 00:06
+전체 이벤트        : 38
+이벤트 증가 속도   : 4.6 events/sec
+누적 저장 용량     : 45.2 KB
+  페이지 이벤트    : 34 / 44.2 KB
+  세션 이벤트      : 4 / 1.0 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_OBSERVATION                         7
+  PLAYER_PLAYING                             6
+  PLAYER_STATE                               6
+  NETWORK_REQUEST                            3
+  NETWORK_RESPONSE                           3
+  NETWORK_REQUEST_FINISHED                   3
+  PAGE_ATTACHED                              2
+  PAGE_VISIBILITY_OBSERVED                   2
+  PAGE_FOCUS_OBSERVED                        2
+  SESSION_START                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  bunny-video.com | 24 events | 39.4 KB
+    https://bunny-video.com/v/on2cqAJ?t=1798273841&sig=62f931b45b5cdecc39a5ef78...
+  theajack.github.io | 10 events | 4.8 KB
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+Error occurred in event listener
+Traceback (most recent call last):
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 485, in dispatch
+    g.switch(self._replace_guids_with_channels(params))
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 476, in _listener_with_error_handler_attached
+    potential_future = listener(params)
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_network.py", line 969, in <lambda>
+    self._channel.on("close", lambda params: self._on_close())
+                                             ~~~~~~~~~~~~~~^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_network.py", line 1025, in _on_close
+    self.emit(WebSocket.Events.Close, self)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyee\base.py", line 220, in emit
+    handled = self._call_handlers(event, args, kwargs)
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyee\base.py", line 196, in _call_handlers
+    self._emit_run(f, args, kwargs)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyee\asyncio.py", line 81, in _emit_run
+    self.emit("error", exc)
+    ~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyee\base.py", line 223, in emit
+    self._emit_handle_potential_error(event, args[0] if args else None)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyee\base.py", line 181, in _emit_handle_potential_error
+    raise error
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyee\asyncio.py", line 79, in _emit_run
+    coro: Any = f(*args, **kwargs)
+                ~^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_impl_to_api_mapping.py", line 139, in wrapper_func
+    return handler(
+        *list(map(lambda a: self.from_maybe_impl(a), args))[:arg_count]
+    )
+  File "G:\VideoInspector_V3_V61_AES128_DIAGNOSTICS\01_ANALYZER\browser_manager.py", line 188, in wrapped
+    return handler(*args, **kwargs)
+TypeError: BrowserManager._on_websocket.<locals>.<lambda>() takes 0 positional arguments but 1 was given
+Error occurred in event listener
+Traceback (most recent call last):
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 485, in dispatch
+    g.switch(self._replace_guids_with_channels(params))
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 476, in _listener_with_error_handler_attached
+    potential_future = listener(params)
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_network.py", line 969, in <lambda>
+    self._channel.on("close", lambda params: self._on_close())
+                                             ~~~~~~~~~~~~~~^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_network.py", line 1025, in _on_close
+    self.emit(WebSocket.Events.Close, self)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyee\base.py", line 220, in emit
+    handled = self._call_handlers(event, args, kwargs)
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyee\base.py", line 196, in _call_handlers
+    self._emit_run(f, args, kwargs)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyee\asyncio.py", line 81, in _emit_run
+    self.emit("error", exc)
+    ~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyee\base.py", line 223, in emit
+    self._emit_handle_potential_error(event, args[0] if args else None)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyee\base.py", line 181, in _emit_handle_potential_error
+    raise error
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyee\asyncio.py", line 79, in _emit_run
+    coro: Any = f(*args, **kwargs)
+                ~^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_impl_to_api_mapping.py", line 139, in wrapper_func
+    return handler(
+        *list(map(lambda a: self.from_maybe_impl(a), args))[:arg_count]
+    )
+  File "G:\VideoInspector_V3_V61_AES128_DIAGNOSTICS\01_ANALYZER\browser_manager.py", line 188, in wrapped
+    return handler(*args, **kwargs)
+TypeError: BrowserManager._on_websocket.<locals>.<lambda>() takes 0 positional arguments but 1 was given
+Error occurred in event listener
+Traceback (most recent call last):
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 485, in dispatch
+    g.switch(self._replace_guids_with_channels(params))
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 476, in _listener_with_error_handler_attached
+    potential_future = listener(params)
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_network.py", line 969, in <lambda>
+    self._channel.on("close", lambda params: self._on_close())
+                                             ~~~~~~~~~~~~~~^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_network.py", line 1025, in _on_close
+    self.emit(WebSocket.Events.Close, self)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyee\base.py", line 220, in emit
+    handled = self._call_handlers(event, args, kwargs)
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyee\base.py", line 196, in _call_handlers
+    self._emit_run(f, args, kwargs)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyee\asyncio.py", line 81, in _emit_run
+    self.emit("error", exc)
+    ~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyee\base.py", line 223, in emit
+    self._emit_handle_potential_error(event, args[0] if args else None)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyee\base.py", line 181, in _emit_handle_potential_error
+    raise error
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyee\asyncio.py", line 79, in _emit_run
+    coro: Any = f(*args, **kwargs)
+                ~^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_impl_to_api_mapping.py", line 139, in wrapper_func
+    return handler(
+        *list(map(lambda a: self.from_maybe_impl(a), args))[:arg_count]
+    )
+  File "G:\VideoInspector_V3_V61_AES128_DIAGNOSTICS\01_ANALYZER\browser_manager.py", line 188, in wrapped
+    return handler(*args, **kwargs)
+TypeError: BrowserManager._on_websocket.<locals>.<lambda>() takes 0 positional arguments but 1 was given
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=23 RESP=55 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 01:27
+전체 이벤트        : 189
+이벤트 증가 속도   : 1.9 events/sec
+누적 저장 용량     : 288.9 KB
+  페이지 이벤트    : 168 / 283.6 KB
+  세션 이벤트      : 21 / 5.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_RESPONSE                          55
+  NETWORK_REQUEST_FINISHED                  54
+  NETWORK_REQUEST                           23
+  PLAYER_OBSERVATION                         8
+  WEBSOCKET_CREATED                          8
+  PLAYER_STATE                               7
+  PLAYER_PLAYING                             6
+  WEBSOCKET_FRAME_RECEIVED                   4
+  WEBSOCKET_FRAME_SENT                       3
+  WEBSOCKET_ERROR                            3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  bunny-video.com | 157 events | 278.3 KB
+    https://bunny-video.com/v/on2cqAJ?t=1798273841&sig=62f931b45b5cdecc39a5ef78...
+  theajack.github.io | 11 events | 5.3 KB
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=67 RESP=64 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 01:28
+전체 이벤트        : 258
+이벤트 증가 속도   : 45.4 events/sec
+누적 저장 용량     : 421.4 KB
+  페이지 이벤트    : 237 / 416.0 KB
+  세션 이벤트      : 21 / 5.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           67
+  NETWORK_RESPONSE                          64
+  NETWORK_REQUEST_FINISHED                  64
+  PLAYER_OBSERVATION                        10
+  PLAYER_STATE                               9
+  PLAYER_PLAYING                             8
+  WEBSOCKET_CREATED                          8
+  WEBSOCKET_FRAME_RECEIVED                   4
+  WEBSOCKET_FRAME_SENT                       3
+  WEBSOCKET_ERROR                            3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  bunny-video.com | 224 events | 409.7 KB
+    https://bunny-video.com/v/on2cqAJ?t=1798273841&sig=62f931b45b5cdecc39a5ef78...
+  theajack.github.io | 13 events | 6.3 KB
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=68 RESP=66 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 01:30
+전체 이벤트        : 266
+이벤트 증가 속도   : 5.3 events/sec
+누적 저장 용량     : 433.1 KB
+  페이지 이벤트    : 245 / 427.8 KB
+  세션 이벤트      : 21 / 5.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           68
+  NETWORK_RESPONSE                          66
+  NETWORK_REQUEST_FINISHED                  66
+  PLAYER_OBSERVATION                        11
+  PLAYER_STATE                              10
+  PLAYER_PLAYING                             9
+  WEBSOCKET_CREATED                          8
+  WEBSOCKET_FRAME_RECEIVED                   4
+  WEBSOCKET_FRAME_SENT                       3
+  WEBSOCKET_ERROR                            3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  bunny-video.com | 231 events | 420.9 KB
+    https://bunny-video.com/v/on2cqAJ?t=1798273841&sig=62f931b45b5cdecc39a5ef78...
+  theajack.github.io | 14 events | 6.8 KB
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=68 RESP=66 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 01:31
+전체 이벤트        : 269
+이벤트 증가 속도   : 2.0 events/sec
+누적 저장 용량     : 437.3 KB
+  페이지 이벤트    : 248 / 431.9 KB
+  세션 이벤트      : 21 / 5.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           68
+  NETWORK_RESPONSE                          66
+  NETWORK_REQUEST_FINISHED                  66
+  PLAYER_OBSERVATION                        12
+  PLAYER_STATE                              11
+  PLAYER_PLAYING                            10
+  WEBSOCKET_CREATED                          8
+  WEBSOCKET_FRAME_RECEIVED                   4
+  WEBSOCKET_FRAME_SENT                       3
+  WEBSOCKET_ERROR                            3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  bunny-video.com | 233 events | 424.6 KB
+    https://bunny-video.com/v/on2cqAJ?t=1798273841&sig=62f931b45b5cdecc39a5ef78...
+  theajack.github.io | 15 events | 7.3 KB
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=69 RESP=67 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 01:33
+전체 이벤트        : 278
+이벤트 증가 속도   : 5.9 events/sec
+누적 저장 용량     : 451.1 KB
+  페이지 이벤트    : 257 / 445.7 KB
+  세션 이벤트      : 21 / 5.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           69
+  NETWORK_RESPONSE                          67
+  NETWORK_REQUEST_FINISHED                  67
+  PLAYER_OBSERVATION                        14
+  PLAYER_STATE                              13
+  PLAYER_PLAYING                            12
+  WEBSOCKET_CREATED                          8
+  WEBSOCKET_FRAME_RECEIVED                   4
+  WEBSOCKET_FRAME_SENT                       3
+  WEBSOCKET_ERROR                            3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  bunny-video.com | 240 events | 437.4 KB
+    https://bunny-video.com/v/on2cqAJ?t=1798273841&sig=62f931b45b5cdecc39a5ef78...
+  theajack.github.io | 17 events | 8.3 KB
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=77 RESP=74 FAIL=1 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 01:34
+전체 이벤트        : 303
+이벤트 증가 속도   : 16.5 events/sec
+누적 저장 용량     : 496.0 KB
+  페이지 이벤트    : 282 / 490.6 KB
+  세션 이벤트      : 21 / 5.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           77
+  NETWORK_RESPONSE                          74
+  NETWORK_REQUEST_FINISHED                  73
+  PLAYER_OBSERVATION                        15
+  PLAYER_STATE                              14
+  PLAYER_PLAYING                            13
+  WEBSOCKET_CREATED                          8
+  WEBSOCKET_FRAME_RECEIVED                   4
+  WEBSOCKET_FRAME_SENT                       3
+  WEBSOCKET_ERROR                            3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  bunny-video.com | 264 events | 481.8 KB
+    https://bunny-video.com/v/on2cqAJ?t=1798273841&sig=62f931b45b5cdecc39a5ef78...
+  theajack.github.io | 18 events | 8.8 KB
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=79 RESP=76 FAIL=1 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 01:36
+전체 이벤트        : 316
+이벤트 증가 속도   : 8.5 events/sec
+누적 저장 용량     : 516.2 KB
+  페이지 이벤트    : 295 / 510.8 KB
+  세션 이벤트      : 21 / 5.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           79
+  NETWORK_RESPONSE                          76
+  NETWORK_REQUEST_FINISHED                  76
+  PLAYER_OBSERVATION                        17
+  PLAYER_STATE                              16
+  PLAYER_PLAYING                            15
+  WEBSOCKET_CREATED                          8
+  WEBSOCKET_FRAME_RECEIVED                   4
+  WEBSOCKET_FRAME_SENT                       3
+  WEBSOCKET_ERROR                            3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  bunny-video.com | 275 events | 500.9 KB
+    https://bunny-video.com/v/on2cqAJ?t=1798273841&sig=62f931b45b5cdecc39a5ef78...
+  theajack.github.io | 20 events | 9.8 KB
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=80 RESP=77 FAIL=1 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 01:37
+전체 이벤트        : 322
+이벤트 증가 속도   : 4.0 events/sec
+누적 저장 용량     : 525.8 KB
+  페이지 이벤트    : 301 / 520.5 KB
+  세션 이벤트      : 21 / 5.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           80
+  NETWORK_RESPONSE                          77
+  NETWORK_REQUEST_FINISHED                  77
+  PLAYER_OBSERVATION                        18
+  PLAYER_STATE                              17
+  PLAYER_PLAYING                            16
+  WEBSOCKET_CREATED                          8
+  WEBSOCKET_FRAME_RECEIVED                   4
+  WEBSOCKET_FRAME_SENT                       3
+  WEBSOCKET_ERROR                            3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  bunny-video.com | 280 events | 510.1 KB
+    https://bunny-video.com/v/on2cqAJ?t=1798273841&sig=62f931b45b5cdecc39a5ef78...
+  theajack.github.io | 21 events | 10.4 KB
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=80 RESP=77 FAIL=1 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 01:39
+전체 이벤트        : 328
+이벤트 증가 속도   : 4.0 events/sec
+누적 저장 용량     : 534.2 KB
+  페이지 이벤트    : 307 / 528.8 KB
+  세션 이벤트      : 21 / 5.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           80
+  NETWORK_RESPONSE                          77
+  NETWORK_REQUEST_FINISHED                  77
+  PLAYER_OBSERVATION                        20
+  PLAYER_STATE                              19
+  PLAYER_PLAYING                            18
+  WEBSOCKET_CREATED                          8
+  WEBSOCKET_FRAME_RECEIVED                   4
+  WEBSOCKET_FRAME_SENT                       3
+  WEBSOCKET_ERROR                            3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  bunny-video.com | 284 events | 517.4 KB
+    https://bunny-video.com/v/on2cqAJ?t=1798273841&sig=62f931b45b5cdecc39a5ef78...
+  theajack.github.io | 23 events | 11.4 KB
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=82 RESP=78 FAIL=1 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 01:40
+전체 이벤트        : 335
+이벤트 증가 속도   : 4.7 events/sec
+누적 저장 용량     : 546.1 KB
+  페이지 이벤트    : 314 / 540.7 KB
+  세션 이벤트      : 21 / 5.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           82
+  NETWORK_RESPONSE                          78
+  NETWORK_REQUEST_FINISHED                  78
+  PLAYER_OBSERVATION                        21
+  PLAYER_STATE                              20
+  PLAYER_PLAYING                            19
+  WEBSOCKET_CREATED                          8
+  WEBSOCKET_FRAME_RECEIVED                   4
+  WEBSOCKET_FRAME_SENT                       3
+  WEBSOCKET_ERROR                            3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  bunny-video.com | 290 events | 528.9 KB
+    https://bunny-video.com/v/on2cqAJ?t=1798273841&sig=62f931b45b5cdecc39a5ef78...
+  theajack.github.io | 24 events | 11.9 KB
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=83 RESP=79 FAIL=1 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 01:42
+전체 이벤트        : 341
+이벤트 증가 속도   : 4.0 events/sec
+누적 저장 용량     : 555.8 KB
+  페이지 이벤트    : 320 / 550.4 KB
+  세션 이벤트      : 21 / 5.4 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           83
+  NETWORK_RESPONSE                          79
+  NETWORK_REQUEST_FINISHED                  79
+  PLAYER_OBSERVATION                        22
+  PLAYER_STATE                              21
+  PLAYER_PLAYING                            20
+  WEBSOCKET_CREATED                          8
+  WEBSOCKET_FRAME_RECEIVED                   4
+  WEBSOCKET_FRAME_SENT                       3
+  WEBSOCKET_ERROR                            3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  bunny-video.com | 295 events | 538.0 KB
+    https://bunny-video.com/v/on2cqAJ?t=1798273841&sig=62f931b45b5cdecc39a5ef78...
+  theajack.github.io | 25 events | 12.4 KB
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+Error occurred in event listener
+Traceback (most recent call last):
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 485, in dispatch
+    g.switch(self._replace_guids_with_channels(params))
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 476, in _listener_with_error_handler_attached
+    potential_future = listener(params)
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_network.py", line 969, in <lambda>
+    self._channel.on("close", lambda params: self._on_close())
+                                             ~~~~~~~~~~~~~~^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_network.py", line 1025, in _on_close
+    self.emit(WebSocket.Events.Close, self)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyee\base.py", line 220, in emit
+    handled = self._call_handlers(event, args, kwargs)
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyee\base.py", line 196, in _call_handlers
+    self._emit_run(f, args, kwargs)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyee\asyncio.py", line 81, in _emit_run
+    self.emit("error", exc)
+    ~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyee\base.py", line 223, in emit
+    self._emit_handle_potential_error(event, args[0] if args else None)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyee\base.py", line 181, in _emit_handle_potential_error
+    raise error
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyee\asyncio.py", line 79, in _emit_run
+    coro: Any = f(*args, **kwargs)
+                ~^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_impl_to_api_mapping.py", line 139, in wrapper_func
+    return handler(
+        *list(map(lambda a: self.from_maybe_impl(a), args))[:arg_count]
+    )
+  File "G:\VideoInspector_V3_V61_AES128_DIAGNOSTICS\01_ANALYZER\browser_manager.py", line 188, in wrapped
+    return handler(*args, **kwargs)
+TypeError: BrowserManager._on_websocket.<locals>.<lambda>() takes 0 positional arguments but 1 was given
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=84 RESP=80 FAIL=1 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 01:43
+전체 이벤트        : 354
+이벤트 증가 속도   : 8.5 events/sec
+누적 저장 용량     : 571.5 KB
+  페이지 이벤트    : 331 / 565.5 KB
+  세션 이벤트      : 23 / 6.0 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           84
+  NETWORK_RESPONSE                          80
+  NETWORK_REQUEST_FINISHED                  80
+  PLAYER_OBSERVATION                        24
+  PLAYER_STATE                              23
+  PLAYER_PLAYING                            22
+  WEBSOCKET_CREATED                          8
+  WEBSOCKET_FRAME_RECEIVED                   4
+  WEBSOCKET_ERROR                            4
+  WEBSOCKET_FRAME_SENT                       3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  bunny-video.com | 304 events | 552.1 KB
+    https://bunny-video.com/v/on2cqAJ?t=1798273841&sig=62f931b45b5cdecc39a5ef78...
+  theajack.github.io | 27 events | 13.4 KB
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=84 RESP=80 FAIL=1 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 01:45
+전체 이벤트        : 357
+이벤트 증가 속도   : 2.0 events/sec
+누적 저장 용량     : 575.7 KB
+  페이지 이벤트    : 334 / 569.7 KB
+  세션 이벤트      : 23 / 6.0 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           84
+  NETWORK_RESPONSE                          80
+  NETWORK_REQUEST_FINISHED                  80
+  PLAYER_OBSERVATION                        25
+  PLAYER_STATE                              24
+  PLAYER_PLAYING                            23
+  WEBSOCKET_CREATED                          8
+  WEBSOCKET_FRAME_RECEIVED                   4
+  WEBSOCKET_ERROR                            4
+  WEBSOCKET_FRAME_SENT                       3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  bunny-video.com | 306 events | 555.8 KB
+    https://bunny-video.com/v/on2cqAJ?t=1798273841&sig=62f931b45b5cdecc39a5ef78...
+  theajack.github.io | 28 events | 13.9 KB
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=85 RESP=81 FAIL=1 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 01:46
+전체 이벤트        : 366
+이벤트 증가 속도   : 5.9 events/sec
+누적 저장 용량     : 589.5 KB
+  페이지 이벤트    : 343 / 583.5 KB
+  세션 이벤트      : 23 / 6.0 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           85
+  NETWORK_RESPONSE                          81
+  NETWORK_REQUEST_FINISHED                  81
+  PLAYER_OBSERVATION                        27
+  PLAYER_STATE                              26
+  PLAYER_PLAYING                            25
+  WEBSOCKET_CREATED                          8
+  WEBSOCKET_FRAME_RECEIVED                   4
+  WEBSOCKET_ERROR                            4
+  WEBSOCKET_FRAME_SENT                       3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  bunny-video.com | 313 events | 568.6 KB
+    https://bunny-video.com/v/on2cqAJ?t=1798273841&sig=62f931b45b5cdecc39a5ef78...
+  theajack.github.io | 30 events | 14.9 KB
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=86 RESP=82 FAIL=1 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 01:48
+전체 이벤트        : 373
+이벤트 증가 속도   : 4.7 events/sec
+누적 저장 용량     : 599.4 KB
+  페이지 이벤트    : 349 / 593.2 KB
+  세션 이벤트      : 24 / 6.2 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           86
+  NETWORK_RESPONSE                          82
+  NETWORK_REQUEST_FINISHED                  82
+  PLAYER_OBSERVATION                        28
+  PLAYER_STATE                              27
+  PLAYER_PLAYING                            26
+  WEBSOCKET_CREATED                          9
+  WEBSOCKET_FRAME_RECEIVED                   4
+  WEBSOCKET_ERROR                            4
+  WEBSOCKET_FRAME_SENT                       3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  bunny-video.com | 318 events | 577.8 KB
+    https://bunny-video.com/v/on2cqAJ?t=1798273841&sig=62f931b45b5cdecc39a5ef78...
+  theajack.github.io | 31 events | 15.4 KB
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=87 RESP=83 FAIL=1 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 01:49
+전체 이벤트        : 379
+이벤트 증가 속도   : 4.0 events/sec
+누적 저장 용량     : 609.1 KB
+  페이지 이벤트    : 355 / 602.9 KB
+  세션 이벤트      : 24 / 6.2 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           87
+  NETWORK_RESPONSE                          83
+  NETWORK_REQUEST_FINISHED                  83
+  PLAYER_OBSERVATION                        29
+  PLAYER_STATE                              28
+  PLAYER_PLAYING                            27
+  WEBSOCKET_CREATED                          9
+  WEBSOCKET_FRAME_RECEIVED                   4
+  WEBSOCKET_ERROR                            4
+  WEBSOCKET_FRAME_SENT                       3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  bunny-video.com | 323 events | 587.0 KB
+    https://bunny-video.com/v/on2cqAJ?t=1798273841&sig=62f931b45b5cdecc39a5ef78...
+  theajack.github.io | 32 events | 15.9 KB
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=88 RESP=84 FAIL=1 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 01:51
+전체 이벤트        : 388
+이벤트 증가 속도   : 5.9 events/sec
+누적 저장 용량     : 623.0 KB
+  페이지 이벤트    : 364 / 616.8 KB
+  세션 이벤트      : 24 / 6.2 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           88
+  NETWORK_RESPONSE                          84
+  NETWORK_REQUEST_FINISHED                  84
+  PLAYER_OBSERVATION                        31
+  PLAYER_STATE                              30
+  PLAYER_PLAYING                            29
+  WEBSOCKET_CREATED                          9
+  WEBSOCKET_FRAME_RECEIVED                   4
+  WEBSOCKET_ERROR                            4
+  WEBSOCKET_FRAME_SENT                       3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  bunny-video.com | 330 events | 599.9 KB
+    https://bunny-video.com/v/on2cqAJ?t=1798273841&sig=62f931b45b5cdecc39a5ef78...
+  theajack.github.io | 34 events | 16.9 KB
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=88 RESP=84 FAIL=1 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 01:52
+전체 이벤트        : 391
+이벤트 증가 속도   : 2.0 events/sec
+누적 저장 용량     : 627.2 KB
+  페이지 이벤트    : 367 / 621.0 KB
+  세션 이벤트      : 24 / 6.2 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           88
+  NETWORK_RESPONSE                          84
+  NETWORK_REQUEST_FINISHED                  84
+  PLAYER_OBSERVATION                        32
+  PLAYER_STATE                              31
+  PLAYER_PLAYING                            30
+  WEBSOCKET_CREATED                          9
+  WEBSOCKET_FRAME_RECEIVED                   4
+  WEBSOCKET_ERROR                            4
+  WEBSOCKET_FRAME_SENT                       3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  bunny-video.com | 332 events | 603.5 KB
+    https://bunny-video.com/v/on2cqAJ?t=1798273841&sig=62f931b45b5cdecc39a5ef78...
+  theajack.github.io | 35 events | 17.4 KB
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=90 RESP=86 FAIL=1 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 01:54
+전체 이벤트        : 403
+이벤트 증가 속도   : 7.9 events/sec
+누적 저장 용량     : 646.1 KB
+  페이지 이벤트    : 379 / 639.9 KB
+  세션 이벤트      : 24 / 6.2 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           90
+  NETWORK_RESPONSE                          86
+  NETWORK_REQUEST_FINISHED                  86
+  PLAYER_OBSERVATION                        34
+  PLAYER_STATE                              33
+  PLAYER_PLAYING                            32
+  WEBSOCKET_CREATED                          9
+  WEBSOCKET_FRAME_RECEIVED                   4
+  WEBSOCKET_ERROR                            4
+  WEBSOCKET_FRAME_SENT                       3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  bunny-video.com | 342 events | 621.5 KB
+    https://bunny-video.com/v/on2cqAJ?t=1798273841&sig=62f931b45b5cdecc39a5ef78...
+  theajack.github.io | 37 events | 18.5 KB
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=91 RESP=87 FAIL=1 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 01:55
+전체 이벤트        : 410
+이벤트 증가 속도   : 4.7 events/sec
+누적 저장 용량     : 656.4 KB
+  페이지 이벤트    : 386 / 650.2 KB
+  세션 이벤트      : 24 / 6.2 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           91
+  NETWORK_RESPONSE                          87
+  NETWORK_REQUEST_FINISHED                  87
+  PLAYER_OBSERVATION                        35
+  PLAYER_STATE                              34
+  PLAYER_PLAYING                            33
+  WEBSOCKET_CREATED                          9
+  WEBSOCKET_FRAME_RECEIVED                   4
+  WEBSOCKET_ERROR                            4
+  WEBSOCKET_FRAME_SENT                       3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  bunny-video.com | 348 events | 631.3 KB
+    https://bunny-video.com/v/on2cqAJ?t=1798273841&sig=62f931b45b5cdecc39a5ef78...
+  theajack.github.io | 38 events | 19.0 KB
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=92 RESP=88 FAIL=1 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 01:57
+전체 이벤트        : 416
+이벤트 증가 속도   : 4.0 events/sec
+누적 저장 용량     : 666.1 KB
+  페이지 이벤트    : 392 / 659.9 KB
+  세션 이벤트      : 24 / 6.2 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           92
+  NETWORK_RESPONSE                          88
+  NETWORK_REQUEST_FINISHED                  88
+  PLAYER_OBSERVATION                        36
+  PLAYER_STATE                              35
+  PLAYER_PLAYING                            34
+  WEBSOCKET_CREATED                          9
+  WEBSOCKET_FRAME_RECEIVED                   4
+  WEBSOCKET_ERROR                            4
+  WEBSOCKET_FRAME_SENT                       3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  bunny-video.com | 353 events | 640.4 KB
+    https://bunny-video.com/v/on2cqAJ?t=1798273841&sig=62f931b45b5cdecc39a5ef78...
+  theajack.github.io | 39 events | 19.5 KB
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=92 RESP=88 FAIL=1 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 01:58
+전체 이벤트        : 422
+이벤트 증가 속도   : 4.0 events/sec
+누적 저장 용량     : 674.5 KB
+  페이지 이벤트    : 398 / 668.3 KB
+  세션 이벤트      : 24 / 6.2 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           92
+  NETWORK_RESPONSE                          88
+  NETWORK_REQUEST_FINISHED                  88
+  PLAYER_OBSERVATION                        38
+  PLAYER_STATE                              37
+  PLAYER_PLAYING                            36
+  WEBSOCKET_CREATED                          9
+  WEBSOCKET_FRAME_RECEIVED                   4
+  WEBSOCKET_ERROR                            4
+  WEBSOCKET_FRAME_SENT                       3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  bunny-video.com | 357 events | 647.8 KB
+    https://bunny-video.com/v/on2cqAJ?t=1798273841&sig=62f931b45b5cdecc39a5ef78...
+  theajack.github.io | 41 events | 20.5 KB
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=93 RESP=90 FAIL=1 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 02:00
+전체 이벤트        : 430
+이벤트 증가 속도   : 5.3 events/sec
+누적 저장 용량     : 686.3 KB
+  페이지 이벤트    : 406 / 680.1 KB
+  세션 이벤트      : 24 / 6.2 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           93
+  NETWORK_RESPONSE                          90
+  NETWORK_REQUEST_FINISHED                  90
+  PLAYER_OBSERVATION                        39
+  PLAYER_STATE                              38
+  PLAYER_PLAYING                            37
+  WEBSOCKET_CREATED                          9
+  WEBSOCKET_FRAME_RECEIVED                   4
+  WEBSOCKET_ERROR                            4
+  WEBSOCKET_FRAME_SENT                       3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  bunny-video.com | 364 events | 659.1 KB
+    https://bunny-video.com/v/on2cqAJ?t=1798273841&sig=62f931b45b5cdecc39a5ef78...
+  theajack.github.io | 42 events | 21.0 KB
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=94 RESP=91 FAIL=1 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 02:01
+전체 이벤트        : 439
+이벤트 증가 속도   : 6.0 events/sec
+누적 저장 용량     : 700.2 KB
+  페이지 이벤트    : 415 / 694.0 KB
+  세션 이벤트      : 24 / 6.2 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           94
+  NETWORK_RESPONSE                          91
+  NETWORK_REQUEST_FINISHED                  91
+  PLAYER_OBSERVATION                        41
+  PLAYER_STATE                              40
+  PLAYER_PLAYING                            39
+  WEBSOCKET_CREATED                          9
+  WEBSOCKET_FRAME_RECEIVED                   4
+  WEBSOCKET_ERROR                            4
+  WEBSOCKET_FRAME_SENT                       3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  bunny-video.com | 371 events | 672.0 KB
+    https://bunny-video.com/v/on2cqAJ?t=1798273841&sig=62f931b45b5cdecc39a5ef78...
+  theajack.github.io | 44 events | 22.0 KB
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=95 RESP=92 FAIL=1 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 02:03
+전체 이벤트        : 445
+이벤트 증가 속도   : 4.0 events/sec
+누적 저장 용량     : 709.9 KB
+  페이지 이벤트    : 421 / 703.7 KB
+  세션 이벤트      : 24 / 6.2 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           95
+  NETWORK_RESPONSE                          92
+  NETWORK_REQUEST_FINISHED                  92
+  PLAYER_OBSERVATION                        42
+  PLAYER_STATE                              41
+  PLAYER_PLAYING                            40
+  WEBSOCKET_CREATED                          9
+  WEBSOCKET_FRAME_RECEIVED                   4
+  WEBSOCKET_ERROR                            4
+  WEBSOCKET_FRAME_SENT                       3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  bunny-video.com | 376 events | 681.2 KB
+    https://bunny-video.com/v/on2cqAJ?t=1798273841&sig=62f931b45b5cdecc39a5ef78...
+  theajack.github.io | 45 events | 22.5 KB
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=95 RESP=92 FAIL=1 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 02:04
+전체 이벤트        : 448
+이벤트 증가 속도   : 2.0 events/sec
+누적 저장 용량     : 714.1 KB
+  페이지 이벤트    : 424 / 707.9 KB
+  세션 이벤트      : 24 / 6.2 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           95
+  NETWORK_RESPONSE                          92
+  NETWORK_REQUEST_FINISHED                  92
+  PLAYER_OBSERVATION                        43
+  PLAYER_STATE                              42
+  PLAYER_PLAYING                            41
+  WEBSOCKET_CREATED                          9
+  WEBSOCKET_FRAME_RECEIVED                   4
+  WEBSOCKET_ERROR                            4
+  WEBSOCKET_FRAME_SENT                       3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  bunny-video.com | 378 events | 684.9 KB
+    https://bunny-video.com/v/on2cqAJ?t=1798273841&sig=62f931b45b5cdecc39a5ef78...
+  theajack.github.io | 46 events | 23.0 KB
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=96 RESP=93 FAIL=1 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 02:06
+전체 이벤트        : 457
+이벤트 증가 속도   : 5.9 events/sec
+누적 저장 용량     : 728.0 KB
+  페이지 이벤트    : 433 / 721.8 KB
+  세션 이벤트      : 24 / 6.2 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           96
+  NETWORK_RESPONSE                          93
+  NETWORK_REQUEST_FINISHED                  93
+  PLAYER_OBSERVATION                        45
+  PLAYER_STATE                              44
+  PLAYER_PLAYING                            43
+  WEBSOCKET_CREATED                          9
+  WEBSOCKET_FRAME_RECEIVED                   4
+  WEBSOCKET_ERROR                            4
+  WEBSOCKET_FRAME_SENT                       3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  bunny-video.com | 385 events | 697.8 KB
+    https://bunny-video.com/v/on2cqAJ?t=1798273841&sig=62f931b45b5cdecc39a5ef78...
+  theajack.github.io | 48 events | 24.0 KB
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+Error occurred in event listener
+Traceback (most recent call last):
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 485, in dispatch
+    g.switch(self._replace_guids_with_channels(params))
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 476, in _listener_with_error_handler_attached
+    potential_future = listener(params)
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_network.py", line 969, in <lambda>
+    self._channel.on("close", lambda params: self._on_close())
+                                             ~~~~~~~~~~~~~~^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_network.py", line 1025, in _on_close
+    self.emit(WebSocket.Events.Close, self)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyee\base.py", line 220, in emit
+    handled = self._call_handlers(event, args, kwargs)
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyee\base.py", line 196, in _call_handlers
+    self._emit_run(f, args, kwargs)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyee\asyncio.py", line 81, in _emit_run
+    self.emit("error", exc)
+    ~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyee\base.py", line 223, in emit
+    self._emit_handle_potential_error(event, args[0] if args else None)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyee\base.py", line 181, in _emit_handle_potential_error
+    raise error
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyee\asyncio.py", line 79, in _emit_run
+    coro: Any = f(*args, **kwargs)
+                ~^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsp\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_impl_to_api_mapping.py", line 139, in wrapper_func
+    return handler(
+        *list(map(lambda a: self.from_maybe_impl(a), args))[:arg_count]
+    )
+  File "G:\VideoInspector_V3_V61_AES128_DIAGNOSTICS\01_ANALYZER\browser_manager.py", line 188, in wrapped
+    return handler(*args, **kwargs)
+TypeError: BrowserManager._on_websocket.<locals>.<lambda>() takes 0 positional arguments but 1 was given
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=97 RESP=94 FAIL=1 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 02:07
+전체 이벤트        : 463
+이벤트 증가 속도   : 4.0 events/sec
+누적 저장 용량     : 734.9 KB
+  페이지 이벤트    : 438 / 728.4 KB
+  세션 이벤트      : 25 / 6.5 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           97
+  NETWORK_RESPONSE                          94
+  NETWORK_REQUEST_FINISHED                  94
+  PLAYER_OBSERVATION                        45
+  PLAYER_STATE                              45
+  PLAYER_PLAYING                            43
+  WEBSOCKET_CREATED                          9
+  WEBSOCKET_ERROR                            5
+  WEBSOCKET_FRAME_RECEIVED                   4
+  WEBSOCKET_FRAME_SENT                       3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  bunny-video.com | 389 events | 703.8 KB
+    https://bunny-video.com/v/on2cqAJ?t=1798273841&sig=62f931b45b5cdecc39a5ef78...
+  theajack.github.io | 49 events | 24.5 KB
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=98 RESP=95 FAIL=1 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 02:09
+전체 이벤트        : 472
+이벤트 증가 속도   : 6.0 events/sec
+누적 저장 용량     : 748.8 KB
+  페이지 이벤트    : 447 / 742.3 KB
+  세션 이벤트      : 25 / 6.5 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           98
+  NETWORK_RESPONSE                          95
+  NETWORK_REQUEST_FINISHED                  95
+  PLAYER_OBSERVATION                        47
+  PLAYER_STATE                              47
+  PLAYER_PLAYING                            45
+  WEBSOCKET_CREATED                          9
+  WEBSOCKET_ERROR                            5
+  WEBSOCKET_FRAME_RECEIVED                   4
+  WEBSOCKET_FRAME_SENT                       3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  bunny-video.com | 396 events | 716.7 KB
+    https://bunny-video.com/v/on2cqAJ?t=1798273841&sig=62f931b45b5cdecc39a5ef78...
+  theajack.github.io | 51 events | 25.6 KB
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=99 RESP=95 FAIL=1 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 02:10
+전체 이벤트        : 476
+이벤트 증가 속도   : 2.7 events/sec
+누적 저장 용량     : 755.2 KB
+  페이지 이벤트    : 451 / 748.7 KB
+  세션 이벤트      : 25 / 6.5 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           99
+  NETWORK_RESPONSE                          95
+  NETWORK_REQUEST_FINISHED                  95
+  PLAYER_OBSERVATION                        48
+  PLAYER_STATE                              48
+  PLAYER_PLAYING                            46
+  WEBSOCKET_CREATED                          9
+  WEBSOCKET_ERROR                            5
+  WEBSOCKET_FRAME_RECEIVED                   4
+  WEBSOCKET_FRAME_SENT                       3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  bunny-video.com | 399 events | 722.6 KB
+    https://bunny-video.com/v/on2cqAJ?t=1798273841&sig=62f931b45b5cdecc39a5ef78...
+  theajack.github.io | 52 events | 26.1 KB
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=100 RESP=96 FAIL=1 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 02:12
+전체 이벤트        : 482
+이벤트 증가 속도   : 4.0 events/sec
+누적 저장 용량     : 764.9 KB
+  페이지 이벤트    : 457 / 758.4 KB
+  세션 이벤트      : 25 / 6.5 KB
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          100
+  NETWORK_RESPONSE                          96
+  NETWORK_REQUEST_FINISHED                  96
+  PLAYER_OBSERVATION                        49
+  PLAYER_STATE                              49
+  PLAYER_PLAYING                            47
+  WEBSOCKET_CREATED                          9
+  WEBSOCKET_ERROR                            5
+  WEBSOCKET_FRAME_RECEIVED                   4
+  WEBSOCKET_FRAME_SENT                       3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  bunny-video.com | 404 events | 731.8 KB
+    https://bunny-video.com/v/on2cqAJ?t=1798273841&sig=62f931b45b5cdecc39a5ef78...
+  theajack.github.io | 53 events | 26.6 KB
+    https://theajack.github.io/disable-devtool/404.html?h=tvmon1.com
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+
+Enter 입력을 확인했습니다.
+[1/6] Enter 정상 종료 요청을 기록했습니다.
+
+================================================
+[Enter 정상 종료 요청 접수]
+종료 절차를 시작합니다. 잠시 기다려 주세요.
+예상 남은 시간: 작업량 확인 전에는 계산할 수 없습니다.
+CMD 창을 닫지 마세요.
+[종료 진행] 관찰기 종료 | 경과 00:00 | PlayerObserver 및 브라우저 리스너 정리
+
+---------------- 종료 처리 시작 ----------------
+[2/6] PlayerObserver 종료 완료.
+[종료 진행] 브라우저 리스너 분리 | 경과 00:00 | Chrome Beta는 유지하고 V3 연결만 정리
+[3/6] Chrome Beta 브라우저는 종료하지 않고 V3 리스너만 분리합니다.
+[3/6] V3 리스너 분리 완료. (진행 중 callback=0)
+[3/6] 진행 중 네트워크 callback 정리 완료.
+[종료 진행] RAW 이벤트 저장 | 경과 00:00 | 수집기 종료 및 이벤트 flush
+[4/6] Collector 종료 처리 완료.
+Playwright 연결 종료 완료. callback 정리 완료.
+[5/6] 이벤트 flush, manifest.json 및 summary.json 저장 완료.
+[종료 진행] ANALYSIS / 보고서 생성 | 경과 00:00 | 오프라인 분석 실행 중
+[6/6] 수집 결과 오프라인 분석 및 보고서 생성 중...
+V50 사이트별 영화/드라마 증거표 저장: G:\VideoInspector_V3_V61_AES128_DIAGNOSTICS\results\analysis_20261226_173144_5b31d97e\analysis\site_media_matrix.json
+V37 품질 검증: 16개 항목 / 검토 3개
+검증 페이지: G:\VideoInspector_V3_V61_AES128_DIAGNOSTICS\results\analysis_20261226_173144_5b31d97e\analysis\quality_dashboard.html
+HAR 1.2 내보내기: G:\VideoInspector_V3_V61_AES128_DIAGNOSTICS\results\analysis_20261226_173144_5b31d97e\analysis\session.har (296 entries, credentials/query redacted)
+[6/6] 분석 완료: G:\VideoInspector_V3_V61_AES128_DIAGNOSTICS\results\analysis_20261226_173144_5b31d97e\analysis
+       HTML 보고서: G:\VideoInspector_V3_V61_AES128_DIAGNOSTICS\results\analysis_20261226_173144_5b31d97e\analysis\report.html
+       Markdown 보고서: G:\VideoInspector_V3_V61_AES128_DIAGNOSTICS\results\analysis_20261226_173144_5b31d97e\analysis\report.md
+       이벤트=494 / 사이트=2 / Player=1 / 미디어 후보=11
+[종료 진행] 최종 결과 저장 | 경과 00:00 | SUMMARY 및 실행 manifest 기록
+-----------------------------------------------
+분석 종료: 정상
+결과 폴더: G:\VideoInspector_V3_V61_AES128_DIAGNOSTICS\results\analysis_20261226_173144_5b31d97e

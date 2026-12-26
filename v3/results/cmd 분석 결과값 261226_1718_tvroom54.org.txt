@@ -1,0 +1,1343 @@
+================================================================
+          VideoInspector V3
+ VERSION=V61
+ Browser Observation & Collection Audit
+================================================================
+
+CDP endpoint 확인: http://127.0.0.1:9222
+브라우저: Chrome/161.0.8219.4
+
+현재 Chrome Beta 대상:
+  [1] 드래곤볼 Z (1989) - 제1화 - 티비룸 | 
+
+연결 및 관찰을 시작했습니다.
+분석할 사이트는 수집기 실행 전에 Chrome Beta에서 열어 두세요.
+영상 재생을 시작하면 실제 네트워크 이벤트를 기준으로 후보 상태가 갱신됩니다.
+20초 고정 재생이나 자동 종료 조건은 없습니다. 필요한 만큼 관찰한 뒤 Enter로 종료하세요.
+초기 페이지 접근 전 네트워크 요청은 기록되지 않으며, 현재 페이지/플레이어 상태부터 관찰합니다.
+광고 탭은 자동으로 닫지 않습니다. 필요한 관찰 후 Enter로 수집을 종료하세요.
+수집 중 CMD에 이벤트 수·증가 속도·저장 용량·이벤트 유형이 표시됩니다.
+탭 관찰: 사이트가 직접 연 탭만 관찰합니다. V3는 새 탭을 만들거나 이동시키지 않습니다.
+
+수집 중입니다. Enter를 누르면 현재 세션을 종료합니다: [2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[90;1m STATUS: NO CANDIDATE [0m
+ 판정 근거: No manifest or media request candidate observed yet
+ 네트워크 REQ=0 RESP=0 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 00:00
+전체 이벤트        : 5
+이벤트 증가 속도   : 0.0 events/sec
+누적 저장 용량     : 1.8 KB
+  페이지 이벤트    : 2 / 1,018.0 B
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+  BROWSER_CONNECTED                          1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom54.org | 2 events | 1,018.0 B
+    https://tvroom54.org/video/%EB%93%9C%EB%9E%98%EA%B3%A4%EB%B3%BC-z-1989/%EC%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[90;1m STATUS: NO CANDIDATE [0m
+ 판정 근거: No manifest or media request candidate observed yet
+ 네트워크 REQ=0 RESP=0 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 00:01
+전체 이벤트        : 15
+이벤트 증가 속도   : 6.6 events/sec
+누적 저장 용량     : 37.1 KB
+  페이지 이벤트    : 12 / 36.3 KB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                               3
+  PAGE_FOCUS_CHANGED                         3
+  PLAYER_OBSERVATION                         2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+  BROWSER_CONNECTED                          1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+  PAGE_VISIBILITY_OBSERVED                   1
+  PAGE_FOCUS_OBSERVED                        1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom54.org | 12 events | 36.3 KB
+    https://tvroom54.org/video/%EB%93%9C%EB%9E%98%EA%B3%A4%EB%B3%BC-z-1989/%EC%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[90;1m STATUS: NO CANDIDATE [0m
+ 판정 근거: No manifest or media request candidate observed yet
+ 네트워크 REQ=1 RESP=1 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 00:03
+전체 이벤트        : 21
+이벤트 증가 속도   : 3.9 events/sec
+누적 저장 용량     : 42.9 KB
+  페이지 이벤트    : 18 / 42.0 KB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PAGE_FOCUS_CHANGED                         5
+  PLAYER_STATE                               4
+  PLAYER_OBSERVATION                         2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+  BROWSER_CONNECTED                          1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+  PAGE_VISIBILITY_OBSERVED                   1
+  PAGE_FOCUS_OBSERVED                        1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom54.org | 18 events | 42.0 KB
+    https://tvroom54.org/video/%EB%93%9C%EB%9E%98%EA%B3%A4%EB%B3%BC-z-1989/%EC%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[90;1m STATUS: NO CANDIDATE [0m
+ 판정 근거: No manifest or media request candidate observed yet
+ 네트워크 REQ=1 RESP=1 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 00:04
+전체 이벤트        : 27
+이벤트 증가 속도   : 3.9 events/sec
+누적 저장 용량     : 45.3 KB
+  페이지 이벤트    : 24 / 44.5 KB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PAGE_FOCUS_CHANGED                         9
+  PLAYER_STATE                               6
+  PLAYER_OBSERVATION                         2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+  BROWSER_CONNECTED                          1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+  PAGE_VISIBILITY_OBSERVED                   1
+  PAGE_FOCUS_OBSERVED                        1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom54.org | 24 events | 44.5 KB
+    https://tvroom54.org/video/%EB%93%9C%EB%9E%98%EA%B3%A4%EB%B3%BC-z-1989/%EC%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[90;1m STATUS: NO CANDIDATE [0m
+ 판정 근거: No manifest or media request candidate observed yet
+ 네트워크 REQ=1 RESP=1 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 00:06
+전체 이벤트        : 30
+이벤트 증가 속도   : 1.9 events/sec
+누적 저장 용량     : 46.5 KB
+  페이지 이벤트    : 27 / 45.7 KB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PAGE_FOCUS_CHANGED                        11
+  PLAYER_STATE                               7
+  PLAYER_OBSERVATION                         2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+  BROWSER_CONNECTED                          1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+  PAGE_VISIBILITY_OBSERVED                   1
+  PAGE_FOCUS_OBSERVED                        1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom54.org | 27 events | 45.7 KB
+    https://tvroom54.org/video/%EB%93%9C%EB%9E%98%EA%B3%A4%EB%B3%BC-z-1989/%EC%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[90;1m STATUS: NO CANDIDATE [0m
+ 판정 근거: No manifest or media request candidate observed yet
+ 네트워크 REQ=1 RESP=1 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 00:07
+전체 이벤트        : 37
+이벤트 증가 속도   : 4.4 events/sec
+누적 저장 용량     : 85.5 KB
+  페이지 이벤트    : 34 / 84.7 KB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PAGE_FOCUS_CHANGED                        12
+  PLAYER_STATE                               9
+  PLAYER_OBSERVATION                         4
+  PLAYER_PLAYING                             2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+  BROWSER_CONNECTED                          1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+  PAGE_VISIBILITY_OBSERVED                   1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom54.org | 34 events | 84.7 KB
+    https://tvroom54.org/video/%EB%93%9C%EB%9E%98%EA%B3%A4%EB%B3%BC-z-1989/%EC%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[90;1m STATUS: NO CANDIDATE [0m
+ 판정 근거: No manifest or media request candidate observed yet
+ 네트워크 REQ=1 RESP=1 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 00:09
+전체 이벤트        : 40
+이벤트 증가 속도   : 1.9 events/sec
+누적 저장 용량     : 104.8 KB
+  페이지 이벤트    : 37 / 104.0 KB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PAGE_FOCUS_CHANGED                        12
+  PLAYER_STATE                              10
+  PLAYER_OBSERVATION                         5
+  PLAYER_PLAYING                             3
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+  BROWSER_CONNECTED                          1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+  PAGE_VISIBILITY_OBSERVED                   1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom54.org | 37 events | 104.0 KB
+    https://tvroom54.org/video/%EB%93%9C%EB%9E%98%EA%B3%A4%EB%B3%BC-z-1989/%EC%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[90;1m STATUS: NO CANDIDATE [0m
+ 판정 근거: No manifest or media request candidate observed yet
+ 네트워크 REQ=3 RESP=2 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 00:10
+전체 이벤트        : 50
+이벤트 증가 속도   : 6.3 events/sec
+누적 저장 용량     : 150.3 KB
+  페이지 이벤트    : 47 / 149.5 KB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                              12
+  PAGE_FOCUS_CHANGED                        12
+  PLAYER_OBSERVATION                         7
+  PLAYER_PLAYING                             4
+  NETWORK_REQUEST                            3
+  NETWORK_RESPONSE                           2
+  NETWORK_REQUEST_FINISHED                   2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom54.org | 47 events | 149.5 KB
+    https://tvroom54.org/video/%EB%93%9C%EB%9E%98%EA%B3%A4%EB%B3%BC-z-1989/%EC%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[90;1m STATUS: NO CANDIDATE [0m
+ 판정 근거: No manifest or media request candidate observed yet
+ 네트워크 REQ=4 RESP=3 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 00:12
+전체 이벤트        : 55
+이벤트 증가 속도   : 3.2 events/sec
+누적 저장 용량     : 173.5 KB
+  페이지 이벤트    : 52 / 172.7 KB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                              13
+  PAGE_FOCUS_CHANGED                        12
+  PLAYER_OBSERVATION                         8
+  NETWORK_REQUEST                            4
+  PLAYER_PLAYING                             4
+  NETWORK_RESPONSE                           3
+  NETWORK_REQUEST_FINISHED                   3
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom54.org | 52 events | 172.7 KB
+    https://tvroom54.org/video/%EB%93%9C%EB%9E%98%EA%B3%A4%EB%B3%BC-z-1989/%EC%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[90;1m STATUS: NO CANDIDATE [0m
+ 판정 근거: No manifest or media request candidate observed yet
+ 네트워크 REQ=5 RESP=4 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 00:14
+전체 이벤트        : 64
+이벤트 증가 속도   : 5.7 events/sec
+누적 저장 용량     : 217.8 KB
+  페이지 이벤트    : 61 / 217.0 KB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                              15
+  PAGE_FOCUS_CHANGED                        12
+  PLAYER_OBSERVATION                        10
+  PLAYER_PLAYING                             6
+  NETWORK_REQUEST                            5
+  NETWORK_RESPONSE                           4
+  NETWORK_REQUEST_FINISHED                   4
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom54.org | 61 events | 217.0 KB
+    https://tvroom54.org/video/%EB%93%9C%EB%9E%98%EA%B3%A4%EB%B3%BC-z-1989/%EC%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[90;1m STATUS: NO CANDIDATE [0m
+ 판정 근거: No manifest or media request candidate observed yet
+ 네트워크 REQ=6 RESP=5 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 00:15
+전체 이벤트        : 70
+이벤트 증가 속도   : 3.9 events/sec
+누적 저장 용량     : 242.6 KB
+  페이지 이벤트    : 67 / 241.8 KB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                              16
+  PAGE_FOCUS_CHANGED                        12
+  PLAYER_OBSERVATION                        11
+  PLAYER_PLAYING                             7
+  NETWORK_REQUEST                            6
+  NETWORK_RESPONSE                           5
+  NETWORK_REQUEST_FINISHED                   5
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom54.org | 67 events | 241.8 KB
+    https://tvroom54.org/video/%EB%93%9C%EB%9E%98%EA%B3%A4%EB%B3%BC-z-1989/%EC%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[90;1m STATUS: NO CANDIDATE [0m
+ 판정 근거: No manifest or media request candidate observed yet
+ 네트워크 REQ=7 RESP=6 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 00:17
+전체 이벤트        : 79
+이벤트 증가 속도   : 5.7 events/sec
+누적 저장 용량     : 286.8 KB
+  페이지 이벤트    : 76 / 286.0 KB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                              18
+  PLAYER_OBSERVATION                        13
+  PAGE_FOCUS_CHANGED                        12
+  PLAYER_PLAYING                             9
+  NETWORK_REQUEST                            7
+  NETWORK_RESPONSE                           6
+  NETWORK_REQUEST_FINISHED                   6
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom54.org | 76 events | 286.0 KB
+    https://tvroom54.org/video/%EB%93%9C%EB%9E%98%EA%B3%A4%EB%B3%BC-z-1989/%EC%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[90;1m STATUS: NO CANDIDATE [0m
+ 판정 근거: No manifest or media request candidate observed yet
+ 네트워크 REQ=7 RESP=7 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 00:18
+전체 이벤트        : 83
+이벤트 증가 속도   : 2.6 events/sec
+누적 저장 용량     : 308.7 KB
+  페이지 이벤트    : 80 / 307.9 KB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                              19
+  PLAYER_OBSERVATION                        14
+  PAGE_FOCUS_CHANGED                        12
+  PLAYER_PLAYING                            10
+  NETWORK_REQUEST                            7
+  NETWORK_RESPONSE                           7
+  NETWORK_REQUEST_FINISHED                   6
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom54.org | 80 events | 307.9 KB
+    https://tvroom54.org/video/%EB%93%9C%EB%9E%98%EA%B3%A4%EB%B3%BC-z-1989/%EC%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[90;1m STATUS: NO CANDIDATE [0m
+ 판정 근거: No manifest or media request candidate observed yet
+ 네트워크 REQ=9 RESP=9 FAIL=1 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 00:20
+전체 이벤트        : 95
+이벤트 증가 속도   : 7.6 events/sec
+누적 저장 용량     : 358.9 KB
+  페이지 이벤트    : 92 / 358.0 KB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                              21
+  PLAYER_OBSERVATION                        16
+  PAGE_FOCUS_CHANGED                        12
+  PLAYER_PLAYING                            12
+  NETWORK_REQUEST                            9
+  NETWORK_RESPONSE                           9
+  NETWORK_REQUEST_FINISHED                   7
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom54.org | 92 events | 358.0 KB
+    https://tvroom54.org/video/%EB%93%9C%EB%9E%98%EA%B3%A4%EB%B3%BC-z-1989/%EC%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=9 RESP=119 FAIL=1 | MANIFEST=0 MEDIA=1 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 00:22
+전체 이벤트        : 322
+이벤트 증가 속도   : 115.8 events/sec
+누적 저장 용량     : 729.2 KB
+  페이지 이벤트    : 319 / 728.4 KB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_RESPONSE                         119
+  NETWORK_REQUEST_FINISHED                 113
+  PLAYER_STATE                              23
+  PLAYER_OBSERVATION                        18
+  PAGE_FOCUS_CHANGED                        13
+  PLAYER_PLAYING                            12
+  NETWORK_REQUEST                            9
+  FRAME_NAVIGATED                            2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom54.org | 319 events | 728.4 KB
+    https://tvroom54.org/video/%EB%93%9C%EB%9E%98%EA%B3%A4%EB%B3%BC-z-1989/%EC%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=133 RESP=133 FAIL=1 | MANIFEST=0 MEDIA=1 KEY=1
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 00:23
+전체 이벤트        : 491
+이벤트 증가 속도   : 107.4 events/sec
+누적 저장 용량     : 1.1 MB
+  페이지 이벤트    : 488 / 1.1 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          133
+  NETWORK_RESPONSE                         133
+  NETWORK_REQUEST_FINISHED                 131
+  PLAYER_STATE                              25
+  PLAYER_OBSERVATION                        21
+  PAGE_FOCUS_CHANGED                        17
+  PLAYER_PLAYING                            12
+  FRAME_NAVIGATED                            2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom54.org | 488 events | 1.1 MB
+    https://tvroom54.org/video/%EB%93%9C%EB%9E%98%EA%B3%A4%EB%B3%BC-z-1989/%EC%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=135 RESP=134 FAIL=1 | MANIFEST=0 MEDIA=1 KEY=1
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 00:25
+전체 이벤트        : 499
+이벤트 증가 속도   : 5.2 events/sec
+누적 저장 용량     : 1.2 MB
+  페이지 이벤트    : 496 / 1.2 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          135
+  NETWORK_RESPONSE                         134
+  NETWORK_REQUEST_FINISHED                 132
+  PLAYER_STATE                              26
+  PLAYER_OBSERVATION                        22
+  PAGE_FOCUS_CHANGED                        18
+  PLAYER_PLAYING                            13
+  FRAME_NAVIGATED                            2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom54.org | 496 events | 1.2 MB
+    https://tvroom54.org/video/%EB%93%9C%EB%9E%98%EA%B3%A4%EB%B3%BC-z-1989/%EC%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=136 RESP=135 FAIL=1 | MANIFEST=0 MEDIA=1 KEY=1
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 00:26
+전체 이벤트        : 508
+이벤트 증가 속도   : 6.0 events/sec
+누적 저장 용량     : 1.2 MB
+  페이지 이벤트    : 505 / 1.2 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          136
+  NETWORK_RESPONSE                         135
+  NETWORK_REQUEST_FINISHED                 133
+  PLAYER_STATE                              28
+  PLAYER_OBSERVATION                        24
+  PAGE_FOCUS_CHANGED                        18
+  PLAYER_PLAYING                            13
+  PLAYER_SEEKING                             3
+  FRAME_NAVIGATED                            2
+  SESSION_START                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom54.org | 505 events | 1.2 MB
+    https://tvroom54.org/video/%EB%93%9C%EB%9E%98%EA%B3%A4%EB%B3%BC-z-1989/%EC%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=138 RESP=137 FAIL=1 | MANIFEST=0 MEDIA=1 KEY=1
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 00:28
+전체 이벤트        : 517
+이벤트 증가 속도   : 5.9 events/sec
+누적 저장 용량     : 1.3 MB
+  페이지 이벤트    : 514 / 1.3 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          138
+  NETWORK_RESPONSE                         137
+  NETWORK_REQUEST_FINISHED                 135
+  PLAYER_STATE                              29
+  PLAYER_OBSERVATION                        25
+  PAGE_FOCUS_CHANGED                        18
+  PLAYER_PLAYING                            14
+  PLAYER_SEEKING                             3
+  FRAME_NAVIGATED                            2
+  SESSION_START                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom54.org | 514 events | 1.3 MB
+    https://tvroom54.org/video/%EB%93%9C%EB%9E%98%EA%B3%A4%EB%B3%BC-z-1989/%EC%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=140 RESP=139 FAIL=1 | MANIFEST=0 MEDIA=1 KEY=1
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 00:29
+전체 이벤트        : 529
+이벤트 증가 속도   : 7.6 events/sec
+누적 저장 용량     : 1.3 MB
+  페이지 이벤트    : 526 / 1.3 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          140
+  NETWORK_RESPONSE                         139
+  NETWORK_REQUEST_FINISHED                 137
+  PLAYER_STATE                              31
+  PLAYER_OBSERVATION                        27
+  PAGE_FOCUS_CHANGED                        18
+  PLAYER_PLAYING                            16
+  PLAYER_SEEKING                             3
+  FRAME_NAVIGATED                            2
+  SESSION_START                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom54.org | 526 events | 1.3 MB
+    https://tvroom54.org/video/%EB%93%9C%EB%9E%98%EA%B3%A4%EB%B3%BC-z-1989/%EC%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=141 RESP=140 FAIL=1 | MANIFEST=0 MEDIA=1 KEY=1
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 00:31
+전체 이벤트        : 535
+이벤트 증가 속도   : 3.9 events/sec
+누적 저장 용량     : 1.3 MB
+  페이지 이벤트    : 532 / 1.3 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          141
+  NETWORK_RESPONSE                         140
+  NETWORK_REQUEST_FINISHED                 138
+  PLAYER_STATE                              32
+  PLAYER_OBSERVATION                        28
+  PAGE_FOCUS_CHANGED                        18
+  PLAYER_PLAYING                            17
+  PLAYER_SEEKING                             3
+  FRAME_NAVIGATED                            2
+  SESSION_START                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom54.org | 532 events | 1.3 MB
+    https://tvroom54.org/video/%EB%93%9C%EB%9E%98%EA%B3%A4%EB%B3%BC-z-1989/%EC%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=142 RESP=141 FAIL=1 | MANIFEST=0 MEDIA=1 KEY=1
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 00:32
+전체 이벤트        : 544
+이벤트 증가 속도   : 5.7 events/sec
+누적 저장 용량     : 1.4 MB
+  페이지 이벤트    : 541 / 1.4 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          142
+  NETWORK_RESPONSE                         141
+  NETWORK_REQUEST_FINISHED                 139
+  PLAYER_STATE                              34
+  PLAYER_OBSERVATION                        30
+  PLAYER_PLAYING                            19
+  PAGE_FOCUS_CHANGED                        18
+  PLAYER_SEEKING                             3
+  FRAME_NAVIGATED                            2
+  SESSION_START                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom54.org | 541 events | 1.4 MB
+    https://tvroom54.org/video/%EB%93%9C%EB%9E%98%EA%B3%A4%EB%B3%BC-z-1989/%EC%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=144 RESP=144 FAIL=1 | MANIFEST=0 MEDIA=1 KEY=1
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 00:34
+전체 이벤트        : 554
+이벤트 증가 속도   : 6.3 events/sec
+누적 저장 용량     : 1.4 MB
+  페이지 이벤트    : 551 / 1.4 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          144
+  NETWORK_RESPONSE                         144
+  NETWORK_REQUEST_FINISHED                 141
+  PLAYER_STATE                              35
+  PLAYER_OBSERVATION                        31
+  PLAYER_PLAYING                            20
+  PAGE_FOCUS_CHANGED                        18
+  PLAYER_SEEKING                             3
+  FRAME_NAVIGATED                            2
+  SESSION_START                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom54.org | 551 events | 1.4 MB
+    https://tvroom54.org/video/%EB%93%9C%EB%9E%98%EA%B3%A4%EB%B3%BC-z-1989/%EC%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=145 RESP=145 FAIL=1 | MANIFEST=0 MEDIA=1 KEY=1
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 00:36
+전체 이벤트        : 563
+이벤트 증가 속도   : 5.7 events/sec
+누적 저장 용량     : 1.5 MB
+  페이지 이벤트    : 560 / 1.5 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          145
+  NETWORK_RESPONSE                         145
+  NETWORK_REQUEST_FINISHED                 142
+  PLAYER_STATE                              37
+  PLAYER_OBSERVATION                        33
+  PLAYER_PLAYING                            22
+  PAGE_FOCUS_CHANGED                        18
+  PLAYER_SEEKING                             3
+  FRAME_NAVIGATED                            2
+  SESSION_START                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom54.org | 560 events | 1.5 MB
+    https://tvroom54.org/video/%EB%93%9C%EB%9E%98%EA%B3%A4%EB%B3%BC-z-1989/%EC%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=146 RESP=146 FAIL=1 | MANIFEST=0 MEDIA=1 KEY=1
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 00:37
+전체 이벤트        : 573
+이벤트 증가 속도   : 6.3 events/sec
+누적 저장 용량     : 1.5 MB
+  페이지 이벤트    : 570 / 1.5 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          146
+  NETWORK_RESPONSE                         146
+  NETWORK_REQUEST_FINISHED                 143
+  PLAYER_STATE                              39
+  PLAYER_OBSERVATION                        35
+  PLAYER_PLAYING                            24
+  PAGE_FOCUS_CHANGED                        18
+  PLAYER_SEEKING                             3
+  FRAME_NAVIGATED                            2
+  SESSION_START                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom54.org | 570 events | 1.5 MB
+    https://tvroom54.org/video/%EB%93%9C%EB%9E%98%EA%B3%A4%EB%B3%BC-z-1989/%EC%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=147 RESP=147 FAIL=1 | MANIFEST=0 MEDIA=1 KEY=1
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 00:39
+전체 이벤트        : 580
+이벤트 증가 속도   : 4.6 events/sec
+누적 저장 용량     : 1.5 MB
+  페이지 이벤트    : 577 / 1.5 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          147
+  NETWORK_RESPONSE                         147
+  NETWORK_REQUEST_FINISHED                 144
+  PLAYER_STATE                              40
+  PLAYER_OBSERVATION                        36
+  PLAYER_PLAYING                            25
+  PAGE_FOCUS_CHANGED                        19
+  PLAYER_SEEKING                             3
+  FRAME_NAVIGATED                            2
+  SESSION_START                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom54.org | 577 events | 1.5 MB
+    https://tvroom54.org/video/%EB%93%9C%EB%9E%98%EA%B3%A4%EB%B3%BC-z-1989/%EC%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=150 RESP=149 FAIL=1 | MANIFEST=0 MEDIA=1 KEY=1
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 00:40
+전체 이벤트        : 598
+이벤트 증가 속도   : 11.5 events/sec
+누적 저장 용량     : 1.6 MB
+  페이지 이벤트    : 595 / 1.6 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          150
+  NETWORK_RESPONSE                         149
+  NETWORK_REQUEST_FINISHED                 147
+  PLAYER_STATE                              42
+  PLAYER_OBSERVATION                        38
+  PLAYER_PLAYING                            27
+  PAGE_FOCUS_CHANGED                        23
+  PLAYER_SEEKING                             3
+  FRAME_NAVIGATED                            2
+  SESSION_START                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom54.org | 595 events | 1.6 MB
+    https://tvroom54.org/video/%EB%93%9C%EB%9E%98%EA%B3%A4%EB%B3%BC-z-1989/%EC%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=151 RESP=150 FAIL=1 | MANIFEST=0 MEDIA=1 KEY=1
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 00:42
+전체 이벤트        : 606
+이벤트 증가 속도   : 5.2 events/sec
+누적 저장 용량     : 1.6 MB
+  페이지 이벤트    : 603 / 1.6 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          151
+  NETWORK_RESPONSE                         150
+  NETWORK_REQUEST_FINISHED                 148
+  PLAYER_STATE                              43
+  PLAYER_OBSERVATION                        39
+  PLAYER_PLAYING                            28
+  PAGE_FOCUS_CHANGED                        25
+  PLAYER_SEEKING                             3
+  FRAME_NAVIGATED                            2
+  SESSION_START                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom54.org | 603 events | 1.6 MB
+    https://tvroom54.org/video/%EB%93%9C%EB%9E%98%EA%B3%A4%EB%B3%BC-z-1989/%EC%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=152 RESP=152 FAIL=1 | MANIFEST=0 MEDIA=1 KEY=1
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 00:43
+전체 이벤트        : 620
+이벤트 증가 속도   : 9.0 events/sec
+누적 저장 용량     : 1.7 MB
+  페이지 이벤트    : 617 / 1.7 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          152
+  NETWORK_RESPONSE                         152
+  NETWORK_REQUEST_FINISHED                 149
+  PLAYER_STATE                              45
+  PLAYER_OBSERVATION                        41
+  PLAYER_PLAYING                            30
+  PAGE_FOCUS_CHANGED                        29
+  PLAYER_SEEKING                             3
+  FRAME_NAVIGATED                            2
+  SESSION_START                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom54.org | 617 events | 1.7 MB
+    https://tvroom54.org/video/%EB%93%9C%EB%9E%98%EA%B3%A4%EB%B3%BC-z-1989/%EC%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=153 RESP=153 FAIL=1 | MANIFEST=0 MEDIA=1 KEY=1
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 00:45
+전체 이벤트        : 628
+이벤트 증가 속도   : 5.2 events/sec
+누적 저장 용량     : 1.7 MB
+  페이지 이벤트    : 625 / 1.7 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          153
+  NETWORK_RESPONSE                         153
+  NETWORK_REQUEST_FINISHED                 150
+  PLAYER_STATE                              46
+  PLAYER_OBSERVATION                        42
+  PAGE_FOCUS_CHANGED                        31
+  PLAYER_PLAYING                            31
+  PLAYER_SEEKING                             3
+  FRAME_NAVIGATED                            2
+  SESSION_START                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom54.org | 625 events | 1.7 MB
+    https://tvroom54.org/video/%EB%93%9C%EB%9E%98%EA%B3%A4%EB%B3%BC-z-1989/%EC%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=154 RESP=154 FAIL=1 | MANIFEST=0 MEDIA=1 KEY=1
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 00:47
+전체 이벤트        : 641
+이벤트 증가 속도   : 8.1 events/sec
+누적 저장 용량     : 1.7 MB
+  페이지 이벤트    : 638 / 1.7 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          154
+  NETWORK_RESPONSE                         154
+  NETWORK_REQUEST_FINISHED                 151
+  PLAYER_STATE                              48
+  PLAYER_OBSERVATION                        44
+  PAGE_FOCUS_CHANGED                        35
+  PLAYER_PLAYING                            33
+  PLAYER_SEEKING                             3
+  FRAME_NAVIGATED                            2
+  SESSION_START                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom54.org | 638 events | 1.7 MB
+    https://tvroom54.org/video/%EB%93%9C%EB%9E%98%EA%B3%A4%EB%B3%BC-z-1989/%EC%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=155 RESP=155 FAIL=1 | MANIFEST=0 MEDIA=1 KEY=1
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 00:48
+전체 이벤트        : 649
+이벤트 증가 속도   : 5.2 events/sec
+누적 저장 용량     : 1.8 MB
+  페이지 이벤트    : 646 / 1.8 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          155
+  NETWORK_RESPONSE                         155
+  NETWORK_REQUEST_FINISHED                 152
+  PLAYER_STATE                              49
+  PLAYER_OBSERVATION                        45
+  PAGE_FOCUS_CHANGED                        37
+  PLAYER_PLAYING                            34
+  PLAYER_SEEKING                             3
+  FRAME_NAVIGATED                            2
+  SESSION_START                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom54.org | 646 events | 1.8 MB
+    https://tvroom54.org/video/%EB%93%9C%EB%9E%98%EA%B3%A4%EB%B3%BC-z-1989/%EC%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=157 RESP=156 FAIL=1 | MANIFEST=0 MEDIA=1 KEY=1
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 00:50
+전체 이벤트        : 664
+이벤트 증가 속도   : 9.4 events/sec
+누적 저장 용량     : 1.8 MB
+  페이지 이벤트    : 661 / 1.8 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          157
+  NETWORK_RESPONSE                         156
+  NETWORK_REQUEST_FINISHED                 154
+  PLAYER_STATE                              51
+  PLAYER_OBSERVATION                        47
+  PAGE_FOCUS_CHANGED                        41
+  PLAYER_PLAYING                            36
+  PLAYER_SEEKING                             3
+  FRAME_NAVIGATED                            2
+  SESSION_START                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom54.org | 661 events | 1.8 MB
+    https://tvroom54.org/video/%EB%93%9C%EB%9E%98%EA%B3%A4%EB%B3%BC-z-1989/%EC%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=157 RESP=157 FAIL=1 | MANIFEST=0 MEDIA=1 KEY=1
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 00:51
+전체 이벤트        : 671
+이벤트 증가 속도   : 4.6 events/sec
+누적 저장 용량     : 1.8 MB
+  페이지 이벤트    : 668 / 1.8 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          157
+  NETWORK_RESPONSE                         157
+  NETWORK_REQUEST_FINISHED                 155
+  PLAYER_STATE                              52
+  PLAYER_OBSERVATION                        48
+  PAGE_FOCUS_CHANGED                        43
+  PLAYER_PLAYING                            37
+  PLAYER_SEEKING                             3
+  FRAME_NAVIGATED                            2
+  SESSION_START                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom54.org | 668 events | 1.8 MB
+    https://tvroom54.org/video/%EB%93%9C%EB%9E%98%EA%B3%A4%EB%B3%BC-z-1989/%EC%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=159 RESP=157 FAIL=1 | MANIFEST=0 MEDIA=1 KEY=1
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 00:53
+전체 이벤트        : 683
+이벤트 증가 속도   : 7.6 events/sec
+누적 저장 용량     : 1.9 MB
+  페이지 이벤트    : 680 / 1.9 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          159
+  NETWORK_RESPONSE                         157
+  NETWORK_REQUEST_FINISHED                 155
+  PLAYER_STATE                              54
+  PLAYER_OBSERVATION                        50
+  PAGE_FOCUS_CHANGED                        47
+  PLAYER_PLAYING                            39
+  PLAYER_SEEKING                             3
+  FRAME_NAVIGATED                            2
+  SESSION_START                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom54.org | 680 events | 1.9 MB
+    https://tvroom54.org/video/%EB%93%9C%EB%9E%98%EA%B3%A4%EB%B3%BC-z-1989/%EC%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=159 RESP=159 FAIL=1 | MANIFEST=0 MEDIA=1 KEY=1
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 00:54
+전체 이벤트        : 692
+이벤트 증가 속도   : 5.8 events/sec
+누적 저장 용량     : 1.9 MB
+  페이지 이벤트    : 689 / 1.9 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          159
+  NETWORK_RESPONSE                         159
+  NETWORK_REQUEST_FINISHED                 157
+  PLAYER_STATE                              55
+  PLAYER_OBSERVATION                        51
+  PAGE_FOCUS_CHANGED                        49
+  PLAYER_PLAYING                            40
+  PLAYER_SEEKING                             3
+  FRAME_NAVIGATED                            2
+  SESSION_START                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom54.org | 689 events | 1.9 MB
+    https://tvroom54.org/video/%EB%93%9C%EB%9E%98%EA%B3%A4%EB%B3%BC-z-1989/%EC%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=159 RESP=159 FAIL=1 | MANIFEST=0 MEDIA=1 KEY=1
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 00:56
+전체 이벤트        : 702
+이벤트 증가 속도   : 6.3 events/sec
+누적 저장 용량     : 1.9 MB
+  페이지 이벤트    : 699 / 1.9 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          159
+  NETWORK_RESPONSE                         159
+  NETWORK_REQUEST_FINISHED                 157
+  PLAYER_STATE                              57
+  PLAYER_OBSERVATION                        53
+  PAGE_FOCUS_CHANGED                        53
+  PLAYER_PLAYING                            42
+  PLAYER_SEEKING                             3
+  FRAME_NAVIGATED                            2
+  SESSION_START                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom54.org | 699 events | 1.9 MB
+    https://tvroom54.org/video/%EB%93%9C%EB%9E%98%EA%B3%A4%EB%B3%BC-z-1989/%EC%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=159 RESP=159 FAIL=1 | MANIFEST=0 MEDIA=1 KEY=1
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 00:58
+전체 이벤트        : 706
+이벤트 증가 속도   : 2.6 events/sec
+누적 저장 용량     : 2.0 MB
+  페이지 이벤트    : 703 / 2.0 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          159
+  NETWORK_RESPONSE                         159
+  NETWORK_REQUEST_FINISHED                 157
+  PLAYER_STATE                              59
+  PLAYER_OBSERVATION                        54
+  PAGE_FOCUS_CHANGED                        54
+  PLAYER_PLAYING                            42
+  PLAYER_SEEKING                             3
+  FRAME_NAVIGATED                            2
+  SESSION_START                              1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  tvroom54.org | 703 events | 2.0 MB
+    https://tvroom54.org/video/%EB%93%9C%EB%9E%98%EA%B3%A4%EB%B3%BC-z-1989/%EC%...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+
+Enter 입력을 확인했습니다.
+[1/6] Enter 정상 종료 요청을 기록했습니다.
+
+================================================
+[Enter 정상 종료 요청 접수]
+종료 절차를 시작합니다. 잠시 기다려 주세요.
+예상 남은 시간: 작업량 확인 전에는 계산할 수 없습니다.
+CMD 창을 닫지 마세요.
+[종료 진행] 관찰기 종료 | 경과 00:00 | PlayerObserver 및 브라우저 리스너 정리
+
+---------------- 종료 처리 시작 ----------------
+[2/6] PlayerObserver 종료 완료.
+[종료 진행] 브라우저 리스너 분리 | 경과 00:00 | Chrome Beta는 유지하고 V3 연결만 정리
+[3/6] Chrome Beta 브라우저는 종료하지 않고 V3 리스너만 분리합니다.
+[3/6] V3 리스너 분리 완료. (진행 중 callback=0)
+[3/6] 진행 중 네트워크 callback 정리 완료.
+[종료 진행] RAW 이벤트 저장 | 경과 00:00 | 수집기 종료 및 이벤트 flush
+[4/6] Collector 종료 처리 완료.
+Playwright 연결 종료 완료. callback 정리 완료.
+[5/6] 이벤트 flush, manifest.json 및 summary.json 저장 완료.
+[종료 진행] ANALYSIS / 보고서 생성 | 경과 00:00 | 오프라인 분석 실행 중
+[6/6] 수집 결과 오프라인 분석 및 보고서 생성 중...
+V50 사이트별 영화/드라마 증거표 저장: G:\VideoInspector_V3_V61_AES128_DIAGNOSTICS\results\analysis_20261226_171848_20cf6459\analysis\site_media_matrix.json
+V37 품질 검증: 16개 항목 / 검토 3개
+검증 페이지: G:\VideoInspector_V3_V61_AES128_DIAGNOSTICS\results\analysis_20261226_171848_20cf6459\analysis\quality_dashboard.html
+HAR 1.2 내보내기: G:\VideoInspector_V3_V61_AES128_DIAGNOSTICS\results\analysis_20261226_171848_20cf6459\analysis\session.har (481 entries, credentials/query redacted)
+[6/6] 분석 완료: G:\VideoInspector_V3_V61_AES128_DIAGNOSTICS\results\analysis_20261226_171848_20cf6459\analysis
+       HTML 보고서: G:\VideoInspector_V3_V61_AES128_DIAGNOSTICS\results\analysis_20261226_171848_20cf6459\analysis\report.html
+       Markdown 보고서: G:\VideoInspector_V3_V61_AES128_DIAGNOSTICS\results\analysis_20261226_171848_20cf6459\analysis\report.md
+       이벤트=716 / 사이트=1 / Player=2 / 미디어 후보=1
+[종료 진행] 최종 결과 저장 | 경과 00:00 | SUMMARY 및 실행 manifest 기록
+-----------------------------------------------
+분석 종료: 정상
+결과 폴더: G:\VideoInspector_V3_V61_AES128_DIAGNOSTICS\results\analysis_20261226_171848_20cf6459

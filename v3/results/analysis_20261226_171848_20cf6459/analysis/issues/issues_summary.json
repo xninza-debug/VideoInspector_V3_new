@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "generated_utc": "2026-12-26T08:19:48.333051+00:00",
+  "raw_files_indexed": 5,
+  "issue_count": 63,
+  "category_counts": {
+    "HTTP_ACCESS_RESTRICTED": 1,
+    "NETWORK_REQUEST_FAILED": 1,
+    "PLAYER_FRAME_DETACHED": 1,
+    "PLAYER_NOT_OBSERVED": 60
+  },
+  "deduplicated_category_counts": {
+    "HTTP_ACCESS_RESTRICTED": 1,
+    "NETWORK_REQUEST_FAILED": 1,
+    "PLAYER_FRAME_DETACHED": 1,
+    "PLAYER_NOT_OBSERVED": 2
+  },
+  "unique_issue_group_count": 5,
+  "repeated_evidence_occurrences": 58,
+  "severity_counts": {
+    "MEDIUM": 61,
+    "HIGH": 2
+  },
+  "raw_files_modified_since_previous_run": [],
+  "note": "Issues are evidence pointers, not proof of root cause. Raw JSONL remains authoritative.",
+  "new_raw_files_since_previous_run": [
+    "events_0001.jsonl",
+    "sites\\tvroom54.org\\video_-z-1989_1__04f8fb9445\\events_0001.jsonl",
+    "sites\\tvroom54.org\\video_-z-1989_1__04f8fb9445\\events_0002.jsonl",
+    "sites\\tvroom54.org\\video_-z-1989_1__04f8fb9445\\events_0003.jsonl",
+    "sites\\tvroom54.org\\video_-z-1989_1__04f8fb9445\\events_0004.jsonl"
+  ],
+  "issue_files_rescanned": 5,
+  "issue_files_reused": 0
+}
