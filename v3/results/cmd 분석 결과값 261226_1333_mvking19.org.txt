@@ -1,0 +1,1207 @@
+================================================================
+          VideoInspector V3
+ Baseline: V58 + 56/57/58 diagnostics + local HLS TMP recovery
+ Browser Observation & Collection Audit
+================================================================
+
+CDP endpoint 확인: http://127.0.0.1:9222
+브라우저: Chrome/161.0.8219.4
+
+현재 Chrome Beta 대상:
+  [1] 같은 세미나의 소메야 씨가 AV 여배우였던 이야기 (2026) - 제2회 - 무비킹 | 
+
+연결 및 관찰을 시작했습니다.
+분석할 사이트는 수집기 실행 전에 Chrome Beta에서 열어 두세요.
+영상 재생을 시작하면 실제 네트워크 이벤트를 기준으로 후보 상태가 갱신됩니다.
+20초 고정 재생이나 자동 종료 조건은 없습니다. 필요한 만큼 관찰한 뒤 Enter로 종료하세요.
+초기 페이지 접근 전 네트워크 요청은 기록되지 않으며, 현재 페이지/플레이어 상태부터 관찰합니다.
+광고 탭은 자동으로 닫지 않습니다. 필요한 관찰 후 Enter로 수집을 종료하세요.
+수집 중 CMD에 이벤트 수·증가 속도·저장 용량·이벤트 유형이 표시됩니다.
+탭 관찰: 사이트가 직접 연 탭만 관찰합니다. V3는 새 탭을 만들거나 이동시키지 않습니다.
+
+수집 중입니다. Enter를 누르면 현재 세션을 종료합니다: [2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[90;1m STATUS: NO CANDIDATE [0m
+ 판정 근거: No manifest or media request candidate observed yet
+ 네트워크 REQ=0 RESP=0 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:00
+전체 이벤트        : 5
+이벤트 증가 속도   : 0.0 events/sec
+누적 저장 용량     : 2.4 KB
+  페이지 이벤트    : 2 / 1.6 KB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+  BROWSER_CONNECTED                          1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 2 events | 1.6 KB
+    https://mvking19.org/video/%EA%B0%99%EC%9D%80-%EC%84%B8%EB%AF%B8%EB%82%98%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[90;1m STATUS: NO CANDIDATE [0m
+ 판정 근거: No manifest or media request candidate observed yet
+ 네트워크 REQ=0 RESP=0 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:01
+전체 이벤트        : 15
+이벤트 증가 속도   : 6.5 events/sec
+누적 저장 용량     : 37.8 KB
+  페이지 이벤트    : 12 / 37.0 KB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                               3
+  PAGE_FOCUS_CHANGED                         3
+  PLAYER_OBSERVATION                         2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+  BROWSER_CONNECTED                          1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+  PAGE_VISIBILITY_OBSERVED                   1
+  PAGE_FOCUS_OBSERVED                        1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 12 events | 37.0 KB
+    https://mvking19.org/video/%EA%B0%99%EC%9D%80-%EC%84%B8%EB%AF%B8%EB%82%98%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[90;1m STATUS: NO CANDIDATE [0m
+ 판정 근거: No manifest or media request candidate observed yet
+ 네트워크 REQ=1 RESP=0 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:03
+전체 이벤트        : 19
+이벤트 증가 속도   : 2.6 events/sec
+누적 저장 용량     : 42.4 KB
+  페이지 이벤트    : 16 / 41.6 KB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PAGE_FOCUS_CHANGED                         5
+  PLAYER_STATE                               4
+  PLAYER_OBSERVATION                         2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+  BROWSER_CONNECTED                          1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+  PAGE_VISIBILITY_OBSERVED                   1
+  PAGE_FOCUS_OBSERVED                        1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 16 events | 41.6 KB
+    https://mvking19.org/video/%EA%B0%99%EC%9D%80-%EC%84%B8%EB%AF%B8%EB%82%98%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[90;1m STATUS: NO CANDIDATE [0m
+ 판정 근거: No manifest or media request candidate observed yet
+ 네트워크 REQ=1 RESP=1 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:04
+전체 이벤트        : 29
+이벤트 증가 속도   : 6.3 events/sec
+누적 저장 용량     : 85.4 KB
+  페이지 이벤트    : 26 / 84.6 KB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PAGE_FOCUS_CHANGED                         8
+  PLAYER_STATE                               6
+  PLAYER_OBSERVATION                         4
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+  BROWSER_CONNECTED                          1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+  PAGE_VISIBILITY_OBSERVED                   1
+  PAGE_FOCUS_OBSERVED                        1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 26 events | 84.6 KB
+    https://mvking19.org/video/%EA%B0%99%EC%9D%80-%EC%84%B8%EB%AF%B8%EB%82%98%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[90;1m STATUS: NO CANDIDATE [0m
+ 판정 근거: No manifest or media request candidate observed yet
+ 네트워크 REQ=6 RESP=5 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:06
+전체 이벤트        : 45
+이벤트 증가 속도   : 10.6 events/sec
+누적 저장 용량     : 134.9 KB
+  페이지 이벤트    : 42 / 134.1 KB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PAGE_FOCUS_CHANGED                         8
+  PLAYER_STATE                               7
+  NETWORK_REQUEST                            6
+  PLAYER_OBSERVATION                         5
+  NETWORK_RESPONSE                           5
+  NETWORK_REQUEST_FINISHED                   5
+  PLAYER_PLAYING                             2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 42 events | 134.1 KB
+    https://mvking19.org/video/%EA%B0%99%EC%9D%80-%EC%84%B8%EB%AF%B8%EB%82%98%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[90;1m STATUS: NO CANDIDATE [0m
+ 판정 근거: No manifest or media request candidate observed yet
+ 네트워크 REQ=8 RESP=8 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:07
+전체 이벤트        : 60
+이벤트 증가 속도   : 9.8 events/sec
+누적 저장 용량     : 204.7 KB
+  페이지 이벤트    : 57 / 203.9 KB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                               9
+  PLAYER_OBSERVATION                         8
+  PAGE_FOCUS_CHANGED                         8
+  NETWORK_REQUEST                            8
+  NETWORK_RESPONSE                           8
+  NETWORK_REQUEST_FINISHED                   8
+  PLAYER_PLAYING                             4
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 57 events | 203.9 KB
+    https://mvking19.org/video/%EA%B0%99%EC%9D%80-%EC%84%B8%EB%AF%B8%EB%82%98%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[90;1m STATUS: NO CANDIDATE [0m
+ 판정 근거: No manifest or media request candidate observed yet
+ 네트워크 REQ=8 RESP=8 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:09
+전체 이벤트        : 63
+이벤트 증가 속도   : 2.0 events/sec
+누적 저장 용량     : 224.8 KB
+  페이지 이벤트    : 60 / 224.0 KB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                              10
+  PLAYER_OBSERVATION                         9
+  PAGE_FOCUS_CHANGED                         8
+  NETWORK_REQUEST                            8
+  NETWORK_RESPONSE                           8
+  NETWORK_REQUEST_FINISHED                   8
+  PLAYER_PLAYING                             5
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 60 events | 224.0 KB
+    https://mvking19.org/video/%EA%B0%99%EC%9D%80-%EC%84%B8%EB%AF%B8%EB%82%98%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[90;1m STATUS: NO CANDIDATE [0m
+ 판정 근거: No manifest or media request candidate observed yet
+ 네트워크 REQ=9 RESP=9 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:10
+전체 이벤트        : 72
+이벤트 증가 속도   : 5.7 events/sec
+누적 저장 용량     : 271.2 KB
+  페이지 이벤트    : 69 / 270.4 KB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                              12
+  PLAYER_OBSERVATION                        11
+  NETWORK_REQUEST                            9
+  NETWORK_RESPONSE                           9
+  NETWORK_REQUEST_FINISHED                   9
+  PAGE_FOCUS_CHANGED                         8
+  PLAYER_PLAYING                             7
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 69 events | 270.4 KB
+    https://mvking19.org/video/%EA%B0%99%EC%9D%80-%EC%84%B8%EB%AF%B8%EB%82%98%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[90;1m STATUS: NO CANDIDATE [0m
+ 판정 근거: No manifest or media request candidate observed yet
+ 네트워크 REQ=11 RESP=10 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=0
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:12
+전체 이벤트        : 79
+이벤트 증가 속도   : 4.4 events/sec
+누적 저장 용량     : 301.9 KB
+  페이지 이벤트    : 76 / 301.1 KB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                              13
+  PLAYER_OBSERVATION                        12
+  NETWORK_REQUEST                           11
+  NETWORK_RESPONSE                          10
+  NETWORK_REQUEST_FINISHED                  10
+  PAGE_FOCUS_CHANGED                         8
+  PLAYER_PLAYING                             8
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  FRAME_SEEN                                 1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 76 events | 301.1 KB
+    https://mvking19.org/video/%EA%B0%99%EC%9D%80-%EC%84%B8%EB%AF%B8%EB%82%98%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[90;1m STATUS: NO CANDIDATE [0m
+ 판정 근거: No manifest or media request candidate observed yet
+ 네트워크 REQ=13 RESP=144 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=1
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:15
+전체 이벤트        : 366
+이벤트 증가 속도   : 87.6 events/sec
+누적 저장 용량     : 908.4 KB
+  페이지 이벤트    : 363 / 907.6 KB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST_FINISHED                 145
+  NETWORK_RESPONSE                         144
+  PLAYER_STATE                              15
+  PLAYER_OBSERVATION                        14
+  NETWORK_REQUEST                           13
+  PAGE_FOCUS_CHANGED                         9
+  PLAYER_PLAYING                             8
+  PLAYER_FRAME_NAVIGATION_SKIPPED            2
+  FRAME_NAVIGATED                            2
+  KEY_RESPONSE_HTTP_200                      2
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 363 events | 907.6 KB
+    https://mvking19.org/video/%EA%B0%99%EC%9D%80-%EC%84%B8%EB%AF%B8%EB%82%98%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=148 RESP=148 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=2
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:17
+전체 이벤트        : 516
+이벤트 증가 속도   : 93.8 events/sec
+누적 저장 용량     : 1.3 MB
+  페이지 이벤트    : 513 / 1.3 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          148
+  NETWORK_RESPONSE                         148
+  NETWORK_REQUEST_FINISHED                 148
+  PLAYER_STATE                              17
+  PLAYER_OBSERVATION                        14
+  PAGE_FOCUS_CHANGED                        13
+  PLAYER_PLAYING                             8
+  PLAYER_FRAME_NAVIGATION_SKIPPED            2
+  FRAME_NAVIGATED                            2
+  KEY_RESPONSE_HTTP_200                      2
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 513 events | 1.3 MB
+    https://mvking19.org/video/%EA%B0%99%EC%9D%80-%EC%84%B8%EB%AF%B8%EB%82%98%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=149 RESP=149 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=2
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:18
+전체 이벤트        : 526
+이벤트 증가 속도   : 6.2 events/sec
+누적 저장 용량     : 1.3 MB
+  페이지 이벤트    : 523 / 1.3 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          149
+  NETWORK_RESPONSE                         149
+  NETWORK_REQUEST_FINISHED                 149
+  PLAYER_STATE                              20
+  PLAYER_OBSERVATION                        16
+  PAGE_FOCUS_CHANGED                        14
+  PLAYER_PLAYING                             9
+  PLAYER_FRAME_NAVIGATION_SKIPPED            2
+  FRAME_NAVIGATED                            2
+  KEY_RESPONSE_HTTP_200                      2
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 523 events | 1.3 MB
+    https://mvking19.org/video/%EA%B0%99%EC%9D%80-%EC%84%B8%EB%AF%B8%EB%82%98%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=159 RESP=159 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=2
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:20
+전체 이벤트        : 558
+이벤트 증가 속도   : 20.0 events/sec
+누적 저장 용량     : 1.4 MB
+  페이지 이벤트    : 555 / 1.4 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          159
+  NETWORK_RESPONSE                         159
+  NETWORK_REQUEST_FINISHED                 158
+  PLAYER_STATE                              21
+  PLAYER_OBSERVATION                        17
+  PAGE_FOCUS_CHANGED                        14
+  PLAYER_PLAYING                            10
+  PLAYER_FRAME_NAVIGATION_SKIPPED            2
+  FRAME_NAVIGATED                            2
+  KEY_RESPONSE_HTTP_200                      2
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 555 events | 1.4 MB
+    https://mvking19.org/video/%EA%B0%99%EC%9D%80-%EC%84%B8%EB%AF%B8%EB%82%98%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=163 RESP=163 FAIL=1 | MANIFEST=0 MEDIA=0 KEY=2
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:22
+전체 이벤트        : 575
+이벤트 증가 속도   : 8.7 events/sec
+누적 저장 용량     : 1.5 MB
+  페이지 이벤트    : 572 / 1.5 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          163
+  NETWORK_RESPONSE                         163
+  NETWORK_REQUEST_FINISHED                 161
+  PLAYER_STATE                              22
+  PLAYER_OBSERVATION                        18
+  PAGE_FOCUS_CHANGED                        14
+  PLAYER_PLAYING                            11
+  PLAYER_FRAME_NAVIGATION_SKIPPED            4
+  FRAME_NAVIGATED                            2
+  KEY_RESPONSE_HTTP_200                      2
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 572 events | 1.5 MB
+    https://mvking19.org/video/%EA%B0%99%EC%9D%80-%EC%84%B8%EB%AF%B8%EB%82%98%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=163 RESP=289 FAIL=1 | MANIFEST=0 MEDIA=0 KEY=2
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:25
+전체 이벤트        : 841
+이벤트 증가 속도   : 102.6 events/sec
+누적 저장 용량     : 2.0 MB
+  페이지 이벤트    : 838 / 2.0 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_RESPONSE                         289
+  NETWORK_REQUEST_FINISHED                 289
+  NETWORK_REQUEST                          163
+  PLAYER_STATE                              24
+  PLAYER_OBSERVATION                        20
+  PAGE_FOCUS_CHANGED                        15
+  PLAYER_PLAYING                            11
+  PLAYER_FRAME_NAVIGATION_SKIPPED            4
+  FRAME_NAVIGATED                            4
+  KEY_RESPONSE_HTTP_200                      3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 838 events | 2.0 MB
+    https://mvking19.org/video/%EA%B0%99%EC%9D%80-%EC%84%B8%EB%AF%B8%EB%82%98%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=300 RESP=300 FAIL=1 | MANIFEST=0 MEDIA=0 KEY=4
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:26
+전체 이벤트        : 1,010
+이벤트 증가 속도   : 111.4 events/sec
+누적 저장 용량     : 2.5 MB
+  페이지 이벤트    : 1,007 / 2.5 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          300
+  NETWORK_RESPONSE                         300
+  NETWORK_REQUEST_FINISHED                 299
+  PLAYER_STATE                              26
+  PLAYER_OBSERVATION                        22
+  PAGE_FOCUS_CHANGED                        16
+  PLAYER_PLAYING                            13
+  PLAYER_FRAME_NAVIGATION_SKIPPED            4
+  FRAME_NAVIGATED                            4
+  KEY_RESPONSE_HTTP_200                      4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 1,007 events | 2.5 MB
+    https://mvking19.org/video/%EA%B0%99%EC%9D%80-%EC%84%B8%EB%AF%B8%EB%82%98%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=308 RESP=307 FAIL=1 | MANIFEST=0 MEDIA=0 KEY=4
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:28
+전체 이벤트        : 1,035
+이벤트 증가 속도   : 15.8 events/sec
+누적 저장 용량     : 2.6 MB
+  페이지 이벤트    : 1,032 / 2.6 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          308
+  NETWORK_RESPONSE                         307
+  NETWORK_REQUEST_FINISHED                 306
+  PLAYER_STATE                              27
+  PLAYER_OBSERVATION                        23
+  PAGE_FOCUS_CHANGED                        16
+  PLAYER_PLAYING                            14
+  PLAYER_FRAME_NAVIGATION_SKIPPED            4
+  FRAME_NAVIGATED                            4
+  KEY_RESPONSE_HTTP_200                      4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 1,032 events | 2.6 MB
+    https://mvking19.org/video/%EA%B0%99%EC%9D%80-%EC%84%B8%EB%AF%B8%EB%82%98%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=308 RESP=308 FAIL=1 | MANIFEST=0 MEDIA=0 KEY=4
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:29
+전체 이벤트        : 1,043
+이벤트 증가 속도   : 5.3 events/sec
+누적 저장 용량     : 2.6 MB
+  페이지 이벤트    : 1,040 / 2.6 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          308
+  NETWORK_RESPONSE                         308
+  NETWORK_REQUEST_FINISHED                 307
+  PLAYER_STATE                              29
+  PLAYER_OBSERVATION                        25
+  PAGE_FOCUS_CHANGED                        16
+  PLAYER_PLAYING                            16
+  PLAYER_FRAME_NAVIGATION_SKIPPED            4
+  FRAME_NAVIGATED                            4
+  KEY_RESPONSE_HTTP_200                      4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 1,040 events | 2.6 MB
+    https://mvking19.org/video/%EA%B0%99%EC%9D%80-%EC%84%B8%EB%AF%B8%EB%82%98%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=308 RESP=308 FAIL=1 | MANIFEST=0 MEDIA=0 KEY=4
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:31
+전체 이벤트        : 1,046
+이벤트 증가 속도   : 1.9 events/sec
+누적 저장 용량     : 2.6 MB
+  페이지 이벤트    : 1,043 / 2.6 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          308
+  NETWORK_RESPONSE                         308
+  NETWORK_REQUEST_FINISHED                 307
+  PLAYER_STATE                              30
+  PLAYER_OBSERVATION                        26
+  PLAYER_PLAYING                            17
+  PAGE_FOCUS_CHANGED                        16
+  PLAYER_FRAME_NAVIGATION_SKIPPED            4
+  FRAME_NAVIGATED                            4
+  KEY_RESPONSE_HTTP_200                      4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 1,043 events | 2.6 MB
+    https://mvking19.org/video/%EA%B0%99%EC%9D%80-%EC%84%B8%EB%AF%B8%EB%82%98%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=310 RESP=310 FAIL=1 | MANIFEST=0 MEDIA=0 KEY=4
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:32
+전체 이벤트        : 1,058
+이벤트 증가 속도   : 7.7 events/sec
+누적 저장 용량     : 2.7 MB
+  페이지 이벤트    : 1,055 / 2.7 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          310
+  NETWORK_RESPONSE                         310
+  NETWORK_REQUEST_FINISHED                 309
+  PLAYER_STATE                              32
+  PLAYER_OBSERVATION                        28
+  PLAYER_PLAYING                            19
+  PAGE_FOCUS_CHANGED                        16
+  PLAYER_FRAME_NAVIGATION_SKIPPED            4
+  FRAME_NAVIGATED                            4
+  KEY_RESPONSE_HTTP_200                      4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 1,055 events | 2.7 MB
+    https://mvking19.org/video/%EA%B0%99%EC%9D%80-%EC%84%B8%EB%AF%B8%EB%82%98%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=310 RESP=310 FAIL=1 | MANIFEST=0 MEDIA=0 KEY=4
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:34
+전체 이벤트        : 1,061
+이벤트 증가 속도   : 1.9 events/sec
+누적 저장 용량     : 2.7 MB
+  페이지 이벤트    : 1,058 / 2.7 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          310
+  NETWORK_RESPONSE                         310
+  NETWORK_REQUEST_FINISHED                 309
+  PLAYER_STATE                              33
+  PLAYER_OBSERVATION                        29
+  PLAYER_PLAYING                            20
+  PAGE_FOCUS_CHANGED                        16
+  PLAYER_FRAME_NAVIGATION_SKIPPED            4
+  FRAME_NAVIGATED                            4
+  KEY_RESPONSE_HTTP_200                      4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 1,058 events | 2.7 MB
+    https://mvking19.org/video/%EA%B0%99%EC%9D%80-%EC%84%B8%EB%AF%B8%EB%82%98%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=310 RESP=310 FAIL=1 | MANIFEST=0 MEDIA=0 KEY=4
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:35
+전체 이벤트        : 1,067
+이벤트 증가 속도   : 4.0 events/sec
+누적 저장 용량     : 2.8 MB
+  페이지 이벤트    : 1,064 / 2.7 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          310
+  NETWORK_RESPONSE                         310
+  NETWORK_REQUEST_FINISHED                 309
+  PLAYER_STATE                              35
+  PLAYER_OBSERVATION                        31
+  PLAYER_PLAYING                            22
+  PAGE_FOCUS_CHANGED                        16
+  PLAYER_FRAME_NAVIGATION_SKIPPED            4
+  FRAME_NAVIGATED                            4
+  KEY_RESPONSE_HTTP_200                      4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 1,064 events | 2.7 MB
+    https://mvking19.org/video/%EA%B0%99%EC%9D%80-%EC%84%B8%EB%AF%B8%EB%82%98%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=311 RESP=311 FAIL=1 | MANIFEST=0 MEDIA=0 KEY=4
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:37
+전체 이벤트        : 1,073
+이벤트 증가 속도   : 3.9 events/sec
+누적 저장 용량     : 2.8 MB
+  페이지 이벤트    : 1,070 / 2.8 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          311
+  NETWORK_RESPONSE                         311
+  NETWORK_REQUEST_FINISHED                 310
+  PLAYER_STATE                              36
+  PLAYER_OBSERVATION                        32
+  PLAYER_PLAYING                            23
+  PAGE_FOCUS_CHANGED                        16
+  PLAYER_FRAME_NAVIGATION_SKIPPED            4
+  FRAME_NAVIGATED                            4
+  KEY_RESPONSE_HTTP_200                      4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 1,070 events | 2.8 MB
+    https://mvking19.org/video/%EA%B0%99%EC%9D%80-%EC%84%B8%EB%AF%B8%EB%82%98%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=312 RESP=312 FAIL=1 | MANIFEST=0 MEDIA=0 KEY=4
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:38
+전체 이벤트        : 1,082
+이벤트 증가 속도   : 5.7 events/sec
+누적 저장 용량     : 2.8 MB
+  페이지 이벤트    : 1,079 / 2.8 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          312
+  NETWORK_RESPONSE                         312
+  NETWORK_REQUEST_FINISHED                 311
+  PLAYER_STATE                              38
+  PLAYER_OBSERVATION                        34
+  PLAYER_PLAYING                            25
+  PAGE_FOCUS_CHANGED                        16
+  PLAYER_FRAME_NAVIGATION_SKIPPED            4
+  FRAME_NAVIGATED                            4
+  KEY_RESPONSE_HTTP_200                      4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 1,079 events | 2.8 MB
+    https://mvking19.org/video/%EA%B0%99%EC%9D%80-%EC%84%B8%EB%AF%B8%EB%82%98%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=313 RESP=313 FAIL=1 | MANIFEST=0 MEDIA=0 KEY=4
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:40
+전체 이벤트        : 1,088
+이벤트 증가 속도   : 3.9 events/sec
+누적 저장 용량     : 2.9 MB
+  페이지 이벤트    : 1,085 / 2.9 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          313
+  NETWORK_RESPONSE                         313
+  NETWORK_REQUEST_FINISHED                 312
+  PLAYER_STATE                              39
+  PLAYER_OBSERVATION                        35
+  PLAYER_PLAYING                            26
+  PAGE_FOCUS_CHANGED                        16
+  PLAYER_FRAME_NAVIGATION_SKIPPED            4
+  FRAME_NAVIGATED                            4
+  KEY_RESPONSE_HTTP_200                      4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 1,085 events | 2.9 MB
+    https://mvking19.org/video/%EA%B0%99%EC%9D%80-%EC%84%B8%EB%AF%B8%EB%82%98%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=313 RESP=313 FAIL=1 | MANIFEST=0 MEDIA=0 KEY=4
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:42
+전체 이벤트        : 1,094
+이벤트 증가 속도   : 3.8 events/sec
+누적 저장 용량     : 2.9 MB
+  페이지 이벤트    : 1,091 / 2.9 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          313
+  NETWORK_RESPONSE                         313
+  NETWORK_REQUEST_FINISHED                 312
+  PLAYER_STATE                              41
+  PLAYER_OBSERVATION                        37
+  PLAYER_PLAYING                            28
+  PAGE_FOCUS_CHANGED                        16
+  PLAYER_FRAME_NAVIGATION_SKIPPED            4
+  FRAME_NAVIGATED                            4
+  KEY_RESPONSE_HTTP_200                      4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 1,091 events | 2.9 MB
+    https://mvking19.org/video/%EA%B0%99%EC%9D%80-%EC%84%B8%EB%AF%B8%EB%82%98%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=313 RESP=313 FAIL=1 | MANIFEST=0 MEDIA=0 KEY=4
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:43
+전체 이벤트        : 1,097
+이벤트 증가 속도   : 2.0 events/sec
+누적 저장 용량     : 2.9 MB
+  페이지 이벤트    : 1,094 / 2.9 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          313
+  NETWORK_RESPONSE                         313
+  NETWORK_REQUEST_FINISHED                 312
+  PLAYER_STATE                              42
+  PLAYER_OBSERVATION                        38
+  PLAYER_PLAYING                            29
+  PAGE_FOCUS_CHANGED                        16
+  PLAYER_FRAME_NAVIGATION_SKIPPED            4
+  FRAME_NAVIGATED                            4
+  KEY_RESPONSE_HTTP_200                      4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 1,094 events | 2.9 MB
+    https://mvking19.org/video/%EA%B0%99%EC%9D%80-%EC%84%B8%EB%AF%B8%EB%82%98%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=313 RESP=313 FAIL=1 | MANIFEST=0 MEDIA=0 KEY=4
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:45
+전체 이벤트        : 1,103
+이벤트 증가 속도   : 3.8 events/sec
+누적 저장 용량     : 2.9 MB
+  페이지 이벤트    : 1,100 / 2.9 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          313
+  NETWORK_RESPONSE                         313
+  NETWORK_REQUEST_FINISHED                 312
+  PLAYER_STATE                              44
+  PLAYER_OBSERVATION                        40
+  PLAYER_PLAYING                            31
+  PAGE_FOCUS_CHANGED                        16
+  PLAYER_FRAME_NAVIGATION_SKIPPED            4
+  FRAME_NAVIGATED                            4
+  KEY_RESPONSE_HTTP_200                      4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 1,100 events | 2.9 MB
+    https://mvking19.org/video/%EA%B0%99%EC%9D%80-%EC%84%B8%EB%AF%B8%EB%82%98%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=313 RESP=313 FAIL=1 | MANIFEST=0 MEDIA=0 KEY=4
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:46
+전체 이벤트        : 1,106
+이벤트 증가 속도   : 2.0 events/sec
+누적 저장 용량     : 3.0 MB
+  페이지 이벤트    : 1,103 / 3.0 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          313
+  NETWORK_RESPONSE                         313
+  NETWORK_REQUEST_FINISHED                 312
+  PLAYER_STATE                              45
+  PLAYER_OBSERVATION                        41
+  PLAYER_PLAYING                            32
+  PAGE_FOCUS_CHANGED                        16
+  PLAYER_FRAME_NAVIGATION_SKIPPED            4
+  FRAME_NAVIGATED                            4
+  KEY_RESPONSE_HTTP_200                      4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 1,103 events | 3.0 MB
+    https://mvking19.org/video/%EA%B0%99%EC%9D%80-%EC%84%B8%EB%AF%B8%EB%82%98%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=314 RESP=314 FAIL=1 | MANIFEST=0 MEDIA=0 KEY=4
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:48
+전체 이벤트        : 1,115
+이벤트 증가 속도   : 5.7 events/sec
+누적 저장 용량     : 3.0 MB
+  페이지 이벤트    : 1,112 / 3.0 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          314
+  NETWORK_RESPONSE                         314
+  NETWORK_REQUEST_FINISHED                 313
+  PLAYER_STATE                              47
+  PLAYER_OBSERVATION                        43
+  PLAYER_PLAYING                            34
+  PAGE_FOCUS_CHANGED                        16
+  PLAYER_FRAME_NAVIGATION_SKIPPED            4
+  FRAME_NAVIGATED                            4
+  KEY_RESPONSE_HTTP_200                      4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 1,112 events | 3.0 MB
+    https://mvking19.org/video/%EA%B0%99%EC%9D%80-%EC%84%B8%EB%AF%B8%EB%82%98%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=314 RESP=314 FAIL=1 | MANIFEST=0 MEDIA=0 KEY=4
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:49
+전체 이벤트        : 1,118
+이벤트 증가 속도   : 1.9 events/sec
+누적 저장 용량     : 3.0 MB
+  페이지 이벤트    : 1,115 / 3.0 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          314
+  NETWORK_RESPONSE                         314
+  NETWORK_REQUEST_FINISHED                 313
+  PLAYER_STATE                              48
+  PLAYER_OBSERVATION                        44
+  PLAYER_PLAYING                            35
+  PAGE_FOCUS_CHANGED                        16
+  PLAYER_FRAME_NAVIGATION_SKIPPED            4
+  FRAME_NAVIGATED                            4
+  KEY_RESPONSE_HTTP_200                      4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 1,115 events | 3.0 MB
+    https://mvking19.org/video/%EA%B0%99%EC%9D%80-%EC%84%B8%EB%AF%B8%EB%82%98%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=315 RESP=314 FAIL=1 | MANIFEST=0 MEDIA=0 KEY=4
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:51
+전체 이벤트        : 1,125
+이벤트 증가 속도   : 4.7 events/sec
+누적 저장 용량     : 3.1 MB
+  페이지 이벤트    : 1,122 / 3.1 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          315
+  NETWORK_RESPONSE                         314
+  NETWORK_REQUEST_FINISHED                 313
+  PLAYER_STATE                              50
+  PLAYER_OBSERVATION                        46
+  PLAYER_PLAYING                            37
+  PAGE_FOCUS_CHANGED                        16
+  PLAYER_FRAME_NAVIGATION_SKIPPED            4
+  FRAME_NAVIGATED                            4
+  KEY_RESPONSE_HTTP_200                      4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 1,122 events | 3.1 MB
+    https://mvking19.org/video/%EA%B0%99%EC%9D%80-%EC%84%B8%EB%AF%B8%EB%82%98%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=316 RESP=316 FAIL=1 | MANIFEST=0 MEDIA=0 KEY=4
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:52
+전체 이벤트        : 1,133
+이벤트 증가 속도   : 5.2 events/sec
+누적 저장 용량     : 3.1 MB
+  페이지 이벤트    : 1,130 / 3.1 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          316
+  NETWORK_RESPONSE                         316
+  NETWORK_REQUEST_FINISHED                 315
+  PLAYER_STATE                              51
+  PLAYER_OBSERVATION                        47
+  PLAYER_PLAYING                            38
+  PAGE_FOCUS_CHANGED                        16
+  PLAYER_FRAME_NAVIGATION_SKIPPED            4
+  FRAME_NAVIGATED                            4
+  KEY_RESPONSE_HTTP_200                      4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 1,130 events | 3.1 MB
+    https://mvking19.org/video/%EA%B0%99%EC%9D%80-%EC%84%B8%EB%AF%B8%EB%82%98%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: READY [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=316 RESP=316 FAIL=1 | MANIFEST=0 MEDIA=0 KEY=4
+ READY는 후보/응답 확인일 뿐 다운로드 성공을 뜻하지 않습니다.
+========================================================================
+경과 시간          : 00:54
+전체 이벤트        : 1,140
+이벤트 증가 속도   : 4.7 events/sec
+누적 저장 용량     : 3.1 MB
+  페이지 이벤트    : 1,137 / 3.1 MB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                          316
+  NETWORK_RESPONSE                         316
+  NETWORK_REQUEST_FINISHED                 315
+  PLAYER_STATE                              53
+  PLAYER_OBSERVATION                        49
+  PLAYER_PLAYING                            40
+  PAGE_FOCUS_CHANGED                        17
+  PLAYER_FRAME_NAVIGATION_SKIPPED            4
+  FRAME_NAVIGATED                            4
+  KEY_RESPONSE_HTTP_200                      4
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mvking19.org | 1,137 events | 3.1 MB
+    https://mvking19.org/video/%EA%B0%99%EC%9D%80-%EC%84%B8%EB%AF%B8%EB%82%98%E...
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+
+Enter 입력을 확인했습니다.
+[1/6] Enter 정상 종료 요청을 기록했습니다.
+
+================================================
+[Enter 정상 종료 요청 접수]
+종료 절차를 시작합니다. 잠시 기다려 주세요.
+예상 남은 시간: 작업량 확인 전에는 계산할 수 없습니다.
+CMD 창을 닫지 마세요.
+[종료 진행] 관찰기 종료 | 경과 00:00 | PlayerObserver 및 브라우저 리스너 정리
+
+---------------- 종료 처리 시작 ----------------
+[2/6] PlayerObserver 종료 완료.
+[종료 진행] 브라우저 리스너 분리 | 경과 00:00 | Chrome Beta는 유지하고 V3 연결만 정리
+[3/6] Chrome Beta 브라우저는 종료하지 않고 V3 리스너만 분리합니다.
+[3/6] V3 리스너 분리 완료. (진행 중 callback=0)
+[3/6] 진행 중 네트워크 callback 정리 완료.
+[종료 진행] RAW 이벤트 저장 | 경과 00:00 | 수집기 종료 및 이벤트 flush
+[4/6] Collector 종료 처리 완료.
+Playwright 연결 종료 완료. callback 정리 완료.
+[5/6] 이벤트 flush, manifest.json 및 summary.json 저장 완료.
+[종료 진행] ANALYSIS / 보고서 생성 | 경과 00:00 | 오프라인 분석 실행 중
+[6/6] 수집 결과 오프라인 분석 및 보고서 생성 중...
+V50 사이트별 영화/드라마 증거표 저장: G:\VideoInspector_V3_V59\results\analysis_20261226_133350_e7a8adc9\analysis\site_media_matrix.json
+V37 품질 검증: 16개 항목 / 검토 3개
+검증 페이지: G:\VideoInspector_V3_V59\results\analysis_20261226_133350_e7a8adc9\analysis\quality_dashboard.html
+HAR 1.2 내보내기: G:\VideoInspector_V3_V59\results\analysis_20261226_133350_e7a8adc9\analysis\session.har (958 entries, credentials/query redacted)
+[6/6] 분석 완료: G:\VideoInspector_V3_V59\results\analysis_20261226_133350_e7a8adc9\analysis
+       HTML 보고서: G:\VideoInspector_V3_V59\results\analysis_20261226_133350_e7a8adc9\analysis\report.html
+       Markdown 보고서: G:\VideoInspector_V3_V59\results\analysis_20261226_133350_e7a8adc9\analysis\report.md
+       이벤트=1146 / 사이트=1 / Player=3 / 미디어 후보=2
+[종료 진행] 최종 결과 저장 | 경과 00:00 | SUMMARY 및 실행 manifest 기록
+-----------------------------------------------
+분석 종료: 정상
+결과 폴더: G:\VideoInspector_V3_V59\results\analysis_20261226_133350_e7a8adc9

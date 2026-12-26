@@ -1,0 +1,1325 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>VideoInspector V3 Report</title>
+<style>
+body{font-family:Arial,sans-serif;max-width:1600px;margin:30px auto;padding:0 20px;line-height:1.45}
+table{border-collapse:collapse;width:100%}
+th,td{border:1px solid #ccc;padding:6px;vertical-align:top}
+code{word-break:break-all}
+details{margin:12px 0}
+</style>
+</head>
+<body>
+<h1>VideoInspector V3 분석 보고서</h1>
+<p>
+이벤트 <b>268</b> · 사이트 2 ·
+페이지 2 · 프레임 2 ·
+Player 1 · 미디어 후보 3
+</p>
+<p>
+수집 품질: <b>REVIEW</b> ·
+Manifest 분석: {&#x27;manifest_count&#x27;: 1, &#x27;parsed_manifest_count&#x27;: 1, &#x27;player_linked_manifest_count&#x27;: 1, &#x27;media_mime_supported_resource_count&#x27;: 0, &#x27;non_media_resource_count&#x27;: 7, &#x27;byte_signature_verified_count&#x27;: 0, &#x27;note&#x27;: &#x27;V16 records browser-observed response metadata; it does not capture media segment bodies or claim byte-signature verification.&#x27;} ·
+PlayerObserver hard errors: 0 ·
+navigation skips: 1
+</p>
+<h2>사이트</h2>
+<ul><li>av19c.com</li><li>bunny-video.com</li></ul>
+<h2>미디어 후보</h2>
+<table>
+<tr><th>분류</th><th>신뢰도</th><th>연계 사이트 / 페이지 제목 / 송출 호스트</th><th>파일명 / 미디어 URL</th><th>영상 길이 / 광고 검토</th><th>Player 관계</th><th>응답</th><th>다운로드성</th><th>Resolved IP</th></tr>
+<tr><td>MEDIA_MANIFEST</td><td>PROBABLE</td><td>bunny-video.com<br><small>source: every9.poorcdn.com</small></td><td><b>c.html</b><br><small>UNKNOWN</small><br><code>https://every9.poorcdn.com/v/e/850e8b9054dd33e5cb45e8256846fd98/c.html?token=b4c23f03a1e67642.MIU7sCqFPcQjVrY8_Fe0iDtykfU=&amp;expires=1798259282&amp;sid=my3x155hm91eudxzspn</code></td><td>13:04<br>NOT_FLAGGED_BY_MEDIA_SIZE_OR_PLAYER_DURATION</td><td>player-844ad109d8637d57 / CONFIRMED</td><td>200 application/vnd.apple.mpegurl</td><td>MANIFEST_CANDIDATE / PROBABLE</td><td>[&#x27;172.67.146.208&#x27;, &#x27;104.21.10.223&#x27;]</td></tr><tr><td>SCRIPT</td><td>PROBABLE</td><td>bunny-video.com<br><small>source: </small></td><td><b>dbe7f4ae-7f6e-4cb0-9b95-dd34a1046270</b><br><small>529.22 KB (541,920 bytes)</small><br><code>blob:https://bunny-video.com/dbe7f4ae-7f6e-4cb0-9b95-dd34a1046270</code></td><td>13:04<br>NOT_FLAGGED_BY_MEDIA_SIZE_OR_PLAYER_DURATION</td><td>player-844ad109d8637d57 / CONFIRMED</td><td>200 text/javascript</td><td>NOT_CANDIDATE / None</td><td>[]</td></tr><tr><td>MEDIA_DATA</td><td>PROBABLE</td><td>bunny-video.com<br><small>source: c9.maplepeak327.space</small></td><td><b>BiTTn0wTxYgH4EIG.xml</b><br><small>2.41 MB (2,526,160 bytes)</small><br><code>https://c9.maplepeak327.space/v/s/850e8b9054dd33e5cb45e8256846fd98/BiTTn0wTxYgH4EIG.xml</code></td><td>13:04<br>NOT_FLAGGED_BY_MEDIA_SIZE_OR_PLAYER_DURATION</td><td>player-844ad109d8637d57 / CONFIRMED</td><td>200 application/xml</td><td>STRONG_DIRECT_CANDIDATE / PROBABLE</td><td>[&#x27;104.21.30.67&#x27;, &#x27;172.67.172.55&#x27;]</td></tr>
+</table>
+<h2>Player</h2><pre>{
+  &quot;player_count&quot;: 1,
+  &quot;players&quot;: {
+    &quot;player-844ad109d8637d57&quot;: {
+      &quot;player_id&quot;: &quot;player-844ad109d8637d57&quot;,
+      &quot;media_index&quot;: 0,
+      &quot;tag&quot;: &quot;video&quot;,
+      &quot;id&quot;: &quot;tvp-video&quot;,
+      &quot;src&quot;: &quot;blob:https://bunny-video.com/c3d55407-2383-4079-b0e0-a38fde4ce0d9&quot;,
+      &quot;poster&quot;: &quot;https://every9.poorcdn.com/v/e/850e8b9054dd33e5cb45e8256846fd98/thumb.png&quot;,
+      &quot;currentTime&quot;: 565.930917,
+      &quot;duration&quot;: 784.5338669999952,
+      &quot;paused&quot;: true,
+      &quot;ended&quot;: false,
+      &quot;seeking&quot;: false,
+      &quot;readyState&quot;: 4,
+      &quot;networkState&quot;: 2,
+      &quot;buffered&quot;: [
+        [
+          504.504,
+          596.595989
+        ]
+      ],
+      &quot;seekable&quot;: [
+        [
+          0,
+          784.5338669999952
+        ]
+      ],
+      &quot;playbackRate&quot;: 1,
+      &quot;videoWidth&quot;: 1920,
+      &quot;videoHeight&quot;: 1080,
+      &quot;volume&quot;: 1,
+      &quot;muted&quot;: false,
+      &quot;media_role&quot;: &quot;MAIN_VIDEO_CANDIDATE&quot;,
+      &quot;rect&quot;: {
+        &quot;x&quot;: 0,
+        &quot;y&quot;: 0,
+        &quot;width&quot;: 1489,
+        &quot;height&quot;: 905
+      },
+      &quot;ancestors&quot;: [
+        {
+          &quot;tag&quot;: &quot;video&quot;,
+          &quot;id&quot;: &quot;tvp-video&quot;,
+          &quot;class_name&quot;: &quot;tvp-video&quot;
+        },
+        {
+          &quot;tag&quot;: &quot;div&quot;,
+          &quot;id&quot;: &quot;tvp&quot;,
+          &quot;class_name&quot;: &quot;tvp is-paused&quot;
+        },
+        {
+          &quot;tag&quot;: &quot;body&quot;,
+          &quot;id&quot;: null,
+          &quot;class_name&quot;: &quot;&quot;
+        },
+        {
+          &quot;tag&quot;: &quot;html&quot;,
+          &quot;id&quot;: null,
+          &quot;class_name&quot;: &quot;&quot;
+        }
+      ],
+      &quot;page_id&quot;: &quot;page-00001&quot;,
+      &quot;frame_id&quot;: &quot;frame-000001&quot;,
+      &quot;page_url&quot;: &quot;https://bunny-video.com/v/GKXtqE3?t=1798258936&amp;sig=2f71f4d0766b6582591a9152a5dd5a52&quot;,
+      &quot;frame_url&quot;: &quot;https://bunny-video.com/v/GKXtqE3?t=1798258936&amp;sig=2f71f4d0766b6582591a9152a5dd5a52&quot;,
+      &quot;visibility_state&quot;: &quot;visible&quot;,
+      &quot;has_focus&quot;: true,
+      &quot;detected_players&quot;: [
+        &quot;Hls.js&quot;
+      ]
+    }
+  },
+  &quot;player_event_count&quot;: 149,
+  &quot;player_family_event_counts&quot;: {
+    &quot;Hls.js&quot;: 98
+  },
+  &quot;media_role_event_counts&quot;: {
+    &quot;MAIN_VIDEO_CANDIDATE&quot;: 49
+  }
+}</pre>
+<h2>관계</h2><pre>{
+  &quot;page_opener&quot;: [],
+  &quot;frame_navigation&quot;: [
+    {
+      &quot;type&quot;: &quot;frame_navigation&quot;,
+      &quot;frame_id&quot;: &quot;frame-000001&quot;,
+      &quot;frame_url&quot;: &quot;https://bunny-video.com/v/GKXtqE3?t=1798258936&amp;sig=2f71f4d0766b6582591a9152a5dd5a52&quot;,
+      &quot;is_main_frame&quot;: true,
+      &quot;parent_frame_id&quot;: null,
+      &quot;parent_frame_url&quot;: null,
+      &quot;page_id&quot;: &quot;page-00001&quot;,
+      &quot;page_url&quot;: &quot;https://bunny-video.com/v/GKXtqE3?t=1798258936&amp;sig=2f71f4d0766b6582591a9152a5dd5a52&quot;,
+      &quot;page_title&quot;: &quot;쥬얼스타 캐치! 티니핑 2화&quot;,
+      &quot;navigation_url&quot;: &quot;https://bunny-video.com/v/GKXtqE3?t=1798258936&amp;sig=2f71f4d0766b6582591a9152a5dd5a52&quot;,
+      &quot;confidence&quot;: &quot;CONFIRMED&quot;
+    }
+  ],
+  &quot;request_player_relations&quot;: [
+    {
+      &quot;request_id&quot;: &quot;req-00000014&quot;,
+      &quot;url&quot;: &quot;https://every9.poorcdn.com/v/e/850e8b9054dd33e5cb45e8256846fd98/c.html?token=b4c23f03a1e67642.MIU7sCqFPcQjVrY8_Fe0iDtykfU=&amp;expires=1798259282&amp;sid=my3x155hm91eudxzspn&quot;,
+      &quot;method&quot;: &quot;GET&quot;,
+      &quot;resource_type&quot;: &quot;xhr&quot;,
+      &quot;page_id&quot;: &quot;page-00001&quot;,
+      &quot;frame_id&quot;: &quot;frame-000001&quot;,
+      &quot;page_url_at_event&quot;: &quot;https://bunny-video.com/v/GKXtqE3?t=1798258936&amp;sig=2f71f4d0766b6582591a9152a5dd5a52&quot;,
+      &quot;page_title_at_event&quot;: &quot;쥬얼스타 캐치! 티니핑 2화&quot;,
+      &quot;page_site_at_event&quot;: &quot;bunny-video.com&quot;,
+      &quot;frame_url_at_event&quot;: &quot;https://bunny-video.com/v/GKXtqE3?t=1798258936&amp;sig=2f71f4d0766b6582591a9152a5dd5a52&quot;,
+      &quot;page_title&quot;: &quot;쥬얼스타 캐치! 티니핑 2화&quot;,
+      &quot;resource_file_name&quot;: &quot;c.html&quot;,
+      &quot;file_size_bytes&quot;: null,
+      &quot;file_size_display&quot;: &quot;UNKNOWN&quot;,
+      &quot;timestamp&quot;: &quot;2026-12-26T04:24:49.065974+00:00&quot;,
+      &quot;category&quot;: &quot;MEDIA_MANIFEST&quot;,
+      &quot;signals&quot;: [
+        &quot;manifest-mime&quot;,
+        &quot;PLAYLIST_RESPONSE&quot;
+      ],
+      &quot;extension&quot;: &quot;.html&quot;,
+      &quot;content_type&quot;: &quot;application/vnd.apple.mpegurl&quot;,
+      &quot;status&quot;: 200,
+      &quot;request_headers&quot;: {
+        &quot;sec-ch-ua-platform&quot;: &quot;\&quot;Windows\&quot;&quot;,
+        &quot;referer&quot;: &quot;https://bunny-video.com/&quot;,
+        &quot;user-agent&quot;: &quot;Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.0.0 Safari/537.36&quot;,
+        &quot;sec-ch-ua&quot;: &quot;\&quot;Google Chrome\&quot;;v=\&quot;161\&quot;, \&quot;Chromium\&quot;;v=\&quot;161\&quot;, \&quot;Not;A=Brand\&quot;;v=\&quot;24\&quot;&quot;,
+        &quot;sec-ch-ua-mobile&quot;: &quot;?0&quot;
+      },
+      &quot;request_context&quot;: {
+        &quot;cookie_present&quot;: false,
+        &quot;cookie_count&quot;: 0,
+        &quot;cookie_names&quot;: [],
+        &quot;cookie_fingerprint_session_scoped&quot;: null,
+        &quot;authorization_present&quot;: false,
+        &quot;proxy_authorization_present&quot;: false,
+        &quot;referer_present&quot;: true,
+        &quot;referer&quot;: &quot;https://bunny-video.com/&quot;,
+        &quot;origin_present&quot;: false,
+        &quot;origin&quot;: null,
+        &quot;user_agent_present&quot;: true,
+        &quot;user_agent&quot;: &quot;Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.0.0 Safari/537.36&quot;,
+        &quot;accept_present&quot;: false,
+        &quot;accept&quot;: null,
+        &quot;range&quot;: null,
+        &quot;sec_fetch_site&quot;: null,
+        &quot;sec_fetch_mode&quot;: null,
+        &quot;sec_fetch_dest&quot;: null
+      },
+      &quot;confidence&quot;: &quot;PROBABLE&quot;,
+      &quot;downloadability&quot;: {
+        &quot;candidate&quot;: true,
+        &quot;method&quot;: &quot;hls_or_dash_manifest&quot;,
+        &quot;score&quot;: 0.65,
+        &quot;confidence&quot;: &quot;PROBABLE&quot;,
+        &quot;status&quot;: &quot;MANIFEST_CANDIDATE&quot;,
+        &quot;reasons&quot;: [
+          &quot;MEDIA_MANIFEST&quot;,
+          &quot;successful_http_status&quot;
+        ]
+      },
+      &quot;server_network&quot;: {
+        &quot;hostname&quot;: &quot;every9.poorcdn.com&quot;,
+        &quot;resolved_ips&quot;: [
+          &quot;172.67.146.208&quot;,
+          &quot;104.21.10.223&quot;
+        ],
+        &quot;geo_country&quot;: null,
+        &quot;geo_country_confidence&quot;: &quot;UNKNOWN&quot;,
+        &quot;asn&quot;: null,
+        &quot;network&quot;: null,
+        &quot;origin_country&quot;: null,
+        &quot;note&quot;: &quot;IP/ASN/country are not inferred from hostname alone. A resolved IP may belong to a CDN, proxy, Anycast edge, or reverse proxy rather than the origin server.&quot;
+      },
+      &quot;response&quot;: {
+        &quot;status&quot;: 200,
+        &quot;content_type&quot;: &quot;application/vnd.apple.mpegurl&quot;,
+        &quot;content_length&quot;: null,
+        &quot;content_range&quot;: null,
+        &quot;headers&quot;: {
+          &quot;content-encoding&quot;: &quot;gzip&quot;,
+          &quot;cf-cache-status&quot;: &quot;DYNAMIC&quot;,
+          &quot;report-to&quot;: &quot;{\&quot;group\&quot;:\&quot;cf-nel\&quot;,\&quot;max_age\&quot;:604800,\&quot;endpoints\&quot;:[{\&quot;url\&quot;:\&quot;https://a.nel.cloudflare.com/report/v4?s=8Luze99nqHQL4UG%2BQFAXAaDJwCheFY9ywwNOo0UfMadkDHtAkUJJ9IvVXiqGaG4WVrgsMmkBYUq2pnihhOtUYcq6YBd7xH1gMbfatbez6luhyzgGJcT%2B%2BGbGOvG05idkMxtK6o0%3D\&quot;}]}&quot;,
+          &quot;access-control-allow-methods&quot;: &quot;GET, HEAD, OPTIONS&quot;,
+          &quot;x-content-type-options&quot;: &quot;nosniff&quot;,
+          &quot;expires&quot;: &quot;0&quot;,
+          &quot;alt-svc&quot;: &quot;h3=\&quot;:443\&quot;; ma=86400&quot;,
+          &quot;server-timing&quot;: &quot;cfExtPri&quot;,
+          &quot;date&quot;: &quot;Sat, 26 Dec 2026 04:25:02 GMT&quot;,
+          &quot;content-type&quot;: &quot;application/vnd.apple.mpegurl&quot;,
+          &quot;vary&quot;: &quot;accept-encoding&quot;,
+          &quot;priority&quot;: &quot;u=1,i&quot;,
+          &quot;access-control-allow-headers&quot;: &quot;*&quot;,
+          &quot;strict-transport-security&quot;: &quot;max-age=31536000; includeSubDomains; preload&quot;,
+          &quot;cache-control&quot;: &quot;private, no-store, no-transform&quot;,
+          &quot;cdn-cache-control&quot;: &quot;no-store&quot;,
+          &quot;nel&quot;: &quot;{\&quot;report_to\&quot;:\&quot;cf-nel\&quot;,\&quot;success_fraction\&quot;:0.0,\&quot;max_age\&quot;:604800}&quot;,
+          &quot;pragma&quot;: &quot;no-cache&quot;,
+          &quot;cf-ray&quot;: &quot;a6fd51be9d339684-KIX&quot;,
+          &quot;access-control-allow-origin&quot;: &quot;*&quot;,
+          &quot;server&quot;: &quot;cloudflare&quot;
+        },
+        &quot;content_encoding&quot;: &quot;gzip&quot;
+      },
+      &quot;redirected_from_request_id&quot;: null,
+      &quot;player_relation&quot;: {
+        &quot;player_id&quot;: &quot;player-844ad109d8637d57&quot;,
+        &quot;confidence&quot;: &quot;CONFIRMED&quot;,
+        &quot;score&quot;: 1.0,
+        &quot;basis&quot;: [
+          &quot;page_id_match&quot;,
+          &quot;frame_id_match&quot;,
+          &quot;temporal_proximity&quot;
+        ]
+      },
+      &quot;site_relation&quot;: {
+        &quot;page_url&quot;: &quot;https://bunny-video.com/v/GKXtqE3?t=1798258936&amp;sig=2f71f4d0766b6582591a9152a5dd5a52&quot;,
+        &quot;page_title&quot;: &quot;쥬얼스타 캐치! 티니핑 2화&quot;,
+        &quot;page_site&quot;: &quot;bunny-video.com&quot;,
+        &quot;media_source_host&quot;: &quot;every9.poorcdn.com&quot;,
+        &quot;page_id&quot;: &quot;page-00001&quot;,
+        &quot;frame_id&quot;: &quot;frame-000001&quot;,
+        &quot;frame_url&quot;: &quot;https://bunny-video.com/v/GKXtqE3?t=1798258936&amp;sig=2f71f4d0766b6582591a9152a5dd5a52&quot;,
+        &quot;event_timestamp&quot;: &quot;2026-12-26T04:24:49.065974+00:00&quot;,
+        &quot;relation_note&quot;: &quot;page_url/page_title/page_site are taken from the network event context at event time when available; media_source_host is the host serving this candidate. Later navigation state is not used to rewrite historical events.&quot;
+      },
+      &quot;playback&quot;: {
+        &quot;player_id&quot;: &quot;player-844ad109d8637d57&quot;,
+        &quot;player_context_duration_seconds&quot;: 784.5338669999952,
+        &quot;player_context_duration_display&quot;: &quot;13:04&quot;,
+        &quot;duration_meaning&quot;: &quot;duration of the linked player element; NOT the duration of this individual network file/segment&quot;,
+        &quot;duration_source&quot;: &quot;native_media_element&quot;,
+        &quot;duration_note&quot;: &quot;player duration may be unavailable for segmented, live, DRM, or non-native players&quot;
+      },
+      &quot;ad_review&quot;: {
+        &quot;status&quot;: &quot;NOT_FLAGGED_BY_MEDIA_SIZE_OR_PLAYER_DURATION&quot;,
+        &quot;possible_ad&quot;: false,
+        &quot;reasons&quot;: [],
+        &quot;file_size_bytes&quot;: null,
+        &quot;small_file_threshold_bytes&quot;: 2000000,
+        &quot;player_context_duration_seconds&quot;: 784.5338669999952,
+        &quot;short_duration_threshold_seconds&quot;: 60,
+        &quot;applied_only_to_media_payload&quot;: true,
+        &quot;warning&quot;: &quot;Heuristic only: short legitimate videos and small media payloads/segments can be real content. No observed resource is discarded.&quot;
+      }
+    },
+    {
+      &quot;request_id&quot;: &quot;req-00000020&quot;,
+      &quot;url&quot;: &quot;blob:https://bunny-video.com/dbe7f4ae-7f6e-4cb0-9b95-dd34a1046270&quot;,
+      &quot;method&quot;: &quot;GET&quot;,
+      &quot;resource_type&quot;: &quot;script&quot;,
+      &quot;page_id&quot;: &quot;page-00001&quot;,
+      &quot;frame_id&quot;: &quot;frame-000001&quot;,
+      &quot;page_url_at_event&quot;: &quot;https://bunny-video.com/v/GKXtqE3?t=1798258936&amp;sig=2f71f4d0766b6582591a9152a5dd5a52&quot;,
+      &quot;page_title_at_event&quot;: &quot;쥬얼스타 캐치! 티니핑 2화&quot;,
+      &quot;page_site_at_event&quot;: &quot;bunny-video.com&quot;,
+      &quot;frame_url_at_event&quot;: &quot;https://bunny-video.com/v/GKXtqE3?t=1798258936&amp;sig=2f71f4d0766b6582591a9152a5dd5a52&quot;,
+      &quot;page_title&quot;: &quot;쥬얼스타 캐치! 티니핑 2화&quot;,
+      &quot;resource_file_name&quot;: &quot;dbe7f4ae-7f6e-4cb0-9b95-dd34a1046270&quot;,
+      &quot;file_size_bytes&quot;: &quot;541920&quot;,
+      &quot;file_size_display&quot;: &quot;529.22 KB (541,920 bytes)&quot;,
+      &quot;timestamp&quot;: &quot;2026-12-26T04:24:50.035656+00:00&quot;,
+      &quot;category&quot;: &quot;SCRIPT&quot;,
+      &quot;signals&quot;: [
+        &quot;blob-url&quot;,
+        &quot;large-response&quot;,
+        &quot;NON_MEDIA_OR_UNKNOWN_RESPONSE&quot;
+      ],
+      &quot;extension&quot;: &quot;&quot;,
+      &quot;content_type&quot;: &quot;text/javascript&quot;,
+      &quot;status&quot;: 200,
+      &quot;request_headers&quot;: {
+        &quot;accept&quot;: &quot;*/*&quot;
+      },
+      &quot;request_context&quot;: {
+        &quot;cookie_present&quot;: false,
+        &quot;cookie_count&quot;: 0,
+        &quot;cookie_names&quot;: [],
+        &quot;cookie_fingerprint_session_scoped&quot;: null,
+        &quot;authorization_present&quot;: false,
+        &quot;proxy_authorization_present&quot;: false,
+        &quot;referer_present&quot;: false,
+        &quot;referer&quot;: null,
+        &quot;origin_present&quot;: false,
+        &quot;origin&quot;: null,
+        &quot;user_agent_present&quot;: false,
+        &quot;user_agent&quot;: null,
+        &quot;accept_present&quot;: true,
+        &quot;accept&quot;: &quot;*/*&quot;,
+        &quot;range&quot;: null,
+        &quot;sec_fetch_site&quot;: null,
+        &quot;sec_fetch_mode&quot;: null,
+        &quot;sec_fetch_dest&quot;: null
+      },
+      &quot;confidence&quot;: &quot;PROBABLE&quot;,
+      &quot;downloadability&quot;: {
+        &quot;candidate&quot;: false,
+        &quot;method&quot;: &quot;not_media&quot;,
+        &quot;score&quot;: 0.0,
+        &quot;status&quot;: &quot;NOT_CANDIDATE&quot;,
+        &quot;reasons&quot;: []
+      },
+      &quot;server_network&quot;: {
+        &quot;hostname&quot;: null,
+        &quot;resolved_ips&quot;: [],
+        &quot;geo_country&quot;: null,
+        &quot;geo_country_confidence&quot;: &quot;UNKNOWN&quot;,
+        &quot;asn&quot;: null,
+        &quot;network&quot;: null,
+        &quot;origin_country&quot;: null,
+        &quot;note&quot;: &quot;IP/ASN/country are not inferred from hostname alone. A resolved IP may belong to a CDN, proxy, Anycast edge, or reverse proxy rather than the origin server.&quot;
+      },
+      &quot;response&quot;: {
+        &quot;status&quot;: 200,
+        &quot;content_type&quot;: &quot;text/javascript&quot;,
+        &quot;content_length&quot;: &quot;541920&quot;,
+        &quot;content_range&quot;: null,
+        &quot;headers&quot;: {
+          &quot;content-type&quot;: &quot;text/javascript&quot;,
+          &quot;content-length&quot;: &quot;541920&quot;
+        },
+        &quot;content_encoding&quot;: null
+      },
+      &quot;redirected_from_request_id&quot;: null,
+      &quot;player_relation&quot;: {
+        &quot;player_id&quot;: &quot;player-844ad109d8637d57&quot;,
+        &quot;confidence&quot;: &quot;CONFIRMED&quot;,
+        &quot;score&quot;: 1.0,
+        &quot;basis&quot;: [
+          &quot;page_id_match&quot;,
+          &quot;frame_id_match&quot;,
+          &quot;temporal_proximity&quot;
+        ]
+      },
+      &quot;site_relation&quot;: {
+        &quot;page_url&quot;: &quot;https://bunny-video.com/v/GKXtqE3?t=1798258936&amp;sig=2f71f4d0766b6582591a9152a5dd5a52&quot;,
+        &quot;page_title&quot;: &quot;쥬얼스타 캐치! 티니핑 2화&quot;,
+        &quot;page_site&quot;: &quot;bunny-video.com&quot;,
+        &quot;media_source_host&quot;: &quot;&quot;,
+        &quot;page_id&quot;: &quot;page-00001&quot;,
+        &quot;frame_id&quot;: &quot;frame-000001&quot;,
+        &quot;frame_url&quot;: &quot;https://bunny-video.com/v/GKXtqE3?t=1798258936&amp;sig=2f71f4d0766b6582591a9152a5dd5a52&quot;,
+        &quot;event_timestamp&quot;: &quot;2026-12-26T04:24:50.035656+00:00&quot;,
+        &quot;relation_note&quot;: &quot;page_url/page_title/page_site are taken from the network event context at event time when available; media_source_host is the host serving this candidate. Later navigation state is not used to rewrite historical events.&quot;
+      },
+      &quot;playback&quot;: {
+        &quot;player_id&quot;: &quot;player-844ad109d8637d57&quot;,
+        &quot;player_context_duration_seconds&quot;: 784.5338669999952,
+        &quot;player_context_duration_display&quot;: &quot;13:04&quot;,
+        &quot;duration_meaning&quot;: &quot;duration of the linked player element; NOT the duration of this individual network file/segment&quot;,
+        &quot;duration_source&quot;: &quot;native_media_element&quot;,
+        &quot;duration_note&quot;: &quot;player duration may be unavailable for segmented, live, DRM, or non-native players&quot;
+      },
+      &quot;ad_review&quot;: {
+        &quot;status&quot;: &quot;NOT_FLAGGED_BY_MEDIA_SIZE_OR_PLAYER_DURATION&quot;,
+        &quot;possible_ad&quot;: false,
+        &quot;reasons&quot;: [],
+        &quot;file_size_bytes&quot;: 541920,
+        &quot;small_file_threshold_bytes&quot;: 2000000,
+        &quot;player_context_duration_seconds&quot;: 784.5338669999952,
+        &quot;short_duration_threshold_seconds&quot;: 60,
+        &quot;applied_only_to_media_payload&quot;: true,
+        &quot;warning&quot;: &quot;Heuristic only: short legitimate videos and small media payloads/segments can be real content. No observed resource is discarded.&quot;
+      }
+    },
+    {
+      &quot;request_id&quot;: &quot;req-00000021&quot;,
+      &quot;url&quot;: &quot;https://c9.maplepeak327.space/v/s/850e8b9054dd33e5cb45e8256846fd98/BiTTn0wTxYgH4EIG.xml&quot;,
+      &quot;method&quot;: &quot;GET&quot;,
+      &quot;resource_type&quot;: &quot;fetch&quot;,
+      &quot;page_id&quot;: &quot;page-00001&quot;,
+      &quot;frame_id&quot;: &quot;frame-000001&quot;,
+      &quot;page_url_at_event&quot;: &quot;https://bunny-video.com/v/GKXtqE3?t=1798258936&amp;sig=2f71f4d0766b6582591a9152a5dd5a52&quot;,
+      &quot;page_title_at_event&quot;: &quot;쥬얼스타 캐치! 티니핑 2화&quot;,
+      &quot;page_site_at_event&quot;: &quot;bunny-video.com&quot;,
+      &quot;frame_url_at_event&quot;: &quot;https://bunny-video.com/v/GKXtqE3?t=1798258936&amp;sig=2f71f4d0766b6582591a9152a5dd5a52&quot;,
+      &quot;page_title&quot;: &quot;쥬얼스타 캐치! 티니핑 2화&quot;,
+      &quot;resource_file_name&quot;: &quot;BiTTn0wTxYgH4EIG.xml&quot;,
+      &quot;file_size_bytes&quot;: &quot;2526160&quot;,
+      &quot;file_size_display&quot;: &quot;2.41 MB (2,526,160 bytes)&quot;,
+      &quot;timestamp&quot;: &quot;2026-12-26T04:24:50.036153+00:00&quot;,
+      &quot;category&quot;: &quot;MEDIA_DATA&quot;,
+      &quot;signals&quot;: [
+        &quot;range-response&quot;,
+        &quot;large-response&quot;,
+        &quot;NON_MEDIA_OR_UNKNOWN_RESPONSE&quot;
+      ],
+      &quot;extension&quot;: &quot;.xml&quot;,
+      &quot;content_type&quot;: &quot;application/xml&quot;,
+      &quot;status&quot;: 200,
+      &quot;request_headers&quot;: {
+        &quot;sec-ch-ua-platform&quot;: &quot;\&quot;Windows\&quot;&quot;,
+        &quot;referer&quot;: &quot;https://bunny-video.com/&quot;,
+        &quot;user-agent&quot;: &quot;Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.0.0 Safari/537.36&quot;,
+        &quot;sec-ch-ua&quot;: &quot;\&quot;Google Chrome\&quot;;v=\&quot;161\&quot;, \&quot;Chromium\&quot;;v=\&quot;161\&quot;, \&quot;Not;A=Brand\&quot;;v=\&quot;24\&quot;&quot;,
+        &quot;sec-ch-ua-mobile&quot;: &quot;?0&quot;
+      },
+      &quot;request_context&quot;: {
+        &quot;cookie_present&quot;: false,
+        &quot;cookie_count&quot;: 0,
+        &quot;cookie_names&quot;: [],
+        &quot;cookie_fingerprint_session_scoped&quot;: null,
+        &quot;authorization_present&quot;: false,
+        &quot;proxy_authorization_present&quot;: false,
+        &quot;referer_present&quot;: true,
+        &quot;referer&quot;: &quot;https://bunny-video.com/&quot;,
+        &quot;origin_present&quot;: false,
+        &quot;origin&quot;: null,
+        &quot;user_agent_present&quot;: true,
+        &quot;user_agent&quot;: &quot;Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.0.0 Safari/537.36&quot;,
+        &quot;accept_present&quot;: false,
+        &quot;accept&quot;: null,
+        &quot;range&quot;: null,
+        &quot;sec_fetch_site&quot;: null,
+        &quot;sec_fetch_mode&quot;: null,
+        &quot;sec_fetch_dest&quot;: null
+      },
+      &quot;confidence&quot;: &quot;PROBABLE&quot;,
+      &quot;downloadability&quot;: {
+        &quot;candidate&quot;: true,
+        &quot;method&quot;: &quot;direct_media_candidate&quot;,
+        &quot;score&quot;: 0.8,
+        &quot;confidence&quot;: &quot;PROBABLE&quot;,
+        &quot;status&quot;: &quot;STRONG_DIRECT_CANDIDATE&quot;,
+        &quot;reasons&quot;: [
+          &quot;MEDIA_DATA&quot;,
+          &quot;successful_http_status&quot;,
+          &quot;range_support_or_range_response&quot;,
+          &quot;large_response&quot;,
+          &quot;content_length&quot;
+        ]
+      },
+      &quot;server_network&quot;: {
+        &quot;hostname&quot;: &quot;c9.maplepeak327.space&quot;,
+        &quot;resolved_ips&quot;: [
+          &quot;104.21.30.67&quot;,
+          &quot;172.67.172.55&quot;
+        ],
+        &quot;geo_country&quot;: null,
+        &quot;geo_country_confidence&quot;: &quot;UNKNOWN&quot;,
+        &quot;asn&quot;: null,
+        &quot;network&quot;: null,
+        &quot;origin_country&quot;: null,
+        &quot;note&quot;: &quot;IP/ASN/country are not inferred from hostname alone. A resolved IP may belong to a CDN, proxy, Anycast edge, or reverse proxy rather than the origin server.&quot;
+      },
+      &quot;response&quot;: {
+        &quot;status&quot;: 200,
+        &quot;content_type&quot;: &quot;application/xml&quot;,
+        &quot;content_length&quot;: &quot;2526160&quot;,
+        &quot;content_range&quot;: null,
+        &quot;headers&quot;: {
+          &quot;access-control-expose-headers&quot;: &quot;Content-Length, Content-Range, Accept-Ranges&quot;,
+          &quot;cf-cache-status&quot;: &quot;HIT&quot;,
+          &quot;etag&quot;: &quot;\&quot;6b06c6c6-268bd0\&quot;&quot;,
+          &quot;age&quot;: &quot;2086&quot;,
+          &quot;report-to&quot;: &quot;{\&quot;group\&quot;:\&quot;cf-nel\&quot;,\&quot;max_age\&quot;:604800,\&quot;endpoints\&quot;:[{\&quot;url\&quot;:\&quot;https://a.nel.cloudflare.com/report/v4?s=u05RlNEDPAri5iGsjVpdoPjtOmQbZLkriNL3qv%2Fc3gbIObp8lNKykuaTU9%2BoSw8e1rSxbyXX5ok%2BGKVBoyqcr0jdwnOVhpwtkbp05ka4V6ERMr7Gr3Oz5zM%2BC%2BksJReTqUrqlLmA30c%3D\&quot;}]}&quot;,
+          &quot;access-control-allow-methods&quot;: &quot;GET, HEAD, OPTIONS&quot;,
+          &quot;server-timing&quot;: &quot;cfExtPri&quot;,
+          &quot;alt-svc&quot;: &quot;h3=\&quot;:443\&quot;; ma=86400&quot;,
+          &quot;date&quot;: &quot;Sat, 26 Dec 2026 04:25:03 GMT&quot;,
+          &quot;content-type&quot;: &quot;application/xml&quot;,
+          &quot;last-modified&quot;: &quot;Wed, 25 Nov 2026 11:30:14 GMT&quot;,
+          &quot;priority&quot;: &quot;u=3,i&quot;,
+          &quot;access-control-allow-headers&quot;: &quot;Range&quot;,
+          &quot;cache-control&quot;: &quot;public, max-age=16070400, no-transform&quot;,
+          &quot;nel&quot;: &quot;{\&quot;report_to\&quot;:\&quot;cf-nel\&quot;,\&quot;success_fraction\&quot;:0.0,\&quot;max_age\&quot;:604800}&quot;,
+          &quot;cf-ray&quot;: &quot;a6fd51c53838832e-KIX&quot;,
+          &quot;accept-ranges&quot;: &quot;bytes&quot;,
+          &quot;access-control-allow-origin&quot;: &quot;*&quot;,
+          &quot;content-length&quot;: &quot;2526160&quot;,
+          &quot;server&quot;: &quot;cloudflare&quot;
+        },
+        &quot;content_encoding&quot;: null
+      },
+      &quot;redirected_from_request_id&quot;: null,
+      &quot;player_relation&quot;: {
+        &quot;player_id&quot;: &quot;player-844ad109d8637d57&quot;,
+        &quot;confidence&quot;: &quot;CONFIRMED&quot;,
+        &quot;score&quot;: 1.0,
+        &quot;basis&quot;: [
+          &quot;page_id_match&quot;,
+          &quot;frame_id_match&quot;,
+          &quot;temporal_proximity&quot;
+        ]
+      },
+      &quot;site_relation&quot;: {
+        &quot;page_url&quot;: &quot;https://bunny-video.com/v/GKXtqE3?t=1798258936&amp;sig=2f71f4d0766b6582591a9152a5dd5a52&quot;,
+        &quot;page_title&quot;: &quot;쥬얼스타 캐치! 티니핑 2화&quot;,
+        &quot;page_site&quot;: &quot;bunny-video.com&quot;,
+        &quot;media_source_host&quot;: &quot;c9.maplepeak327.space&quot;,
+        &quot;page_id&quot;: &quot;page-00001&quot;,
+        &quot;frame_id&quot;: &quot;frame-000001&quot;,
+        &quot;frame_url&quot;: &quot;https://bunny-video.com/v/GKXtqE3?t=1798258936&amp;sig=2f71f4d0766b6582591a9152a5dd5a52&quot;,
+        &quot;event_timestamp&quot;: &quot;2026-12-26T04:24:50.036153+00:00&quot;,
+        &quot;relation_note&quot;: &quot;page_url/page_title/page_site are taken from the network event context at event time when available; media_source_host is the host serving this candidate. Later navigation state is not used to rewrite historical events.&quot;
+      },
+      &quot;playback&quot;: {
+        &quot;player_id&quot;: &quot;player-844ad109d8637d57&quot;,
+        &quot;player_context_duration_seconds&quot;: 784.5338669999952,
+        &quot;player_context_duration_display&quot;: &quot;13:04&quot;,
+        &quot;duration_meaning&quot;: &quot;duration of the linked player element; NOT the duration of this individual network file/segment&quot;,
+        &quot;duration_source&quot;: &quot;native_media_element&quot;,
+        &quot;duration_note&quot;: &quot;player duration may be unavailable for segmented, live, DRM, or non-native players&quot;
+      },
+      &quot;ad_review&quot;: {
+        &quot;status&quot;: &quot;NOT_FLAGGED_BY_MEDIA_SIZE_OR_PLAYER_DURATION&quot;,
+        &quot;possible_ad&quot;: false,
+        &quot;reasons&quot;: [],
+        &quot;file_size_bytes&quot;: 2526160,
+        &quot;small_file_threshold_bytes&quot;: 2000000,
+        &quot;player_context_duration_seconds&quot;: 784.5338669999952,
+        &quot;short_duration_threshold_seconds&quot;: 60,
+        &quot;applied_only_to_media_payload&quot;: true,
+        &quot;warning&quot;: &quot;Heuristic only: short legitimate videos and small media payloads/segments can be real content. No observed resource is discarded.&quot;
+      }
+    }
+  ],
+  &quot;redirects&quot;: []
+}</pre>
+<h2>패턴</h2><pre>{
+  &quot;repeated_urls&quot;: [
+    {
+      &quot;url&quot;: &quot;https://tracker.bunny-frame.online/c&quot;,
+      &quot;count&quot;: 8
+    },
+    {
+      &quot;url&quot;: &quot;wss://tracker.openwebtorrent.com/&quot;,
+      &quot;count&quot;: 6
+    },
+    {
+      &quot;url&quot;: &quot;wss://tracker.bunny-frame.online/ws&quot;,
+      &quot;count&quot;: 5
+    },
+    {
+      &quot;url&quot;: &quot;https://every9.poorcdn.com/v/e/850e8b9054dd33e5cb45e8256846fd98/c.html?token=b4c23f03a1e67642.MIU7sCqFPcQjVrY8_Fe0iDtykfU=&amp;expires=1798259282&amp;sid=my3x155hm91eudxzspn&quot;,
+      &quot;count&quot;: 4
+    },
+    {
+      &quot;url&quot;: &quot;https://bunny-video.com/v/GKXtqE3?t=1798258936&amp;sig=2f71f4d0766b6582591a9152a5dd5a52&quot;,
+      &quot;count&quot;: 3
+    },
+    {
+      &quot;url&quot;: &quot;https://bunny-video.com/js/ad_fetcher.js?v=1793368477&quot;,
+      &quot;count&quot;: 3
+    },
+    {
+      &quot;url&quot;: &quot;https://bunny-video.com/player/assets/player.css?v=1791064573&quot;,
+      &quot;count&quot;: 3
+    },
+    {
+      &quot;url&quot;: &quot;https://www.gstatic.com/cv/js/sender/v1/cast_sender.js?loadCastFramework=1&quot;,
+      &quot;count&quot;: 3
+    },
+    {
+      &quot;url&quot;: &quot;https://bunny-video.com/player/assets/hls.min.js?v=1790194266&quot;,
+      &quot;count&quot;: 3
+    },
+    {
+      &quot;url&quot;: &quot;https://bunny-video.com/player/assets/p2p-media-loader-hlsjs.iife.min.js?v=1790520520&quot;,
+      &quot;count&quot;: 3
+    },
+    {
+      &quot;url&quot;: &quot;https://bunny-video.com/player/assets/p2p-report.js?v=1796910931&quot;,
+      &quot;count&quot;: 3
+    },
+    {
+      &quot;url&quot;: &quot;https://bunny-video.com/player/assets/player.js?v=1797714979&quot;,
+      &quot;count&quot;: 3
+    },
+    {
+      &quot;url&quot;: &quot;https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092&quot;,
+      &quot;count&quot;: 3
+    },
+    {
+      &quot;url&quot;: &quot;https://www.gstatic.com/eureka/clank/161/cast_sender.js&quot;,
+      &quot;count&quot;: 3
+    },
+    {
+      &quot;url&quot;: &quot;https://www.gstatic.com/cast/sdk/libs/sender/1.0/cast_framework.js&quot;,
+      &quot;count&quot;: 3
+    },
+    {
+      &quot;url&quot;: &quot;https://every9.poorcdn.com/v/e/850e8b9054dd33e5cb45e8256846fd98/thumb.png&quot;,
+      &quot;count&quot;: 3
+    },
+    {
+      &quot;url&quot;: &quot;https://bunny-video.com/cdn-cgi/rum?&quot;,
+      &quot;count&quot;: 3
+    },
+    {
+      &quot;url&quot;: &quot;https://every9.poorcdn.com/v/key7?c=850e8b9054dd33e5cb45e8256846fd98&amp;token=m80gutmEQUsHL3BTxR3qYISt6DntAtoP&amp;expires=1798260787&amp;sid=my3x155hm91eudxzspn&amp;mode=obfuscated&quot;,
+      &quot;count&quot;: 3
+    },
+    {
+      &quot;url&quot;: &quot;https://c9.jadeshore476.space/v/s/850e8b9054dd33e5cb45e8256846fd98/rCyDqI-vh6DOjPom.css&quot;,
+      &quot;count&quot;: 3
+    },
+    {
+      &quot;url&quot;: &quot;https://c9.maplepeak327.space/v/s/850e8b9054dd33e5cb45e8256846fd98/WyaKLImggXru14nv.svg&quot;,
+      &quot;count&quot;: 3
+    },
+    {
+      &quot;url&quot;: &quot;https://c9.jadeshore476.space/v/s/850e8b9054dd33e5cb45e8256846fd98/PzQFan4KGpzc9NmG.webp&quot;,
+      &quot;count&quot;: 3
+    },
+    {
+      &quot;url&quot;: &quot;https://c9.maplepeak327.space/v/s/850e8b9054dd33e5cb45e8256846fd98/BiTTn0wTxYgH4EIG.xml&quot;,
+      &quot;count&quot;: 3
+    },
+    {
+      &quot;url&quot;: &quot;blob:https://bunny-video.com/dbe7f4ae-7f6e-4cb0-9b95-dd34a1046270&quot;,
+      &quot;count&quot;: 3
+    },
+    {
+      &quot;url&quot;: &quot;https://c9.jadeshore476.space/v/s/850e8b9054dd33e5cb45e8256846fd98/Je5TSOQBbrUGeqJM.json&quot;,
+      &quot;count&quot;: 3
+    },
+    {
+      &quot;url&quot;: &quot;https://c9.maplepeak327.space/v/s/850e8b9054dd33e5cb45e8256846fd98/40MGVXYmqHu6FDaA.woff&quot;,
+      &quot;count&quot;: 3
+    },
+    {
+      &quot;url&quot;: &quot;https://bunny-video.com/player/api/beacon.php&quot;,
+      &quot;count&quot;: 3
+    },
+    {
+      &quot;url&quot;: &quot;https://c9.jadeshore476.space/v/s/850e8b9054dd33e5cb45e8256846fd98/DzQENOX4DmJRMuwQ.woff2&quot;,
+      &quot;count&quot;: 3
+    },
+    {
+      &quot;url&quot;: &quot;https://c9.maplepeak327.space/v/s/850e8b9054dd33e5cb45e8256846fd98/3103kIX3TmAoY27t.js&quot;,
+      &quot;count&quot;: 3
+    },
+    {
+      &quot;url&quot;: &quot;https://c9.jadeshore476.space/v/s/850e8b9054dd33e5cb45e8256846fd98/rZtnhykRGiy0wvc9.css&quot;,
+      &quot;count&quot;: 3
+    }
+  ],
+  &quot;sequential_path_candidates&quot;: [
+    {
+      &quot;url&quot;: &quot;https://bunny-video.com/v/GKXtqE3?t=1798258936&amp;sig=2f71f4d0766b6582591a9152a5dd5a52&quot;,
+      &quot;number&quot;: 3,
+      &quot;prefix&quot;: &quot;/v/GKXtqE&quot;,
+      &quot;suffix&quot;: null,
+      &quot;count&quot;: 3
+    },
+    {
+      &quot;url&quot;: &quot;https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092&quot;,
+      &quot;number&quot;: 87301792088814092,
+      &quot;prefix&quot;: &quot;/beacon.min.js/vce701823e78c4301a35b7e07294d&quot;,
+      &quot;suffix&quot;: null,
+      &quot;count&quot;: 3
+    },
+    {
+      &quot;url&quot;: &quot;https://every9.poorcdn.com/v/key7?c=850e8b9054dd33e5cb45e8256846fd98&amp;token=m80gutmEQUsHL3BTxR3qYISt6DntAtoP&amp;expires=1798260787&amp;sid=my3x155hm91eudxzspn&amp;mode=obfuscated&quot;,
+      &quot;number&quot;: 7,
+      &quot;prefix&quot;: &quot;/v/key&quot;,
+      &quot;suffix&quot;: null,
+      &quot;count&quot;: 3
+    },
+    {
+      &quot;url&quot;: &quot;blob:https://bunny-video.com/dbe7f4ae-7f6e-4cb0-9b95-dd34a1046270&quot;,
+      &quot;number&quot;: 1046270,
+      &quot;prefix&quot;: &quot;https://bunny-video.com/dbe7f4ae-7f6e-4cb0-9b95-dd34a&quot;,
+      &quot;suffix&quot;: null,
+      &quot;count&quot;: 3
+    },
+    {
+      &quot;url&quot;: &quot;https://c9.jadeshore476.space/v/s/850e8b9054dd33e5cb45e8256846fd98/DzQENOX4DmJRMuwQ.woff2&quot;,
+      &quot;number&quot;: 2,
+      &quot;prefix&quot;: &quot;/v/s/850e8b9054dd33e5cb45e8256846fd98/DzQENOX4DmJRMuwQ.woff&quot;,
+      &quot;suffix&quot;: null,
+      &quot;count&quot;: 3
+    },
+    {
+      &quot;url&quot;: &quot;https://c9.jadeshore476.space/v/s/850e8b9054dd33e5cb45e8256846fd98/rZtnhykRGiy0wvc9.css&quot;,
+      &quot;number&quot;: 9,
+      &quot;prefix&quot;: &quot;/v/s/850e8b9054dd33e5cb45e8256846fd98/rZtnhykRGiy0wvc&quot;,
+      &quot;suffix&quot;: &quot;.css&quot;,
+      &quot;count&quot;: 3
+    }
+  ],
+  &quot;mime_counts&quot;: {
+    &quot;text/html&quot;: 1,
+    &quot;application/javascript&quot;: 5,
+    &quot;text/css&quot;: 3,
+    &quot;text/javascript&quot;: 5,
+    &quot;text/plain&quot;: 1,
+    &quot;application/vnd.apple.mpegurl&quot;: 1,
+    &quot;image/webp&quot;: 1,
+    &quot;image/svg+xml&quot;: 1,
+    &quot;application/json&quot;: 2,
+    &quot;application/xml&quot;: 1,
+    &quot;font/woff&quot;: 1,
+    &quot;font/woff2&quot;: 1
+  },
+  &quot;domain_counts&quot;: {
+    &quot;tracker.bunny-frame.online&quot;: 13,
+    &quot;bunny-video.com&quot;: 27,
+    &quot;www.gstatic.com&quot;: 9,
+    &quot;static.cloudflareinsights.com&quot;: 3,
+    &quot;every9.poorcdn.com&quot;: 10,
+    &quot;c9.jadeshore476.space&quot;: 15,
+    &quot;c9.maplepeak327.space&quot;: 12,
+    &quot;tracker.openwebtorrent.com&quot;: 6,
+    &quot;&quot;: 3
+  },
+  &quot;status_counts&quot;: {
+    &quot;200&quot;: 23,
+    &quot;304&quot;: 2,
+    &quot;204&quot;: 2,
+    &quot;522&quot;: 1
+  },
+  &quot;path_counts&quot;: {
+    &quot;/c&quot;: 8,
+    &quot;/&quot;: 6,
+    &quot;/ws&quot;: 5,
+    &quot;/v/e/850e8b9054dd33e5cb45e8256846fd98/c.html&quot;: 4,
+    &quot;/v/GKXtqE3&quot;: 3,
+    &quot;/js/ad_fetcher.js&quot;: 3,
+    &quot;/player/assets/player.css&quot;: 3,
+    &quot;/cv/js/sender/v1/cast_sender.js&quot;: 3,
+    &quot;/player/assets/hls.min.js&quot;: 3,
+    &quot;/player/assets/p2p-media-loader-hlsjs.iife.min.js&quot;: 3,
+    &quot;/player/assets/p2p-report.js&quot;: 3,
+    &quot;/player/assets/player.js&quot;: 3,
+    &quot;/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092&quot;: 3,
+    &quot;/eureka/clank/161/cast_sender.js&quot;: 3,
+    &quot;/cast/sdk/libs/sender/1.0/cast_framework.js&quot;: 3,
+    &quot;/v/e/850e8b9054dd33e5cb45e8256846fd98/thumb.png&quot;: 3,
+    &quot;/cdn-cgi/rum&quot;: 3,
+    &quot;/v/key7&quot;: 3,
+    &quot;/v/s/850e8b9054dd33e5cb45e8256846fd98/rCyDqI-vh6DOjPom.css&quot;: 3,
+    &quot;/v/s/850e8b9054dd33e5cb45e8256846fd98/WyaKLImggXru14nv.svg&quot;: 3,
+    &quot;/v/s/850e8b9054dd33e5cb45e8256846fd98/PzQFan4KGpzc9NmG.webp&quot;: 3,
+    &quot;/v/s/850e8b9054dd33e5cb45e8256846fd98/BiTTn0wTxYgH4EIG.xml&quot;: 3,
+    &quot;https://bunny-video.com/dbe7f4ae-7f6e-4cb0-9b95-dd34a1046270&quot;: 3,
+    &quot;/v/s/850e8b9054dd33e5cb45e8256846fd98/Je5TSOQBbrUGeqJM.json&quot;: 3,
+    &quot;/v/s/850e8b9054dd33e5cb45e8256846fd98/40MGVXYmqHu6FDaA.woff&quot;: 3,
+    &quot;/player/api/beacon.php&quot;: 3,
+    &quot;/v/s/850e8b9054dd33e5cb45e8256846fd98/DzQENOX4DmJRMuwQ.woff2&quot;: 3,
+    &quot;/v/s/850e8b9054dd33e5cb45e8256846fd98/3103kIX3TmAoY27t.js&quot;: 3,
+    &quot;/v/s/850e8b9054dd33e5cb45e8256846fd98/rZtnhykRGiy0wvc9.css&quot;: 3
+  }
+}</pre>
+<h2>팝업</h2><pre>{
+  &quot;count&quot;: 0,
+  &quot;items&quot;: []
+}</pre>
+<h2>프레임</h2><pre>{
+  &quot;count&quot;: 2,
+  &quot;frames&quot;: [
+    {
+      &quot;frame_id&quot;: &quot;frame-000001&quot;,
+      &quot;frame_url&quot;: &quot;https://bunny-video.com/v/GKXtqE3?t=1798258936&amp;sig=2f71f4d0766b6582591a9152a5dd5a52&quot;,
+      &quot;page_id&quot;: &quot;page-00001&quot;,
+      &quot;parent_frame_id&quot;: null,
+      &quot;is_main_frame&quot;: null
+    },
+    {
+      &quot;frame_id&quot;: &quot;frame-000002&quot;,
+      &quot;frame_url&quot;: &quot;https://av19c.com/dg.html?t=a&amp;v=3&amp;r=%2Fkorea%2F112095&quot;,
+      &quot;page_id&quot;: &quot;page-00002&quot;,
+      &quot;parent_frame_id&quot;: null,
+      &quot;is_main_frame&quot;: null
+    }
+  ]
+}</pre>
+<h2>수집 감사</h2><pre>{
+  &quot;raw_events_preserved&quot;: true,
+  &quot;event_count&quot;: 268,
+  &quot;sequence_gaps&quot;: [],
+  &quot;parse_errors&quot;: [],
+  &quot;requests&quot;: 29,
+  &quot;responses&quot;: 27,
+  &quot;request_without_response&quot;: [
+    &quot;req-00000001&quot;,
+    &quot;req-00000029&quot;
+  ],
+  &quot;response_without_request&quot;: [],
+  &quot;finished_requests&quot;: 27,
+  &quot;failed_requests&quot;: 0,
+  &quot;request_state_counts&quot;: {
+    &quot;NO_RESPONSE_OR_TERMINAL_EVENT&quot;: 2,
+    &quot;FINISHED&quot;: 27
+  },
+  &quot;request_states&quot;: {
+    &quot;req-00000001&quot;: &quot;NO_RESPONSE_OR_TERMINAL_EVENT&quot;,
+    &quot;req-00000002&quot;: &quot;FINISHED&quot;,
+    &quot;req-00000003&quot;: &quot;FINISHED&quot;,
+    &quot;req-00000004&quot;: &quot;FINISHED&quot;,
+    &quot;req-00000005&quot;: &quot;FINISHED&quot;,
+    &quot;req-00000006&quot;: &quot;FINISHED&quot;,
+    &quot;req-00000007&quot;: &quot;FINISHED&quot;,
+    &quot;req-00000008&quot;: &quot;FINISHED&quot;,
+    &quot;req-00000009&quot;: &quot;FINISHED&quot;,
+    &quot;req-00000010&quot;: &quot;FINISHED&quot;,
+    &quot;req-00000011&quot;: &quot;FINISHED&quot;,
+    &quot;req-00000012&quot;: &quot;FINISHED&quot;,
+    &quot;req-00000013&quot;: &quot;FINISHED&quot;,
+    &quot;req-00000014&quot;: &quot;FINISHED&quot;,
+    &quot;req-00000015&quot;: &quot;FINISHED&quot;,
+    &quot;req-00000016&quot;: &quot;FINISHED&quot;,
+    &quot;req-00000017&quot;: &quot;FINISHED&quot;,
+    &quot;req-00000018&quot;: &quot;FINISHED&quot;,
+    &quot;req-00000019&quot;: &quot;FINISHED&quot;,
+    &quot;req-00000020&quot;: &quot;FINISHED&quot;,
+    &quot;req-00000021&quot;: &quot;FINISHED&quot;,
+    &quot;req-00000022&quot;: &quot;FINISHED&quot;,
+    &quot;req-00000023&quot;: &quot;FINISHED&quot;,
+    &quot;req-00000024&quot;: &quot;FINISHED&quot;,
+    &quot;req-00000025&quot;: &quot;FINISHED&quot;,
+    &quot;req-00000026&quot;: &quot;FINISHED&quot;,
+    &quot;req-00000027&quot;: &quot;FINISHED&quot;,
+    &quot;req-00000028&quot;: &quot;FINISHED&quot;,
+    &quot;req-00000029&quot;: &quot;NO_RESPONSE_OR_TERMINAL_EVENT&quot;
+  },
+  &quot;player_frame_unavailable_events&quot;: 0,
+  &quot;player_frame_navigation_skipped_events&quot;: 1,
+  &quot;lossless_guard_note&quot;: &quot;PatternGuard does not suppress repeated raw events.&quot;,
+  &quot;collection_quality&quot;: &quot;REVIEW&quot;,
+  &quot;audit_flags&quot;: [
+    &quot;REQUESTS_WITHOUT_TERMINAL_EVENT&quot;,
+    &quot;TRANSIENT_PLAYER_NAVIGATION_SKIPS&quot;
+  ],
+  &quot;unresolved_request_ids&quot;: [
+    &quot;req-00000001&quot;,
+    &quot;req-00000029&quot;
+  ],
+  &quot;response_without_request_ids&quot;: [],
+  &quot;response_without_request_events_missing_id&quot;: 0,
+  &quot;transient_navigation_skips_are_nonfatal&quot;: true,
+  &quot;quality_scope_note&quot;: &quot;GOOD indicates basic event-stream integrity only; it does not prove every media source, worker, shadow root, DRM path, or streaming segment was observable.&quot;
+}</pre>
+<h2>분석 범위 및 완료 상태</h2><pre>{
+  &quot;schema_version&quot;: &quot;1.1&quot;,
+  &quot;producer&quot;: &quot;VideoInspector V3&quot;,
+  &quot;build&quot;: &quot;v21&quot;,
+  &quot;overall_status&quot;: &quot;REVIEW_REQUIRED&quot;,
+  &quot;source_of_truth&quot;: &quot;원본 events_*.jsonl 전체 파일. 이 보고서는 해당 파일을 분석기가 실제로 읽은 범위와 분석 결과를 기록함.&quot;,
+  &quot;raw_file_coverage&quot;: {
+    &quot;files_found&quot;: 3,
+    &quot;files_read&quot;: 3,
+    &quot;parsed_events&quot;: 268,
+    &quot;raw_bytes&quot;: 416288,
+    &quot;line_count_including_blank&quot;: 268,
+    &quot;file_details&quot;: [
+      {
+        &quot;file&quot;: &quot;events_0001.jsonl&quot;,
+        &quot;read_status&quot;: &quot;READ&quot;,
+        &quot;size_bytes&quot;: 6037,
+        &quot;line_count_including_blank&quot;: 22
+      },
+      {
+        &quot;file&quot;: &quot;sites\\av19c.com\\dg.html__b7e7cc74f6\\events_0001.jsonl&quot;,
+        &quot;read_status&quot;: &quot;READ&quot;,
+        &quot;size_bytes&quot;: 26931,
+        &quot;line_count_including_blank&quot;: 54
+      },
+      {
+        &quot;file&quot;: &quot;sites\\bunny-video.com\\v_GKXtqE3__2a1aaf5d77\\events_0001.jsonl&quot;,
+        &quot;read_status&quot;: &quot;READ&quot;,
+        &quot;size_bytes&quot;: 383320,
+        &quot;line_count_including_blank&quot;: 192
+      }
+    ],
+    &quot;parse_errors&quot;: []
+  },
+  &quot;analysis_items&quot;: [
+    {
+      &quot;item&quot;: &quot;원본 JSONL 파일 읽기&quot;,
+      &quot;status&quot;: &quot;COMPLETE&quot;,
+      &quot;files_found&quot;: 3,
+      &quot;files_read&quot;: 3,
+      &quot;events_parsed&quot;: 268,
+      &quot;bytes_read_from_files&quot;: 416288,
+      &quot;line_count_including_blank&quot;: 268
+    },
+    {
+      &quot;item&quot;: &quot;JSON 파싱&quot;,
+      &quot;status&quot;: &quot;COMPLETE&quot;,
+      &quot;errors&quot;: 0
+    },
+    {
+      &quot;item&quot;: &quot;이벤트 순서/중복 검증&quot;,
+      &quot;status&quot;: &quot;COMPLETE&quot;,
+      &quot;sequence_gaps&quot;: 0,
+      &quot;duplicate_sequence_values&quot;: 0,
+      &quot;events_without_sequence&quot;: 0
+    },
+    {
+      &quot;item&quot;: &quot;네트워크 요청·응답 상관관계&quot;,
+      &quot;status&quot;: &quot;PARTIAL&quot;,
+      &quot;requests&quot;: 29,
+      &quot;responses&quot;: 27
+    },
+    {
+      &quot;item&quot;: &quot;플레이어 및 Manifest 분석&quot;,
+      &quot;status&quot;: &quot;COMPLETE&quot;,
+      &quot;players&quot;: 1,
+      &quot;manifest_count&quot;: 1,
+      &quot;parsed_manifests&quot;: 1
+    },
+    {
+      &quot;item&quot;: &quot;실제 파일 바이트/무결성 검증&quot;,
+      &quot;status&quot;: &quot;NOT_PERFORMED&quot;,
+      &quot;reason&quot;: &quot;V19/V20 관찰 데이터에는 미디어 세그먼트 본문 및 완성 파일 바이트 검증이 포함되지 않음&quot;
+    },
+    {
+      &quot;item&quot;: &quot;실제 다운로드 실행&quot;,
+      &quot;status&quot;: &quot;NOT_PERFORMED&quot;,
+      &quot;reason&quot;: &quot;분석 단계에서는 다운로드 실행 여부를 검증하지 않음&quot;
+    }
+  ],
+  &quot;event_integrity&quot;: {
+    &quot;sequence_gaps&quot;: [],
+    &quot;duplicate_sequences&quot;: [],
+    &quot;events_without_sequence&quot;: 0
+  },
+  &quot;media_summary&quot;: {
+    &quot;category_counts&quot;: {
+      &quot;MEDIA_MANIFEST&quot;: 1,
+      &quot;SCRIPT&quot;: 1,
+      &quot;MEDIA_DATA&quot;: 1
+    },
+    &quot;direct_file_candidates&quot;: 0,
+    &quot;manifest_candidates&quot;: 1,
+    &quot;segment_candidates&quot;: 0,
+    &quot;media_data_candidates&quot;: 1,
+    &quot;actual_download_tests&quot;: 0,
+    &quot;video_file_details&quot;: [
+      {
+        &quot;title_or_page_title&quot;: &quot;쥬얼스타 캐치! 티니핑 2화&quot;,
+        &quot;file_name&quot;: &quot;c.html&quot;,
+        &quot;url&quot;: &quot;https://every9.poorcdn.com/v/e/850e8b9054dd33e5cb45e8256846fd98/c.html?token=b4c23f03a1e67642.MIU7sCqFPcQjVrY8_Fe0iDtykfU=&amp;expires=1798259282&amp;sid=my3x155hm91eudxzspn&quot;,
+        &quot;url_path&quot;: &quot;/v/e/850e8b9054dd33e5cb45e8256846fd98/c.html&quot;,
+        &quot;category&quot;: &quot;MEDIA_MANIFEST&quot;,
+        &quot;extension&quot;: &quot;.html&quot;,
+        &quot;content_type&quot;: &quot;application/vnd.apple.mpegurl&quot;,
+        &quot;codec&quot;: &quot;UNKNOWN&quot;,
+        &quot;resolution&quot;: &quot;UNKNOWN&quot;,
+        &quot;http_status&quot;: 200,
+        &quot;size_bytes&quot;: null,
+        &quot;size_evidence&quot;: &quot;NOT_OBSERVED&quot;,
+        &quot;player_id&quot;: &quot;player-844ad109d8637d57&quot;,
+        &quot;player_link_confidence&quot;: &quot;CONFIRMED&quot;,
+        &quot;download_candidate_status&quot;: &quot;MANIFEST_CANDIDATE&quot;,
+        &quot;download_confidence&quot;: &quot;PROBABLE&quot;,
+        &quot;actual_file_download_test&quot;: &quot;NOT_PERFORMED&quot;,
+        &quot;notes&quot;: [
+          &quot;Observed URL/metadata do not prove that a complete playable file was downloaded.&quot;
+        ]
+      },
+      {
+        &quot;title_or_page_title&quot;: &quot;쥬얼스타 캐치! 티니핑 2화&quot;,
+        &quot;file_name&quot;: &quot;BiTTn0wTxYgH4EIG.xml&quot;,
+        &quot;url&quot;: &quot;https://c9.maplepeak327.space/v/s/850e8b9054dd33e5cb45e8256846fd98/BiTTn0wTxYgH4EIG.xml&quot;,
+        &quot;url_path&quot;: &quot;/v/s/850e8b9054dd33e5cb45e8256846fd98/BiTTn0wTxYgH4EIG.xml&quot;,
+        &quot;category&quot;: &quot;MEDIA_DATA&quot;,
+        &quot;extension&quot;: &quot;.xml&quot;,
+        &quot;content_type&quot;: &quot;application/xml&quot;,
+        &quot;codec&quot;: &quot;UNKNOWN&quot;,
+        &quot;resolution&quot;: &quot;UNKNOWN&quot;,
+        &quot;http_status&quot;: 200,
+        &quot;size_bytes&quot;: &quot;2526160&quot;,
+        &quot;size_evidence&quot;: &quot;HTTP_CONTENT_LENGTH&quot;,
+        &quot;player_id&quot;: &quot;player-844ad109d8637d57&quot;,
+        &quot;player_link_confidence&quot;: &quot;CONFIRMED&quot;,
+        &quot;download_candidate_status&quot;: &quot;STRONG_DIRECT_CANDIDATE&quot;,
+        &quot;download_confidence&quot;: &quot;PROBABLE&quot;,
+        &quot;actual_file_download_test&quot;: &quot;NOT_PERFORMED&quot;,
+        &quot;notes&quot;: [
+          &quot;Observed URL/metadata do not prove that a complete playable file was downloaded.&quot;
+        ]
+      }
+    ]
+  },
+  &quot;issues_and_errors&quot;: [
+    {
+      &quot;severity&quot;: &quot;MEDIUM&quot;,
+      &quot;issue&quot;: &quot;REQUEST_WITHOUT_RESPONSE&quot;,
+      &quot;count&quot;: 2,
+      &quot;meaning&quot;: &quot;요청은 기록됐지만 응답이 연결되지 않음&quot;,
+      &quot;next_required&quot;: &quot;실패 이벤트, 타임아웃, 탭 종료 및 수집 경계 이벤트 대조&quot;
+    }
+  ],
+  &quot;site_protection_indicators&quot;: {
+    &quot;detected&quot;: false,
+    &quot;markers&quot;: [],
+    &quot;events&quot;: []
+  },
+  &quot;analysis_needed&quot;: [
+    {
+      &quot;priority&quot;: &quot;HIGH&quot;,
+      &quot;current_evidence&quot;: &quot;Manifest가 수집/파싱됨&quot;,
+      &quot;missing_or_uncertain&quot;: &quot;Manifest 선언 리소스 392개 중 미관측 383개; 응답 MIME은 바이트 서명 검증이 아님&quot;,
+      &quot;next_data_needed&quot;: [
+        &quot;선언된 하위 리소스 URL과 실제 네트워크 요청 대조&quot;,
+        &quot;각 리소스의 상태·MIME·Content-Length·Content-Range&quot;,
+        &quot;리다이렉트 및 요청 ID 연결 정보&quot;
+      ],
+      &quot;follow_on_checks&quot;: [
+        &quot;미관측 리소스가 수집 시간 범위 밖인지 확인&quot;,
+        &quot;세그먼트 순서와 플레이어/프레임 관계 확인&quot;,
+        &quot;초기화 세그먼트 및 변형 스트림 관계 확인&quot;
+      ]
+    },
+    {
+      &quot;priority&quot;: &quot;HIGH&quot;,
+      &quot;current_evidence&quot;: &quot;직접 파일형 MEDIA_FILE 후보가 관측되지 않음&quot;,
+      &quot;missing_or_uncertain&quot;: &quot;Manifest/세그먼트/확장자 없는 미디어 요청 형태일 수 있어 직접 파일명과 전체 크기 확정 불가&quot;,
+      &quot;next_data_needed&quot;: [
+        &quot;Manifest 하위 리소스 관측&quot;,
+        &quot;응답 MIME 및 길이/범위 정보&quot;,
+        &quot;플레이어 currentSrc와 네트워크 요청의 시간·프레임 연결&quot;
+      ],
+      &quot;follow_on_checks&quot;: [
+        &quot;개별 리소스가 영상 본체인지 보조 데이터인지 분류&quot;,
+        &quot;세그먼트 전체 집합과 총량 추정 가능 여부 검증&quot;
+      ]
+    }
+  ],
+  &quot;scope_notes&quot;: [
+    &quot;다운로드 후보 점수/HTTP 응답 성공은 완전한 파일 다운로드 성공을 의미하지 않음.&quot;,
+    &quot;Content-Length는 해당 응답의 크기이며 전체 영상 크기와 동일하다고 단정하지 않음.&quot;,
+    &quot;HLS/DASH 세그먼트 크기의 합은 미관측 세그먼트·중복·암호화·컨테이너 오버헤드 때문에 전체 영상 크기와 다를 수 있음.&quot;,
+    &quot;코덱·해상도·프레임레이트는 실제 미디어 바이트나 신뢰할 수 있는 메타데이터가 없으면 UNKNOWN으로 둠.&quot;,
+    &quot;GOOD 수집 품질은 기본 이벤트 무결성만 뜻하며 모든 미디어 경로의 관측 완전성을 보장하지 않음.&quot;
+  ]
+}</pre><h2>V23 다운로드 진단</h2><pre>{
+  &quot;schema_version&quot;: &quot;23.0&quot;,
+  &quot;media_candidate_count&quot;: 3,
+  &quot;items&quot;: [
+    {
+      &quot;request_id&quot;: &quot;req-00000014&quot;,
+      &quot;url&quot;: &quot;https://every9.poorcdn.com/v/e/850e8b9054dd33e5cb45e8256846fd98/c.html?token=b4c23f03a1e67642.MIU7sCqFPcQjVrY8_Fe0iDtykfU=&amp;expires=1798259282&amp;sid=my3x155hm91eudxzspn&quot;,
+      &quot;page_title&quot;: &quot;쥬얼스타 캐치! 티니핑 2화&quot;,
+      &quot;category&quot;: &quot;MEDIA_MANIFEST&quot;,
+      &quot;http_status&quot;: 200,
+      &quot;player_relation_confidence&quot;: &quot;CONFIRMED&quot;,
+      &quot;verdict&quot;: &quot;STREAM_CANDIDATE_VALIDATION_REQUIRED&quot;,
+      &quot;download_confirmed&quot;: false,
+      &quot;reasons&quot;: [
+        &quot;HLS/DASH 매니페스트 응답이 확인됨&quot;
+      ],
+      &quot;required_next_checks&quot;: [
+        &quot;매니페스트의 변형 스트림·세그먼트·초기화 세그먼트·자막 참조를 확인&quot;,
+        &quot;필요한 쿠키·헤더·토큰 및 만료 조건 확인&quot;,
+        &quot;모든 필수 세그먼트 접근과 재생/병합 가능성 검증&quot;
+      ],
+      &quot;important_limit&quot;: &quot;네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요.&quot;
+    },
+    {
+      &quot;request_id&quot;: &quot;req-00000020&quot;,
+      &quot;url&quot;: &quot;blob:https://bunny-video.com/dbe7f4ae-7f6e-4cb0-9b95-dd34a1046270&quot;,
+      &quot;page_title&quot;: &quot;쥬얼스타 캐치! 티니핑 2화&quot;,
+      &quot;category&quot;: &quot;SCRIPT&quot;,
+      &quot;http_status&quot;: 200,
+      &quot;player_relation_confidence&quot;: &quot;CONFIRMED&quot;,
+      &quot;verdict&quot;: &quot;BLOB_SOURCE_UNRESOLVED&quot;,
+      &quot;download_confirmed&quot;: false,
+      &quot;reasons&quot;: [
+        &quot;Blob URL은 브라우저 내부 참조이며 원본 네트워크 미디어 주소를 대신하지 않음&quot;
+      ],
+      &quot;required_next_checks&quot;: [
+        &quot;동일 페이지·프레임·재생 시간대의 HLS/DASH/MP4 요청과 연결&quot;,
+        &quot;MediaSource/SourceBuffer 및 세그먼트 관계 확인&quot;
+      ],
+      &quot;important_limit&quot;: &quot;네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요.&quot;
+    },
+    {
+      &quot;request_id&quot;: &quot;req-00000021&quot;,
+      &quot;url&quot;: &quot;https://c9.maplepeak327.space/v/s/850e8b9054dd33e5cb45e8256846fd98/BiTTn0wTxYgH4EIG.xml&quot;,
+      &quot;page_title&quot;: &quot;쥬얼스타 캐치! 티니핑 2화&quot;,
+      &quot;category&quot;: &quot;MEDIA_DATA&quot;,
+      &quot;http_status&quot;: 200,
+      &quot;player_relation_confidence&quot;: &quot;CONFIRMED&quot;,
+      &quot;verdict&quot;: &quot;MEDIA_DATA_PARTIAL_OR_DIRECT_CANDIDATE&quot;,
+      &quot;download_confirmed&quot;: false,
+      &quot;reasons&quot;: [
+        &quot;미디어 데이터 또는 세그먼트 후보는 있으나 완전한 파일 확보 증거가 아님&quot;
+      ],
+      &quot;required_next_checks&quot;: [
+        &quot;해당 요청이 본 영상 플레이어와 연결되는지 확인&quot;,
+        &quot;Content-Range·전체 크기·세그먼트 순서 및 누락 여부 확인&quot;,
+        &quot;인증·요청 헤더·만료 조건을 확인하고 전체 콘텐츠 검증&quot;
+      ],
+      &quot;important_limit&quot;: &quot;네트워크 관측만으로 실제 다운로드 성공을 확정하지 않음. 별도 실제 파일 검증이 필요.&quot;
+    }
+  ],
+  &quot;overall_rule&quot;: &quot;실제 다운로드 테스트와 파일 무결성/재생 검증 전에는 다운로드 성공으로 판정하지 않음.&quot;
+}</pre><h2>V23 썸네일 분석</h2><pre>{
+  &quot;count&quot;: 6,
+  &quot;items&quot;: [
+    {
+      &quot;page_id&quot;: &quot;page-00001&quot;,
+      &quot;frame_id&quot;: &quot;frame-000001&quot;,
+      &quot;page_url&quot;: &quot;https://bunny-video.com/v/GKXtqE3?t=1798258936&amp;sig=2f71f4d0766b6582591a9152a5dd5a52&quot;,
+      &quot;frame_url&quot;: &quot;https://bunny-video.com/v/GKXtqE3?t=1798258936&amp;sig=2f71f4d0766b6582591a9152a5dd5a52&quot;,
+      &quot;player_id&quot;: null,
+      &quot;role&quot;: &quot;IMAGE_UNKNOWN&quot;,
+      &quot;index&quot;: 0,
+      &quot;tag&quot;: &quot;img&quot;,
+      &quot;src&quot;: null,
+      &quot;alt&quot;: null,
+      &quot;title&quot;: null,
+      &quot;width&quot;: 86,
+      &quot;height&quot;: 50,
+      &quot;rect&quot;: {
+        &quot;x&quot;: 1120,
+        &quot;y&quot;: 727,
+        &quot;width&quot;: 86,
+        &quot;height&quot;: 50
+      },
+      &quot;context&quot;: [
+        &quot; tvp-next-thumb&quot;,
+        &quot; tvp-next-body&quot;,
+        &quot; tvp-next&quot;,
+        &quot;tvp tvp&quot;,
+        &quot; &quot;
+      ],
+      &quot;thumbnail_role_hint&quot;: &quot;IMAGE_UNKNOWN&quot;,
+      &quot;evidence&quot;: &quot;DOM_IMAGE_OR_PICTURE_SOURCE&quot;,
+      &quot;capture_status&quot;: &quot;REFERENCE_OBSERVED_NOT_DOWNLOADED&quot;
+    },
+    {
+      &quot;page_id&quot;: &quot;page-00002&quot;,
+      &quot;frame_id&quot;: &quot;frame-000002&quot;,
+      &quot;page_url&quot;: &quot;https://av19c.com/dg.html?t=a&amp;v=3&amp;r=%2Fkorea%2F112095&quot;,
+      &quot;frame_url&quot;: &quot;https://av19c.com/dg.html?t=a&amp;v=3&amp;r=%2Fkorea%2F112095&quot;,
+      &quot;player_id&quot;: null,
+      &quot;role&quot;: &quot;IMAGE_UNKNOWN&quot;,
+      &quot;index&quot;: 0,
+      &quot;tag&quot;: &quot;img&quot;,
+      &quot;src&quot;: &quot;https://av19c.com/images/icon1.png&quot;,
+      &quot;alt&quot;: &quot;AV19&quot;,
+      &quot;title&quot;: null,
+      &quot;width&quot;: 200,
+      &quot;height&quot;: 54,
+      &quot;rect&quot;: {
+        &quot;x&quot;: 33,
+        &quot;y&quot;: 29,
+        &quot;width&quot;: 104,
+        &quot;height&quot;: 28
+      },
+      &quot;context&quot;: [
+        &quot; &quot;,
+        &quot; brand&quot;,
+        &quot; &quot;,
+        &quot; &quot;
+      ],
+      &quot;thumbnail_role_hint&quot;: &quot;IMAGE_UNKNOWN&quot;,
+      &quot;evidence&quot;: &quot;DOM_IMAGE_OR_PICTURE_SOURCE&quot;,
+      &quot;capture_status&quot;: &quot;REFERENCE_OBSERVED_NOT_DOWNLOADED&quot;
+    },
+    {
+      &quot;page_id&quot;: &quot;page-00001&quot;,
+      &quot;frame_id&quot;: &quot;frame-000001&quot;,
+      &quot;page_url&quot;: &quot;https://bunny-video.com/v/GKXtqE3?t=1798258936&amp;sig=2f71f4d0766b6582591a9152a5dd5a52&quot;,
+      &quot;frame_url&quot;: &quot;https://bunny-video.com/v/GKXtqE3?t=1798258936&amp;sig=2f71f4d0766b6582591a9152a5dd5a52&quot;,
+      &quot;player_id&quot;: null,
+      &quot;role&quot;: &quot;AD_IMAGE&quot;,
+      &quot;index&quot;: 0,
+      &quot;tag&quot;: &quot;img&quot;,
+      &quot;src&quot;: null,
+      &quot;alt&quot;: null,
+      &quot;title&quot;: null,
+      &quot;width&quot;: 86,
+      &quot;height&quot;: 50,
+      &quot;rect&quot;: {
+        &quot;x&quot;: 1120,
+        &quot;y&quot;: 727,
+        &quot;width&quot;: 86,
+        &quot;height&quot;: 50
+      },
+      &quot;context&quot;: [
+        &quot; tvp-next-thumb&quot;,
+        &quot; tvp-next-body&quot;,
+        &quot; tvp-next&quot;,
+        &quot;tvp tvp is-loading&quot;,
+        &quot; &quot;
+      ],
+      &quot;thumbnail_role_hint&quot;: &quot;AD_IMAGE&quot;,
+      &quot;evidence&quot;: &quot;DOM_IMAGE_OR_PICTURE_SOURCE&quot;,
+      &quot;capture_status&quot;: &quot;REFERENCE_OBSERVED_NOT_DOWNLOADED&quot;
+    },
+    {
+      &quot;page_id&quot;: &quot;page-00001&quot;,
+      &quot;page_url&quot;: &quot;https://bunny-video.com/v/GKXtqE3?t=1798258936&amp;sig=2f71f4d0766b6582591a9152a5dd5a52&quot;,
+      &quot;frame_url&quot;: &quot;https://bunny-video.com/v/GKXtqE3?t=1798258936&amp;sig=2f71f4d0766b6582591a9152a5dd5a52&quot;,
+      &quot;role&quot;: &quot;SEEK_PREVIEW_CANDIDATE&quot;,
+      &quot;src&quot;: &quot;https://every9.poorcdn.com/v/e/850e8b9054dd33e5cb45e8256846fd98/thumb.png&quot;,
+      &quot;content_type&quot;: &quot;&quot;,
+      &quot;status&quot;: 304,
+      &quot;size_bytes&quot;: null,
+      &quot;evidence&quot;: &quot;NETWORK_RESOURCE&quot;,
+      &quot;capture_status&quot;: &quot;REQUEST_OBSERVED_BODY_NOT_CAPTURED&quot;
+    },
+    {
+      &quot;page_id&quot;: &quot;page-00001&quot;,
+      &quot;page_url&quot;: &quot;https://bunny-video.com/v/GKXtqE3?t=1798258936&amp;sig=2f71f4d0766b6582591a9152a5dd5a52&quot;,
+      &quot;frame_url&quot;: &quot;https://bunny-video.com/v/GKXtqE3?t=1798258936&amp;sig=2f71f4d0766b6582591a9152a5dd5a52&quot;,
+      &quot;role&quot;: &quot;IMAGE_UNKNOWN&quot;,
+      &quot;src&quot;: &quot;https://c9.maplepeak327.space/v/s/850e8b9054dd33e5cb45e8256846fd98/WyaKLImggXru14nv.svg&quot;,
+      &quot;content_type&quot;: &quot;image/svg+xml&quot;,
+      &quot;status&quot;: 200,
+      &quot;size_bytes&quot;: &quot;2747440&quot;,
+      &quot;evidence&quot;: &quot;NETWORK_RESOURCE&quot;,
+      &quot;capture_status&quot;: &quot;REQUEST_OBSERVED_BODY_NOT_CAPTURED&quot;
+    },
+    {
+      &quot;page_id&quot;: &quot;page-00001&quot;,
+      &quot;page_url&quot;: &quot;https://bunny-video.com/v/GKXtqE3?t=1798258936&amp;sig=2f71f4d0766b6582591a9152a5dd5a52&quot;,
+      &quot;frame_url&quot;: &quot;https://bunny-video.com/v/GKXtqE3?t=1798258936&amp;sig=2f71f4d0766b6582591a9152a5dd5a52&quot;,
+      &quot;role&quot;: &quot;AD_IMAGE_CANDIDATE&quot;,
+      &quot;src&quot;: &quot;https://c9.jadeshore476.space/v/s/850e8b9054dd33e5cb45e8256846fd98/PzQFan4KGpzc9NmG.webp&quot;,
+      &quot;content_type&quot;: &quot;image/webp&quot;,
+      &quot;status&quot;: 200,
+      &quot;size_bytes&quot;: &quot;1931904&quot;,
+      &quot;evidence&quot;: &quot;NETWORK_RESOURCE&quot;,
+      &quot;capture_status&quot;: &quot;REQUEST_OBSERVED_BODY_NOT_CAPTURED&quot;
+    }
+  ],
+  &quot;webvtt_cue_count&quot;: 0,
+  &quot;webvtt_cues&quot;: [],
+  &quot;note&quot;: &quot;V22 observes DOM image/track references, parses captured WebVTT cue time ranges and xywh sprite coordinates, and records image network metadata. Image bytes/crops are not downloaded by the collector.&quot;
+}</pre><h2>V23 탭/광고 흐름</h2><pre>{
+  &quot;tabs&quot;: [
+    {
+      &quot;page_id&quot;: &quot;page-00001&quot;,
+      &quot;page_url&quot;: &quot;https://bunny-video.com/v/GKXtqE3?t=1798258936&amp;sig=2f71f4d0766b6582591a9152a5dd5a52&quot;,
+      &quot;opener_page_id&quot;: null,
+      &quot;created&quot;: false,
+      &quot;closed&quot;: false,
+      &quot;focus_states&quot;: [
+        true
+      ],
+      &quot;visibility_states&quot;: [
+        &quot;visible&quot;
+      ]
+    },
+    {
+      &quot;page_id&quot;: &quot;page-00002&quot;,
+      &quot;page_url&quot;: &quot;https://av19c.com/dg.html?t=a&amp;v=3&amp;r=%2Fkorea%2F112095&quot;,
+      &quot;opener_page_id&quot;: null,
+      &quot;created&quot;: false,
+      &quot;closed&quot;: false,
+      &quot;focus_states&quot;: [
+        true
+      ],
+      &quot;visibility_states&quot;: [
+        &quot;visible&quot;
+      ]
+    }
+  ],
+  &quot;events&quot;: [
+    {
+      &quot;sequence&quot;: 61,
+      &quot;timestamp&quot;: &quot;2026-12-26T04:24:49.055034+00:00&quot;,
+      &quot;event_type&quot;: &quot;PAGE_DOMCONTENTLOADED&quot;,
+      &quot;data&quot;: {
+        &quot;page_id&quot;: &quot;page-00001&quot;,
+        &quot;page_url&quot;: &quot;https://bunny-video.com/v/GKXtqE3?t=1798258936&amp;sig=2f71f4d0766b6582591a9152a5dd5a52&quot;,
+        &quot;title&quot;: &quot;쥬얼스타 캐치! 티니핑 2화&quot;,
+        &quot;page_title&quot;: &quot;쥬얼스타 캐치! 티니핑 2화&quot;,
+        &quot;opener_page_id&quot;: null,
+        &quot;opener_url&quot;: null
+      }
+    },
+    {
+      &quot;sequence&quot;: 73,
+      &quot;timestamp&quot;: &quot;2026-12-26T04:24:49.059112+00:00&quot;,
+      &quot;event_type&quot;: &quot;PAGE_LOAD&quot;,
+      &quot;data&quot;: {
+        &quot;page_id&quot;: &quot;page-00001&quot;,
+        &quot;page_url&quot;: &quot;https://bunny-video.com/v/GKXtqE3?t=1798258936&amp;sig=2f71f4d0766b6582591a9152a5dd5a52&quot;,
+        &quot;title&quot;: &quot;쥬얼스타 캐치! 티니핑 2화&quot;,
+        &quot;page_title&quot;: &quot;쥬얼스타 캐치! 티니핑 2화&quot;,
+        &quot;opener_page_id&quot;: null,
+        &quot;opener_url&quot;: null
+      }
+    }
+  ]
+}</pre><h2>V23 플레이어 내부 광고</h2><pre>{
+  &quot;count&quot;: 0,
+  &quot;items&quot;: [],
+  &quot;status&quot;: &quot;SKIPPED_MAIN_VIDEO_IDENTIFIED&quot;,
+  &quot;note&quot;: &quot;플레이어와 연결된 본 영상 후보가 확인되어 추가 광고 영상 분류를 생략함. 원본 광고/탭 이벤트는 JSONL에 그대로 보존됨.&quot;
+}</pre></body>
+</html>

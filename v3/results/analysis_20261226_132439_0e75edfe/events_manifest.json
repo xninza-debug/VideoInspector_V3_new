@@ -1,0 +1,81 @@
+{
+  "session_id": "0e75edfecf1d46f2afadfb305674930d",
+  "lossless_raw_events": true,
+  "aggregation_or_drop_in_raw_stream": false,
+  "chunking_enabled": true,
+  "max_bytes": 614400,
+  "max_events": 0,
+  "chunk_size_policy": "614400 byte limit; max_events disabled by default",
+  "total_chunks": 1,
+  "total_events": 268,
+  "root_event_count": 22,
+  "page_attributed_event_count": 246,
+  "root_stream_contains_page_event_copies": false,
+  "site_page_event_files": {
+    "bunny-video.com": {
+      "v_GKXtqE3__2a1aaf5d77": [
+        "sites\\bunny-video.com\\v_GKXtqE3__2a1aaf5d77\\events_0001.jsonl"
+      ]
+    },
+    "av19c.com": {
+      "dg.html__b7e7cc74f6": [
+        "sites\\av19c.com\\dg.html__b7e7cc74f6\\events_0001.jsonl"
+      ]
+    }
+  },
+  "site_page_event_chunks": {
+    "bunny-video.com": {
+      "v_GKXtqE3__2a1aaf5d77": {
+        "page_url": "https://bunny-video.com/v/GKXtqE3?t=1798258936&sig=2f71f4d0766b6582591a9152a5dd5a52",
+        "chunks": [
+          "sites\\bunny-video.com\\v_GKXtqE3__2a1aaf5d77\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\bunny-video.com\\v_GKXtqE3__2a1aaf5d77\\events_0001.jsonl",
+            "first_sequence": 2,
+            "last_sequence": 261,
+            "event_count": 192,
+            "bytes": 383128
+          }
+        ],
+        "total_events": 192,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      }
+    },
+    "av19c.com": {
+      "dg.html__b7e7cc74f6": {
+        "page_url": "https://av19c.com/dg.html?t=a&v=3&r=%2Fkorea%2F112095",
+        "chunks": [
+          "sites\\av19c.com\\dg.html__b7e7cc74f6\\events_0001.jsonl"
+        ],
+        "chunk_details": [
+          {
+            "file": "sites\\av19c.com\\dg.html__b7e7cc74f6\\events_0001.jsonl",
+            "first_sequence": 3,
+            "last_sequence": 262,
+            "event_count": 54,
+            "bytes": 26877
+          }
+        ],
+        "total_events": 54,
+        "total_chunks": 1,
+        "max_bytes": 614400,
+        "max_events": 0
+      }
+    }
+  },
+  "chunks": [
+    {
+      "file": "events_0001.jsonl",
+      "first_sequence": 1,
+      "last_sequence": 268,
+      "event_count": 22,
+      "bytes": 6015
+    }
+  ],
+  "storage_close_errors": [],
+  "storage_close_verified": true
+}

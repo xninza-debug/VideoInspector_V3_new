@@ -1,0 +1,56 @@
+{
+  "schema": "VideoInspector V3 candidate pipeline audit v1",
+  "session": "analysis_20261226_131658_2337b1a6",
+  "created_at_utc": "2026-12-26T04:36:58.189669+00:00",
+  "analysis_objects_with_url": 0,
+  "analysis_objects_passing_candidate_rule": 0,
+  "downloader_candidates_after_source_merge": 0,
+  "analysis_available": true,
+  "raw_recovered_candidates": 0,
+  "raw_event_count": 80,
+  "raw_event_types": {
+    "SESSION_START": 1,
+    "BROWSER_CONNECTED": 1,
+    "SEPARATE_TAB_ANALYSIS_CONFIG": 1,
+    "SESSION_STOP_REQUESTED": 1,
+    "BROWSER_DETACH": 1,
+    "COLLECTOR_SHUTDOWN_STARTED": 1,
+    "COLLECTOR_SHUTDOWN_COMPLETE": 1,
+    "SESSION_END": 1,
+    "DATA_FLUSH_STARTED": 1,
+    "PLAYER_FRAME_NAVIGATION_SKIPPED": 2,
+    "FRAME_NAVIGATED": 1,
+    "NETWORK_REQUEST_FINISHED": 3,
+    "PAGE_DOMCONTENTLOADED": 1,
+    "NETWORK_REQUEST": 15,
+    "NETWORK_RESPONSE": 15,
+    "PAGE_FOCUS_CHANGED": 2,
+    "PLAYER_OBSERVATION": 4,
+    "PLAYER_STATE": 20,
+    "PAGE_LOAD": 1,
+    "PAGE_ATTACHED": 1,
+    "FRAME_SEEN": 2,
+    "PAGE_VISIBILITY_OBSERVED": 1,
+    "PAGE_FOCUS_OBSERVED": 1,
+    "FRAME_DETACHED": 2
+  },
+  "media_signal_counts": {},
+  "pipeline_stage_counts": {
+    "network_request_events": 19,
+    "network_response_events": 15,
+    "browser_media_resource_events": 24,
+    "extensionless_media_url_events": 24
+  },
+  "page_site_event_counts": {
+    "av19c.com": 71
+  },
+  "candidate_stage_status": {
+    "network_observation": "OBSERVED",
+    "media_classification": "OBSERVED",
+    "candidate_extraction": "NO_ANALYSIS_OBJECT_PASSED",
+    "downloader_queue": "EMPTY"
+  },
+  "not_available_reason": "다운로드 후보 없음",
+  "examples": [],
+  "interpretation": "이 감사는 분석 결과에서 후보 추출 규칙이 통과/탈락한 흔적을 보여줍니다. RAW 이벤트에 미디어 본문이 저장되었다는 뜻은 아닙니다."
+}

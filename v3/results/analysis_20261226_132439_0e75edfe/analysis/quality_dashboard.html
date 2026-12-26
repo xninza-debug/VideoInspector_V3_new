@@ -1,0 +1,393 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><style>body{font-family:Arial,sans-serif;max-width:1400px;margin:28px auto;padding:0 18px;line-height:1.5}nav a{margin-right:18px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #bbb;padding:8px;text-align:left;vertical-align:top}.review{color:#9a5700}.pass{color:#16723b}.card{display:inline-block;padding:12px;margin:5px;border:1px solid #bbb;min-width:140px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f5f5f5;padding:12px}</style><body><nav><a href="quality_dashboard.html">전체 현황</a><a href="quality_verification.html">기능 검증</a><a href="quality_improvements.html">보완 과제</a><a href="separate_tab_analysis.html">독립 탭/회차 분석</a><a href="request_context_audit.html">요청 맥락 진단</a><a href="download_failure_analysis.html">다운로드 실패 분석</a><a href="report.html">기존 분석</a></nav><h1>V43 전체 현황</h1><div class="card"><b>이벤트</b><br>268</div><div class="card"><b>미디어 후보</b><br>3</div><div class="card"><b>검증 항목</b><br>17</div><div class="card"><b>검토 필요</b><br>2</div><div class="card"><b>보완 과제</b><br>3</div><h2>분석 분포</h2><pre>{
+  &quot;category&quot;: {
+    &quot;MEDIA_MANIFEST&quot;: 1,
+    &quot;SCRIPT&quot;: 1,
+    &quot;MEDIA_DATA&quot;: 1
+  },
+  &quot;protection&quot;: {
+    &quot;NOT_ATTACHED&quot;: 3
+  }
+}</pre><h2>다운로드 배치 처리 현황</h2><p>사용자 제외(SKIPPED_BY_USER)는 실패가 아닌 의도적 제외로 분리합니다.</p><pre>{
+  &quot;batches&quot;: [
+    {
+      &quot;path&quot;: &quot;G:\\VideoInspector_V3_V59\\downloads\\_batches\\download_batch_261226_132602_01.json&quot;,
+      &quot;batch_number&quot;: 1,
+      &quot;candidate_count&quot;: 4,
+      &quot;excluded_by_user_count&quot;: 0,
+      &quot;success_count&quot;: 0,
+      &quot;other_or_failed_count&quot;: 4,
+      &quot;items&quot;: [
+        {
+          &quot;site&quot;: &quot;bunny-video.com&quot;,
+          &quot;page_title&quot;: &quot;쥬얼스타 캐치! 티니핑 2화&quot;,
+          &quot;page_url&quot;: &quot;https://bunny-video.com/v/GKXtqE3?t=1798258936&amp;sig=2f71f4d0766b6582591a9152a5dd5a52&quot;,
+          &quot;media_host&quot;: &quot;every9.poorcdn.com&quot;,
+          &quot;media_url&quot;: &quot;https://every9.poorcdn.com/v/e/850e8b9054dd33e5cb45e8256846fd98/c.html?token=b4c23f03a1e67642.MIU7sCqFPcQjVrY8_Fe0iDtykfU=&amp;expires=1798259282&amp;sid=my3x155hm91eudxzspn&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261226_132439_0e75edfe&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261226_132439_0e75edfe&quot;
+          ],
+          &quot;status&quot;: &quot;AES128_KEY_RESPONSE_INVALID&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;KeyResponseError: AES-128 key response is not a valid 16-byte key (received 1508 bytes; TEXT_OR_ERROR_DOCUMENT; KEY_RESPONSE_JSON_NOT_A_KEY)&quot;
+        },
+        {
+          &quot;site&quot;: &quot;av19c.com&quot;,
+          &quot;page_title&quot;: &quot;영상 후보 2&quot;,
+          &quot;page_url&quot;: &quot;https://av19c.com/korea/112095&quot;,
+          &quot;media_host&quot;: &quot;k.vdnext.com&quot;,
+          &quot;media_url&quot;: &quot;https://k.vdnext.com/cast2/d809c7a7ea554e8a780e4f51bfd6e310/v.html?tok=nrJ12fJDwKgoHPnr2-NbLg&amp;exp=1798258897&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261226_131628_7373b87a&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261226_131628_7373b87a&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_BLOCKED&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 403: Forbidden&quot;
+        },
+        {
+          &quot;site&quot;: &quot;tvmon1.com&quot;,
+          &quot;page_title&quot;: &quot;쥬얼스타 캐치! 티니핑 6화 다시보기 - 티비몬&quot;,
+          &quot;page_url&quot;: &quot;https://tvmon1.com/animation/10908/406800859&quot;,
+          &quot;media_host&quot;: &quot;every9.poorcdn.com&quot;,
+          &quot;media_url&quot;: &quot;https://every9.poorcdn.com/v/e/850e8b9054dd33e5cb45e8256846fd98/c.html?token=e8cfc0f845e44c32.yhQpcJPTXwWdZDwPiYZgfxEIgSM=&amp;expires=1798259179&amp;sid=my3wyxwcsrkfosior2&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_tvmon_20261226_132255_694973f9&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_tvmon_20261226_132255_694973f9&quot;
+          ],
+          &quot;status&quot;: &quot;AES128_KEY_RESPONSE_INVALID&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;KeyResponseError: AES-128 key response is not a valid 16-byte key (received 1508 bytes; TEXT_OR_ERROR_DOCUMENT; KEY_RESPONSE_JSON_NOT_A_KEY)&quot;
+        },
+        {
+          &quot;site&quot;: &quot;tvmon1.com&quot;,
+          &quot;page_title&quot;: &quot;쥬얼스타 캐치! 티니핑 6화 다시보기 - 티비몬&quot;,
+          &quot;page_url&quot;: &quot;https://tvmon1.com/animation/10908/406800859&quot;,
+          &quot;media_host&quot;: &quot;every9.poorcdn.com&quot;,
+          &quot;media_url&quot;: &quot;https://every9.poorcdn.com/v/e/850e8b9054dd33e5cb45e8256846fd98/c.html?token=0f8fcc2e149cb7e9.07hGz7m6wfL2cSHBurKrAix-lBg=&amp;expires=1798259189&amp;sid=my3wz5aa5yc0ukeqaqe&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_tvmon_20261226_132255_694973f9&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_tvmon_20261226_132255_694973f9&quot;
+          ],
+          &quot;status&quot;: &quot;AES128_KEY_RESPONSE_INVALID&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;KeyResponseError: AES-128 key response is not a valid 16-byte key (received 1508 bytes; TEXT_OR_ERROR_DOCUMENT; KEY_RESPONSE_JSON_NOT_A_KEY)&quot;
+        }
+      ]
+    },
+    {
+      &quot;path&quot;: &quot;G:\\VideoInspector_V3_V59\\downloads\\_batches\\download_batch_261226_132801_01.json&quot;,
+      &quot;batch_number&quot;: 1,
+      &quot;candidate_count&quot;: 7,
+      &quot;excluded_by_user_count&quot;: 0,
+      &quot;success_count&quot;: 0,
+      &quot;other_or_failed_count&quot;: 7,
+      &quot;items&quot;: [
+        {
+          &quot;site&quot;: &quot;bunny-video.com&quot;,
+          &quot;page_title&quot;: &quot;쥬얼스타 캐치! 티니핑 2화&quot;,
+          &quot;page_url&quot;: &quot;https://bunny-video.com/v/GKXtqE3?t=1798258936&amp;sig=2f71f4d0766b6582591a9152a5dd5a52&quot;,
+          &quot;media_host&quot;: &quot;every9.poorcdn.com&quot;,
+          &quot;media_url&quot;: &quot;https://every9.poorcdn.com/v/e/850e8b9054dd33e5cb45e8256846fd98/c.html?token=b4c23f03a1e67642.MIU7sCqFPcQjVrY8_Fe0iDtykfU=&amp;expires=1798259282&amp;sid=my3x155hm91eudxzspn&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261226_132439_0e75edfe&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261226_132439_0e75edfe&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_BLOCKED&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 403: Forbidden&quot;
+        },
+        {
+          &quot;site&quot;: &quot;av19c.com&quot;,
+          &quot;page_title&quot;: &quot;영상 후보 2&quot;,
+          &quot;page_url&quot;: &quot;https://av19c.com/korea/112095&quot;,
+          &quot;media_host&quot;: &quot;k.vdnext.com&quot;,
+          &quot;media_url&quot;: &quot;https://k.vdnext.com/cast2/d809c7a7ea554e8a780e4f51bfd6e310/v.html?tok=nrJ12fJDwKgoHPnr2-NbLg&amp;exp=1798258897&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261226_131628_7373b87a&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261226_131628_7373b87a&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_BLOCKED&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 403: Forbidden&quot;
+        },
+        {
+          &quot;site&quot;: &quot;bunny-video.com&quot;,
+          &quot;page_title&quot;: &quot;쥬얼스타 캐치! 티니핑 2화&quot;,
+          &quot;page_url&quot;: &quot;https://bunny-video.com/v/GKXtqE3?t=1798258936&amp;sig=2f71f4d0766b6582591a9152a5dd5a52&quot;,
+          &quot;media_host&quot;: &quot;every9.poorcdn.com&quot;,
+          &quot;media_url&quot;: &quot;https://every9.poorcdn.com/v/e/850e8b9054dd33e5cb45e8256846fd98/c.html?token=c3056edee1f377e1.Lw_j8EDFxuxT5kwqFBAccc4sB5A=&amp;expires=1798259380&amp;sid=my3x397fi9yorsu4sas&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_tvmon_20261226_132616_826356fd&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_tvmon_20261226_132616_826356fd&quot;
+          ],
+          &quot;status&quot;: &quot;AES128_KEY_RESPONSE_INVALID&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;KeyResponseError: AES-128 key response is not a valid 16-byte key (received 1508 bytes; TEXT_OR_ERROR_DOCUMENT; KEY_RESPONSE_JSON_NOT_A_KEY)&quot;
+        },
+        {
+          &quot;site&quot;: &quot;bunny-video.com&quot;,
+          &quot;page_title&quot;: &quot;쥬얼스타 캐치! 티니핑 2화&quot;,
+          &quot;page_url&quot;: &quot;https://bunny-video.com/v/GKXtqE3?t=1798258936&amp;sig=2f71f4d0766b6582591a9152a5dd5a52&quot;,
+          &quot;media_host&quot;: &quot;every9.poorcdn.com&quot;,
+          &quot;media_url&quot;: &quot;https://every9.poorcdn.com/v/e/850e8b9054dd33e5cb45e8256846fd98/c.html?token=6dd61817c748dff7.PsyJWKZFWwJY684FlT4orhpfijU=&amp;expires=1798259400&amp;sid=my3x3od3dsogf9qwpod&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_tvmon_20261226_132616_826356fd&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_tvmon_20261226_132616_826356fd&quot;
+          ],
+          &quot;status&quot;: &quot;AES128_KEY_RESPONSE_INVALID&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;KeyResponseError: AES-128 key response is not a valid 16-byte key (received 1508 bytes; TEXT_OR_ERROR_DOCUMENT; KEY_RESPONSE_JSON_NOT_A_KEY)&quot;
+        },
+        {
+          &quot;site&quot;: &quot;tvmon1.com&quot;,
+          &quot;page_title&quot;: &quot;쥬얼스타 캐치! 티니핑 6화 다시보기 - 티비몬&quot;,
+          &quot;page_url&quot;: &quot;https://tvmon1.com/animation/10908/406800859&quot;,
+          &quot;media_host&quot;: &quot;every9.poorcdn.com&quot;,
+          &quot;media_url&quot;: &quot;https://every9.poorcdn.com/v/e/850e8b9054dd33e5cb45e8256846fd98/c.html?token=e8cfc0f845e44c32.yhQpcJPTXwWdZDwPiYZgfxEIgSM=&amp;expires=1798259179&amp;sid=my3wyxwcsrkfosior2&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_tvmon_20261226_132255_694973f9&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_tvmon_20261226_132255_694973f9&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_BLOCKED&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 403: Forbidden&quot;
+        },
+        {
+          &quot;site&quot;: &quot;tvmon1.com&quot;,
+          &quot;page_title&quot;: &quot;쥬얼스타 캐치! 티니핑 6화 다시보기 - 티비몬&quot;,
+          &quot;page_url&quot;: &quot;https://tvmon1.com/animation/10908/406800859&quot;,
+          &quot;media_host&quot;: &quot;every9.poorcdn.com&quot;,
+          &quot;media_url&quot;: &quot;https://every9.poorcdn.com/v/e/850e8b9054dd33e5cb45e8256846fd98/c.html?token=0f8fcc2e149cb7e9.07hGz7m6wfL2cSHBurKrAix-lBg=&amp;expires=1798259189&amp;sid=my3wz5aa5yc0ukeqaqe&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_tvmon_20261226_132255_694973f9&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_tvmon_20261226_132255_694973f9&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_BLOCKED&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 403: Forbidden&quot;
+        },
+        {
+          &quot;site&quot;: &quot;bunny-video.com&quot;,
+          &quot;page_title&quot;: &quot;쥬얼스타 캐치! 티니핑 2화&quot;,
+          &quot;page_url&quot;: &quot;https://bunny-video.com/v/GKXtqE3?t=1798258936&amp;sig=2f71f4d0766b6582591a9152a5dd5a52&quot;,
+          &quot;media_host&quot;: &quot;every9.poorcdn.com&quot;,
+          &quot;media_url&quot;: &quot;https://every9.poorcdn.com/v/e/850e8b9054dd33e5cb45e8256846fd98/c.html?token=c593c72d79b49978.9BIXcvs9L3BqsMT_OWAeLq_F9WA=&amp;expires=1798259402&amp;sid=my3x3pt4fofnetqa2v&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_tvmon_20261226_132616_826356fd&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_tvmon_20261226_132616_826356fd&quot;
+          ],
+          &quot;status&quot;: &quot;AES128_KEY_RESPONSE_INVALID&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;KeyResponseError: AES-128 key response is not a valid 16-byte key (received 1508 bytes; TEXT_OR_ERROR_DOCUMENT; KEY_RESPONSE_JSON_NOT_A_KEY)&quot;
+        }
+      ]
+    },
+    {
+      &quot;path&quot;: &quot;G:\\VideoInspector_V3_V59\\downloads\\_batches\\download_batch_261226_133756_01.json&quot;,
+      &quot;batch_number&quot;: 1,
+      &quot;candidate_count&quot;: 10,
+      &quot;excluded_by_user_count&quot;: 2,
+      &quot;success_count&quot;: 0,
+      &quot;other_or_failed_count&quot;: 10,
+      &quot;items&quot;: [
+        {
+          &quot;site&quot;: &quot;mimitv22.com&quot;,
+          &quot;page_title&quot;: &quot;시운지 가의 아이들 - 무료 영화 드라마 예능 애니 OTT 다시보기 사이트 | 미미티비 - 티비 다시보기, 영화 다시보기, 드라마 다시보기&quot;,
+          &quot;page_url&quot;: &quot;https://mimitv22.com/shplay.php?id=50151&quot;,
+          &quot;media_host&quot;: &quot;wiselife.blog&quot;,
+          &quot;media_url&quot;: &quot;https://wiselife.blog/hls/6a3cce4b8f1521acc9f36949.m3u8?t=6b2f42e3&amp;n=Xf5hULj5zzldi6dU3tpLyxr1Nkc31VPm&amp;s=73f8712410b9429fe559c05d1cebda17&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261226_133004_d16ebd15&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261226_133004_d16ebd15&quot;
+          ],
+          &quot;status&quot;: &quot;SKIPPED_BY_USER&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;사용자가 선택 메뉴에서 제외한 후보&quot;
+        },
+        {
+          &quot;site&quot;: &quot;mimitv22.com&quot;,
+          &quot;page_title&quot;: &quot;시운지 가의 아이들 - 무료 영화 드라마 예능 애니 OTT 다시보기 사이트 | 미미티비 - 티비 다시보기, 영화 다시보기, 드라마 다시보기&quot;,
+          &quot;page_url&quot;: &quot;https://mimitv22.com/shplay.php?id=50151&quot;,
+          &quot;media_host&quot;: &quot;wiselife.blog&quot;,
+          &quot;media_url&quot;: &quot;https://wiselife.blog/hls/6a3cce4b8f1521acc9f36949.m3u8?t=6b2f42f0&amp;n=OtVZF0lg7Pu220MoRKt2y6itAYG4WGPm&amp;s=0d62d131d116b141d2ed956e06696a2e&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261226_133004_d16ebd15&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261226_133004_d16ebd15&quot;
+          ],
+          &quot;status&quot;: &quot;SKIPPED_BY_USER&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;사용자가 선택 메뉴에서 제외한 후보&quot;
+        },
+        {
+          &quot;site&quot;: &quot;bunny-video.com&quot;,
+          &quot;page_title&quot;: &quot;쥬얼스타 캐치! 티니핑 2화&quot;,
+          &quot;page_url&quot;: &quot;https://bunny-video.com/v/GKXtqE3?t=1798258936&amp;sig=2f71f4d0766b6582591a9152a5dd5a52&quot;,
+          &quot;media_host&quot;: &quot;every9.poorcdn.com&quot;,
+          &quot;media_url&quot;: &quot;https://every9.poorcdn.com/v/e/850e8b9054dd33e5cb45e8256846fd98/c.html?token=b4c23f03a1e67642.MIU7sCqFPcQjVrY8_Fe0iDtykfU=&amp;expires=1798259282&amp;sid=my3x155hm91eudxzspn&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261226_132439_0e75edfe&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261226_132439_0e75edfe&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_BLOCKED&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 403: Forbidden&quot;
+        },
+        {
+          &quot;site&quot;: &quot;mvking19.org&quot;,
+          &quot;page_title&quot;: &quot;같은 세미나의 소메야 씨가 AV 여배우였던 이야기 (2026) - 제2회 - 무비킹&quot;,
+          &quot;page_url&quot;: &quot;https://mvking19.org/video/%EA%B0%99%EC%9D%80-%EC%84%B8%EB%AF%B8%EB%82%98%EC%9D%98-%EC%86%8C%EB%A9%94%EC%95%BC-%EC%94%A8%EA%B0%80-av-%EC%97%AC%EB%B0%B0%EC%9A%B0%EC%98%80%EB%8D%98-%EC%9D%B4%EC%95%BC%EA%B8%B0-2026/%EC%A0%9C2%ED%9A%8C&quot;,
+          &quot;media_host&quot;: &quot;player.pongping.top&quot;,
+          &quot;media_url&quot;: &quot;https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5ODI1OTY1OCwiZXhwIjoxNzk4MjU5OTU4LCJpZCI6NDA5OTc0LCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTIvMDIvNjE1MGViMjAtZWJkYy00ZWY3LThkZGMtNWI0MmViZGY2ODk3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.oKA63B5tNzLDvQRCwwCGbRUp4OMkjaDytkKGBNVLsLY&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261226_133350_e7a8adc9&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261226_133350_e7a8adc9&quot;
+          ],
+          &quot;status&quot;: &quot;AES128_KEY_RESPONSE_INVALID&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;KeyResponseError: AES-128 key response is not a valid 16-byte key (received 220 bytes; TEXT_OR_ERROR_DOCUMENT; KEY_RESPONSE_ENCODED_TEXT_NOT_STANDARD_KEY)&quot;
+        },
+        {
+          &quot;site&quot;: &quot;mvking19.org&quot;,
+          &quot;page_title&quot;: &quot;같은 세미나의 소메야 씨가 AV 여배우였던 이야기 (2026) - 제2회 - 무비킹&quot;,
+          &quot;page_url&quot;: &quot;https://mvking19.org/video/%EA%B0%99%EC%9D%80-%EC%84%B8%EB%AF%B8%EB%82%98%EC%9D%98-%EC%86%8C%EB%A9%94%EC%95%BC-%EC%94%A8%EA%B0%80-av-%EC%97%AC%EB%B0%B0%EC%9A%B0%EC%98%80%EB%8D%98-%EC%9D%B4%EC%95%BC%EA%B8%B0-2026/%EC%A0%9C2%ED%9A%8C&quot;,
+          &quot;media_host&quot;: &quot;player.pongping.top&quot;,
+          &quot;media_url&quot;: &quot;https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5ODI1OTY2OCwiZXhwIjoxNzk4MjU5OTY4LCJpZCI6NDA5OTc0LCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTIvMDIvNjE1MGViMjAtZWJkYy00ZWY3LThkZGMtNWI0MmViZGY2ODk3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.EM5FPq2bSMLNdwsX5ZYCOilD5SU5ueJ0bZbCEdE4Rkc&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261226_133350_e7a8adc9&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261226_133350_e7a8adc9&quot;
+          ],
+          &quot;status&quot;: &quot;AES128_KEY_RESPONSE_INVALID&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;KeyResponseError: AES-128 key response is not a valid 16-byte key (received 220 bytes; TEXT_OR_ERROR_DOCUMENT; KEY_RESPONSE_ENCODED_TEXT_NOT_STANDARD_KEY)&quot;
+        },
+        {
+          &quot;site&quot;: &quot;tvroom54.org&quot;,
+          &quot;page_title&quot;: &quot;3초 후, 야수. ~미팅에서 구석에 있던 그는 육식이었습니다 (2022) - 제3회 - 티비룸&quot;,
+          &quot;page_url&quot;: &quot;https://tvroom54.org/video/3%EC%B4%88-%ED%9B%84-%EC%95%BC%EC%88%98-%EB%AF%B8%ED%8C%85%EC%97%90%EC%84%9C-%EA%B5%AC%EC%84%9D%EC%97%90-%EC%9E%88%EB%8D%98-%EA%B7%B8%EB%8A%94-%EC%9C%A1%EC%8B%9D%EC%9D%B4%EC%97%88%EC%8A%B5%EB%8B%88%EB%8B%A4-2022/%EC%A0%9C3%ED%9A%8C&quot;,
+          &quot;media_host&quot;: &quot;player.pongping.top&quot;,
+          &quot;media_url&quot;: &quot;https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5ODI1OTc5MywiZXhwIjoxNzk4MjYwMDkzLCJpZCI6NDExNTc0LCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTIvMDUvYTAyODdjOTUtMDg2ZS00OTAxLWI0NzAtNmEzYjVkZWM4OTk4L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.bfoZXL5X9AdGB9rNl1tsjP8nnOt4JgJ4MLFNR4PPneI&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261226_133610_a161e408&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261226_133610_a161e408&quot;
+          ],
+          &quot;status&quot;: &quot;AES128_KEY_RESPONSE_INVALID&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;KeyResponseError: AES-128 key response is not a valid 16-byte key (received 220 bytes; TEXT_OR_ERROR_DOCUMENT; KEY_RESPONSE_ENCODED_TEXT_NOT_STANDARD_KEY)&quot;
+        },
+        {
+          &quot;site&quot;: &quot;av19c.com&quot;,
+          &quot;page_title&quot;: &quot;영상 후보 7&quot;,
+          &quot;page_url&quot;: &quot;https://av19c.com/korea/112095&quot;,
+          &quot;media_host&quot;: &quot;k.vdnext.com&quot;,
+          &quot;media_url&quot;: &quot;https://k.vdnext.com/cast2/d809c7a7ea554e8a780e4f51bfd6e310/v.html?tok=nrJ12fJDwKgoHPnr2-NbLg&amp;exp=1798258897&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_20261226_131628_7373b87a&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_20261226_131628_7373b87a&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_BLOCKED&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 403: Forbidden&quot;
+        },
+        {
+          &quot;site&quot;: &quot;bunny-video.com&quot;,
+          &quot;page_title&quot;: &quot;쥬얼스타 캐치! 티니핑 2화&quot;,
+          &quot;page_url&quot;: &quot;https://bunny-video.com/v/GKXtqE3?t=1798258936&amp;sig=2f71f4d0766b6582591a9152a5dd5a52&quot;,
+          &quot;media_host&quot;: &quot;every9.poorcdn.com&quot;,
+          &quot;media_url&quot;: &quot;https://every9.poorcdn.com/v/e/850e8b9054dd33e5cb45e8256846fd98/c.html?token=c3056edee1f377e1.Lw_j8EDFxuxT5kwqFBAccc4sB5A=&amp;expires=1798259380&amp;sid=my3x397fi9yorsu4sas&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_tvmon_20261226_132616_826356fd&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_tvmon_20261226_132616_826356fd&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_BLOCKED&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 403: Forbidden&quot;
+        },
+        {
+          &quot;site&quot;: &quot;bunny-video.com&quot;,
+          &quot;page_title&quot;: &quot;쥬얼스타 캐치! 티니핑 2화&quot;,
+          &quot;page_url&quot;: &quot;https://bunny-video.com/v/GKXtqE3?t=1798258936&amp;sig=2f71f4d0766b6582591a9152a5dd5a52&quot;,
+          &quot;media_host&quot;: &quot;every9.poorcdn.com&quot;,
+          &quot;media_url&quot;: &quot;https://every9.poorcdn.com/v/e/850e8b9054dd33e5cb45e8256846fd98/c.html?token=6dd61817c748dff7.PsyJWKZFWwJY684FlT4orhpfijU=&amp;expires=1798259400&amp;sid=my3x3od3dsogf9qwpod&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_tvmon_20261226_132616_826356fd&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_tvmon_20261226_132616_826356fd&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_BLOCKED&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 403: Forbidden&quot;
+        },
+        {
+          &quot;site&quot;: &quot;tvmon1.com&quot;,
+          &quot;page_title&quot;: &quot;쥬얼스타 캐치! 티니핑 6화 다시보기 - 티비몬&quot;,
+          &quot;page_url&quot;: &quot;https://tvmon1.com/animation/10908/406800859&quot;,
+          &quot;media_host&quot;: &quot;every9.poorcdn.com&quot;,
+          &quot;media_url&quot;: &quot;https://every9.poorcdn.com/v/e/850e8b9054dd33e5cb45e8256846fd98/c.html?token=e8cfc0f845e44c32.yhQpcJPTXwWdZDwPiYZgfxEIgSM=&amp;expires=1798259179&amp;sid=my3wyxwcsrkfosior2&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_tvmon_20261226_132255_694973f9&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_tvmon_20261226_132255_694973f9&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_BLOCKED&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 403: Forbidden&quot;
+        },
+        {
+          &quot;site&quot;: &quot;tvmon1.com&quot;,
+          &quot;page_title&quot;: &quot;쥬얼스타 캐치! 티니핑 6화 다시보기 - 티비몬&quot;,
+          &quot;page_url&quot;: &quot;https://tvmon1.com/animation/10908/406800859&quot;,
+          &quot;media_host&quot;: &quot;every9.poorcdn.com&quot;,
+          &quot;media_url&quot;: &quot;https://every9.poorcdn.com/v/e/850e8b9054dd33e5cb45e8256846fd98/c.html?token=0f8fcc2e149cb7e9.07hGz7m6wfL2cSHBurKrAix-lBg=&amp;expires=1798259189&amp;sid=my3wz5aa5yc0ukeqaqe&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_tvmon_20261226_132255_694973f9&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_tvmon_20261226_132255_694973f9&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_BLOCKED&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 403: Forbidden&quot;
+        },
+        {
+          &quot;site&quot;: &quot;bunny-video.com&quot;,
+          &quot;page_title&quot;: &quot;쥬얼스타 캐치! 티니핑 2화&quot;,
+          &quot;page_url&quot;: &quot;https://bunny-video.com/v/GKXtqE3?t=1798258936&amp;sig=2f71f4d0766b6582591a9152a5dd5a52&quot;,
+          &quot;media_host&quot;: &quot;every9.poorcdn.com&quot;,
+          &quot;media_url&quot;: &quot;https://every9.poorcdn.com/v/e/850e8b9054dd33e5cb45e8256846fd98/c.html?token=c593c72d79b49978.9BIXcvs9L3BqsMT_OWAeLq_F9WA=&amp;expires=1798259402&amp;sid=my3x3pt4fofnetqa2v&quot;,
+          &quot;analysis_session&quot;: &quot;analysis_tvmon_20261226_132616_826356fd&quot;,
+          &quot;source_sessions&quot;: [
+            &quot;analysis_tvmon_20261226_132616_826356fd&quot;
+          ],
+          &quot;status&quot;: &quot;DOWNLOAD_BLOCKED&quot;,
+          &quot;output_path&quot;: null,
+          &quot;bytes&quot;: 0,
+          &quot;error&quot;: &quot;HTTP 403: Forbidden&quot;
+        }
+      ]
+    }
+  ],
+  &quot;status_counts&quot;: {
+    &quot;AES128_KEY_RESPONSE_INVALID&quot;: 9,
+    &quot;DOWNLOAD_BLOCKED&quot;: 12,
+    &quot;SKIPPED_BY_USER&quot;: 2
+  }
+}</pre><h2>해석상 제한</h2><ul><li>정적 산출물 내부 점검이며 실제 사이트/브라우저 작동 보증이 아님</li><li>응답 상태·Content-Length·매니페스트 관측은 파일 무결성 또는 재생 성공의 증명이 아님</li><li>서비스 약관 및 권리자의 다운로드 허용 여부는 네트워크 관찰만으로 판정하지 않음</li></ul></body></html>

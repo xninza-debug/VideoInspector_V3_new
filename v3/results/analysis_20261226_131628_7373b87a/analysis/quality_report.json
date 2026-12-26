@@ -1,0 +1,791 @@
+{
+  "schema": "VideoInspector V3 V43 quality report",
+  "generated_at": "2026-12-26T13:37:56.474826+09:00",
+  "analysis_dir": "G:\\VideoInspector_V3_V59\\results\\analysis_20261226_131628_7373b87a\\analysis",
+  "summary": {
+    "events": null,
+    "media_candidates": 0,
+    "category_counts": {},
+    "protection_counts": {},
+    "check_count": 14,
+    "review_count": 7,
+    "finding_count": 10,
+    "download_report_count": 10,
+    "download_result_count": 3,
+    "download_failure_count": 3,
+    "browser_cookie_observed_candidates": 0,
+    "download_batch_count": 5,
+    "download_batch_status_counts": {
+      "AES128_KEY_RESPONSE_INVALID": 12,
+      "DOWNLOAD_BLOCKED": 13,
+      "SKIPPED_BY_USER": 2
+    }
+  },
+  "checks": [
+    {
+      "check": "분석 산출물 읽기",
+      "status": "REVIEW",
+      "severity": "INFO",
+      "detail": "summary/media/audit/status JSON 파싱"
+    },
+    {
+      "check": "원본 이벤트 수 확인",
+      "status": "REVIEW",
+      "severity": "HIGH",
+      "detail": "event_count=None"
+    },
+    {
+      "check": "미디어 후보 목록 확인",
+      "status": "REVIEW",
+      "severity": "HIGH",
+      "detail": "candidate_count=0; 빈 목록은 수집 성공으로 간주하지 않음"
+    },
+    {
+      "check": "후보 request_id 중복",
+      "status": "PASS",
+      "severity": "MEDIUM",
+      "detail": "중복=0"
+    },
+    {
+      "check": "후보 URL 누락",
+      "status": "PASS",
+      "severity": "HIGH",
+      "detail": "누락=0"
+    },
+    {
+      "check": "이벤트 시점 페이지 연결",
+      "status": "PASS",
+      "severity": "MEDIUM",
+      "detail": "컨텍스트 미확인=0"
+    },
+    {
+      "check": "AES-128과 DRM 별도 판정",
+      "status": "PASS",
+      "severity": "HIGH",
+      "detail": "저장된 보호 결과를 별도 집계. 라이선스/키 데이터는 검사하거나 추출하지 않음"
+    },
+    {
+      "check": "수집 감사 상태",
+      "status": "REVIEW",
+      "severity": "MEDIUM",
+      "detail": "collection_quality=UNKNOWN"
+    },
+    {
+      "check": "다운로드 성공 판정 기준",
+      "status": "REVIEW",
+      "severity": "MEDIUM",
+      "detail": "미디어 분석에 다운로드성 판정 필드 존재 여부"
+    },
+    {
+      "check": "독립 탭 분석 보고서",
+      "status": "REVIEW",
+      "severity": "MEDIUM",
+      "detail": "separate_tab_analysis.json 생성 여부"
+    },
+    {
+      "check": "브라우저 요청 맥락 기록",
+      "status": "REVIEW",
+      "severity": "HIGH",
+      "detail": "맥락 정보가 연결된 후보=0, Cookie 관측 후보=0"
+    },
+    {
+      "check": "다운로드 결과 역추적",
+      "status": "PASS",
+      "severity": "HIGH",
+      "detail": "다운로드 결과 파일=3, 실패/미확인=3"
+    },
+    {
+      "check": "다운로드 모듈 결과 버전 일치",
+      "status": "PASS",
+      "severity": "HIGH",
+      "detail": "허용된 다운로드 모듈 버전(V38/V40/V42/V43) 이외 결과 스키마=[]"
+    },
+    {
+      "check": "다운로드 메뉴 처리 결과 연결",
+      "status": "PASS",
+      "severity": "MEDIUM",
+      "detail": "배치 요약=5, 상태 분포={'AES128_KEY_RESPONSE_INVALID': 12, 'DOWNLOAD_BLOCKED': 13, 'SKIPPED_BY_USER': 2}; SKIPPED_BY_USER는 사용자 의도 제외로 실패 집계하지 않음"
+    }
+  ],
+  "findings": [
+    {
+      "severity": "INFO",
+      "title": "분석 산출물 읽기",
+      "detail": "summary/media/audit/status JSON 파싱"
+    },
+    {
+      "severity": "HIGH",
+      "title": "원본 이벤트 수 확인",
+      "detail": "event_count=None"
+    },
+    {
+      "severity": "HIGH",
+      "title": "미디어 후보 목록 확인",
+      "detail": "candidate_count=0; 빈 목록은 수집 성공으로 간주하지 않음"
+    },
+    {
+      "severity": "MEDIUM",
+      "title": "수집 감사 상태",
+      "detail": "collection_quality=UNKNOWN"
+    },
+    {
+      "severity": "MEDIUM",
+      "title": "다운로드 성공 판정 기준",
+      "detail": "미디어 분석에 다운로드성 판정 필드 존재 여부"
+    },
+    {
+      "severity": "MEDIUM",
+      "title": "독립 탭 분석 보고서",
+      "detail": "separate_tab_analysis.json 생성 여부"
+    },
+    {
+      "severity": "HIGH",
+      "title": "브라우저 요청 맥락 기록",
+      "detail": "맥락 정보가 연결된 후보=0, Cookie 관측 후보=0"
+    },
+    {
+      "severity": "HIGH",
+      "title": "다운로드 실패 또는 미검증 항목",
+      "detail": "실패/미검증 3건. HTTP 상태, 브라우저 요청 맥락 차이, 수신 바이트 및 세그먼트 수를 함께 확인해야 함."
+    },
+    {
+      "severity": "HIGH",
+      "title": "분석 후보 없음",
+      "detail": "수집 누락인지 실제 미디어 부재인지 원본 JSONL 확인 필요"
+    },
+    {
+      "severity": "HIGH",
+      "title": "수집 품질 미확정",
+      "detail": "수집 감사 결과가 없거나 판정 불가"
+    }
+  ],
+  "download_report_files": [
+    "G:\\VideoInspector_V3_V59\\downloads\\_reports\\download_candidate_details_261226_131727.json",
+    "G:\\VideoInspector_V3_V59\\downloads\\_reports\\download_candidate_details_261226_132403.json",
+    "G:\\VideoInspector_V3_V59\\downloads\\_reports\\download_candidate_details_261226_132549.json",
+    "G:\\VideoInspector_V3_V59\\downloads\\_reports\\download_candidate_details_261226_132748.json",
+    "G:\\VideoInspector_V3_V59\\downloads\\_reports\\download_candidate_details_261226_133704.json",
+    "G:\\VideoInspector_V3_V59\\downloads\\_reports\\protection_preflight_20261226_131726.json",
+    "G:\\VideoInspector_V3_V59\\downloads\\_reports\\protection_preflight_20261226_132401.json",
+    "G:\\VideoInspector_V3_V59\\downloads\\_reports\\protection_preflight_20261226_132547.json",
+    "G:\\VideoInspector_V3_V59\\downloads\\_reports\\protection_preflight_20261226_132745.json",
+    "G:\\VideoInspector_V3_V59\\downloads\\_reports\\protection_preflight_20261226_133658.json"
+  ],
+  "download_failure_analysis": [
+    {
+      "path": "G:\\VideoInspector_V3_V59\\downloads\\analysis_20261226_131628_7373b87a\\av19c.com\\영상 후보 1_001_92072e18\\download_result.json",
+      "status": "DOWNLOAD_BLOCKED",
+      "http": null,
+      "bytes": 0,
+      "error": "HTTP 403: Forbidden",
+      "diagnosis": "접근 거부(HTTP 403). 브라우저 관측 요청 맥락과 다운로드 요청의 Cookie/Referer/Origin 차이를 확인해야 함. 현재는 원인 미확정이며 인증정보 값의 추출·재전달은 수행하지 않음.",
+      "possible_context_causes": [
+        "browser_cookie_not_forwarded",
+        "referer_not_present",
+        "origin_not_present",
+        "signed_url_expired",
+        "server_access_policy"
+      ],
+      "segments_total": 0,
+      "segments_downloaded": 0,
+      "request_context_comparison": null,
+      "request_context_diagnostics": {
+        "browser_observed": {
+          "cookie_present": false,
+          "cookie_count": 0,
+          "cookie_names": [],
+          "cookie_fingerprint_session_scoped": null,
+          "authorization_present": false,
+          "proxy_authorization_present": false,
+          "referer_present": false,
+          "referer": null,
+          "origin_present": false,
+          "origin": null,
+          "user_agent_present": false,
+          "user_agent": null,
+          "accept_present": false,
+          "accept": null,
+          "range": null,
+          "sec_fetch_site": null,
+          "sec_fetch_mode": null,
+          "sec_fetch_dest": null
+        },
+        "downloader_request": {
+          "cookie_provider_available": true,
+          "cookie_presence_per_request": "NOT_AGGREGATED",
+          "cookie_value_persisted": false,
+          "authorization_present": false,
+          "referer_present": false,
+          "origin_present": false
+        },
+        "note": "브라우저 요청 맥락과 비교하기 위한 진단. 쿠키/인증 값은 저장하거나 재전달하지 않음."
+      }
+    },
+    {
+      "path": "G:\\VideoInspector_V3_V59\\downloads\\analysis_20261226_131628_7373b87a\\av19c.com\\영상 후보 2_002_92072e18\\download_result.json",
+      "status": "DOWNLOAD_BLOCKED",
+      "http": null,
+      "bytes": 0,
+      "error": "HTTP 403: Forbidden",
+      "diagnosis": "접근 거부(HTTP 403). 브라우저 관측 요청 맥락과 다운로드 요청의 Cookie/Referer/Origin 차이를 확인해야 함. 현재는 원인 미확정이며 인증정보 값의 추출·재전달은 수행하지 않음.",
+      "possible_context_causes": [
+        "browser_cookie_not_forwarded",
+        "referer_not_present",
+        "origin_not_present",
+        "signed_url_expired",
+        "server_access_policy"
+      ],
+      "segments_total": 0,
+      "segments_downloaded": 0,
+      "request_context_comparison": null,
+      "request_context_diagnostics": {
+        "browser_observed": {
+          "cookie_present": false,
+          "cookie_count": 0,
+          "cookie_names": [],
+          "cookie_fingerprint_session_scoped": null,
+          "authorization_present": false,
+          "proxy_authorization_present": false,
+          "referer_present": false,
+          "referer": null,
+          "origin_present": false,
+          "origin": null,
+          "user_agent_present": false,
+          "user_agent": null,
+          "accept_present": false,
+          "accept": null,
+          "range": null,
+          "sec_fetch_site": null,
+          "sec_fetch_mode": null,
+          "sec_fetch_dest": null
+        },
+        "downloader_request": {
+          "cookie_provider_available": true,
+          "cookie_presence_per_request": "NOT_AGGREGATED",
+          "cookie_value_persisted": false,
+          "authorization_present": false,
+          "referer_present": false,
+          "origin_present": false
+        },
+        "note": "브라우저 요청 맥락과 비교하기 위한 진단. 쿠키/인증 값은 저장하거나 재전달하지 않음."
+      }
+    },
+    {
+      "path": "G:\\VideoInspector_V3_V59\\downloads\\analysis_20261226_131628_7373b87a\\av19c.com\\영상 후보 5_005_92072e18\\download_result.json",
+      "status": "DOWNLOAD_BLOCKED",
+      "http": null,
+      "bytes": 0,
+      "error": "HTTP 403: Forbidden",
+      "diagnosis": "접근 거부(HTTP 403). 브라우저 관측 요청 맥락과 다운로드 요청의 Cookie/Referer/Origin 차이를 확인해야 함. 현재는 원인 미확정이며 인증정보 값의 추출·재전달은 수행하지 않음.",
+      "possible_context_causes": [
+        "browser_cookie_not_forwarded",
+        "referer_not_present",
+        "origin_not_present",
+        "signed_url_expired",
+        "server_access_policy"
+      ],
+      "segments_total": 0,
+      "segments_downloaded": 0,
+      "request_context_comparison": null,
+      "request_context_diagnostics": {
+        "browser_observed": {
+          "cookie_present": false,
+          "cookie_count": 0,
+          "cookie_names": [],
+          "cookie_fingerprint_session_scoped": null,
+          "authorization_present": false,
+          "proxy_authorization_present": false,
+          "referer_present": false,
+          "referer": null,
+          "origin_present": false,
+          "origin": null,
+          "user_agent_present": false,
+          "user_agent": null,
+          "accept_present": false,
+          "accept": null,
+          "range": null,
+          "sec_fetch_site": null,
+          "sec_fetch_mode": null,
+          "sec_fetch_dest": null
+        },
+        "downloader_request": {
+          "cookie_provider_available": true,
+          "cookie_presence_per_request": "NOT_AGGREGATED",
+          "cookie_value_persisted": false,
+          "authorization_present": false,
+          "referer_present": false,
+          "origin_present": false
+        },
+        "note": "브라우저 요청 맥락과 비교하기 위한 진단. 쿠키/인증 값은 저장하거나 재전달하지 않음."
+      }
+    }
+  ],
+  "download_batch_summaries": [
+    {
+      "path": "G:\\VideoInspector_V3_V59\\downloads\\_batches\\download_batch_261226_131749_01.json",
+      "batch_number": 1,
+      "candidate_count": 1,
+      "excluded_by_user_count": 0,
+      "success_count": 0,
+      "other_or_failed_count": 1,
+      "items": [
+        {
+          "site": "av19c.com",
+          "page_title": "영상 후보 1",
+          "page_url": "https://av19c.com/korea/112095",
+          "media_host": "k.vdnext.com",
+          "media_url": "https://k.vdnext.com/cast2/d809c7a7ea554e8a780e4f51bfd6e310/v.html?tok=nrJ12fJDwKgoHPnr2-NbLg&exp=1798258897",
+          "analysis_session": "analysis_20261226_131628_7373b87a",
+          "source_sessions": [
+            "analysis_20261226_131628_7373b87a"
+          ],
+          "status": "AES128_KEY_RESPONSE_INVALID",
+          "output_path": null,
+          "bytes": 0,
+          "error": "KeyResponseError: AES-128 key response is not a valid 16-byte key (received 1010 bytes; TEXT_OR_ERROR_DOCUMENT; KEY_RESPONSE_JSON_NOT_A_KEY)"
+        }
+      ]
+    },
+    {
+      "path": "G:\\VideoInspector_V3_V59\\downloads\\_batches\\download_batch_261226_132415_01.json",
+      "batch_number": 1,
+      "candidate_count": 3,
+      "excluded_by_user_count": 0,
+      "success_count": 0,
+      "other_or_failed_count": 3,
+      "items": [
+        {
+          "site": "av19c.com",
+          "page_title": "영상 후보 1",
+          "page_url": "https://av19c.com/korea/112095",
+          "media_host": "k.vdnext.com",
+          "media_url": "https://k.vdnext.com/cast2/d809c7a7ea554e8a780e4f51bfd6e310/v.html?tok=nrJ12fJDwKgoHPnr2-NbLg&exp=1798258897",
+          "analysis_session": "analysis_20261226_131628_7373b87a",
+          "source_sessions": [
+            "analysis_20261226_131628_7373b87a"
+          ],
+          "status": "DOWNLOAD_BLOCKED",
+          "output_path": null,
+          "bytes": 0,
+          "error": "HTTP 403: Forbidden"
+        },
+        {
+          "site": "tvmon1.com",
+          "page_title": "쥬얼스타 캐치! 티니핑 6화 다시보기 - 티비몬",
+          "page_url": "https://tvmon1.com/animation/10908/406800859",
+          "media_host": "every9.poorcdn.com",
+          "media_url": "https://every9.poorcdn.com/v/e/850e8b9054dd33e5cb45e8256846fd98/c.html?token=e8cfc0f845e44c32.yhQpcJPTXwWdZDwPiYZgfxEIgSM=&expires=1798259179&sid=my3wyxwcsrkfosior2",
+          "analysis_session": "analysis_tvmon_20261226_132255_694973f9",
+          "source_sessions": [
+            "analysis_tvmon_20261226_132255_694973f9"
+          ],
+          "status": "AES128_KEY_RESPONSE_INVALID",
+          "output_path": null,
+          "bytes": 0,
+          "error": "KeyResponseError: AES-128 key response is not a valid 16-byte key (received 1501 bytes; TEXT_OR_ERROR_DOCUMENT; KEY_RESPONSE_JSON_NOT_A_KEY)"
+        },
+        {
+          "site": "tvmon1.com",
+          "page_title": "쥬얼스타 캐치! 티니핑 6화 다시보기 - 티비몬",
+          "page_url": "https://tvmon1.com/animation/10908/406800859",
+          "media_host": "every9.poorcdn.com",
+          "media_url": "https://every9.poorcdn.com/v/e/850e8b9054dd33e5cb45e8256846fd98/c.html?token=0f8fcc2e149cb7e9.07hGz7m6wfL2cSHBurKrAix-lBg=&expires=1798259189&sid=my3wz5aa5yc0ukeqaqe",
+          "analysis_session": "analysis_tvmon_20261226_132255_694973f9",
+          "source_sessions": [
+            "analysis_tvmon_20261226_132255_694973f9"
+          ],
+          "status": "AES128_KEY_RESPONSE_INVALID",
+          "output_path": null,
+          "bytes": 0,
+          "error": "KeyResponseError: AES-128 key response is not a valid 16-byte key (received 1501 bytes; TEXT_OR_ERROR_DOCUMENT; KEY_RESPONSE_JSON_NOT_A_KEY)"
+        }
+      ]
+    },
+    {
+      "path": "G:\\VideoInspector_V3_V59\\downloads\\_batches\\download_batch_261226_132602_01.json",
+      "batch_number": 1,
+      "candidate_count": 4,
+      "excluded_by_user_count": 0,
+      "success_count": 0,
+      "other_or_failed_count": 4,
+      "items": [
+        {
+          "site": "bunny-video.com",
+          "page_title": "쥬얼스타 캐치! 티니핑 2화",
+          "page_url": "https://bunny-video.com/v/GKXtqE3?t=1798258936&sig=2f71f4d0766b6582591a9152a5dd5a52",
+          "media_host": "every9.poorcdn.com",
+          "media_url": "https://every9.poorcdn.com/v/e/850e8b9054dd33e5cb45e8256846fd98/c.html?token=b4c23f03a1e67642.MIU7sCqFPcQjVrY8_Fe0iDtykfU=&expires=1798259282&sid=my3x155hm91eudxzspn",
+          "analysis_session": "analysis_20261226_132439_0e75edfe",
+          "source_sessions": [
+            "analysis_20261226_132439_0e75edfe"
+          ],
+          "status": "AES128_KEY_RESPONSE_INVALID",
+          "output_path": null,
+          "bytes": 0,
+          "error": "KeyResponseError: AES-128 key response is not a valid 16-byte key (received 1508 bytes; TEXT_OR_ERROR_DOCUMENT; KEY_RESPONSE_JSON_NOT_A_KEY)"
+        },
+        {
+          "site": "av19c.com",
+          "page_title": "영상 후보 2",
+          "page_url": "https://av19c.com/korea/112095",
+          "media_host": "k.vdnext.com",
+          "media_url": "https://k.vdnext.com/cast2/d809c7a7ea554e8a780e4f51bfd6e310/v.html?tok=nrJ12fJDwKgoHPnr2-NbLg&exp=1798258897",
+          "analysis_session": "analysis_20261226_131628_7373b87a",
+          "source_sessions": [
+            "analysis_20261226_131628_7373b87a"
+          ],
+          "status": "DOWNLOAD_BLOCKED",
+          "output_path": null,
+          "bytes": 0,
+          "error": "HTTP 403: Forbidden"
+        },
+        {
+          "site": "tvmon1.com",
+          "page_title": "쥬얼스타 캐치! 티니핑 6화 다시보기 - 티비몬",
+          "page_url": "https://tvmon1.com/animation/10908/406800859",
+          "media_host": "every9.poorcdn.com",
+          "media_url": "https://every9.poorcdn.com/v/e/850e8b9054dd33e5cb45e8256846fd98/c.html?token=e8cfc0f845e44c32.yhQpcJPTXwWdZDwPiYZgfxEIgSM=&expires=1798259179&sid=my3wyxwcsrkfosior2",
+          "analysis_session": "analysis_tvmon_20261226_132255_694973f9",
+          "source_sessions": [
+            "analysis_tvmon_20261226_132255_694973f9"
+          ],
+          "status": "AES128_KEY_RESPONSE_INVALID",
+          "output_path": null,
+          "bytes": 0,
+          "error": "KeyResponseError: AES-128 key response is not a valid 16-byte key (received 1508 bytes; TEXT_OR_ERROR_DOCUMENT; KEY_RESPONSE_JSON_NOT_A_KEY)"
+        },
+        {
+          "site": "tvmon1.com",
+          "page_title": "쥬얼스타 캐치! 티니핑 6화 다시보기 - 티비몬",
+          "page_url": "https://tvmon1.com/animation/10908/406800859",
+          "media_host": "every9.poorcdn.com",
+          "media_url": "https://every9.poorcdn.com/v/e/850e8b9054dd33e5cb45e8256846fd98/c.html?token=0f8fcc2e149cb7e9.07hGz7m6wfL2cSHBurKrAix-lBg=&expires=1798259189&sid=my3wz5aa5yc0ukeqaqe",
+          "analysis_session": "analysis_tvmon_20261226_132255_694973f9",
+          "source_sessions": [
+            "analysis_tvmon_20261226_132255_694973f9"
+          ],
+          "status": "AES128_KEY_RESPONSE_INVALID",
+          "output_path": null,
+          "bytes": 0,
+          "error": "KeyResponseError: AES-128 key response is not a valid 16-byte key (received 1508 bytes; TEXT_OR_ERROR_DOCUMENT; KEY_RESPONSE_JSON_NOT_A_KEY)"
+        }
+      ]
+    },
+    {
+      "path": "G:\\VideoInspector_V3_V59\\downloads\\_batches\\download_batch_261226_132801_01.json",
+      "batch_number": 1,
+      "candidate_count": 7,
+      "excluded_by_user_count": 0,
+      "success_count": 0,
+      "other_or_failed_count": 7,
+      "items": [
+        {
+          "site": "bunny-video.com",
+          "page_title": "쥬얼스타 캐치! 티니핑 2화",
+          "page_url": "https://bunny-video.com/v/GKXtqE3?t=1798258936&sig=2f71f4d0766b6582591a9152a5dd5a52",
+          "media_host": "every9.poorcdn.com",
+          "media_url": "https://every9.poorcdn.com/v/e/850e8b9054dd33e5cb45e8256846fd98/c.html?token=b4c23f03a1e67642.MIU7sCqFPcQjVrY8_Fe0iDtykfU=&expires=1798259282&sid=my3x155hm91eudxzspn",
+          "analysis_session": "analysis_20261226_132439_0e75edfe",
+          "source_sessions": [
+            "analysis_20261226_132439_0e75edfe"
+          ],
+          "status": "DOWNLOAD_BLOCKED",
+          "output_path": null,
+          "bytes": 0,
+          "error": "HTTP 403: Forbidden"
+        },
+        {
+          "site": "av19c.com",
+          "page_title": "영상 후보 2",
+          "page_url": "https://av19c.com/korea/112095",
+          "media_host": "k.vdnext.com",
+          "media_url": "https://k.vdnext.com/cast2/d809c7a7ea554e8a780e4f51bfd6e310/v.html?tok=nrJ12fJDwKgoHPnr2-NbLg&exp=1798258897",
+          "analysis_session": "analysis_20261226_131628_7373b87a",
+          "source_sessions": [
+            "analysis_20261226_131628_7373b87a"
+          ],
+          "status": "DOWNLOAD_BLOCKED",
+          "output_path": null,
+          "bytes": 0,
+          "error": "HTTP 403: Forbidden"
+        },
+        {
+          "site": "bunny-video.com",
+          "page_title": "쥬얼스타 캐치! 티니핑 2화",
+          "page_url": "https://bunny-video.com/v/GKXtqE3?t=1798258936&sig=2f71f4d0766b6582591a9152a5dd5a52",
+          "media_host": "every9.poorcdn.com",
+          "media_url": "https://every9.poorcdn.com/v/e/850e8b9054dd33e5cb45e8256846fd98/c.html?token=c3056edee1f377e1.Lw_j8EDFxuxT5kwqFBAccc4sB5A=&expires=1798259380&sid=my3x397fi9yorsu4sas",
+          "analysis_session": "analysis_tvmon_20261226_132616_826356fd",
+          "source_sessions": [
+            "analysis_tvmon_20261226_132616_826356fd"
+          ],
+          "status": "AES128_KEY_RESPONSE_INVALID",
+          "output_path": null,
+          "bytes": 0,
+          "error": "KeyResponseError: AES-128 key response is not a valid 16-byte key (received 1508 bytes; TEXT_OR_ERROR_DOCUMENT; KEY_RESPONSE_JSON_NOT_A_KEY)"
+        },
+        {
+          "site": "bunny-video.com",
+          "page_title": "쥬얼스타 캐치! 티니핑 2화",
+          "page_url": "https://bunny-video.com/v/GKXtqE3?t=1798258936&sig=2f71f4d0766b6582591a9152a5dd5a52",
+          "media_host": "every9.poorcdn.com",
+          "media_url": "https://every9.poorcdn.com/v/e/850e8b9054dd33e5cb45e8256846fd98/c.html?token=6dd61817c748dff7.PsyJWKZFWwJY684FlT4orhpfijU=&expires=1798259400&sid=my3x3od3dsogf9qwpod",
+          "analysis_session": "analysis_tvmon_20261226_132616_826356fd",
+          "source_sessions": [
+            "analysis_tvmon_20261226_132616_826356fd"
+          ],
+          "status": "AES128_KEY_RESPONSE_INVALID",
+          "output_path": null,
+          "bytes": 0,
+          "error": "KeyResponseError: AES-128 key response is not a valid 16-byte key (received 1508 bytes; TEXT_OR_ERROR_DOCUMENT; KEY_RESPONSE_JSON_NOT_A_KEY)"
+        },
+        {
+          "site": "tvmon1.com",
+          "page_title": "쥬얼스타 캐치! 티니핑 6화 다시보기 - 티비몬",
+          "page_url": "https://tvmon1.com/animation/10908/406800859",
+          "media_host": "every9.poorcdn.com",
+          "media_url": "https://every9.poorcdn.com/v/e/850e8b9054dd33e5cb45e8256846fd98/c.html?token=e8cfc0f845e44c32.yhQpcJPTXwWdZDwPiYZgfxEIgSM=&expires=1798259179&sid=my3wyxwcsrkfosior2",
+          "analysis_session": "analysis_tvmon_20261226_132255_694973f9",
+          "source_sessions": [
+            "analysis_tvmon_20261226_132255_694973f9"
+          ],
+          "status": "DOWNLOAD_BLOCKED",
+          "output_path": null,
+          "bytes": 0,
+          "error": "HTTP 403: Forbidden"
+        },
+        {
+          "site": "tvmon1.com",
+          "page_title": "쥬얼스타 캐치! 티니핑 6화 다시보기 - 티비몬",
+          "page_url": "https://tvmon1.com/animation/10908/406800859",
+          "media_host": "every9.poorcdn.com",
+          "media_url": "https://every9.poorcdn.com/v/e/850e8b9054dd33e5cb45e8256846fd98/c.html?token=0f8fcc2e149cb7e9.07hGz7m6wfL2cSHBurKrAix-lBg=&expires=1798259189&sid=my3wz5aa5yc0ukeqaqe",
+          "analysis_session": "analysis_tvmon_20261226_132255_694973f9",
+          "source_sessions": [
+            "analysis_tvmon_20261226_132255_694973f9"
+          ],
+          "status": "DOWNLOAD_BLOCKED",
+          "output_path": null,
+          "bytes": 0,
+          "error": "HTTP 403: Forbidden"
+        },
+        {
+          "site": "bunny-video.com",
+          "page_title": "쥬얼스타 캐치! 티니핑 2화",
+          "page_url": "https://bunny-video.com/v/GKXtqE3?t=1798258936&sig=2f71f4d0766b6582591a9152a5dd5a52",
+          "media_host": "every9.poorcdn.com",
+          "media_url": "https://every9.poorcdn.com/v/e/850e8b9054dd33e5cb45e8256846fd98/c.html?token=c593c72d79b49978.9BIXcvs9L3BqsMT_OWAeLq_F9WA=&expires=1798259402&sid=my3x3pt4fofnetqa2v",
+          "analysis_session": "analysis_tvmon_20261226_132616_826356fd",
+          "source_sessions": [
+            "analysis_tvmon_20261226_132616_826356fd"
+          ],
+          "status": "AES128_KEY_RESPONSE_INVALID",
+          "output_path": null,
+          "bytes": 0,
+          "error": "KeyResponseError: AES-128 key response is not a valid 16-byte key (received 1508 bytes; TEXT_OR_ERROR_DOCUMENT; KEY_RESPONSE_JSON_NOT_A_KEY)"
+        }
+      ]
+    },
+    {
+      "path": "G:\\VideoInspector_V3_V59\\downloads\\_batches\\download_batch_261226_133756_01.json",
+      "batch_number": 1,
+      "candidate_count": 10,
+      "excluded_by_user_count": 2,
+      "success_count": 0,
+      "other_or_failed_count": 10,
+      "items": [
+        {
+          "site": "mimitv22.com",
+          "page_title": "시운지 가의 아이들 - 무료 영화 드라마 예능 애니 OTT 다시보기 사이트 | 미미티비 - 티비 다시보기, 영화 다시보기, 드라마 다시보기",
+          "page_url": "https://mimitv22.com/shplay.php?id=50151",
+          "media_host": "wiselife.blog",
+          "media_url": "https://wiselife.blog/hls/6a3cce4b8f1521acc9f36949.m3u8?t=6b2f42e3&n=Xf5hULj5zzldi6dU3tpLyxr1Nkc31VPm&s=73f8712410b9429fe559c05d1cebda17",
+          "analysis_session": "analysis_20261226_133004_d16ebd15",
+          "source_sessions": [
+            "analysis_20261226_133004_d16ebd15"
+          ],
+          "status": "SKIPPED_BY_USER",
+          "output_path": null,
+          "bytes": 0,
+          "error": "사용자가 선택 메뉴에서 제외한 후보"
+        },
+        {
+          "site": "mimitv22.com",
+          "page_title": "시운지 가의 아이들 - 무료 영화 드라마 예능 애니 OTT 다시보기 사이트 | 미미티비 - 티비 다시보기, 영화 다시보기, 드라마 다시보기",
+          "page_url": "https://mimitv22.com/shplay.php?id=50151",
+          "media_host": "wiselife.blog",
+          "media_url": "https://wiselife.blog/hls/6a3cce4b8f1521acc9f36949.m3u8?t=6b2f42f0&n=OtVZF0lg7Pu220MoRKt2y6itAYG4WGPm&s=0d62d131d116b141d2ed956e06696a2e",
+          "analysis_session": "analysis_20261226_133004_d16ebd15",
+          "source_sessions": [
+            "analysis_20261226_133004_d16ebd15"
+          ],
+          "status": "SKIPPED_BY_USER",
+          "output_path": null,
+          "bytes": 0,
+          "error": "사용자가 선택 메뉴에서 제외한 후보"
+        },
+        {
+          "site": "bunny-video.com",
+          "page_title": "쥬얼스타 캐치! 티니핑 2화",
+          "page_url": "https://bunny-video.com/v/GKXtqE3?t=1798258936&sig=2f71f4d0766b6582591a9152a5dd5a52",
+          "media_host": "every9.poorcdn.com",
+          "media_url": "https://every9.poorcdn.com/v/e/850e8b9054dd33e5cb45e8256846fd98/c.html?token=b4c23f03a1e67642.MIU7sCqFPcQjVrY8_Fe0iDtykfU=&expires=1798259282&sid=my3x155hm91eudxzspn",
+          "analysis_session": "analysis_20261226_132439_0e75edfe",
+          "source_sessions": [
+            "analysis_20261226_132439_0e75edfe"
+          ],
+          "status": "DOWNLOAD_BLOCKED",
+          "output_path": null,
+          "bytes": 0,
+          "error": "HTTP 403: Forbidden"
+        },
+        {
+          "site": "mvking19.org",
+          "page_title": "같은 세미나의 소메야 씨가 AV 여배우였던 이야기 (2026) - 제2회 - 무비킹",
+          "page_url": "https://mvking19.org/video/%EA%B0%99%EC%9D%80-%EC%84%B8%EB%AF%B8%EB%82%98%EC%9D%98-%EC%86%8C%EB%A9%94%EC%95%BC-%EC%94%A8%EA%B0%80-av-%EC%97%AC%EB%B0%B0%EC%9A%B0%EC%98%80%EB%8D%98-%EC%9D%B4%EC%95%BC%EA%B8%B0-2026/%EC%A0%9C2%ED%9A%8C",
+          "media_host": "player.pongping.top",
+          "media_url": "https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5ODI1OTY1OCwiZXhwIjoxNzk4MjU5OTU4LCJpZCI6NDA5OTc0LCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTIvMDIvNjE1MGViMjAtZWJkYy00ZWY3LThkZGMtNWI0MmViZGY2ODk3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.oKA63B5tNzLDvQRCwwCGbRUp4OMkjaDytkKGBNVLsLY",
+          "analysis_session": "analysis_20261226_133350_e7a8adc9",
+          "source_sessions": [
+            "analysis_20261226_133350_e7a8adc9"
+          ],
+          "status": "AES128_KEY_RESPONSE_INVALID",
+          "output_path": null,
+          "bytes": 0,
+          "error": "KeyResponseError: AES-128 key response is not a valid 16-byte key (received 220 bytes; TEXT_OR_ERROR_DOCUMENT; KEY_RESPONSE_ENCODED_TEXT_NOT_STANDARD_KEY)"
+        },
+        {
+          "site": "mvking19.org",
+          "page_title": "같은 세미나의 소메야 씨가 AV 여배우였던 이야기 (2026) - 제2회 - 무비킹",
+          "page_url": "https://mvking19.org/video/%EA%B0%99%EC%9D%80-%EC%84%B8%EB%AF%B8%EB%82%98%EC%9D%98-%EC%86%8C%EB%A9%94%EC%95%BC-%EC%94%A8%EA%B0%80-av-%EC%97%AC%EB%B0%B0%EC%9A%B0%EC%98%80%EB%8D%98-%EC%9D%B4%EC%95%BC%EA%B8%B0-2026/%EC%A0%9C2%ED%9A%8C",
+          "media_host": "player.pongping.top",
+          "media_url": "https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5ODI1OTY2OCwiZXhwIjoxNzk4MjU5OTY4LCJpZCI6NDA5OTc0LCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTIvMDIvNjE1MGViMjAtZWJkYy00ZWY3LThkZGMtNWI0MmViZGY2ODk3L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.EM5FPq2bSMLNdwsX5ZYCOilD5SU5ueJ0bZbCEdE4Rkc",
+          "analysis_session": "analysis_20261226_133350_e7a8adc9",
+          "source_sessions": [
+            "analysis_20261226_133350_e7a8adc9"
+          ],
+          "status": "AES128_KEY_RESPONSE_INVALID",
+          "output_path": null,
+          "bytes": 0,
+          "error": "KeyResponseError: AES-128 key response is not a valid 16-byte key (received 220 bytes; TEXT_OR_ERROR_DOCUMENT; KEY_RESPONSE_ENCODED_TEXT_NOT_STANDARD_KEY)"
+        },
+        {
+          "site": "tvroom54.org",
+          "page_title": "3초 후, 야수. ~미팅에서 구석에 있던 그는 육식이었습니다 (2022) - 제3회 - 티비룸",
+          "page_url": "https://tvroom54.org/video/3%EC%B4%88-%ED%9B%84-%EC%95%BC%EC%88%98-%EB%AF%B8%ED%8C%85%EC%97%90%EC%84%9C-%EA%B5%AC%EC%84%9D%EC%97%90-%EC%9E%88%EB%8D%98-%EA%B7%B8%EB%8A%94-%EC%9C%A1%EC%8B%9D%EC%9D%B4%EC%97%88%EC%8A%B5%EB%8B%88%EB%8B%A4-2022/%EC%A0%9C3%ED%9A%8C",
+          "media_host": "player.pongping.top",
+          "media_url": "https://player.pongping.top/stream/m3u8/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWZlcnJlciI6InBsYXllcl92MS5iY2JjLnJlZCIsImlhdCI6MTc5ODI1OTc5MywiZXhwIjoxNzk4MjYwMDkzLCJpZCI6NDExNTc0LCJwYXRoIjoiL3ZpZGVvcy8yMDI2MTIvMDUvYTAyODdjOTUtMDg2ZS00OTAxLWI0NzAtNmEzYjVkZWM4OTk4L2luZGV4Lm0zdTgiLCJpcCI6IjEuMjM5LjI0NC4xNDQiLCJ1YSI6IkNocm9tZSgxNjEuMC4wLjApIn0.bfoZXL5X9AdGB9rNl1tsjP8nnOt4JgJ4MLFNR4PPneI",
+          "analysis_session": "analysis_20261226_133610_a161e408",
+          "source_sessions": [
+            "analysis_20261226_133610_a161e408"
+          ],
+          "status": "AES128_KEY_RESPONSE_INVALID",
+          "output_path": null,
+          "bytes": 0,
+          "error": "KeyResponseError: AES-128 key response is not a valid 16-byte key (received 220 bytes; TEXT_OR_ERROR_DOCUMENT; KEY_RESPONSE_ENCODED_TEXT_NOT_STANDARD_KEY)"
+        },
+        {
+          "site": "av19c.com",
+          "page_title": "영상 후보 7",
+          "page_url": "https://av19c.com/korea/112095",
+          "media_host": "k.vdnext.com",
+          "media_url": "https://k.vdnext.com/cast2/d809c7a7ea554e8a780e4f51bfd6e310/v.html?tok=nrJ12fJDwKgoHPnr2-NbLg&exp=1798258897",
+          "analysis_session": "analysis_20261226_131628_7373b87a",
+          "source_sessions": [
+            "analysis_20261226_131628_7373b87a"
+          ],
+          "status": "DOWNLOAD_BLOCKED",
+          "output_path": null,
+          "bytes": 0,
+          "error": "HTTP 403: Forbidden"
+        },
+        {
+          "site": "bunny-video.com",
+          "page_title": "쥬얼스타 캐치! 티니핑 2화",
+          "page_url": "https://bunny-video.com/v/GKXtqE3?t=1798258936&sig=2f71f4d0766b6582591a9152a5dd5a52",
+          "media_host": "every9.poorcdn.com",
+          "media_url": "https://every9.poorcdn.com/v/e/850e8b9054dd33e5cb45e8256846fd98/c.html?token=c3056edee1f377e1.Lw_j8EDFxuxT5kwqFBAccc4sB5A=&expires=1798259380&sid=my3x397fi9yorsu4sas",
+          "analysis_session": "analysis_tvmon_20261226_132616_826356fd",
+          "source_sessions": [
+            "analysis_tvmon_20261226_132616_826356fd"
+          ],
+          "status": "DOWNLOAD_BLOCKED",
+          "output_path": null,
+          "bytes": 0,
+          "error": "HTTP 403: Forbidden"
+        },
+        {
+          "site": "bunny-video.com",
+          "page_title": "쥬얼스타 캐치! 티니핑 2화",
+          "page_url": "https://bunny-video.com/v/GKXtqE3?t=1798258936&sig=2f71f4d0766b6582591a9152a5dd5a52",
+          "media_host": "every9.poorcdn.com",
+          "media_url": "https://every9.poorcdn.com/v/e/850e8b9054dd33e5cb45e8256846fd98/c.html?token=6dd61817c748dff7.PsyJWKZFWwJY684FlT4orhpfijU=&expires=1798259400&sid=my3x3od3dsogf9qwpod",
+          "analysis_session": "analysis_tvmon_20261226_132616_826356fd",
+          "source_sessions": [
+            "analysis_tvmon_20261226_132616_826356fd"
+          ],
+          "status": "DOWNLOAD_BLOCKED",
+          "output_path": null,
+          "bytes": 0,
+          "error": "HTTP 403: Forbidden"
+        },
+        {
+          "site": "tvmon1.com",
+          "page_title": "쥬얼스타 캐치! 티니핑 6화 다시보기 - 티비몬",
+          "page_url": "https://tvmon1.com/animation/10908/406800859",
+          "media_host": "every9.poorcdn.com",
+          "media_url": "https://every9.poorcdn.com/v/e/850e8b9054dd33e5cb45e8256846fd98/c.html?token=e8cfc0f845e44c32.yhQpcJPTXwWdZDwPiYZgfxEIgSM=&expires=1798259179&sid=my3wyxwcsrkfosior2",
+          "analysis_session": "analysis_tvmon_20261226_132255_694973f9",
+          "source_sessions": [
+            "analysis_tvmon_20261226_132255_694973f9"
+          ],
+          "status": "DOWNLOAD_BLOCKED",
+          "output_path": null,
+          "bytes": 0,
+          "error": "HTTP 403: Forbidden"
+        },
+        {
+          "site": "tvmon1.com",
+          "page_title": "쥬얼스타 캐치! 티니핑 6화 다시보기 - 티비몬",
+          "page_url": "https://tvmon1.com/animation/10908/406800859",
+          "media_host": "every9.poorcdn.com",
+          "media_url": "https://every9.poorcdn.com/v/e/850e8b9054dd33e5cb45e8256846fd98/c.html?token=0f8fcc2e149cb7e9.07hGz7m6wfL2cSHBurKrAix-lBg=&expires=1798259189&sid=my3wz5aa5yc0ukeqaqe",
+          "analysis_session": "analysis_tvmon_20261226_132255_694973f9",
+          "source_sessions": [
+            "analysis_tvmon_20261226_132255_694973f9"
+          ],
+          "status": "DOWNLOAD_BLOCKED",
+          "output_path": null,
+          "bytes": 0,
+          "error": "HTTP 403: Forbidden"
+        },
+        {
+          "site": "bunny-video.com",
+          "page_title": "쥬얼스타 캐치! 티니핑 2화",
+          "page_url": "https://bunny-video.com/v/GKXtqE3?t=1798258936&sig=2f71f4d0766b6582591a9152a5dd5a52",
+          "media_host": "every9.poorcdn.com",
+          "media_url": "https://every9.poorcdn.com/v/e/850e8b9054dd33e5cb45e8256846fd98/c.html?token=c593c72d79b49978.9BIXcvs9L3BqsMT_OWAeLq_F9WA=&expires=1798259402&sid=my3x3pt4fofnetqa2v",
+          "analysis_session": "analysis_tvmon_20261226_132616_826356fd",
+          "source_sessions": [
+            "analysis_tvmon_20261226_132616_826356fd"
+          ],
+          "status": "DOWNLOAD_BLOCKED",
+          "output_path": null,
+          "bytes": 0,
+          "error": "HTTP 403: Forbidden"
+        }
+      ]
+    }
+  ],
+  "download_batch_status_counts": {
+    "AES128_KEY_RESPONSE_INVALID": 12,
+    "DOWNLOAD_BLOCKED": 13,
+    "SKIPPED_BY_USER": 2
+  },
+  "request_context_audit_file": "request_context_audit.json",
+  "limitations": [
+    "정적 산출물 내부 점검이며 실제 사이트/브라우저 작동 보증이 아님",
+    "응답 상태·Content-Length·매니페스트 관측은 파일 무결성 또는 재생 성공의 증명이 아님",
+    "서비스 약관 및 권리자의 다운로드 허용 여부는 네트워크 관찰만으로 판정하지 않음"
+  ]
+}
