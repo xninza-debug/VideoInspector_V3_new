@@ -1,0 +1,359 @@
+================================================================
+          VideoInspector V3
+ VERSION=V60
+ Browser Observation & Collection Audit
+================================================================
+
+CDP endpoint 확인: http://127.0.0.1:9222
+브라우저: Chrome/161.0.8219.4
+
+현재 Chrome Beta 대상:
+  [1] 큰일날 때까지 결혼 - 무료 영화 드라마 예능 애니 OTT 다시보기 사이트 | 미미티비 - 티비 다시보기, 영화 다시보기, 드라마 다시보기 | 
+
+연결 및 관찰을 시작했습니다.
+분석할 사이트는 수집기 실행 전에 Chrome Beta에서 열어 두세요.
+영상 재생을 시작하면 실제 네트워크 이벤트를 기준으로 후보 상태가 갱신됩니다.
+20초 고정 재생이나 자동 종료 조건은 없습니다. 필요한 만큼 관찰한 뒤 Enter로 종료하세요.
+초기 페이지 접근 전 네트워크 요청은 기록되지 않으며, 현재 페이지/플레이어 상태부터 관찰합니다.
+광고 탭은 자동으로 닫지 않습니다. 필요한 관찰 후 Enter로 수집을 종료하세요.
+수집 중 CMD에 이벤트 수·증가 속도·저장 용량·이벤트 유형이 표시됩니다.
+탭 관찰: 사이트가 직접 연 탭만 관찰합니다. V3는 새 탭을 만들거나 이동시키지 않습니다.
+
+수집 중입니다. Enter를 누르면 현재 세션을 종료합니다: [2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[90;1m STATUS: NO CANDIDATE [0m
+ 판정 근거: No manifest or media request candidate observed yet
+ 네트워크 REQ=0 RESP=0 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 00:00
+전체 이벤트        : 7
+이벤트 증가 속도   : 0.0 events/sec
+누적 저장 용량     : 3.2 KB
+  페이지 이벤트    : 4 / 2.4 KB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  FRAME_SEEN                                 3
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv22.com | 4 events | 2.4 KB
+    https://mimitv22.com/shplay.php?id=50144
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[90;1m STATUS: NO CANDIDATE [0m
+ 판정 근거: No manifest or media request candidate observed yet
+ 네트워크 REQ=0 RESP=0 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 00:01
+전체 이벤트        : 22
+이벤트 증가 속도   : 10.0 events/sec
+누적 저장 용량     : 24.9 KB
+  페이지 이벤트    : 19 / 24.1 KB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                               6
+  PLAYER_OBSERVATION                         4
+  FRAME_SEEN                                 3
+  PAGE_FOCUS_CHANGED                         3
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+  PAGE_VISIBILITY_OBSERVED                   1
+  PAGE_FOCUS_OBSERVED                        1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv22.com | 19 events | 24.1 KB
+    https://mimitv22.com/shplay.php?id=50144
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[90;1m STATUS: NO CANDIDATE [0m
+ 판정 근거: No manifest or media request candidate observed yet
+ 네트워크 REQ=0 RESP=0 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 00:03
+전체 이벤트        : 28
+이벤트 증가 속도   : 3.9 events/sec
+누적 저장 용량     : 30.3 KB
+  페이지 이벤트    : 25 / 29.5 KB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                               9
+  PLAYER_OBSERVATION                         5
+  PAGE_FOCUS_CHANGED                         5
+  FRAME_SEEN                                 3
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+  PAGE_VISIBILITY_OBSERVED                   1
+  PAGE_FOCUS_OBSERVED                        1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv22.com | 25 events | 29.5 KB
+    https://mimitv22.com/shplay.php?id=50144
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[90;1m STATUS: NO CANDIDATE [0m
+ 판정 근거: No manifest or media request candidate observed yet
+ 네트워크 REQ=0 RESP=0 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 00:04
+전체 이벤트        : 41
+이벤트 증가 속도   : 8.3 events/sec
+누적 저장 용량     : 41.5 KB
+  페이지 이벤트    : 38 / 40.7 KB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                              13
+  PAGE_FOCUS_CHANGED                        10
+  PLAYER_OBSERVATION                         7
+  FRAME_SEEN                                 3
+  PLAYER_PLAYING                             2
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+  PAGE_VISIBILITY_OBSERVED                   1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv22.com | 38 events | 40.7 KB
+    https://mimitv22.com/shplay.php?id=50144
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[90;1m STATUS: NO CANDIDATE [0m
+ 판정 근거: No manifest or media request candidate observed yet
+ 네트워크 REQ=0 RESP=0 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 00:06
+전체 이벤트        : 46
+이벤트 증가 속도   : 3.3 events/sec
+누적 저장 용량     : 46.6 KB
+  페이지 이벤트    : 43 / 45.8 KB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                              15
+  PAGE_FOCUS_CHANGED                        11
+  PLAYER_OBSERVATION                         8
+  FRAME_SEEN                                 3
+  PLAYER_PLAYING                             3
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+  PAGE_VISIBILITY_OBSERVED                   1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv22.com | 43 events | 45.8 KB
+    https://mimitv22.com/shplay.php?id=50144
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[90;1m STATUS: NO CANDIDATE [0m
+ 판정 근거: No manifest or media request candidate observed yet
+ 네트워크 REQ=0 RESP=0 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 00:07
+전체 이벤트        : 58
+이벤트 증가 속도   : 7.7 events/sec
+누적 저장 용량     : 57.5 KB
+  페이지 이벤트    : 55 / 56.7 KB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                              19
+  PAGE_FOCUS_CHANGED                        15
+  PLAYER_OBSERVATION                        10
+  PLAYER_PLAYING                             5
+  FRAME_SEEN                                 3
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+  PAGE_VISIBILITY_OBSERVED                   1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv22.com | 55 events | 56.7 KB
+    https://mimitv22.com/shplay.php?id=50144
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[90;1m STATUS: NO CANDIDATE [0m
+ 판정 근거: No manifest or media request candidate observed yet
+ 네트워크 REQ=0 RESP=0 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 00:09
+전체 이벤트        : 65
+이벤트 증가 속도   : 4.6 events/sec
+누적 저장 용량     : 63.2 KB
+  페이지 이벤트    : 62 / 62.4 KB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  PLAYER_STATE                              22
+  PAGE_FOCUS_CHANGED                        18
+  PLAYER_OBSERVATION                        11
+  PLAYER_PLAYING                             5
+  FRAME_SEEN                                 3
+  SESSION_START                              1
+  PAGE_ATTACHED                              1
+  BROWSER_CONNECTED                          1
+  SEPARATE_TAB_ANALYSIS_CONFIG               1
+  PAGE_VISIBILITY_OBSERVED                   1
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv22.com | 62 events | 62.4 KB
+    https://mimitv22.com/shplay.php?id=50144
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[90;1m STATUS: NO CANDIDATE [0m
+ 판정 근거: No manifest or media request candidate observed yet
+ 네트워크 REQ=2 RESP=59 FAIL=0 | MANIFEST=0 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 00:11
+전체 이벤트        : 202
+이벤트 증가 속도   : 61.7 events/sec
+누적 저장 용량     : 274.1 KB
+  페이지 이벤트    : 199 / 273.3 KB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_RESPONSE                          59
+  NETWORK_REQUEST_FINISHED                  59
+  PLAYER_STATE                              26
+  PAGE_FOCUS_CHANGED                        21
+  PLAYER_OBSERVATION                        13
+  PLAYER_PLAYING                             5
+  FRAME_SEEN                                 3
+  FRAME_DETACHED                             3
+  FRAME_ATTACHED                             3
+  NETWORK_REQUEST                            2
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv22.com | 199 events | 273.3 KB
+    https://mimitv22.com/shplay.php?id=50144
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+[2J[H========================================================================
+ VideoInspector V3 — LIVE COLLECTION / DOWNLOAD READINESS
+========================================================================
+[92;1m STATUS: CANDIDATE RESPONDED - NOT DOWNLOADED [0m
+ 판정 근거: Successful manifest/media response observed; download not yet verified
+ 네트워크 REQ=97 RESP=95 FAIL=0 | MANIFEST=2 MEDIA=0 KEY=0
+ 중요: 위 상태는 네트워크 후보 관찰 결과입니다. 실제 파일 다운로드 성공 상태가 아닙니다.
+========================================================================
+경과 시간          : 00:27
+전체 이벤트        : 382
+이벤트 증가 속도   : 11.5 events/sec
+누적 저장 용량     : 629.4 KB
+  페이지 이벤트    : 379 / 628.6 KB
+  세션 이벤트      : 3 / 829.0 B
+분할 기준          : 600.0 KB (JSONL 줄 경계)
+------------------------------------------------------------------------
+이벤트 유형별 누적량 (상위 10)
+  NETWORK_REQUEST                           97
+  NETWORK_RESPONSE                          95
+  NETWORK_REQUEST_FINISHED                  94
+  PLAYER_STATE                              27
+  PAGE_FOCUS_CHANGED                        23
+  PLAYER_OBSERVATION                        15
+  PLAYER_PLAYING                             5
+  FRAME_NAVIGATED                            4
+  FRAME_SEEN                                 3
+  FRAME_DETACHED                             3
+------------------------------------------------------------------------
+페이지별 저장량 (상위 5)
+  mimitv22.com | 379 events | 628.6 KB
+    https://mimitv22.com/shplay.php?id=50144
+------------------------------------------------------------------------
+Enter = 수집 종료 | Ctrl+C = 안전 종료
+화면은 자동 갱신됩니다. Chrome Beta는 종료되지 않습니다.
+
+[1/6] Ctrl+C 사용자 중단 요청을 기록했습니다.
+
+================================================
+[Ctrl+C 사용자 중단 요청 접수]
+종료 절차를 시작합니다. 잠시 기다려 주세요.
+예상 남은 시간: 작업량 확인 전에는 계산할 수 없습니다.
+CMD 창을 닫지 마세요.
+[종료 진행] 관찰기 종료 | 경과 00:00 | PlayerObserver 및 브라우저 리스너 정리
+
+---------------- 종료 처리 시작 ----------------
+[2/6] PlayerObserver 종료 완료.
+[종료 진행] 브라우저 리스너 분리 | 경과 00:00 | Chrome Beta는 유지하고 V3 연결만 정리
+[3/6] Chrome Beta 브라우저는 종료하지 않고 V3 리스너만 분리합니다.
+[3/6] V3 리스너 분리 완료. (진행 중 callback=0)
+[3/6] 진행 중 네트워크 callback 정리 완료.
+[종료 진행] RAW 이벤트 저장 | 경과 00:00 | 수집기 종료 및 이벤트 flush
+[4/6] Collector 종료 처리 완료.
+Playwright 연결 종료 완료. callback 정리 완료.
+[5/6] 이벤트 flush, manifest.json 및 summary.json 저장 완료.
+[종료 진행] ANALYSIS / 보고서 생성 | 경과 00:00 | 오프라인 분석 실행 중
+[6/6] 수집 결과 오프라인 분석 및 보고서 생성 중...
+V50 사이트별 영화/드라마 증거표 저장: G:\VideoInspector_V3_V60\results\analysis_20261226_155321_0b472d57\analysis\site_media_matrix.json
+V37 품질 검증: 16개 항목 / 검토 3개
+검증 페이지: G:\VideoInspector_V3_V60\results\analysis_20261226_155321_0b472d57\analysis\quality_dashboard.html
+Future exception was never retrieved
+future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed')>
+playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
+HAR 1.2 내보내기: G:\VideoInspector_V3_V60\results\analysis_20261226_155321_0b472d57\analysis\session.har (570 entries, credentials/query redacted)
+[6/6] 분석 완료: G:\VideoInspector_V3_V60\results\analysis_20261226_155321_0b472d57\analysis
+       HTML 보고서: G:\VideoInspector_V3_V60\results\analysis_20261226_155321_0b472d57\analysis\report.html
+       Markdown 보고서: G:\VideoInspector_V3_V60\results\analysis_20261226_155321_0b472d57\analysis\report.md
+       이벤트=694 / 사이트=1 / Player=4 / 미디어 후보=4
+[종료 진행] 최종 결과 저장 | 경과 00:00 | SUMMARY 및 실행 manifest 기록
+-----------------------------------------------
+분석 종료: 정상
+결과 폴더: G:\VideoInspector_V3_V60\results\analysis_20261226_155321_0b472d57

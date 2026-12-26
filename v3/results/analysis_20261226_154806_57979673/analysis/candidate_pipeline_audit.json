@@ -1,0 +1,33 @@
+{
+  "schema": "VideoInspector V3 candidate pipeline audit v1",
+  "session": "analysis_20261226_154806_57979673",
+  "created_at_utc": "2026-12-26T07:17:41.144087+00:00",
+  "analysis_objects_with_url": 0,
+  "analysis_objects_passing_candidate_rule": 0,
+  "downloader_candidates_after_source_merge": 1,
+  "analysis_available": false,
+  "raw_recovered_candidates": 1,
+  "raw_event_count": 184,
+  "raw_event_types": {
+    "NETWORK_REQUEST": 92,
+    "NETWORK_RESPONSE": 92
+  },
+  "media_signal_counts": {},
+  "pipeline_stage_counts": {
+    "network_request_events": 92,
+    "network_response_events": 92,
+    "media_mime_events": 2
+  },
+  "page_site_event_counts": {
+    "av19c.com": 184
+  },
+  "candidate_stage_status": {
+    "network_observation": "OBSERVED",
+    "media_classification": "OBSERVED",
+    "candidate_extraction": "RAW_RECOVERY_ONLY",
+    "downloader_queue": "CANDIDATES_READY"
+  },
+  "not_available_reason": null,
+  "examples": [],
+  "interpretation": "이 감사는 분석 결과에서 후보 추출 규칙이 통과/탈락한 흔적을 보여줍니다. RAW 이벤트에 미디어 본문이 저장되었다는 뜻은 아닙니다."
+}

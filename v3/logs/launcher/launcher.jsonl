@@ -1,0 +1,35 @@
+{"time": "2026-12-26T15:44:08.426739+09:00", "event": "launcher_start", "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]", "root": "G:\\VideoInspector_V3_V60"}
+{"time": "2026-12-26T15:44:25.051952+09:00", "event": "child_started", "title": "ORIGINAL Site Analyzer (immutable)", "script": "56_ORIGINAL/run_original.py", "pid": 6524}
+{"time": "2026-12-26T15:46:00.831935+09:00", "event": "child_started", "title": "ORIGINAL Analyzer + V3 Integration", "script": "57_ORIGINAL_V3/run_57.py", "pid": 6240}
+{"time": "2026-12-26T15:46:03.254867+09:00", "event": "child_exit", "pid": 6524, "returncode": 0}
+{"time": "2026-12-26T15:46:54.579210+09:00", "event": "child_started", "title": "Modified Analyzer + V3 Integration", "script": "58_MODIFIED_V3/run_58.py", "pid": 22252}
+{"time": "2026-12-26T15:46:57.020005+09:00", "event": "child_exit", "pid": 6240, "returncode": 0}
+{"time": "2026-12-26T15:47:10.714148+09:00", "event": "child_started", "title": "Modified Analyzer + V3 Integration", "script": "58_MODIFIED_V3/run_58.py", "pid": 17004}
+{"time": "2026-12-26T15:47:13.154728+09:00", "event": "child_exit", "pid": 22252, "returncode": 2}
+{"time": "2026-12-26T15:48:21.736260+09:00", "event": "child_started", "title": "Download Manager", "script": "02_DOWNLOADER/download_test.py", "pid": 19672}
+{"time": "2026-12-26T15:48:24.240750+09:00", "event": "child_exit", "pid": 17004, "returncode": 0}
+{"time": "2026-12-26T15:48:39.326977+09:00", "event": "chrome_started", "dedicated": true, "pid": 17076, "executable": "C:\\Program Files\\Google\\Chrome Beta\\Application\\chrome.exe"}
+{"time": "2026-12-26T15:48:55.480945+09:00", "event": "child_exit", "pid": 19672, "returncode": 3221225786}
+{"time": "2026-12-26T15:53:20.219531+09:00", "event": "child_started", "title": "Integrated Analysis + Auto Download", "script": "01_ANALYZER/auto_download_55.py", "pid": 21268}
+{"time": "2026-12-26T16:02:42.977753+09:00", "event": "child_started", "title": "Integrated Analysis + Auto Download", "script": "01_ANALYZER/auto_download_55.py", "pid": 19960}
+{"time": "2026-12-26T16:02:44.251949+09:00", "event": "child_exit", "pid": 21268, "returncode": 0}
+{"time": "2026-12-26T16:06:27.632185+09:00", "event": "child_started", "title": "TVMON / AV19 Player Detach", "script": "01_ANALYZER/tvmon_detach.py", "pid": 17416}
+{"time": "2026-12-26T16:06:28.922548+09:00", "event": "child_exit", "pid": 19960, "returncode": 0}
+{"time": "2026-12-26T16:06:49.932264+09:00", "event": "child_started", "title": "TVMON Detached Player Analyzer", "script": "01_ANALYZER/tvmon_analyzer.py", "pid": 21892}
+{"time": "2026-12-26T16:06:51.181221+09:00", "event": "child_exit", "pid": 17416, "returncode": 0}
+{"time": "2026-12-26T16:08:10.479483+09:00", "event": "child_started", "title": "Download Manager", "script": "02_DOWNLOADER/download_test.py", "pid": 21528}
+{"time": "2026-12-26T16:08:11.720181+09:00", "event": "child_exit", "pid": 21892, "returncode": 0}
+{"time": "2026-12-26T16:09:03.917578+09:00", "event": "child_started", "title": "TVMON Detached Player Analyzer", "script": "01_ANALYZER/tvmon_analyzer.py", "pid": 13064}
+{"time": "2026-12-26T16:09:05.171853+09:00", "event": "child_exit", "pid": 21528, "returncode": 3221225786}
+{"time": "2026-12-26T16:10:41.776558+09:00", "event": "child_started", "title": "Download Manager", "script": "02_DOWNLOADER/download_test.py", "pid": 8408}
+{"time": "2026-12-26T16:10:43.021456+09:00", "event": "child_exit", "pid": 13064, "returncode": 0}
+{"time": "2026-12-26T16:12:50.139825+09:00", "event": "child_started", "title": "Integrated Analysis + Auto Download", "script": "01_ANALYZER/auto_download_55.py", "pid": 18144}
+{"time": "2026-12-26T16:12:51.387818+09:00", "event": "child_exit", "pid": 8408, "returncode": 3221225786}
+{"time": "2026-12-26T16:13:52.352235+09:00", "event": "child_started", "title": "Integrated Analysis + Auto Download", "script": "01_ANALYZER/auto_download_55.py", "pid": 3452}
+{"time": "2026-12-26T16:13:53.624174+09:00", "event": "child_exit", "pid": 18144, "returncode": 2}
+{"time": "2026-12-26T16:14:46.926178+09:00", "event": "child_started", "title": "Download Manager", "script": "02_DOWNLOADER/download_test.py", "pid": 4144}
+{"time": "2026-12-26T16:14:48.478342+09:00", "event": "child_exit", "pid": 3452, "returncode": 2}
+{"time": "2026-12-26T16:16:29.720898+09:00", "event": "child_started", "title": "Integrated Analysis + Auto Download", "script": "01_ANALYZER/auto_download_55.py", "pid": 19960}
+{"time": "2026-12-26T16:16:30.962621+09:00", "event": "child_exit", "pid": 4144, "returncode": 3221225786}
+{"time": "2026-12-26T16:17:40.508573+09:00", "event": "child_started", "title": "Download Manager", "script": "02_DOWNLOADER/download_test.py", "pid": 12908}
+{"time": "2026-12-26T16:17:41.779215+09:00", "event": "child_exit", "pid": 19960, "returncode": 2}
